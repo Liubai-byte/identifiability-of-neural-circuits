@@ -1,0 +1,13 @@
+# 统一比较单元定义（方法 A/B/C 共用），对应任务书 §4 / §10
+units:
+  position:
+    base: 0
+    include_bos: true
+    key: absolute_index_into_input_ids
+    check: "decode(input_ids[position]) == token_str"
+  layer:
+    primary: write_layer
+    aux_keep: [read_layers]  # CLT 时仅记录
+  score:
+    primary: abs_sum_direct
+    secondary: [signed_sum_direct, abs_sum_path]
