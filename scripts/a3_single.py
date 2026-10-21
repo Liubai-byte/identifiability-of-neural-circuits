@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import argparse
 import resource
+import sys
 import time
 from pathlib import Path
 
@@ -33,8 +34,12 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--out_dir", default="artifacts")
     ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--clt", default=CLT)
     ap.add_argument("--max_feature_nodes", type=int, default=100)
-    ap.add_argument("--example_id", default="ioi_0001")
+    ap.add_argument("--example_id", default="ioi_0000")
+    ap.add_argument("--prompt", default=PROMPT)
+    ap.add_argument("--answer", default=ANSWER)
+    ap.add_argument("--incorrect", default=INCORRECT)
     ap.add_argument("--batch_size", type=int, default=512)
     ap.add_argument("--offload", choices=["cpu", "disk", "None"], default="None")
     args = ap.parse_args()
@@ -44,26 +49,26 @@ def main() -> None:
 
     # 记录调用参数（原样，A3.2）
     params = {
-        "model": MODEL, "transcoder_set": CLT, "prompt": PROMPT,
-        "answer_token": ANSWER, "incorrect_token": INCORRECT,
+        "model": MODEL, "transcoder_set": args.clt, "prompt": args.prompt,
+        "answer_token": args.answer, "incorrect_token": args.incorrect,
         "seed": args.seed, "max_feature_nodes": args.max_feature_nodes,
         "batch_size": args.batch_size, "offload": args.offload,
         "desired_logit_prob": 0.95, "max_n_logits": 1,
     }
 
-    print(f"加载模型 {MODEL} + {CLT} ...")
+    print(f"加载模型 {MODEL} + {args.clt} ...")
     t_load = time.time()
-    model = ReplacementModel.from_pretrained(MODEL, CLT, dtype=torch.bfloat16)
+    model = ReplacementModel.from_pretrained(MODEL, args.clt, dtype=torch.bfloat16)
     print(f"加载完成 {time.time()-t_load:.1f}s")
 
     # logit_diff 目标（自定义 unembed 方向 = W_U[answer] - W_U[incorrect]）
-    ans_id = int(model.to_single_token(ANSWER))
-    inc_id = int(model.to_single_token(INCORRECT))
+    ans_id = int(model.to_single_token(args.answer))
+    inc_id = int(model.to_single_token(args.incorrect))
     vec = model.unembed.W_U[:, ans_id] - model.unembed.W_U[:, inc_id]
-    targets = [CustomTarget(token_str=f"logit({ANSWER})-logit({INCORRECT})", prob=1.0, vec=vec)]
+    targets = [CustomTarget(token_str=f"logit({args.answer})-logit({args.incorrect})", prob=1.0, vec=vec)]
 
     # 原模型 logit_diff（对照）
-    tokens = model.ensure_tokenized(PROMPT)
+    tokens = model.ensure_tokenized(args.prompt)
     with torch.no_grad():
         orig = model(tokens)[0, -1]
     logit_diff_orig = float(orig[ans_id] - orig[inc_id])
@@ -72,7 +77,7 @@ def main() -> None:
     t0 = time.time()
     offload = None if args.offload == "None" else args.offload
     graph = attribute(
-        PROMPT, model,
+        args.prompt, model,
         attribution_targets=targets,
         max_feature_nodes=args.max_feature_nodes,
         batch_size=args.batch_size,
@@ -81,8 +86,9 @@ def main() -> None:
     )
     wall = time.time() - t0
 
-    # 峰值内存（macOS: ru_maxrss 单位是字节）
-    peak_mb = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024 / 1024
+    # 峰值内存（macOS 单位字节 / Linux 单位 KB）
+    _ru = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
+    peak_mb = _ru / 1024 if sys.platform == "linux" else _ru / 1024 / 1024
 
     # 图规模
     n_layers = graph.cfg.n_layers

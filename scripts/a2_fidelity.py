@@ -70,7 +70,10 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--out_dir", default="artifacts")
     ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--clt", default=CLT)
     ap.add_argument("--n_samples", type=int, default=10)
+    ap.add_argument("--start", type=int, default=0, help="从第几条 IOI 样本开始（补跑用，0 基）")
+    ap.add_argument("--append", action="store_true", help="追加到已有 A2_fidelity.csv 而非覆盖")
     args = ap.parse_args()
 
     out_dir = Path(args.out_dir)
@@ -78,16 +81,17 @@ def main() -> None:
     torch.manual_seed(args.seed)
 
     t0 = time.time()
-    print(f"加载模型 {MODEL} + CLT {CLT}（bf16, cpu）...")
+    print(f"加载模型 {MODEL} + CLT {args.clt}（bf16, cpu）...")
     model = ReplacementModel.from_pretrained(
-        MODEL, CLT, backend="transformerlens", dtype=torch.bfloat16
+        MODEL, args.clt, backend="transformerlens", dtype=torch.bfloat16
     )
     print(f"加载完成，耗时 {time.time()-t0:.1f}s")
     print(f"n_layers={model.cfg.n_layers}  d_model={model.cfg.d_model}  "
           f"softcap={model.cfg.output_logits_soft_cap}  n_features/layer={model.transcoders.d_transcoder}")
 
     rows = []
-    for i, (clean, ans, inc) in enumerate(IOI[: args.n_samples]):
+    for i, (clean, ans, inc) in enumerate(IOI[args.start : args.start + args.n_samples]):
+        gid = args.start + i
         t = time.time()
         tokens = model.ensure_tokenized(clean)
         n_pos = tokens.shape[0]
@@ -124,7 +128,7 @@ def main() -> None:
         d_logit_diff = ld_repl - ld_orig
 
         rows.append({
-            "example_id": f"ioi_{i:04d}",
+            "example_id": f"ioi_{gid:04d}",
             "n_pos": n_pos,
             "mean_err_ratio": mean_err_ratio,
             "max_abs_dlogit": max_abs_dlogit,
@@ -136,15 +140,27 @@ def main() -> None:
             "softcap": model.cfg.output_logits_soft_cap,
             "wall_seconds": round(time.time() - t, 1),
         })
-        print(f"[{i+1}/{args.n_samples}] {clean[:40]}...  err_ratio={mean_err_ratio:.4f}  "
+        print(f"[{gid+1}/{args.start+args.n_samples}] {clean[:40]}...  err_ratio={mean_err_ratio:.4f}  "
               f"max|Δlogit|={max_abs_dlogit:.4f}  d_logit_diff={d_logit_diff:.4f}  ({time.time()-t:.0f}s)")
 
     out_csv = out_dir / "A2_fidelity.csv"
-    with open(out_csv, "w", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
-        w.writeheader()
-        w.writerows(rows)
-    print(f"\n写入 {out_csv}")
+    fieldnames = list(rows[0].keys())
+    if args.append and out_csv.exists():
+        existing = {r["example_id"]: r for r in csv.DictReader(open(out_csv, newline=""))}
+        for r in rows:
+            existing[r["example_id"]] = r
+        merged = [existing[k] for k in sorted(existing)]
+        with open(out_csv, "w", newline="") as f:
+            w = csv.DictWriter(f, fieldnames=fieldnames)
+            w.writeheader()
+            w.writerows(merged)
+        print(f"\n追加 {len(rows)} 行 -> {out_csv}（共 {len(merged)} 行）")
+    else:
+        with open(out_csv, "w", newline="") as f:
+            w = csv.DictWriter(f, fieldnames=fieldnames)
+            w.writeheader()
+            w.writerows(rows)
+        print(f"\n写入 {out_csv}")
     print(f"总耗时 {time.time()-t0:.0f}s")
 
 

@@ -61,6 +61,7 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--out_dir", default="artifacts")
     ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--clt", default=CLT)
     ap.add_argument("--n_samples", type=int, default=6)
     ap.add_argument("--max_feature_nodes", type=int, default=100)
     ap.add_argument("--batch_size", type=int, default=512)
@@ -70,8 +71,8 @@ def main() -> None:
     out_dir = Path(args.out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
 
-    print(f"加载模型 {MODEL} + {CLT} ...")
-    model = ReplacementModel.from_pretrained(MODEL, CLT, dtype=torch.bfloat16)
+    print(f"加载模型 {MODEL} + {args.clt} ...")
+    model = ReplacementModel.from_pretrained(MODEL, args.clt, dtype=torch.bfloat16)
 
     summary = []
     cross_top = Counter()  # (layer, position, feature_index) -> 出现次数
