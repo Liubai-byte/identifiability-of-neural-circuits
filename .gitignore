@@ -22,3 +22,8 @@ data/*.safetensors
 # 系统
 .DS_Store
 .ipynb_checkpoints/
+
+# 本地模型与 Activation Patching 中间产物
+models/
+activation_gpu*.log
+scores_activation_patching_gpu*.json
