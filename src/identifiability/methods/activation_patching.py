@@ -26,11 +26,17 @@ class ActivationPatching(CircuitMethod):
         model_path: str | Path = "models/gemma-2-2b",
         device: str | None = None,
         dtype: str = "bfloat16",
+        position_alignment: str = "absolute",
     ) -> None:
+        if position_alignment not in {"absolute", "answer_relative"}:
+            raise ValueError(
+                "position_alignment must be 'absolute' or 'answer_relative'"
+            )
         self.model = model
         self.model_path = Path(model_path)
         self.device = device
         self.dtype = dtype
+        self.position_alignment = position_alignment
 
     def _load_model(self, task: TaskSpec) -> Any:
         if self.model is not None:
@@ -137,8 +143,22 @@ class ActivationPatching(CircuitMethod):
             )
 
         sequence_length = int(clean_tokens.shape[-1])
-        required_positions = set(token_positions) | {prompt.answer_position}
-        out_of_range = sorted(pos for pos in required_positions if pos >= sequence_length)
+        if self.position_alignment == "answer_relative":
+            answer_position = sequence_length - 1
+            max_logical_position = max(token_positions)
+            actual_positions = {
+                logical_position: answer_position
+                - (max_logical_position - logical_position)
+                for logical_position in token_positions
+            }
+        else:
+            answer_position = prompt.answer_position
+            actual_positions = {position: position for position in token_positions}
+
+        required_positions = set(actual_positions.values()) | {answer_position}
+        out_of_range = sorted(
+            pos for pos in required_positions if pos < 0 or pos >= sequence_length
+        )
         if out_of_range:
             raise ValueError(
                 f"prompt {prompt.id} 的 token 位置越界：{out_of_range}；"
@@ -160,7 +180,7 @@ class ActivationPatching(CircuitMethod):
         with torch.inference_mode():
             clean_logits = model(clean_tokens, return_type="logits")
             clean_logit_diff = self._logit_diff(
-                clean_logits, prompt.answer_position, answer_id, incorrect_id
+                clean_logits, answer_position, answer_id, incorrect_id
             )
             _, corrupted_cache = model.run_with_cache(
                 corrupted_tokens,
@@ -178,7 +198,7 @@ class ActivationPatching(CircuitMethod):
                         hook: Any,
                         *,
                         source: Any = corrupted_mlp_out,
-                        position: int = token_position,
+                        position: int = actual_positions[token_position],
                     ) -> Any:
                         patched = activation.clone()
                         patched[:, position, :] = source[:, position, :]
@@ -191,7 +211,7 @@ class ActivationPatching(CircuitMethod):
                     )
                     patched_logit_diff = self._logit_diff(
                         patched_logits,
-                        prompt.answer_position,
+                        answer_position,
                         answer_id,
                         incorrect_id,
                     )
@@ -229,6 +249,7 @@ class ActivationPatching(CircuitMethod):
                 "hook": "blocks.{layer}.hook_mlp_out",
                 "aggregation": "mean_absolute_logit_diff_change",
                 "prepend_bos": True,
+                "position_alignment": self.position_alignment,
                 "dtype": self.dtype,
                 "model_path": str(self.model_path),
             },
