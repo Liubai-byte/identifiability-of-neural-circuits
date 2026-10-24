@@ -14,7 +14,13 @@
     "prepend_bos": true,
     "position_alignment": "answer_relative",
     "dtype": "bfloat16",
-    "model_path": "models/gemma-2-2b"
+    "model_path": "models/gemma-2-2b",
+    "task_file": "task_discovery.json",
+    "split": "discovery",
+    "split_seed": 0,
+    "num_prompts": 100,
+    "prompt_ids_sha256": "b5a09afe3ac347149e3d6d805d02e6a04d289d054af09f13ab1f2a27258c250b",
+    "run_instructions": "analysis/activation_patching_aligned/RUN.md"
   },
   "component_scores": [
     {
