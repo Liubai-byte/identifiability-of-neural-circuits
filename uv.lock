@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = "==3.11.*"
 resolution-markers = [
     "sys_platform == 'win32'",
@@ -647,7 +647,10 @@ dependencies = [
     { name = "numpy" },
     { name = "pandas" },
     { name = "pyyaml" },
+    { name = "sae-lens" },
     { name = "scipy" },
+    { name = "torch" },
+    { name = "transformer-lens" },
     { name = "typer" },
 ]
 
@@ -676,11 +679,14 @@ requires-dist = [
     { name = "pandas", specifier = ">=2.1" },
     { name = "pytest", marker = "extra == 'dev'", specifier = ">=8.0" },
     { name = "pyyaml", specifier = ">=6.0" },
+    { name = "sae-lens", specifier = ">=6.54.6" },
     { name = "sae-lens", marker = "extra == 'attribution-graph'" },
     { name = "scipy", specifier = ">=1.11" },
+    { name = "torch", specifier = ">=2.14.1" },
     { name = "torch", marker = "extra == 'activation-patching'", specifier = ">=2.1" },
     { name = "torch", marker = "extra == 'attribution-graph'", specifier = ">=2.1" },
     { name = "torch", marker = "extra == 'integrated-gradients'", specifier = ">=2.1" },
+    { name = "transformer-lens", specifier = ">=3.9.0" },
     { name = "transformer-lens", marker = "extra == 'activation-patching'" },
     { name = "typer", specifier = ">=0.12" },
 ]
