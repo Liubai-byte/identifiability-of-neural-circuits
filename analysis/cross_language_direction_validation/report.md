@@ -10,7 +10,7 @@ For corrupted-to-clean patching, the signed effect is clean margin minus patched
 
 ## Results
 
-All 29 pairs retain positive clean and negative corrupted answer-token margins in both languages and both templates. Mean clean/corrupted margins are +4.563/-3.774 in English and +3.634/-3.623 in Chinese. This verifies the two candidate answer logits reverse; it does not establish a greedy generated-answer flip. In the original template, English greedy top token equals the nominated clean answer for 7/29 and the nominated corrupted alternative for 7/29; Chinese counts are 21/29 and 27/29. Framed-template counts are English 15/29 and 12/29, Chinese 21/29 and 28/29. The English cohort therefore has a substantial answer-selection limitation.
+All 29 pairs retain positive clean and negative corrupted answer-token margins in both languages and both templates. Mean clean/corrupted margins are +4.563/-3.774 in English and +3.634/-3.623 in Chinese. This verifies that the two nominated candidate-answer logits reverse; it does not establish a greedy next-token flip, much less a complete generated-answer flip. In the original template, English greedy top token equals the nominated clean answer for 7/29 and the nominated corrupted alternative for 7/29; Chinese counts are 21/29 and 27/29. Framed-template counts are English 15/29 and 12/29, Chinese 21/29 and 28/29. The English cohort therefore has a substantial answer-selection limitation.
 
 | Measure, source-averaged | English mean [95% CI] | Chinese mean [95% CI] | Paired EN-ZH [95% CI] |
 | --- | ---: | ---: | ---: |
