@@ -1,0 +1,275 @@
+{
+  "schema_version": "1.0",
+  "task": "ioi",
+  "model_name": "google/gemma-2-2b",
+  "transcoders": "google/gemma-scope-2b-pt-res",
+  "metric": "logit_diff",
+  "component_scope": {
+    "unit": "mlp_layer_token",
+    "layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "token_positions": [
+      12
+    ]
+  },
+  "prompts": [
+    {
+      "id": "ioi_0034_original",
+      "clean": "When Rob and Ian went to the store, Ian gave a key to",
+      "corrupted": "When Rob and Ian went to the store, Rob gave a key to",
+      "answer_token": " Rob",
+      "incorrect_answer_token": " Ian",
+      "answer_position": 14
+    },
+    {
+      "id": "ioi_0078_original",
+      "clean": "When Sam and Mary went to the library, Mary gave a ticket to",
+      "corrupted": "When Sam and Mary went to the library, Sam gave a ticket to",
+      "answer_token": " Sam",
+      "incorrect_answer_token": " Mary",
+      "answer_position": 14
+    },
+    {
+      "id": "ioi_0079_original",
+      "clean": "Then, Mia and Jack went to the library. Jack gave a ticket to",
+      "corrupted": "Then, Mia and Jack went to the library. Mia gave a ticket to",
+      "answer_token": " Mia",
+      "incorrect_answer_token": " Jack",
+      "answer_position": 15
+    },
+    {
+      "id": "ioi_0081_original",
+      "clean": "When Ian and Nick went to the school, Nick gave the gift to",
+      "corrupted": "When Ian and Nick went to the school, Ian gave the gift to",
+      "answer_token": " Ian",
+      "incorrect_answer_token": " Nick",
+      "answer_position": 14
+    },
+    {
+      "id": "ioi_0082_original",
+      "clean": "When Rachel and Jen went to the bank, Jen handed a phone to",
+      "corrupted": "When Rachel and Jen went to the bank, Rachel handed a phone to",
+      "answer_token": " Rachel",
+      "incorrect_answer_token": " Jen",
+      "answer_position": 14
+    },
+    {
+      "id": "ioi_0085_original",
+      "clean": "After Rachel and Sam went to the bank, Sam gave a bag to",
+      "corrupted": "After Rachel and Sam went to the bank, Rachel gave a bag to",
+      "answer_token": " Rachel",
+      "incorrect_answer_token": " Sam",
+      "answer_position": 14
+    },
+    {
+      "id": "ioi_0086_original",
+      "clean": "When Lucy and Adam went to the market, Adam gave a ticket to",
+      "corrupted": "When Lucy and Adam went to the market, Lucy gave a ticket to",
+      "answer_token": " Lucy",
+      "incorrect_answer_token": " Adam",
+      "answer_position": 14
+    },
+    {
+      "id": "ioi_0106_original",
+      "clean": "After Chris and Fiona went to the school, Fiona gave a letter to",
+      "corrupted": "After Chris and Fiona went to the school, Chris gave a letter to",
+      "answer_token": " Chris",
+      "incorrect_answer_token": " Fiona",
+      "answer_position": 14
+    },
+    {
+      "id": "ioi_0145_original",
+      "clean": "When Sarah and Jane went to the office, Jane handed a ticket to",
+      "corrupted": "When Sarah and Jane went to the office, Sarah handed a ticket to",
+      "answer_token": " Sarah",
+      "incorrect_answer_token": " Jane",
+      "answer_position": 14
+    },
+    {
+      "id": "ioi_0152_original",
+      "clean": "Then, Ruth and Dan went to the library. Dan gave the book to",
+      "corrupted": "Then, Ruth and Dan went to the library. Ruth gave the book to",
+      "answer_token": " Ruth",
+      "incorrect_answer_token": " Dan",
+      "answer_position": 15
+    },
+    {
+      "id": "ioi_0178_original",
+      "clean": "When Matt and Ruth went to the library, Ruth gave a gift to",
+      "corrupted": "When Matt and Ruth went to the library, Matt gave a gift to",
+      "answer_token": " Matt",
+      "incorrect_answer_token": " Ruth",
+      "answer_position": 14
+    },
+    {
+      "id": "ioi_0191_original",
+      "clean": "Then, Mary and Laura went to the museum. Laura gave a letter to",
+      "corrupted": "Then, Mary and Laura went to the museum. Mary gave a letter to",
+      "answer_token": " Mary",
+      "incorrect_answer_token": " Laura",
+      "answer_position": 15
+    },
+    {
+      "id": "ioi_0198_original",
+      "clean": "Then, Laura and Rose went to the bank. Rose gave the ticket to",
+      "corrupted": "Then, Laura and Rose went to the bank. Laura gave the ticket to",
+      "answer_token": " Laura",
+      "incorrect_answer_token": " Rose",
+      "answer_position": 15
+    },
+    {
+      "id": "ioi_0209_original",
+      "clean": "When Leo and Jack went to the library, Jack gave a letter to",
+      "corrupted": "When Leo and Jack went to the library, Leo gave a letter to",
+      "answer_token": " Leo",
+      "incorrect_answer_token": " Jack",
+      "answer_position": 14
+    },
+    {
+      "id": "ioi_0224_original",
+      "clean": "After Bob and Sam went to the store, Sam gave the gift to",
+      "corrupted": "After Bob and Sam went to the store, Bob gave the gift to",
+      "answer_token": " Bob",
+      "incorrect_answer_token": " Sam",
+      "answer_position": 14
+    },
+    {
+      "id": "ioi_0232_original",
+      "clean": "Then, Ruth and Jack went to the market. Jack gave a key to",
+      "corrupted": "Then, Ruth and Jack went to the market. Ruth gave a key to",
+      "answer_token": " Ruth",
+      "incorrect_answer_token": " Jack",
+      "answer_position": 15
+    },
+    {
+      "id": "ioi_0234_original",
+      "clean": "When Rachel and Jake went to the bank, Jake gave a letter to",
+      "corrupted": "When Rachel and Jake went to the bank, Rachel gave a letter to",
+      "answer_token": " Rachel",
+      "incorrect_answer_token": " Jake",
+      "answer_position": 14
+    },
+    {
+      "id": "ioi_0246_original",
+      "clean": "Then, Sarah and Beth went to the market. Beth gave the bag to",
+      "corrupted": "Then, Sarah and Beth went to the market. Sarah gave the bag to",
+      "answer_token": " Sarah",
+      "incorrect_answer_token": " Beth",
+      "answer_position": 15
+    },
+    {
+      "id": "ioi_0257_original",
+      "clean": "When Mary and Amy went to the museum, Amy gave a letter to",
+      "corrupted": "When Mary and Amy went to the museum, Mary gave a letter to",
+      "answer_token": " Mary",
+      "incorrect_answer_token": " Amy",
+      "answer_position": 14
+    },
+    {
+      "id": "ioi_0324_original",
+      "clean": "When Mark and Mia went to the store, Mia gave the book to",
+      "corrupted": "When Mark and Mia went to the store, Mark gave the book to",
+      "answer_token": " Mark",
+      "incorrect_answer_token": " Mia",
+      "answer_position": 14
+    },
+    {
+      "id": "ioi_0365_original",
+      "clean": "When David and Nick went to the office, Nick gave a letter to",
+      "corrupted": "When David and Nick went to the office, David gave a letter to",
+      "answer_token": " David",
+      "incorrect_answer_token": " Nick",
+      "answer_position": 14
+    },
+    {
+      "id": "ioi_0374_original",
+      "clean": "When Kate and Ruth went to the library, Ruth handed a ticket to",
+      "corrupted": "When Kate and Ruth went to the library, Kate handed a ticket to",
+      "answer_token": " Kate",
+      "incorrect_answer_token": " Ruth",
+      "answer_position": 14
+    },
+    {
+      "id": "ioi_0384_original",
+      "clean": "Then, Lily and Ruth went to the bank. Ruth gave a bag to",
+      "corrupted": "Then, Lily and Ruth went to the bank. Lily gave a bag to",
+      "answer_token": " Lily",
+      "incorrect_answer_token": " Ruth",
+      "answer_position": 15
+    },
+    {
+      "id": "ioi_0387_original",
+      "clean": "When Jane and George went to the bank, George gave a drink to",
+      "corrupted": "When Jane and George went to the bank, Jane gave a drink to",
+      "answer_token": " Jane",
+      "incorrect_answer_token": " George",
+      "answer_position": 14
+    },
+    {
+      "id": "ioi_0402_original",
+      "clean": "Then, Ian and Paul went to the store. Paul gave the key to",
+      "corrupted": "Then, Ian and Paul went to the store. Ian gave the key to",
+      "answer_token": " Ian",
+      "incorrect_answer_token": " Paul",
+      "answer_position": 15
+    },
+    {
+      "id": "ioi_0445_original",
+      "clean": "When Bob and Hannah went to the bank, Hannah gave the key to",
+      "corrupted": "When Bob and Hannah went to the bank, Bob gave the key to",
+      "answer_token": " Bob",
+      "incorrect_answer_token": " Hannah",
+      "answer_position": 14
+    },
+    {
+      "id": "ioi_0446_original",
+      "clean": "Then, Jake and Nick went to the school. Nick passed the letter to",
+      "corrupted": "Then, Jake and Nick went to the school. Jake passed the letter to",
+      "answer_token": " Jake",
+      "incorrect_answer_token": " Nick",
+      "answer_position": 15
+    },
+    {
+      "id": "ioi_0475_original",
+      "clean": "Then, Carl and Bob went to the park. Bob gave the key to",
+      "corrupted": "Then, Carl and Bob went to the park. Carl gave the key to",
+      "answer_token": " Carl",
+      "incorrect_answer_token": " Bob",
+      "answer_position": 15
+    },
+    {
+      "id": "ioi_0482_original",
+      "clean": "When Mark and Kate went to the store, Kate handed a ticket to",
+      "corrupted": "When Mark and Kate went to the store, Mark handed a ticket to",
+      "answer_token": " Mark",
+      "incorrect_answer_token": " Kate",
+      "answer_position": 14
+    }
+  ]
+}
