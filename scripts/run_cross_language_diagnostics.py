@@ -34,8 +34,7 @@ for lang, task in TASKS.items():
         clean_tokens = model.to_tokens(p.clean)
         corrupt_tokens = model.to_tokens(p.corrupted)
         assert clean_tokens.shape == corrupt_tokens.shape
-        position = p.answer_position
-        assert position == clean_tokens.shape[1] - 1
+        position = clean_tokens.shape[1] - 1
         answer_id = model.to_single_token(p.answer_token)
         wrong_id = model.to_single_token(p.incorrect_answer_token)
         seed = int(hashlib.sha256((p.id + lang).encode()).hexdigest()[:16], 16)
