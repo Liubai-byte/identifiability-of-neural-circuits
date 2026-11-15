@@ -1,0 +1,14 @@
+Loading weights:   0%|          | 0/288 [00:00<?, ?it/s]Loading weights:   0%|          | 1/288 [00:01<07:19,  1.53s/it]Loading weights:  31%|███       | 88/288 [00:01<00:02, 74.81it/s]Loading weights:  48%|████▊     | 139/288 [00:02<00:01, 78.69it/s]Loading weights:  59%|█████▉    | 171/288 [00:02<00:01, 79.54it/s]Loading weights:  67%|██████▋   | 194/288 [00:02<00:01, 84.88it/s]Loading weights:  74%|███████▍  | 213/288 [00:03<00:00, 83.47it/s]Loading weights:  79%|███████▉  | 228/288 [00:03<00:00, 85.92it/s]Loading weights:  84%|████████▍ | 242/288 [00:03<00:00, 82.49it/s]Loading weights:  89%|████████▉ | 256/288 [00:03<00:00, 90.35it/s]Loading weights:  93%|█████████▎| 268/288 [00:03<00:00, 92.92it/s]Loading weights:  97%|█████████▋| 280/288 [00:03<00:00, 93.49it/s]Loading weights: 100%|██████████| 288/288 [00:03<00:00, 76.21it/s]
+Loaded pretrained model google/gemma-2-2b into HookedTransformer
+cached en original 8 donors
+done en original 2 / 2
+saved /ai/B/1903_project/analysis/cross_language_mechanism_confirm/patch_primary_original_en_smoke2.jsonl
+cached zh original 8 donors
+done zh original 2 / 2
+saved /ai/B/1903_project/analysis/cross_language_mechanism_confirm/patch_primary_original_zh_smoke2.jsonl
+cached en framed 8 donors
+done en framed 2 / 2
+saved /ai/B/1903_project/analysis/cross_language_mechanism_confirm/patch_primary_framed_en_smoke2.jsonl
+cached zh framed 8 donors
+done zh framed 2 / 2
+saved /ai/B/1903_project/analysis/cross_language_mechanism_confirm/patch_primary_framed_zh_smoke2.jsonl
