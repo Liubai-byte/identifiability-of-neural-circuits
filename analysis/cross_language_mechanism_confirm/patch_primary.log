@@ -1,0 +1,26 @@
+Loading weights:   0%|          | 0/288 [00:00<?, ?it/s]Loading weights:   0%|          | 1/288 [00:00<02:46,  1.72it/s]Loading weights:  16%|█▋        | 47/288 [00:00<00:02, 91.96it/s]Loading weights:  26%|██▌       | 74/288 [00:00<00:02, 105.88it/s]Loading weights:  33%|███▎      | 95/288 [00:01<00:01, 105.69it/s]Loading weights:  39%|███▉      | 112/288 [00:01<00:01, 117.97it/s]Loading weights:  45%|████▍     | 129/288 [00:01<00:01, 106.75it/s]Loading weights:  50%|████▉     | 143/288 [00:01<00:01, 113.03it/s]Loading weights:  55%|█████▍    | 157/288 [00:01<00:01, 97.58it/s] Loading weights:  59%|█████▊    | 169/288 [00:01<00:01, 97.21it/s]Loading weights:  63%|██████▎   | 181/288 [00:01<00:01, 101.94it/s]Loading weights:  67%|██████▋   | 193/288 [00:02<00:01, 89.52it/s] Loading weights:  72%|███████▏  | 207/288 [00:02<00:00, 100.79it/s]Loading weights:  77%|███████▋  | 221/288 [00:02<00:00, 91.14it/s] Loading weights:  81%|████████▏ | 234/288 [00:02<00:00, 97.95it/s]Loading weights:  85%|████████▌ | 245/288 [00:02<00:00, 96.48it/s]Loading weights:  92%|█████████▏| 265/288 [00:02<00:00, 103.13it/s]Loading weights:  97%|█████████▋| 278/288 [00:02<00:00, 99.16it/s] Loading weights: 100%|██████████| 288/288 [00:02<00:00, 98.35it/s]
+Loaded pretrained model google/gemma-2-2b into HookedTransformer
+cached en original 118 donors
+done en original 20 / 79
+done en original 40 / 79
+done en original 60 / 79
+done en original 79 / 79
+saved /ai/B/1903_project/analysis/cross_language_mechanism_confirm/patch_primary_original_en.jsonl
+cached zh original 120 donors
+done zh original 20 / 79
+done zh original 40 / 79
+done zh original 60 / 79
+done zh original 79 / 79
+saved /ai/B/1903_project/analysis/cross_language_mechanism_confirm/patch_primary_original_zh.jsonl
+cached en framed 114 donors
+done en framed 20 / 79
+done en framed 40 / 79
+done en framed 60 / 79
+done en framed 79 / 79
+saved /ai/B/1903_project/analysis/cross_language_mechanism_confirm/patch_primary_framed_en.jsonl
+cached zh framed 126 donors
+done zh framed 20 / 79
+done zh framed 40 / 79
+done zh framed 60 / 79
+done zh framed 79 / 79
+saved /ai/B/1903_project/analysis/cross_language_mechanism_confirm/patch_primary_framed_zh.jsonl
