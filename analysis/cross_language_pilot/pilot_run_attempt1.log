@@ -1,0 +1,25 @@
+Loading HookedTransformer once from /ai/B/.cache/huggingface/hub/models--google--gemma-2-2b/snapshots/c5ebcd40d208330abc697524c919956e692655cf
+Loading weights:   0%|          | 0/288 [00:00<?, ?it/s]Loading weights:   0%|          | 1/288 [00:01<07:45,  1.62s/it]Loading weights:  32%|███▏      | 91/288 [00:01<00:02, 72.98it/s]Loading weights:  49%|████▊     | 140/288 [00:02<00:01, 75.50it/s]Loading weights:  59%|█████▉    | 171/288 [00:02<00:01, 75.77it/s]Loading weights:  67%|██████▋   | 193/288 [00:03<00:01, 77.38it/s]Loading weights:  73%|███████▎  | 210/288 [00:03<00:00, 79.14it/s]Loading weights:  78%|███████▊  | 224/288 [00:03<00:00, 76.85it/s]Loading weights:  83%|████████▎ | 240/288 [00:03<00:00, 87.29it/s]Loading weights:  88%|████████▊ | 253/288 [00:03<00:00, 82.20it/s]Loading weights:  92%|█████████▏| 264/288 [00:03<00:00, 85.24it/s]Loading weights:  95%|█████████▌| 275/288 [00:04<00:00, 77.11it/s]Loading weights: 100%|██████████| 288/288 [00:04<00:00, 71.61it/s]
+Loaded pretrained model google/gemma-2-2b into HookedTransformer
+Starting en n= 8
+en baseline positive rate 1.0
+en saved /ai/B/1903_project/analysis/cross_language_pilot/scores_activation_patching_en_discovery.json components 26
+Starting zh n= 8
+zh baseline positive rate 1.0
+Traceback (most recent call last):
+  File "/ai/B/1903_project/scripts/run_cross_language_pilot.py", line 44, in <module>
+    scores=patcher.score(task)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/ai/B/1903_project/src/identifiability/methods/activation_patching.py", line 225, in score
+    self._validate_task(task, model)
+  File "/ai/B/1903_project/src/identifiability/methods/activation_patching.py", line 112, in _validate_task
+    raise ValueError("TaskSpec 校验失败：\n  - " + "\n  - ".join(errors))
+ValueError: TaskSpec 校验失败：
+  - prompt ioi_0419 的 answer_position=13 不在 token_positions 中
+  - prompt ioi_0459 的 answer_position=13 不在 token_positions 中
+  - prompt ioi_0130 的 answer_position=13 不在 token_positions 中
+  - prompt ioi_0431 的 answer_position=13 不在 token_positions 中
+  - prompt ioi_0370 的 answer_position=13 不在 token_positions 中
+  - prompt ioi_0026 的 answer_position=13 不在 token_positions 中
+  - prompt ioi_0201 的 answer_position=13 不在 token_positions 中
+  - prompt ioi_0056 的 answer_position=13 不在 token_positions 中

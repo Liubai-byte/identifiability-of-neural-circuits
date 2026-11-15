@@ -49,7 +49,7 @@ for p in source['prompts']:
     if len(english) == 8: break
 assert len(english) == 8, len(english)
 for language, prompts in [('en',english),('zh',chinese)]:
-    task={**source,'prompts':prompts,'component_scope':{**source['component_scope'],'token_positions':[12]}}
+    task={**source,'prompts':prompts,'component_scope':{**source['component_scope'],'token_positions':sorted({p["answer_position"] for p in prompts})}}
     (OUT/f'task_{language}_discovery.json').write_text(json.dumps(task,ensure_ascii=False,indent=2)+'\n')
 (OUT/'sample_audit.json').write_text(json.dumps({'split':'discovery','source':'task_discovery.json','selection':'first 8 eligible in frozen discovery order','name_map':name_map,'samples':audit},ensure_ascii=False,indent=2)+'\n')
 print('paired discovery samples:',len(english))
