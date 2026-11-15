@@ -1,0 +1,7 @@
+Loaded pretrained model google/gemma-2-2b into HookedTransformer
+cached en 4
+cached zh 4
+done en 2 / 2
+saved /ai/B/1903_project/analysis/cross_language_mechanism_confirm/content_language_cross_en_smoke2.jsonl
+done zh 2 / 2
+saved /ai/B/1903_project/analysis/cross_language_mechanism_confirm/content_language_cross_zh_smoke2.jsonl
