@@ -1,0 +1,18 @@
+Loading model for unpatched generation
+Loading weights:   0%|          | 0/288 [00:00<?, ?it/s]Loading weights:   0%|          | 1/288 [00:01<05:03,  1.06s/it]Loading weights:  28%|██▊       | 80/288 [00:01<00:02, 85.12it/s]Loading weights:  36%|███▌      | 104/288 [00:01<00:01, 93.65it/s]Loading weights:  43%|████▎     | 123/288 [00:01<00:01, 106.81it/s]Loading weights:  49%|████▉     | 142/288 [00:01<00:01, 90.53it/s] Loading weights:  55%|█████▍    | 157/288 [00:02<00:01, 76.78it/s]Loading weights:  59%|█████▉    | 171/288 [00:02<00:01, 85.90it/s]Loading weights:  64%|██████▎   | 183/288 [00:02<00:01, 90.86it/s]Loading weights:  68%|██████▊   | 195/288 [00:02<00:01, 91.33it/s]Loading weights:  72%|███████▏  | 206/288 [00:02<00:00, 82.56it/s]Loading weights:  75%|███████▌  | 216/288 [00:02<00:00, 82.80it/s]Loading weights:  81%|████████  | 232/288 [00:02<00:00, 86.98it/s]Loading weights:  84%|████████▍ | 242/288 [00:03<00:00, 80.77it/s]Loading weights:  88%|████████▊ | 253/288 [00:03<00:00, 78.84it/s]Loading weights:  93%|█████████▎| 267/288 [00:03<00:00, 83.40it/s]Loading weights:  97%|█████████▋| 278/288 [00:03<00:00, 79.81it/s]Loading weights: 100%|██████████| 288/288 [00:03<00:00, 81.18it/s]
+Loaded pretrained model google/gemma-2-2b into HookedTransformer
+generated en 20 / 139
+generated en 40 / 139
+generated en 60 / 139
+generated en 80 / 139
+generated en 100 / 139
+generated en 120 / 139
+generated en 139 / 139
+generated zh 20 / 139
+generated zh 40 / 139
+generated zh 60 / 139
+generated zh 80 / 139
+generated zh 100 / 139
+generated zh 120 / 139
+generated zh 139 / 139
+GENERATION AUDIT DONE
