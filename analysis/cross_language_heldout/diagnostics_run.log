@@ -1,0 +1,13 @@
+Loading weights:   0%|          | 0/288 [00:00<?, ?it/s]Loading weights:   0%|          | 1/288 [00:02<09:39,  2.02s/it]Loading weights:  38%|███▊      | 110/288 [00:02<00:02, 72.40it/s]Loading weights:  60%|██████    | 174/288 [00:02<00:01, 79.46it/s]Loading weights:  74%|███████▍  | 213/288 [00:03<00:00, 84.65it/s]Loading weights:  84%|████████▎ | 241/288 [00:03<00:00, 92.50it/s]Loading weights:  92%|█████████▏| 264/288 [00:03<00:00, 95.77it/s]Loading weights:  98%|█████████▊| 283/288 [00:03<00:00, 97.14it/s]Loading weights: 100%|██████████| 288/288 [00:03<00:00, 75.45it/s]
+Loaded pretrained model google/gemma-2-2b into HookedTransformer
+en 10 / 40
+en 20 / 40
+en 30 / 40
+en 40 / 40
+en saved /ai/B/1903_project/analysis/cross_language_heldout/signed_diagnostics_en_test.json max score error 0.0
+zh 10 / 40
+zh 20 / 40
+zh 30 / 40
+zh 40 / 40
+zh saved /ai/B/1903_project/analysis/cross_language_heldout/signed_diagnostics_zh_test.json max score error 0.0
+DONE
