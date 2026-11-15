@@ -1,0 +1,2281 @@
+{
+  "selected_ids": [
+    "ioi_0217",
+    "ioi_0319",
+    "ioi_0011",
+    "ioi_0335",
+    "ioi_0385",
+    "ioi_0399",
+    "ioi_0013",
+    "ioi_0273",
+    "ioi_0293",
+    "ioi_0023",
+    "ioi_0218",
+    "ioi_0087",
+    "ioi_0190",
+    "ioi_0112",
+    "ioi_0138",
+    "ioi_0418",
+    "ioi_0249",
+    "ioi_0059",
+    "ioi_0378",
+    "ioi_0421",
+    "ioi_0042",
+    "ioi_0328",
+    "ioi_0338",
+    "ioi_0426",
+    "ioi_0140",
+    "ioi_0296",
+    "ioi_0110",
+    "ioi_0200",
+    "ioi_0349",
+    "ioi_0408",
+    "ioi_0076",
+    "ioi_0347",
+    "ioi_0045",
+    "ioi_0096",
+    "ioi_0123",
+    "ioi_0294",
+    "ioi_0162",
+    "ioi_0305",
+    "ioi_0398",
+    "ioi_0448",
+    "ioi_0276",
+    "ioi_0487",
+    "ioi_0149",
+    "ioi_0154",
+    "ioi_0046",
+    "ioi_0229",
+    "ioi_0278",
+    "ioi_0467",
+    "ioi_0113",
+    "ioi_0290",
+    "ioi_0489",
+    "ioi_0124",
+    "ioi_0170",
+    "ioi_0320",
+    "ioi_0363",
+    "ioi_0007",
+    "ioi_0133",
+    "ioi_0266",
+    "ioi_0327",
+    "ioi_0312",
+    "ioi_0181",
+    "ioi_0241",
+    "ioi_0435",
+    "ioi_0037",
+    "ioi_0158",
+    "ioi_0361",
+    "ioi_0272",
+    "ioi_0465",
+    "ioi_0128",
+    "ioi_0316",
+    "ioi_0048",
+    "ioi_0144",
+    "ioi_0071",
+    "ioi_0258",
+    "ioi_0111",
+    "ioi_0298",
+    "ioi_0155",
+    "ioi_0401",
+    "ioi_0432"
+  ],
+  "template": "framed",
+  "matching": "equal clean/corrupted length; disjoint candidate answer pair; nearest absolute clean/corrupted margin differences; ID tie-break",
+  "donors": {
+    "en": {
+      "ioi_0217": [
+        "ioi_0162",
+        "ioi_0454",
+        "ioi_0013"
+      ],
+      "ioi_0319": [
+        "ioi_0170",
+        "ioi_0087",
+        "ioi_0045"
+      ],
+      "ioi_0011": [
+        "ioi_0182",
+        "ioi_0409",
+        "ioi_0489"
+      ],
+      "ioi_0335": [
+        "ioi_0061",
+        "ioi_0096",
+        "ioi_0190"
+      ],
+      "ioi_0385": [
+        "ioi_0132",
+        "ioi_0243",
+        "ioi_0230"
+      ],
+      "ioi_0399": [
+        "ioi_0013",
+        "ioi_0113",
+        "ioi_0217"
+      ],
+      "ioi_0013": [
+        "ioi_0113",
+        "ioi_0214",
+        "ioi_0217"
+      ],
+      "ioi_0273": [
+        "ioi_0075",
+        "ioi_0243",
+        "ioi_0229"
+      ],
+      "ioi_0293": [
+        "ioi_0328",
+        "ioi_0138",
+        "ioi_0189"
+      ],
+      "ioi_0023": [
+        "ioi_0414",
+        "ioi_0007",
+        "ioi_0455"
+      ],
+      "ioi_0218": [
+        "ioi_0099",
+        "ioi_0456",
+        "ioi_0230"
+      ],
+      "ioi_0087": [
+        "ioi_0170",
+        "ioi_0272",
+        "ioi_0011"
+      ],
+      "ioi_0190": [
+        "ioi_0400",
+        "ioi_0349",
+        "ioi_0465"
+      ],
+      "ioi_0112": [
+        "ioi_0007",
+        "ioi_0128",
+        "ioi_0155"
+      ],
+      "ioi_0138": [
+        "ioi_0293",
+        "ioi_0328",
+        "ioi_0227"
+      ],
+      "ioi_0418": [
+        "ioi_0487",
+        "ioi_0042",
+        "ioi_0381"
+      ],
+      "ioi_0249": [
+        "ioi_0155",
+        "ioi_0268",
+        "ioi_0007"
+      ],
+      "ioi_0059": [
+        "ioi_0170",
+        "ioi_0181",
+        "ioi_0286"
+      ],
+      "ioi_0378": [
+        "ioi_0316",
+        "ioi_0425",
+        "ioi_0267"
+      ],
+      "ioi_0421": [
+        "ioi_0363",
+        "ioi_0112",
+        "ioi_0099"
+      ],
+      "ioi_0042": [
+        "ioi_0381",
+        "ioi_0418",
+        "ioi_0411"
+      ],
+      "ioi_0328": [
+        "ioi_0293",
+        "ioi_0138",
+        "ioi_0189"
+      ],
+      "ioi_0338": [
+        "ioi_0430",
+        "ioi_0361",
+        "ioi_0272"
+      ],
+      "ioi_0426": [
+        "ioi_0048",
+        "ioi_0133",
+        "ioi_0266"
+      ],
+      "ioi_0140": [
+        "ioi_0132",
+        "ioi_0162",
+        "ioi_0385"
+      ],
+      "ioi_0296": [
+        "ioi_0154",
+        "ioi_0408",
+        "ioi_0149"
+      ],
+      "ioi_0110": [
+        "ioi_0155",
+        "ioi_0158",
+        "ioi_0249"
+      ],
+      "ioi_0200": [
+        "ioi_0409",
+        "ioi_0207",
+        "ioi_0432"
+      ],
+      "ioi_0349": [
+        "ioi_0258",
+        "ioi_0465",
+        "ioi_0190"
+      ],
+      "ioi_0408": [
+        "ioi_0037",
+        "ioi_0296",
+        "ioi_0327"
+      ],
+      "ioi_0076": [
+        "ioi_0214",
+        "ioi_0338",
+        "ioi_0046"
+      ],
+      "ioi_0347": [
+        "ioi_0266",
+        "ioi_0048",
+        "ioi_0320"
+      ],
+      "ioi_0045": [
+        "ioi_0319",
+        "ioi_0059",
+        "ioi_0327"
+      ],
+      "ioi_0096": [
+        "ioi_0061",
+        "ioi_0398",
+        "ioi_0298"
+      ],
+      "ioi_0123": [
+        "ioi_0290",
+        "ioi_0241",
+        "ioi_0358"
+      ],
+      "ioi_0294": [
+        "ioi_0338",
+        "ioi_0280",
+        "ioi_0430"
+      ],
+      "ioi_0162": [
+        "ioi_0454",
+        "ioi_0217",
+        "ioi_0421"
+      ],
+      "ioi_0305": [
+        "ioi_0229",
+        "ioi_0267",
+        "ioi_0075"
+      ],
+      "ioi_0398": [
+        "ioi_0061",
+        "ioi_0096",
+        "ioi_0335"
+      ],
+      "ioi_0448": [
+        "ioi_0334",
+        "ioi_0498",
+        "ioi_0197"
+      ],
+      "ioi_0276": [
+        "ioi_0250",
+        "ioi_0144",
+        "ioi_0398"
+      ],
+      "ioi_0487": [
+        "ioi_0418",
+        "ioi_0411",
+        "ioi_0042"
+      ],
+      "ioi_0149": [
+        "ioi_0296",
+        "ioi_0408",
+        "ioi_0214"
+      ],
+      "ioi_0154": [
+        "ioi_0296",
+        "ioi_0037",
+        "ioi_0435"
+      ],
+      "ioi_0046": [
+        "ioi_0076",
+        "ioi_0294",
+        "ioi_0399"
+      ],
+      "ioi_0229": [
+        "ioi_0305",
+        "ioi_0075",
+        "ioi_0267"
+      ],
+      "ioi_0278": [
+        "ioi_0011",
+        "ioi_0170",
+        "ioi_0182"
+      ],
+      "ioi_0467": [
+        "ioi_0320",
+        "ioi_0266",
+        "ioi_0061"
+      ],
+      "ioi_0113": [
+        "ioi_0013",
+        "ioi_0214",
+        "ioi_0217"
+      ],
+      "ioi_0290": [
+        "ioi_0123",
+        "ioi_0412",
+        "ioi_0241"
+      ],
+      "ioi_0489": [
+        "ioi_0182",
+        "ioi_0011",
+        "ioi_0147"
+      ],
+      "ioi_0124": [
+        "ioi_0298",
+        "ioi_0400",
+        "ioi_0061"
+      ],
+      "ioi_0170": [
+        "ioi_0087",
+        "ioi_0278",
+        "ioi_0059"
+      ],
+      "ioi_0320": [
+        "ioi_0467",
+        "ioi_0061",
+        "ioi_0096"
+      ],
+      "ioi_0363": [
+        "ioi_0099",
+        "ioi_0128",
+        "ioi_0218"
+      ],
+      "ioi_0007": [
+        "ioi_0155",
+        "ioi_0249",
+        "ioi_0268"
+      ],
+      "ioi_0133": [
+        "ioi_0426",
+        "ioi_0381",
+        "ioi_0418"
+      ],
+      "ioi_0266": [
+        "ioi_0347",
+        "ioi_0467",
+        "ioi_0071"
+      ],
+      "ioi_0327": [
+        "ioi_0435",
+        "ioi_0037",
+        "ioi_0319"
+      ],
+      "ioi_0312": [
+        "ioi_0207",
+        "ioi_0432",
+        "ioi_0111"
+      ],
+      "ioi_0181": [
+        "ioi_0147",
+        "ioi_0489",
+        "ioi_0182"
+      ],
+      "ioi_0241": [
+        "ioi_0358",
+        "ioi_0342",
+        "ioi_0123"
+      ],
+      "ioi_0435": [
+        "ioi_0327",
+        "ioi_0037",
+        "ioi_0272"
+      ],
+      "ioi_0037": [
+        "ioi_0327",
+        "ioi_0408",
+        "ioi_0435"
+      ],
+      "ioi_0158": [
+        "ioi_0110",
+        "ioi_0155",
+        "ioi_0227"
+      ],
+      "ioi_0361": [
+        "ioi_0272",
+        "ioi_0430",
+        "ioi_0280"
+      ],
+      "ioi_0272": [
+        "ioi_0361",
+        "ioi_0430",
+        "ioi_0280"
+      ],
+      "ioi_0465": [
+        "ioi_0349",
+        "ioi_0190",
+        "ioi_0258"
+      ],
+      "ioi_0128": [
+        "ioi_0099",
+        "ioi_0363",
+        "ioi_0414"
+      ],
+      "ioi_0316": [
+        "ioi_0378",
+        "ioi_0425",
+        "ioi_0267"
+      ],
+      "ioi_0048": [
+        "ioi_0308",
+        "ioi_0347",
+        "ioi_0426"
+      ],
+      "ioi_0144": [
+        "ioi_0071",
+        "ioi_0276",
+        "ioi_0250"
+      ],
+      "ioi_0071": [
+        "ioi_0144",
+        "ioi_0308",
+        "ioi_0032"
+      ],
+      "ioi_0258": [
+        "ioi_0349",
+        "ioi_0465",
+        "ioi_0190"
+      ],
+      "ioi_0111": [
+        "ioi_0312",
+        "ioi_0207",
+        "ioi_0409"
+      ],
+      "ioi_0298": [
+        "ioi_0124",
+        "ioi_0400",
+        "ioi_0061"
+      ],
+      "ioi_0155": [
+        "ioi_0249",
+        "ioi_0268",
+        "ioi_0007"
+      ],
+      "ioi_0401": [
+        "ioi_0454",
+        "ioi_0111",
+        "ioi_0312"
+      ],
+      "ioi_0432": [
+        "ioi_0207",
+        "ioi_0312",
+        "ioi_0409"
+      ]
+    },
+    "zh": {
+      "ioi_0217": [
+        "ioi_0123",
+        "ioi_0358",
+        "ioi_0032"
+      ],
+      "ioi_0319": [
+        "ioi_0122",
+        "ioi_0133",
+        "ioi_0261"
+      ],
+      "ioi_0011": [
+        "ioi_0148",
+        "ioi_0066",
+        "ioi_0190"
+      ],
+      "ioi_0335": [
+        "ioi_0392",
+        "ioi_0305",
+        "ioi_0286"
+      ],
+      "ioi_0385": [
+        "ioi_0342",
+        "ioi_0448",
+        "ioi_0426"
+      ],
+      "ioi_0399": [
+        "ioi_0218",
+        "ioi_0099",
+        "ioi_0045"
+      ],
+      "ioi_0013": [
+        "ioi_0111",
+        "ioi_0011",
+        "ioi_0112"
+      ],
+      "ioi_0273": [
+        "ioi_0111",
+        "ioi_0013",
+        "ioi_0061"
+      ],
+      "ioi_0293": [
+        "ioi_0158",
+        "ioi_0342",
+        "ioi_0408"
+      ],
+      "ioi_0023": [
+        "ioi_0170",
+        "ioi_0347",
+        "ioi_0400"
+      ],
+      "ioi_0218": [
+        "ioi_0399",
+        "ioi_0099",
+        "ioi_0181"
+      ],
+      "ioi_0087": [
+        "ioi_0149",
+        "ioi_0414",
+        "ioi_0296"
+      ],
+      "ioi_0190": [
+        "ioi_0066",
+        "ioi_0398",
+        "ioi_0411"
+      ],
+      "ioi_0112": [
+        "ioi_0061",
+        "ioi_0111",
+        "ioi_0013"
+      ],
+      "ioi_0138": [
+        "ioi_0456",
+        "ioi_0215",
+        "ioi_0243"
+      ],
+      "ioi_0418": [
+        "ioi_0268",
+        "ioi_0401",
+        "ioi_0294"
+      ],
+      "ioi_0249": [
+        "ioi_0498",
+        "ioi_0133",
+        "ioi_0250"
+      ],
+      "ioi_0059": [
+        "ioi_0007",
+        "ioi_0155",
+        "ioi_0296"
+      ],
+      "ioi_0378": [
+        "ioi_0338",
+        "ioi_0140",
+        "ioi_0149"
+      ],
+      "ioi_0421": [
+        "ioi_0363",
+        "ioi_0361",
+        "ioi_0252"
+      ],
+      "ioi_0042": [
+        "ioi_0124",
+        "ioi_0154",
+        "ioi_0455"
+      ],
+      "ioi_0328": [
+        "ioi_0047",
+        "ioi_0214",
+        "ioi_0432"
+      ],
+      "ioi_0338": [
+        "ioi_0378",
+        "ioi_0140",
+        "ioi_0149"
+      ],
+      "ioi_0426": [
+        "ioi_0197",
+        "ioi_0300",
+        "ioi_0448"
+      ],
+      "ioi_0140": [
+        "ioi_0414",
+        "ioi_0087",
+        "ioi_0162"
+      ],
+      "ioi_0296": [
+        "ioi_0155",
+        "ioi_0182",
+        "ioi_0189"
+      ],
+      "ioi_0110": [
+        "ioi_0020",
+        "ioi_0107",
+        "ioi_0122"
+      ],
+      "ioi_0200": [
+        "ioi_0313",
+        "ioi_0424",
+        "ioi_0023"
+      ],
+      "ioi_0349": [
+        "ioi_0071",
+        "ioi_0465",
+        "ioi_0132"
+      ],
+      "ioi_0408": [
+        "ioi_0300",
+        "ioi_0448",
+        "ioi_0342"
+      ],
+      "ioi_0076": [
+        "ioi_0435",
+        "ioi_0059",
+        "ioi_0007"
+      ],
+      "ioi_0347": [
+        "ioi_0023",
+        "ioi_0170",
+        "ioi_0061"
+      ],
+      "ioi_0045": [
+        "ioi_0181",
+        "ioi_0230",
+        "ioi_0280"
+      ],
+      "ioi_0096": [
+        "ioi_0320",
+        "ioi_0386",
+        "ioi_0128"
+      ],
+      "ioi_0123": [
+        "ioi_0358",
+        "ioi_0032",
+        "ioi_0132"
+      ],
+      "ioi_0294": [
+        "ioi_0037",
+        "ioi_0418",
+        "ioi_0401"
+      ],
+      "ioi_0162": [
+        "ioi_0316",
+        "ioi_0414",
+        "ioi_0140"
+      ],
+      "ioi_0305": [
+        "ioi_0336",
+        "ioi_0183",
+        "ioi_0485"
+      ],
+      "ioi_0398": [
+        "ioi_0066",
+        "ioi_0411",
+        "ioi_0190"
+      ],
+      "ioi_0448": [
+        "ioi_0300",
+        "ioi_0197",
+        "ioi_0426"
+      ],
+      "ioi_0276": [
+        "ioi_0020",
+        "ioi_0107",
+        "ioi_0258"
+      ],
+      "ioi_0487": [
+        "ioi_0272",
+        "ioi_0048",
+        "ioi_0037"
+      ],
+      "ioi_0149": [
+        "ioi_0087",
+        "ioi_0155",
+        "ioi_0059"
+      ],
+      "ioi_0154": [
+        "ioi_0455",
+        "ioi_0042",
+        "ioi_0308"
+      ],
+      "ioi_0046": [
+        "ioi_0076",
+        "ioi_0378",
+        "ioi_0149"
+      ],
+      "ioi_0229": [
+        "ioi_0489",
+        "ioi_0183",
+        "ioi_0020"
+      ],
+      "ioi_0278": [
+        "ioi_0013",
+        "ioi_0273",
+        "ioi_0440"
+      ],
+      "ioi_0467": [
+        "ioi_0075",
+        "ioi_0424",
+        "ioi_0023"
+      ],
+      "ioi_0113": [
+        "ioi_0267",
+        "ioi_0047",
+        "ioi_0214"
+      ],
+      "ioi_0290": [
+        "ioi_0111",
+        "ioi_0170",
+        "ioi_0347"
+      ],
+      "ioi_0489": [
+        "ioi_0229",
+        "ioi_0183",
+        "ioi_0388"
+      ],
+      "ioi_0124": [
+        "ioi_0042",
+        "ioi_0250",
+        "ioi_0308"
+      ],
+      "ioi_0170": [
+        "ioi_0023",
+        "ioi_0347",
+        "ioi_0290"
+      ],
+      "ioi_0320": [
+        "ioi_0241",
+        "ioi_0128",
+        "ioi_0096"
+      ],
+      "ioi_0363": [
+        "ioi_0421",
+        "ioi_0252",
+        "ioi_0361"
+      ],
+      "ioi_0007": [
+        "ioi_0059",
+        "ioi_0155",
+        "ioi_0328"
+      ],
+      "ioi_0133": [
+        "ioi_0266",
+        "ioi_0319",
+        "ioi_0107"
+      ],
+      "ioi_0266": [
+        "ioi_0133",
+        "ioi_0319",
+        "ioi_0498"
+      ],
+      "ioi_0327": [
+        "ioi_0047",
+        "ioi_0207",
+        "ioi_0189"
+      ],
+      "ioi_0312": [
+        "ioi_0267",
+        "ioi_0113",
+        "ioi_0207"
+      ],
+      "ioi_0181": [
+        "ioi_0230",
+        "ioi_0045",
+        "ioi_0280"
+      ],
+      "ioi_0241": [
+        "ioi_0320",
+        "ioi_0454",
+        "ioi_0128"
+      ],
+      "ioi_0435": [
+        "ioi_0076",
+        "ioi_0007",
+        "ioi_0059"
+      ],
+      "ioi_0037": [
+        "ioi_0268",
+        "ioi_0048",
+        "ioi_0294"
+      ],
+      "ioi_0158": [
+        "ioi_0293",
+        "ioi_0342",
+        "ioi_0408"
+      ],
+      "ioi_0361": [
+        "ioi_0421",
+        "ioi_0252",
+        "ioi_0363"
+      ],
+      "ioi_0272": [
+        "ioi_0096",
+        "ioi_0075",
+        "ioi_0467"
+      ],
+      "ioi_0465": [
+        "ioi_0144",
+        "ioi_0071",
+        "ioi_0349"
+      ],
+      "ioi_0128": [
+        "ioi_0241",
+        "ioi_0320",
+        "ioi_0096"
+      ],
+      "ioi_0316": [
+        "ioi_0162",
+        "ioi_0414",
+        "ioi_0087"
+      ],
+      "ioi_0048": [
+        "ioi_0313",
+        "ioi_0424",
+        "ioi_0037"
+      ],
+      "ioi_0144": [
+        "ioi_0465",
+        "ioi_0132",
+        "ioi_0358"
+      ],
+      "ioi_0071": [
+        "ioi_0197",
+        "ioi_0132",
+        "ioi_0300"
+      ],
+      "ioi_0258": [
+        "ioi_0061",
+        "ioi_0276",
+        "ioi_0400"
+      ],
+      "ioi_0111": [
+        "ioi_0273",
+        "ioi_0013",
+        "ioi_0061"
+      ],
+      "ioi_0298": [
+        "ioi_0381",
+        "ioi_0388",
+        "ioi_0485"
+      ],
+      "ioi_0155": [
+        "ioi_0296",
+        "ioi_0059",
+        "ioi_0182"
+      ],
+      "ioi_0401": [
+        "ioi_0418",
+        "ioi_0268",
+        "ioi_0278"
+      ],
+      "ioi_0432": [
+        "ioi_0328",
+        "ioi_0296",
+        "ioi_0047"
+      ]
+    }
+  },
+  "baselines": {
+    "en": {
+      "ioi_0217": {
+        "token_length": 19,
+        "clean_margin": 4.75,
+        "corrupted_margin": -5.25
+      },
+      "ioi_0440": {
+        "token_length": 19,
+        "clean_margin": 5.0,
+        "corrupted_margin": -3.125
+      },
+      "ioi_0107": {
+        "token_length": 20,
+        "clean_margin": 2.75,
+        "corrupted_margin": -2.375
+      },
+      "ioi_0319": {
+        "token_length": 19,
+        "clean_margin": 6.75,
+        "corrupted_margin": -3.0
+      },
+      "ioi_0099": {
+        "token_length": 19,
+        "clean_margin": 4.25,
+        "corrupted_margin": -4.0
+      },
+      "ioi_0011": {
+        "token_length": 19,
+        "clean_margin": 5.625,
+        "corrupted_margin": -3.5
+      },
+      "ioi_0335": {
+        "token_length": 20,
+        "clean_margin": 4.625,
+        "corrupted_margin": -4.5
+      },
+      "ioi_0189": {
+        "token_length": 19,
+        "clean_margin": 4.5,
+        "corrupted_margin": -2.625
+      },
+      "ioi_0061": {
+        "token_length": 20,
+        "clean_margin": 5.0,
+        "corrupted_margin": -4.375
+      },
+      "ioi_0385": {
+        "token_length": 19,
+        "clean_margin": 3.875,
+        "corrupted_margin": -4.375
+      },
+      "ioi_0381": {
+        "token_length": 20,
+        "clean_margin": 5.5,
+        "corrupted_margin": -6.25
+      },
+      "ioi_0399": {
+        "token_length": 19,
+        "clean_margin": 5.25,
+        "corrupted_margin": -5.75
+      },
+      "ioi_0013": {
+        "token_length": 19,
+        "clean_margin": 5.375,
+        "corrupted_margin": -5.0
+      },
+      "ioi_0273": {
+        "token_length": 19,
+        "clean_margin": 3.5,
+        "corrupted_margin": -4.125
+      },
+      "ioi_0293": {
+        "token_length": 19,
+        "clean_margin": 4.5,
+        "corrupted_margin": -3.0
+      },
+      "ioi_0023": {
+        "token_length": 19,
+        "clean_margin": 4.375,
+        "corrupted_margin": -3.625
+      },
+      "ioi_0334": {
+        "token_length": 20,
+        "clean_margin": 4.5,
+        "corrupted_margin": -3.875
+      },
+      "ioi_0454": {
+        "token_length": 19,
+        "clean_margin": 4.875,
+        "corrupted_margin": -4.625
+      },
+      "ioi_0218": {
+        "token_length": 19,
+        "clean_margin": 4.25,
+        "corrupted_margin": -4.0
+      },
+      "ioi_0087": {
+        "token_length": 19,
+        "clean_margin": 6.25,
+        "corrupted_margin": -3.375
+      },
+      "ioi_0190": {
+        "token_length": 20,
+        "clean_margin": 4.625,
+        "corrupted_margin": -5.0
+      },
+      "ioi_0112": {
+        "token_length": 19,
+        "clean_margin": 4.75,
+        "corrupted_margin": -3.875
+      },
+      "ioi_0138": {
+        "token_length": 19,
+        "clean_margin": 4.625,
+        "corrupted_margin": -3.0
+      },
+      "ioi_0425": {
+        "token_length": 19,
+        "clean_margin": 3.875,
+        "corrupted_margin": -3.375
+      },
+      "ioi_0418": {
+        "token_length": 20,
+        "clean_margin": 5.75,
+        "corrupted_margin": -5.875
+      },
+      "ioi_0392": {
+        "token_length": 20,
+        "clean_margin": 1.75,
+        "corrupted_margin": -3.625
+      },
+      "ioi_0249": {
+        "token_length": 19,
+        "clean_margin": 4.875,
+        "corrupted_margin": -3.625
+      },
+      "ioi_0059": {
+        "token_length": 19,
+        "clean_margin": 6.0,
+        "corrupted_margin": -2.5
+      },
+      "ioi_0378": {
+        "token_length": 19,
+        "clean_margin": 3.75,
+        "corrupted_margin": -3.5
+      },
+      "ioi_0421": {
+        "token_length": 19,
+        "clean_margin": 4.625,
+        "corrupted_margin": -4.125
+      },
+      "ioi_0042": {
+        "token_length": 20,
+        "clean_margin": 5.25,
+        "corrupted_margin": -6.0
+      },
+      "ioi_0182": {
+        "token_length": 19,
+        "clean_margin": 5.625,
+        "corrupted_margin": -3.25
+      },
+      "ioi_0328": {
+        "token_length": 19,
+        "clean_margin": 4.5,
+        "corrupted_margin": -3.0
+      },
+      "ioi_0338": {
+        "token_length": 19,
+        "clean_margin": 6.375,
+        "corrupted_margin": -4.25
+      },
+      "ioi_0426": {
+        "token_length": 20,
+        "clean_margin": 7.25,
+        "corrupted_margin": -5.5
+      },
+      "ioi_0230": {
+        "token_length": 19,
+        "clean_margin": 4.0,
+        "corrupted_margin": -4.0
+      },
+      "ioi_0140": {
+        "token_length": 19,
+        "clean_margin": 4.125,
+        "corrupted_margin": -5.0
+      },
+      "ioi_0296": {
+        "token_length": 19,
+        "clean_margin": 8.0,
+        "corrupted_margin": -4.25
+      },
+      "ioi_0214": {
+        "token_length": 19,
+        "clean_margin": 5.875,
+        "corrupted_margin": -5.25
+      },
+      "ioi_0110": {
+        "token_length": 19,
+        "clean_margin": 5.0,
+        "corrupted_margin": -3.5
+      },
+      "ioi_0267": {
+        "token_length": 19,
+        "clean_margin": 3.875,
+        "corrupted_margin": -3.75
+      },
+      "ioi_0268": {
+        "token_length": 19,
+        "clean_margin": 4.875,
+        "corrupted_margin": -3.625
+      },
+      "ioi_0400": {
+        "token_length": 20,
+        "clean_margin": 4.75,
+        "corrupted_margin": -4.875
+      },
+      "ioi_0200": {
+        "token_length": 19,
+        "clean_margin": 5.625,
+        "corrupted_margin": -3.75
+      },
+      "ioi_0349": {
+        "token_length": 20,
+        "clean_margin": 4.375,
+        "corrupted_margin": -5.125
+      },
+      "ioi_0358": {
+        "token_length": 20,
+        "clean_margin": 3.5,
+        "corrupted_margin": -3.75
+      },
+      "ioi_0408": {
+        "token_length": 19,
+        "clean_margin": 7.875,
+        "corrupted_margin": -3.375
+      },
+      "ioi_0076": {
+        "token_length": 19,
+        "clean_margin": 6.75,
+        "corrupted_margin": -5.0
+      },
+      "ioi_0066": {
+        "token_length": 19,
+        "clean_margin": 5.0,
+        "corrupted_margin": -2.375
+      },
+      "ioi_0347": {
+        "token_length": 20,
+        "clean_margin": 6.75,
+        "corrupted_margin": -4.625
+      },
+      "ioi_0045": {
+        "token_length": 19,
+        "clean_margin": 7.0,
+        "corrupted_margin": -2.25
+      },
+      "ioi_0243": {
+        "token_length": 19,
+        "clean_margin": 3.625,
+        "corrupted_margin": -4.25
+      },
+      "ioi_0336": {
+        "token_length": 19,
+        "clean_margin": 3.75,
+        "corrupted_margin": -3.0
+      },
+      "ioi_0096": {
+        "token_length": 20,
+        "clean_margin": 5.0,
+        "corrupted_margin": -4.375
+      },
+      "ioi_0148": {
+        "token_length": 19,
+        "clean_margin": 5.375,
+        "corrupted_margin": -3.25
+      },
+      "ioi_0123": {
+        "token_length": 20,
+        "clean_margin": 3.375,
+        "corrupted_margin": -4.125
+      },
+      "ioi_0294": {
+        "token_length": 19,
+        "clean_margin": 6.5,
+        "corrupted_margin": -4.75
+      },
+      "ioi_0162": {
+        "token_length": 19,
+        "clean_margin": 4.625,
+        "corrupted_margin": -4.75
+      },
+      "ioi_0498": {
+        "token_length": 20,
+        "clean_margin": 4.0,
+        "corrupted_margin": -3.875
+      },
+      "ioi_0305": {
+        "token_length": 19,
+        "clean_margin": 3.625,
+        "corrupted_margin": -3.75
+      },
+      "ioi_0227": {
+        "token_length": 19,
+        "clean_margin": 4.625,
+        "corrupted_margin": -3.375
+      },
+      "ioi_0147": {
+        "token_length": 19,
+        "clean_margin": 5.5,
+        "corrupted_margin": -2.875
+      },
+      "ioi_0300": {
+        "token_length": 19,
+        "clean_margin": 3.25,
+        "corrupted_margin": -2.0
+      },
+      "ioi_0398": {
+        "token_length": 20,
+        "clean_margin": 5.125,
+        "corrupted_margin": -4.25
+      },
+      "ioi_0448": {
+        "token_length": 20,
+        "clean_margin": 4.375,
+        "corrupted_margin": -3.75
+      },
+      "ioi_0276": {
+        "token_length": 20,
+        "clean_margin": 5.375,
+        "corrupted_margin": -3.625
+      },
+      "ioi_0487": {
+        "token_length": 20,
+        "clean_margin": 5.75,
+        "corrupted_margin": -5.625
+      },
+      "ioi_0149": {
+        "token_length": 19,
+        "clean_margin": 8.125,
+        "corrupted_margin": -5.25
+      },
+      "ioi_0154": {
+        "token_length": 19,
+        "clean_margin": 7.625,
+        "corrupted_margin": -4.5
+      },
+      "ioi_0250": {
+        "token_length": 20,
+        "clean_margin": 5.5,
+        "corrupted_margin": -3.375
+      },
+      "ioi_0041": {
+        "token_length": 20,
+        "clean_margin": 4.75,
+        "corrupted_margin": -3.25
+      },
+      "ioi_0046": {
+        "token_length": 19,
+        "clean_margin": 6.5,
+        "corrupted_margin": -6.0
+      },
+      "ioi_0229": {
+        "token_length": 19,
+        "clean_margin": 3.5,
+        "corrupted_margin": -3.75
+      },
+      "ioi_0278": {
+        "token_length": 19,
+        "clean_margin": 6.0,
+        "corrupted_margin": -3.375
+      },
+      "ioi_0467": {
+        "token_length": 20,
+        "clean_margin": 5.75,
+        "corrupted_margin": -4.625
+      },
+      "ioi_0411": {
+        "token_length": 20,
+        "clean_margin": 5.5,
+        "corrupted_margin": -5.375
+      },
+      "ioi_0122": {
+        "token_length": 20,
+        "clean_margin": 3.625,
+        "corrupted_margin": -2.625
+      },
+      "ioi_0113": {
+        "token_length": 19,
+        "clean_margin": 5.375,
+        "corrupted_margin": -5.0
+      },
+      "ioi_0290": {
+        "token_length": 20,
+        "clean_margin": 3.25,
+        "corrupted_margin": -4.25
+      },
+      "ioi_0032": {
+        "token_length": 20,
+        "clean_margin": 6.625,
+        "corrupted_margin": -2.5
+      },
+      "ioi_0489": {
+        "token_length": 19,
+        "clean_margin": 5.625,
+        "corrupted_margin": -3.125
+      },
+      "ioi_0124": {
+        "token_length": 20,
+        "clean_margin": 5.125,
+        "corrupted_margin": -5.0
+      },
+      "ioi_0170": {
+        "token_length": 19,
+        "clean_margin": 6.125,
+        "corrupted_margin": -3.0
+      },
+      "ioi_0252": {
+        "token_length": 20,
+        "clean_margin": 5.125,
+        "corrupted_margin": -2.375
+      },
+      "ioi_0313": {
+        "token_length": 19,
+        "clean_margin": 5.25,
+        "corrupted_margin": -3.375
+      },
+      "ioi_0320": {
+        "token_length": 20,
+        "clean_margin": 5.875,
+        "corrupted_margin": -4.5
+      },
+      "ioi_0342": {
+        "token_length": 20,
+        "clean_margin": 3.0,
+        "corrupted_margin": -3.625
+      },
+      "ioi_0363": {
+        "token_length": 19,
+        "clean_margin": 4.375,
+        "corrupted_margin": -4.125
+      },
+      "ioi_0430": {
+        "token_length": 19,
+        "clean_margin": 6.25,
+        "corrupted_margin": -4.125
+      },
+      "ioi_0047": {
+        "token_length": 19,
+        "clean_margin": 4.5,
+        "corrupted_margin": -2.125
+      },
+      "ioi_0007": {
+        "token_length": 19,
+        "clean_margin": 4.75,
+        "corrupted_margin": -3.625
+      },
+      "ioi_0280": {
+        "token_length": 19,
+        "clean_margin": 6.25,
+        "corrupted_margin": -4.25
+      },
+      "ioi_0412": {
+        "token_length": 20,
+        "clean_margin": 3.25,
+        "corrupted_margin": -4.5
+      },
+      "ioi_0031": {
+        "token_length": 20,
+        "clean_margin": 3.625,
+        "corrupted_margin": -2.375
+      },
+      "ioi_0133": {
+        "token_length": 20,
+        "clean_margin": 7.0,
+        "corrupted_margin": -6.75
+      },
+      "ioi_0266": {
+        "token_length": 20,
+        "clean_margin": 6.375,
+        "corrupted_margin": -4.75
+      },
+      "ioi_0485": {
+        "token_length": 20,
+        "clean_margin": 2.375,
+        "corrupted_margin": -4.25
+      },
+      "ioi_0282": {
+        "token_length": 19,
+        "clean_margin": 4.125,
+        "corrupted_margin": -3.375
+      },
+      "ioi_0327": {
+        "token_length": 19,
+        "clean_margin": 7.0,
+        "corrupted_margin": -3.75
+      },
+      "ioi_0312": {
+        "token_length": 19,
+        "clean_margin": 5.25,
+        "corrupted_margin": -3.875
+      },
+      "ioi_0222": {
+        "token_length": 20,
+        "clean_margin": 4.5,
+        "corrupted_margin": -2.875
+      },
+      "ioi_0181": {
+        "token_length": 19,
+        "clean_margin": 5.625,
+        "corrupted_margin": -2.75
+      },
+      "ioi_0286": {
+        "token_length": 19,
+        "clean_margin": 5.375,
+        "corrupted_margin": -2.5
+      },
+      "ioi_0241": {
+        "token_length": 20,
+        "clean_margin": 3.25,
+        "corrupted_margin": -3.75
+      },
+      "ioi_0435": {
+        "token_length": 19,
+        "clean_margin": 7.0,
+        "corrupted_margin": -3.875
+      },
+      "ioi_0037": {
+        "token_length": 19,
+        "clean_margin": 7.375,
+        "corrupted_margin": -3.5
+      },
+      "ioi_0158": {
+        "token_length": 19,
+        "clean_margin": 4.875,
+        "corrupted_margin": -3.375
+      },
+      "ioi_0075": {
+        "token_length": 19,
+        "clean_margin": 3.5,
+        "corrupted_margin": -4.0
+      },
+      "ioi_0308": {
+        "token_length": 20,
+        "clean_margin": 7.375,
+        "corrupted_margin": -3.75
+      },
+      "ioi_0414": {
+        "token_length": 19,
+        "clean_margin": 4.5,
+        "corrupted_margin": -3.75
+      },
+      "ioi_0361": {
+        "token_length": 19,
+        "clean_margin": 6.125,
+        "corrupted_margin": -4.0
+      },
+      "ioi_0272": {
+        "token_length": 19,
+        "clean_margin": 6.125,
+        "corrupted_margin": -3.875
+      },
+      "ioi_0465": {
+        "token_length": 20,
+        "clean_margin": 4.5,
+        "corrupted_margin": -5.25
+      },
+      "ioi_0128": {
+        "token_length": 19,
+        "clean_margin": 4.375,
+        "corrupted_margin": -3.875
+      },
+      "ioi_0409": {
+        "token_length": 19,
+        "clean_margin": 5.5,
+        "corrupted_margin": -3.75
+      },
+      "ioi_0316": {
+        "token_length": 19,
+        "clean_margin": 3.875,
+        "corrupted_margin": -3.5
+      },
+      "ioi_0048": {
+        "token_length": 20,
+        "clean_margin": 7.5,
+        "corrupted_margin": -4.375
+      },
+      "ioi_0386": {
+        "token_length": 20,
+        "clean_margin": 3.375,
+        "corrupted_margin": -2.5
+      },
+      "ioi_0478": {
+        "token_length": 19,
+        "clean_margin": 5.0,
+        "corrupted_margin": -2.875
+      },
+      "ioi_0144": {
+        "token_length": 20,
+        "clean_margin": 6.125,
+        "corrupted_margin": -3.75
+      },
+      "ioi_0071": {
+        "token_length": 20,
+        "clean_margin": 6.625,
+        "corrupted_margin": -3.625
+      },
+      "ioi_0258": {
+        "token_length": 20,
+        "clean_margin": 4.25,
+        "corrupted_margin": -5.125
+      },
+      "ioi_0111": {
+        "token_length": 19,
+        "clean_margin": 5.375,
+        "corrupted_margin": -4.0
+      },
+      "ioi_0464": {
+        "token_length": 19,
+        "clean_margin": 3.625,
+        "corrupted_margin": -2.875
+      },
+      "ioi_0456": {
+        "token_length": 19,
+        "clean_margin": 4.125,
+        "corrupted_margin": -4.0
+      },
+      "ioi_0298": {
+        "token_length": 20,
+        "clean_margin": 5.0,
+        "corrupted_margin": -4.875
+      },
+      "ioi_0183": {
+        "token_length": 20,
+        "clean_margin": 3.875,
+        "corrupted_margin": -4.5
+      },
+      "ioi_0155": {
+        "token_length": 19,
+        "clean_margin": 4.875,
+        "corrupted_margin": -3.625
+      },
+      "ioi_0424": {
+        "token_length": 19,
+        "clean_margin": 4.25,
+        "corrupted_margin": -4.25
+      },
+      "ioi_0401": {
+        "token_length": 19,
+        "clean_margin": 5.125,
+        "corrupted_margin": -4.375
+      },
+      "ioi_0207": {
+        "token_length": 19,
+        "clean_margin": 5.25,
+        "corrupted_margin": -3.75
+      },
+      "ioi_0261": {
+        "token_length": 19,
+        "clean_margin": 3.625,
+        "corrupted_margin": -2.5
+      },
+      "ioi_0132": {
+        "token_length": 19,
+        "clean_margin": 3.875,
+        "corrupted_margin": -4.5
+      },
+      "ioi_0020": {
+        "token_length": 20,
+        "clean_margin": 2.625,
+        "corrupted_margin": -3.25
+      },
+      "ioi_0215": {
+        "token_length": 19,
+        "clean_margin": 3.5,
+        "corrupted_margin": -3.0
+      },
+      "ioi_0455": {
+        "token_length": 19,
+        "clean_margin": 4.5,
+        "corrupted_margin": -3.375
+      },
+      "ioi_0388": {
+        "token_length": 20,
+        "clean_margin": 3.125,
+        "corrupted_margin": -2.75
+      },
+      "ioi_0197": {
+        "token_length": 20,
+        "clean_margin": 4.0,
+        "corrupted_margin": -3.375
+      },
+      "ioi_0432": {
+        "token_length": 19,
+        "clean_margin": 5.25,
+        "corrupted_margin": -3.75
+      }
+    },
+    "zh": {
+      "ioi_0217": {
+        "token_length": 20,
+        "clean_margin": 5.375,
+        "corrupted_margin": -6.5
+      },
+      "ioi_0440": {
+        "token_length": 19,
+        "clean_margin": 3.875,
+        "corrupted_margin": -5.375
+      },
+      "ioi_0107": {
+        "token_length": 19,
+        "clean_margin": 4.5,
+        "corrupted_margin": -3.625
+      },
+      "ioi_0319": {
+        "token_length": 19,
+        "clean_margin": 4.625,
+        "corrupted_margin": -3.375
+      },
+      "ioi_0099": {
+        "token_length": 18,
+        "clean_margin": 5.125,
+        "corrupted_margin": -3.5
+      },
+      "ioi_0011": {
+        "token_length": 19,
+        "clean_margin": 3.5,
+        "corrupted_margin": -4.75
+      },
+      "ioi_0335": {
+        "token_length": 19,
+        "clean_margin": 2.5,
+        "corrupted_margin": -3.625
+      },
+      "ioi_0189": {
+        "token_length": 18,
+        "clean_margin": 3.375,
+        "corrupted_margin": -4.0
+      },
+      "ioi_0061": {
+        "token_length": 19,
+        "clean_margin": 4.25,
+        "corrupted_margin": -4.25
+      },
+      "ioi_0385": {
+        "token_length": 20,
+        "clean_margin": 1.625,
+        "corrupted_margin": -4.375
+      },
+      "ioi_0381": {
+        "token_length": 19,
+        "clean_margin": 3.25,
+        "corrupted_margin": -2.625
+      },
+      "ioi_0399": {
+        "token_length": 18,
+        "clean_margin": 5.75,
+        "corrupted_margin": -3.0
+      },
+      "ioi_0013": {
+        "token_length": 19,
+        "clean_margin": 3.875,
+        "corrupted_margin": -4.625
+      },
+      "ioi_0273": {
+        "token_length": 19,
+        "clean_margin": 4.25,
+        "corrupted_margin": -4.75
+      },
+      "ioi_0293": {
+        "token_length": 20,
+        "clean_margin": 2.375,
+        "corrupted_margin": -6.0
+      },
+      "ioi_0023": {
+        "token_length": 19,
+        "clean_margin": 4.875,
+        "corrupted_margin": -4.25
+      },
+      "ioi_0334": {
+        "token_length": 19,
+        "clean_margin": 4.9375,
+        "corrupted_margin": -4.125
+      },
+      "ioi_0454": {
+        "token_length": 19,
+        "clean_margin": 5.125,
+        "corrupted_margin": -3.625
+      },
+      "ioi_0218": {
+        "token_length": 18,
+        "clean_margin": 6.0,
+        "corrupted_margin": -2.5
+      },
+      "ioi_0087": {
+        "token_length": 18,
+        "clean_margin": 3.875,
+        "corrupted_margin": -4.375
+      },
+      "ioi_0190": {
+        "token_length": 19,
+        "clean_margin": 3.125,
+        "corrupted_margin": -4.75
+      },
+      "ioi_0112": {
+        "token_length": 19,
+        "clean_margin": 4.125,
+        "corrupted_margin": -4.375
+      },
+      "ioi_0138": {
+        "token_length": 19,
+        "clean_margin": 2.375,
+        "corrupted_margin": -4.625
+      },
+      "ioi_0425": {
+        "token_length": 19,
+        "clean_margin": 1.625,
+        "corrupted_margin": -3.625
+      },
+      "ioi_0418": {
+        "token_length": 19,
+        "clean_margin": 4.375,
+        "corrupted_margin": -5.75
+      },
+      "ioi_0392": {
+        "token_length": 19,
+        "clean_margin": 2.25,
+        "corrupted_margin": -3.625
+      },
+      "ioi_0249": {
+        "token_length": 19,
+        "clean_margin": 4.75,
+        "corrupted_margin": -2.75
+      },
+      "ioi_0059": {
+        "token_length": 18,
+        "clean_margin": 3.25,
+        "corrupted_margin": -4.75
+      },
+      "ioi_0378": {
+        "token_length": 18,
+        "clean_margin": 4.125,
+        "corrupted_margin": -5.25
+      },
+      "ioi_0421": {
+        "token_length": 19,
+        "clean_margin": 3.75,
+        "corrupted_margin": -4.25
+      },
+      "ioi_0042": {
+        "token_length": 19,
+        "clean_margin": 6.375,
+        "corrupted_margin": -2.125
+      },
+      "ioi_0182": {
+        "token_length": 18,
+        "clean_margin": 3.375,
+        "corrupted_margin": -4.125
+      },
+      "ioi_0328": {
+        "token_length": 18,
+        "clean_margin": 3.0,
+        "corrupted_margin": -4.125
+      },
+      "ioi_0338": {
+        "token_length": 18,
+        "clean_margin": 4.125,
+        "corrupted_margin": -4.875
+      },
+      "ioi_0426": {
+        "token_length": 20,
+        "clean_margin": 3.375,
+        "corrupted_margin": -3.875
+      },
+      "ioi_0230": {
+        "token_length": 18,
+        "clean_margin": 3.75,
+        "corrupted_margin": -2.625
+      },
+      "ioi_0140": {
+        "token_length": 18,
+        "clean_margin": 4.375,
+        "corrupted_margin": -4.5
+      },
+      "ioi_0296": {
+        "token_length": 18,
+        "clean_margin": 3.375,
+        "corrupted_margin": -4.375
+      },
+      "ioi_0214": {
+        "token_length": 18,
+        "clean_margin": 2.875,
+        "corrupted_margin": -4.0
+      },
+      "ioi_0110": {
+        "token_length": 19,
+        "clean_margin": 4.25,
+        "corrupted_margin": -3.625
+      },
+      "ioi_0267": {
+        "token_length": 18,
+        "clean_margin": 2.625,
+        "corrupted_margin": -3.875
+      },
+      "ioi_0268": {
+        "token_length": 19,
+        "clean_margin": 4.25,
+        "corrupted_margin": -5.375
+      },
+      "ioi_0400": {
+        "token_length": 19,
+        "clean_margin": 4.75,
+        "corrupted_margin": -4.0
+      },
+      "ioi_0200": {
+        "token_length": 19,
+        "clean_margin": 5.0,
+        "corrupted_margin": -4.75
+      },
+      "ioi_0349": {
+        "token_length": 20,
+        "clean_margin": 4.75,
+        "corrupted_margin": -2.125
+      },
+      "ioi_0358": {
+        "token_length": 20,
+        "clean_margin": 5.125,
+        "corrupted_margin": -4.875
+      },
+      "ioi_0408": {
+        "token_length": 20,
+        "clean_margin": 3.5,
+        "corrupted_margin": -4.875
+      },
+      "ioi_0076": {
+        "token_length": 18,
+        "clean_margin": 3.25,
+        "corrupted_margin": -5.5
+      },
+      "ioi_0066": {
+        "token_length": 19,
+        "clean_margin": 3.25,
+        "corrupted_margin": -4.625
+      },
+      "ioi_0347": {
+        "token_length": 19,
+        "clean_margin": 4.625,
+        "corrupted_margin": -4.25
+      },
+      "ioi_0045": {
+        "token_length": 18,
+        "clean_margin": 4.125,
+        "corrupted_margin": -2.875
+      },
+      "ioi_0243": {
+        "token_length": 19,
+        "clean_margin": 1.875,
+        "corrupted_margin": -4.875
+      },
+      "ioi_0336": {
+        "token_length": 19,
+        "clean_margin": 3.3125,
+        "corrupted_margin": -3.625
+      },
+      "ioi_0096": {
+        "token_length": 19,
+        "clean_margin": 5.875,
+        "corrupted_margin": -3.875
+      },
+      "ioi_0148": {
+        "token_length": 19,
+        "clean_margin": 3.5,
+        "corrupted_margin": -4.75
+      },
+      "ioi_0123": {
+        "token_length": 20,
+        "clean_margin": 5.0625,
+        "corrupted_margin": -5.0
+      },
+      "ioi_0294": {
+        "token_length": 19,
+        "clean_margin": 4.75,
+        "corrupted_margin": -6.25
+      },
+      "ioi_0162": {
+        "token_length": 18,
+        "clean_margin": 4.25,
+        "corrupted_margin": -4.0
+      },
+      "ioi_0498": {
+        "token_length": 19,
+        "clean_margin": 5.0,
+        "corrupted_margin": -3.0
+      },
+      "ioi_0305": {
+        "token_length": 19,
+        "clean_margin": 3.25,
+        "corrupted_margin": -3.625
+      },
+      "ioi_0227": {
+        "token_length": 19,
+        "clean_margin": 1.625,
+        "corrupted_margin": -4.25
+      },
+      "ioi_0147": {
+        "token_length": 19,
+        "clean_margin": 2.0,
+        "corrupted_margin": -4.0
+      },
+      "ioi_0300": {
+        "token_length": 20,
+        "clean_margin": 3.5,
+        "corrupted_margin": -4.125
+      },
+      "ioi_0398": {
+        "token_length": 19,
+        "clean_margin": 3.25,
+        "corrupted_margin": -4.625
+      },
+      "ioi_0448": {
+        "token_length": 20,
+        "clean_margin": 3.625,
+        "corrupted_margin": -4.25
+      },
+      "ioi_0276": {
+        "token_length": 19,
+        "clean_margin": 4.25,
+        "corrupted_margin": -3.75
+      },
+      "ioi_0487": {
+        "token_length": 19,
+        "clean_margin": 5.875,
+        "corrupted_margin": -5.625
+      },
+      "ioi_0149": {
+        "token_length": 18,
+        "clean_margin": 3.75,
+        "corrupted_margin": -4.625
+      },
+      "ioi_0154": {
+        "token_length": 19,
+        "clean_margin": 5.375,
+        "corrupted_margin": -2.125
+      },
+      "ioi_0250": {
+        "token_length": 19,
+        "clean_margin": 5.25,
+        "corrupted_margin": -2.875
+      },
+      "ioi_0041": {
+        "token_length": 18,
+        "clean_margin": 1.75,
+        "corrupted_margin": 1.375
+      },
+      "ioi_0046": {
+        "token_length": 18,
+        "clean_margin": 3.625,
+        "corrupted_margin": -6.375
+      },
+      "ioi_0229": {
+        "token_length": 19,
+        "clean_margin": 3.875,
+        "corrupted_margin": -3.5
+      },
+      "ioi_0278": {
+        "token_length": 19,
+        "clean_margin": 4.0,
+        "corrupted_margin": -5.0
+      },
+      "ioi_0467": {
+        "token_length": 19,
+        "clean_margin": 5.25,
+        "corrupted_margin": -4.375
+      },
+      "ioi_0411": {
+        "token_length": 19,
+        "clean_margin": 3.25,
+        "corrupted_margin": -4.625
+      },
+      "ioi_0122": {
+        "token_length": 19,
+        "clean_margin": 4.625,
+        "corrupted_margin": -3.5
+      },
+      "ioi_0113": {
+        "token_length": 18,
+        "clean_margin": 2.75,
+        "corrupted_margin": -3.875
+      },
+      "ioi_0290": {
+        "token_length": 19,
+        "clean_margin": 4.5,
+        "corrupted_margin": -4.5
+      },
+      "ioi_0032": {
+        "token_length": 20,
+        "clean_margin": 4.625,
+        "corrupted_margin": -4.625
+      },
+      "ioi_0489": {
+        "token_length": 19,
+        "clean_margin": 3.75,
+        "corrupted_margin": -3.375
+      },
+      "ioi_0124": {
+        "token_length": 19,
+        "clean_margin": 6.0,
+        "corrupted_margin": -2.625
+      },
+      "ioi_0170": {
+        "token_length": 19,
+        "clean_margin": 4.75,
+        "corrupted_margin": -4.375
+      },
+      "ioi_0252": {
+        "token_length": 19,
+        "clean_margin": 3.5625,
+        "corrupted_margin": -4.125
+      },
+      "ioi_0313": {
+        "token_length": 19,
+        "clean_margin": 5.0,
+        "corrupted_margin": -4.875
+      },
+      "ioi_0320": {
+        "token_length": 19,
+        "clean_margin": 5.5,
+        "corrupted_margin": -3.75
+      },
+      "ioi_0342": {
+        "token_length": 20,
+        "clean_margin": 2.875,
+        "corrupted_margin": -4.625
+      },
+      "ioi_0363": {
+        "token_length": 19,
+        "clean_margin": 3.75,
+        "corrupted_margin": -4.125
+      },
+      "ioi_0430": {
+        "token_length": 19,
+        "clean_margin": 1.5,
+        "corrupted_margin": -3.75
+      },
+      "ioi_0047": {
+        "token_length": 18,
+        "clean_margin": 3.0,
+        "corrupted_margin": -3.875
+      },
+      "ioi_0007": {
+        "token_length": 18,
+        "clean_margin": 3.0,
+        "corrupted_margin": -4.875
+      },
+      "ioi_0280": {
+        "token_length": 18,
+        "clean_margin": 3.375,
+        "corrupted_margin": -2.75
+      },
+      "ioi_0412": {
+        "token_length": 20,
+        "clean_margin": 0.625,
+        "corrupted_margin": -1.125
+      },
+      "ioi_0031": {
+        "token_length": 21,
+        "clean_margin": 4.25,
+        "corrupted_margin": -4.375
+      },
+      "ioi_0133": {
+        "token_length": 19,
+        "clean_margin": 4.5,
+        "corrupted_margin": -3.125
+      },
+      "ioi_0266": {
+        "token_length": 19,
+        "clean_margin": 4.625,
+        "corrupted_margin": -2.875
+      },
+      "ioi_0485": {
+        "token_length": 19,
+        "clean_margin": 3.0625,
+        "corrupted_margin": -3.375
+      },
+      "ioi_0282": {
+        "token_length": 20,
+        "clean_margin": 3.3125,
+        "corrupted_margin": -1.375
+      },
+      "ioi_0327": {
+        "token_length": 18,
+        "clean_margin": 3.125,
+        "corrupted_margin": -3.75
+      },
+      "ioi_0312": {
+        "token_length": 18,
+        "clean_margin": 2.625,
+        "corrupted_margin": -3.5
+      },
+      "ioi_0222": {
+        "token_length": 19,
+        "clean_margin": 2.25,
+        "corrupted_margin": -2.625
+      },
+      "ioi_0181": {
+        "token_length": 18,
+        "clean_margin": 4.0,
+        "corrupted_margin": -2.625
+      },
+      "ioi_0286": {
+        "token_length": 19,
+        "clean_margin": 2.125,
+        "corrupted_margin": -3.1875
+      },
+      "ioi_0241": {
+        "token_length": 19,
+        "clean_margin": 5.375,
+        "corrupted_margin": -3.625
+      },
+      "ioi_0435": {
+        "token_length": 18,
+        "clean_margin": 2.625,
+        "corrupted_margin": -5.5
+      },
+      "ioi_0037": {
+        "token_length": 19,
+        "clean_margin": 4.625,
+        "corrupted_margin": -5.5
+      },
+      "ioi_0158": {
+        "token_length": 20,
+        "clean_margin": 2.5,
+        "corrupted_margin": -6.0
+      },
+      "ioi_0075": {
+        "token_length": 19,
+        "clean_margin": 5.375,
+        "corrupted_margin": -4.25
+      },
+      "ioi_0308": {
+        "token_length": 19,
+        "clean_margin": 5.375,
+        "corrupted_margin": -3.125
+      },
+      "ioi_0414": {
+        "token_length": 18,
+        "clean_margin": 4.125,
+        "corrupted_margin": -4.25
+      },
+      "ioi_0361": {
+        "token_length": 19,
+        "clean_margin": 3.625,
+        "corrupted_margin": -4.375
+      },
+      "ioi_0272": {
+        "token_length": 19,
+        "clean_margin": 5.875,
+        "corrupted_margin": -4.5
+      },
+      "ioi_0465": {
+        "token_length": 20,
+        "clean_margin": 5.875,
+        "corrupted_margin": -3.0
+      },
+      "ioi_0128": {
+        "token_length": 19,
+        "clean_margin": 5.625,
+        "corrupted_margin": -3.5
+      },
+      "ioi_0409": {
+        "token_length": 18,
+        "clean_margin": 1.875,
+        "corrupted_margin": -6.125
+      },
+      "ioi_0316": {
+        "token_length": 18,
+        "clean_margin": 4.0,
+        "corrupted_margin": -3.875
+      },
+      "ioi_0048": {
+        "token_length": 19,
+        "clean_margin": 5.125,
+        "corrupted_margin": -5.125
+      },
+      "ioi_0386": {
+        "token_length": 19,
+        "clean_margin": 5.75,
+        "corrupted_margin": -3.5
+      },
+      "ioi_0478": {
+        "token_length": 19,
+        "clean_margin": 4.625,
+        "corrupted_margin": -1.375
+      },
+      "ioi_0144": {
+        "token_length": 20,
+        "clean_margin": 5.875,
+        "corrupted_margin": -4.125
+      },
+      "ioi_0071": {
+        "token_length": 20,
+        "clean_margin": 4.0,
+        "corrupted_margin": -3.125
+      },
+      "ioi_0258": {
+        "token_length": 19,
+        "clean_margin": 4.375,
+        "corrupted_margin": -4.0
+      },
+      "ioi_0111": {
+        "token_length": 19,
+        "clean_margin": 4.25,
+        "corrupted_margin": -4.625
+      },
+      "ioi_0464": {
+        "token_length": 19,
+        "clean_margin": 3.625,
+        "corrupted_margin": -4.0
+      },
+      "ioi_0456": {
+        "token_length": 19,
+        "clean_margin": 2.5,
+        "corrupted_margin": -4.5
+      },
+      "ioi_0298": {
+        "token_length": 19,
+        "clean_margin": 3.125,
+        "corrupted_margin": -2.375
+      },
+      "ioi_0183": {
+        "token_length": 19,
+        "clean_margin": 3.5625,
+        "corrupted_margin": -3.5
+      },
+      "ioi_0155": {
+        "token_length": 18,
+        "clean_margin": 3.375,
+        "corrupted_margin": -4.5
+      },
+      "ioi_0424": {
+        "token_length": 19,
+        "clean_margin": 5.0,
+        "corrupted_margin": -4.5
+      },
+      "ioi_0401": {
+        "token_length": 19,
+        "clean_margin": 3.875,
+        "corrupted_margin": -6.0
+      },
+      "ioi_0207": {
+        "token_length": 18,
+        "clean_margin": 3.0,
+        "corrupted_margin": -3.625
+      },
+      "ioi_0261": {
+        "token_length": 19,
+        "clean_margin": 5.0,
+        "corrupted_margin": -3.5
+      },
+      "ioi_0132": {
+        "token_length": 20,
+        "clean_margin": 4.5625,
+        "corrupted_margin": -4.0
+      },
+      "ioi_0020": {
+        "token_length": 19,
+        "clean_margin": 4.125,
+        "corrupted_margin": -3.75
+      },
+      "ioi_0215": {
+        "token_length": 19,
+        "clean_margin": 2.75,
+        "corrupted_margin": -5.0
+      },
+      "ioi_0455": {
+        "token_length": 19,
+        "clean_margin": 5.0,
+        "corrupted_margin": -2.125
+      },
+      "ioi_0388": {
+        "token_length": 19,
+        "clean_margin": 3.625,
+        "corrupted_margin": -2.875
+      },
+      "ioi_0197": {
+        "token_length": 20,
+        "clean_margin": 3.75,
+        "corrupted_margin": -3.875
+      },
+      "ioi_0432": {
+        "token_length": 18,
+        "clean_margin": 3.125,
+        "corrupted_margin": -4.25
+      }
+    }
+  },
+  "task_sha256": {
+    "en": "f8e15e3d4b16bdee4f973ed61cf2166993c3514f3601435d085d2d3772651033",
+    "zh": "a97f479dab6581e7812168c0996bdea7ef87ac5e1f4172086045362659a389c4"
+  }
+}
