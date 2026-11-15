@@ -1,0 +1,1119 @@
+{
+  "source": "cross_language_flip_screen/task_{lang}_greedy_valid.json",
+  "screening": "only unpatched raw greedy A-to-B in both languages",
+  "cohorts": {
+    "11": [
+      "ioi_0494",
+      "ioi_0239",
+      "ioi_0151",
+      "ioi_0143",
+      "ioi_0314",
+      "ioi_0340",
+      "ioi_0284",
+      "ioi_0304",
+      "ioi_0403",
+      "ioi_0195",
+      "ioi_0348",
+      "ioi_0269",
+      "ioi_0484",
+      "ioi_0281",
+      "ioi_0092",
+      "ioi_0057"
+    ],
+    "29": [
+      "ioi_0357",
+      "ioi_0406",
+      "ioi_0242",
+      "ioi_0271",
+      "ioi_0175",
+      "ioi_0233",
+      "ioi_0379",
+      "ioi_0033",
+      "ioi_0318",
+      "ioi_0049",
+      "ioi_0457",
+      "ioi_0371",
+      "ioi_0089",
+      "ioi_0483",
+      "ioi_0325",
+      "ioi_0341",
+      "ioi_0416"
+    ]
+  },
+  "templates": {
+    "original": "source prompt unchanged",
+    "framed": {
+      "en": "In this story, ",
+      "zh": "在这个故事里，"
+    }
+  },
+  "patching_selection": "none",
+  "records": [
+    {
+      "id": "ioi_0494__s11__original",
+      "source_id": "ioi_0494",
+      "seed": 11,
+      "template": "original",
+      "language": "en",
+      "token_length": 15
+    },
+    {
+      "id": "ioi_0239__s11__original",
+      "source_id": "ioi_0239",
+      "seed": 11,
+      "template": "original",
+      "language": "en",
+      "token_length": 15
+    },
+    {
+      "id": "ioi_0151__s11__original",
+      "source_id": "ioi_0151",
+      "seed": 11,
+      "template": "original",
+      "language": "en",
+      "token_length": 15
+    },
+    {
+      "id": "ioi_0143__s11__original",
+      "source_id": "ioi_0143",
+      "seed": 11,
+      "template": "original",
+      "language": "en",
+      "token_length": 15
+    },
+    {
+      "id": "ioi_0314__s11__original",
+      "source_id": "ioi_0314",
+      "seed": 11,
+      "template": "original",
+      "language": "en",
+      "token_length": 15
+    },
+    {
+      "id": "ioi_0340__s11__original",
+      "source_id": "ioi_0340",
+      "seed": 11,
+      "template": "original",
+      "language": "en",
+      "token_length": 15
+    },
+    {
+      "id": "ioi_0284__s11__original",
+      "source_id": "ioi_0284",
+      "seed": 11,
+      "template": "original",
+      "language": "en",
+      "token_length": 16
+    },
+    {
+      "id": "ioi_0304__s11__original",
+      "source_id": "ioi_0304",
+      "seed": 11,
+      "template": "original",
+      "language": "en",
+      "token_length": 15
+    },
+    {
+      "id": "ioi_0403__s11__original",
+      "source_id": "ioi_0403",
+      "seed": 11,
+      "template": "original",
+      "language": "en",
+      "token_length": 15
+    },
+    {
+      "id": "ioi_0195__s11__original",
+      "source_id": "ioi_0195",
+      "seed": 11,
+      "template": "original",
+      "language": "en",
+      "token_length": 16
+    },
+    {
+      "id": "ioi_0348__s11__original",
+      "source_id": "ioi_0348",
+      "seed": 11,
+      "template": "original",
+      "language": "en",
+      "token_length": 15
+    },
+    {
+      "id": "ioi_0269__s11__original",
+      "source_id": "ioi_0269",
+      "seed": 11,
+      "template": "original",
+      "language": "en",
+      "token_length": 15
+    },
+    {
+      "id": "ioi_0484__s11__original",
+      "source_id": "ioi_0484",
+      "seed": 11,
+      "template": "original",
+      "language": "en",
+      "token_length": 15
+    },
+    {
+      "id": "ioi_0281__s11__original",
+      "source_id": "ioi_0281",
+      "seed": 11,
+      "template": "original",
+      "language": "en",
+      "token_length": 15
+    },
+    {
+      "id": "ioi_0092__s11__original",
+      "source_id": "ioi_0092",
+      "seed": 11,
+      "template": "original",
+      "language": "en",
+      "token_length": 16
+    },
+    {
+      "id": "ioi_0057__s11__original",
+      "source_id": "ioi_0057",
+      "seed": 11,
+      "template": "original",
+      "language": "en",
+      "token_length": 15
+    },
+    {
+      "id": "ioi_0494__s11__original",
+      "source_id": "ioi_0494",
+      "seed": 11,
+      "template": "original",
+      "language": "zh",
+      "token_length": 14
+    },
+    {
+      "id": "ioi_0239__s11__original",
+      "source_id": "ioi_0239",
+      "seed": 11,
+      "template": "original",
+      "language": "zh",
+      "token_length": 14
+    },
+    {
+      "id": "ioi_0151__s11__original",
+      "source_id": "ioi_0151",
+      "seed": 11,
+      "template": "original",
+      "language": "zh",
+      "token_length": 14
+    },
+    {
+      "id": "ioi_0143__s11__original",
+      "source_id": "ioi_0143",
+      "seed": 11,
+      "template": "original",
+      "language": "zh",
+      "token_length": 14
+    },
+    {
+      "id": "ioi_0314__s11__original",
+      "source_id": "ioi_0314",
+      "seed": 11,
+      "template": "original",
+      "language": "zh",
+      "token_length": 14
+    },
+    {
+      "id": "ioi_0340__s11__original",
+      "source_id": "ioi_0340",
+      "seed": 11,
+      "template": "original",
+      "language": "zh",
+      "token_length": 14
+    },
+    {
+      "id": "ioi_0284__s11__original",
+      "source_id": "ioi_0284",
+      "seed": 11,
+      "template": "original",
+      "language": "zh",
+      "token_length": 14
+    },
+    {
+      "id": "ioi_0304__s11__original",
+      "source_id": "ioi_0304",
+      "seed": 11,
+      "template": "original",
+      "language": "zh",
+      "token_length": 14
+    },
+    {
+      "id": "ioi_0403__s11__original",
+      "source_id": "ioi_0403",
+      "seed": 11,
+      "template": "original",
+      "language": "zh",
+      "token_length": 14
+    },
+    {
+      "id": "ioi_0195__s11__original",
+      "source_id": "ioi_0195",
+      "seed": 11,
+      "template": "original",
+      "language": "zh",
+      "token_length": 14
+    },
+    {
+      "id": "ioi_0348__s11__original",
+      "source_id": "ioi_0348",
+      "seed": 11,
+      "template": "original",
+      "language": "zh",
+      "token_length": 14
+    },
+    {
+      "id": "ioi_0269__s11__original",
+      "source_id": "ioi_0269",
+      "seed": 11,
+      "template": "original",
+      "language": "zh",
+      "token_length": 14
+    },
+    {
+      "id": "ioi_0484__s11__original",
+      "source_id": "ioi_0484",
+      "seed": 11,
+      "template": "original",
+      "language": "zh",
+      "token_length": 14
+    },
+    {
+      "id": "ioi_0281__s11__original",
+      "source_id": "ioi_0281",
+      "seed": 11,
+      "template": "original",
+      "language": "zh",
+      "token_length": 14
+    },
+    {
+      "id": "ioi_0092__s11__original",
+      "source_id": "ioi_0092",
+      "seed": 11,
+      "template": "original",
+      "language": "zh",
+      "token_length": 14
+    },
+    {
+      "id": "ioi_0057__s11__original",
+      "source_id": "ioi_0057",
+      "seed": 11,
+      "template": "original",
+      "language": "zh",
+      "token_length": 14
+    },
+    {
+      "id": "ioi_0494__s11__framed",
+      "source_id": "ioi_0494",
+      "seed": 11,
+      "template": "framed",
+      "language": "en",
+      "token_length": 19
+    },
+    {
+      "id": "ioi_0239__s11__framed",
+      "source_id": "ioi_0239",
+      "seed": 11,
+      "template": "framed",
+      "language": "en",
+      "token_length": 19
+    },
+    {
+      "id": "ioi_0151__s11__framed",
+      "source_id": "ioi_0151",
+      "seed": 11,
+      "template": "framed",
+      "language": "en",
+      "token_length": 19
+    },
+    {
+      "id": "ioi_0143__s11__framed",
+      "source_id": "ioi_0143",
+      "seed": 11,
+      "template": "framed",
+      "language": "en",
+      "token_length": 19
+    },
+    {
+      "id": "ioi_0314__s11__framed",
+      "source_id": "ioi_0314",
+      "seed": 11,
+      "template": "framed",
+      "language": "en",
+      "token_length": 19
+    },
+    {
+      "id": "ioi_0340__s11__framed",
+      "source_id": "ioi_0340",
+      "seed": 11,
+      "template": "framed",
+      "language": "en",
+      "token_length": 19
+    },
+    {
+      "id": "ioi_0284__s11__framed",
+      "source_id": "ioi_0284",
+      "seed": 11,
+      "template": "framed",
+      "language": "en",
+      "token_length": 20
+    },
+    {
+      "id": "ioi_0304__s11__framed",
+      "source_id": "ioi_0304",
+      "seed": 11,
+      "template": "framed",
+      "language": "en",
+      "token_length": 19
+    },
+    {
+      "id": "ioi_0403__s11__framed",
+      "source_id": "ioi_0403",
+      "seed": 11,
+      "template": "framed",
+      "language": "en",
+      "token_length": 19
+    },
+    {
+      "id": "ioi_0195__s11__framed",
+      "source_id": "ioi_0195",
+      "seed": 11,
+      "template": "framed",
+      "language": "en",
+      "token_length": 20
+    },
+    {
+      "id": "ioi_0348__s11__framed",
+      "source_id": "ioi_0348",
+      "seed": 11,
+      "template": "framed",
+      "language": "en",
+      "token_length": 19
+    },
+    {
+      "id": "ioi_0269__s11__framed",
+      "source_id": "ioi_0269",
+      "seed": 11,
+      "template": "framed",
+      "language": "en",
+      "token_length": 19
+    },
+    {
+      "id": "ioi_0484__s11__framed",
+      "source_id": "ioi_0484",
+      "seed": 11,
+      "template": "framed",
+      "language": "en",
+      "token_length": 19
+    },
+    {
+      "id": "ioi_0281__s11__framed",
+      "source_id": "ioi_0281",
+      "seed": 11,
+      "template": "framed",
+      "language": "en",
+      "token_length": 19
+    },
+    {
+      "id": "ioi_0092__s11__framed",
+      "source_id": "ioi_0092",
+      "seed": 11,
+      "template": "framed",
+      "language": "en",
+      "token_length": 20
+    },
+    {
+      "id": "ioi_0057__s11__framed",
+      "source_id": "ioi_0057",
+      "seed": 11,
+      "template": "framed",
+      "language": "en",
+      "token_length": 19
+    },
+    {
+      "id": "ioi_0494__s11__framed",
+      "source_id": "ioi_0494",
+      "seed": 11,
+      "template": "framed",
+      "language": "zh",
+      "token_length": 18
+    },
+    {
+      "id": "ioi_0239__s11__framed",
+      "source_id": "ioi_0239",
+      "seed": 11,
+      "template": "framed",
+      "language": "zh",
+      "token_length": 18
+    },
+    {
+      "id": "ioi_0151__s11__framed",
+      "source_id": "ioi_0151",
+      "seed": 11,
+      "template": "framed",
+      "language": "zh",
+      "token_length": 18
+    },
+    {
+      "id": "ioi_0143__s11__framed",
+      "source_id": "ioi_0143",
+      "seed": 11,
+      "template": "framed",
+      "language": "zh",
+      "token_length": 18
+    },
+    {
+      "id": "ioi_0314__s11__framed",
+      "source_id": "ioi_0314",
+      "seed": 11,
+      "template": "framed",
+      "language": "zh",
+      "token_length": 18
+    },
+    {
+      "id": "ioi_0340__s11__framed",
+      "source_id": "ioi_0340",
+      "seed": 11,
+      "template": "framed",
+      "language": "zh",
+      "token_length": 18
+    },
+    {
+      "id": "ioi_0284__s11__framed",
+      "source_id": "ioi_0284",
+      "seed": 11,
+      "template": "framed",
+      "language": "zh",
+      "token_length": 18
+    },
+    {
+      "id": "ioi_0304__s11__framed",
+      "source_id": "ioi_0304",
+      "seed": 11,
+      "template": "framed",
+      "language": "zh",
+      "token_length": 18
+    },
+    {
+      "id": "ioi_0403__s11__framed",
+      "source_id": "ioi_0403",
+      "seed": 11,
+      "template": "framed",
+      "language": "zh",
+      "token_length": 18
+    },
+    {
+      "id": "ioi_0195__s11__framed",
+      "source_id": "ioi_0195",
+      "seed": 11,
+      "template": "framed",
+      "language": "zh",
+      "token_length": 18
+    },
+    {
+      "id": "ioi_0348__s11__framed",
+      "source_id": "ioi_0348",
+      "seed": 11,
+      "template": "framed",
+      "language": "zh",
+      "token_length": 18
+    },
+    {
+      "id": "ioi_0269__s11__framed",
+      "source_id": "ioi_0269",
+      "seed": 11,
+      "template": "framed",
+      "language": "zh",
+      "token_length": 18
+    },
+    {
+      "id": "ioi_0484__s11__framed",
+      "source_id": "ioi_0484",
+      "seed": 11,
+      "template": "framed",
+      "language": "zh",
+      "token_length": 18
+    },
+    {
+      "id": "ioi_0281__s11__framed",
+      "source_id": "ioi_0281",
+      "seed": 11,
+      "template": "framed",
+      "language": "zh",
+      "token_length": 18
+    },
+    {
+      "id": "ioi_0092__s11__framed",
+      "source_id": "ioi_0092",
+      "seed": 11,
+      "template": "framed",
+      "language": "zh",
+      "token_length": 18
+    },
+    {
+      "id": "ioi_0057__s11__framed",
+      "source_id": "ioi_0057",
+      "seed": 11,
+      "template": "framed",
+      "language": "zh",
+      "token_length": 18
+    },
+    {
+      "id": "ioi_0357__s29__original",
+      "source_id": "ioi_0357",
+      "seed": 29,
+      "template": "original",
+      "language": "en",
+      "token_length": 16
+    },
+    {
+      "id": "ioi_0406__s29__original",
+      "source_id": "ioi_0406",
+      "seed": 29,
+      "template": "original",
+      "language": "en",
+      "token_length": 16
+    },
+    {
+      "id": "ioi_0242__s29__original",
+      "source_id": "ioi_0242",
+      "seed": 29,
+      "template": "original",
+      "language": "en",
+      "token_length": 15
+    },
+    {
+      "id": "ioi_0271__s29__original",
+      "source_id": "ioi_0271",
+      "seed": 29,
+      "template": "original",
+      "language": "en",
+      "token_length": 15
+    },
+    {
+      "id": "ioi_0175__s29__original",
+      "source_id": "ioi_0175",
+      "seed": 29,
+      "template": "original",
+      "language": "en",
+      "token_length": 16
+    },
+    {
+      "id": "ioi_0233__s29__original",
+      "source_id": "ioi_0233",
+      "seed": 29,
+      "template": "original",
+      "language": "en",
+      "token_length": 15
+    },
+    {
+      "id": "ioi_0379__s29__original",
+      "source_id": "ioi_0379",
+      "seed": 29,
+      "template": "original",
+      "language": "en",
+      "token_length": 15
+    },
+    {
+      "id": "ioi_0033__s29__original",
+      "source_id": "ioi_0033",
+      "seed": 29,
+      "template": "original",
+      "language": "en",
+      "token_length": 15
+    },
+    {
+      "id": "ioi_0318__s29__original",
+      "source_id": "ioi_0318",
+      "seed": 29,
+      "template": "original",
+      "language": "en",
+      "token_length": 16
+    },
+    {
+      "id": "ioi_0049__s29__original",
+      "source_id": "ioi_0049",
+      "seed": 29,
+      "template": "original",
+      "language": "en",
+      "token_length": 15
+    },
+    {
+      "id": "ioi_0457__s29__original",
+      "source_id": "ioi_0457",
+      "seed": 29,
+      "template": "original",
+      "language": "en",
+      "token_length": 15
+    },
+    {
+      "id": "ioi_0371__s29__original",
+      "source_id": "ioi_0371",
+      "seed": 29,
+      "template": "original",
+      "language": "en",
+      "token_length": 15
+    },
+    {
+      "id": "ioi_0089__s29__original",
+      "source_id": "ioi_0089",
+      "seed": 29,
+      "template": "original",
+      "language": "en",
+      "token_length": 15
+    },
+    {
+      "id": "ioi_0483__s29__original",
+      "source_id": "ioi_0483",
+      "seed": 29,
+      "template": "original",
+      "language": "en",
+      "token_length": 16
+    },
+    {
+      "id": "ioi_0325__s29__original",
+      "source_id": "ioi_0325",
+      "seed": 29,
+      "template": "original",
+      "language": "en",
+      "token_length": 15
+    },
+    {
+      "id": "ioi_0341__s29__original",
+      "source_id": "ioi_0341",
+      "seed": 29,
+      "template": "original",
+      "language": "en",
+      "token_length": 15
+    },
+    {
+      "id": "ioi_0416__s29__original",
+      "source_id": "ioi_0416",
+      "seed": 29,
+      "template": "original",
+      "language": "en",
+      "token_length": 15
+    },
+    {
+      "id": "ioi_0357__s29__original",
+      "source_id": "ioi_0357",
+      "seed": 29,
+      "template": "original",
+      "language": "zh",
+      "token_length": 14
+    },
+    {
+      "id": "ioi_0406__s29__original",
+      "source_id": "ioi_0406",
+      "seed": 29,
+      "template": "original",
+      "language": "zh",
+      "token_length": 14
+    },
+    {
+      "id": "ioi_0242__s29__original",
+      "source_id": "ioi_0242",
+      "seed": 29,
+      "template": "original",
+      "language": "zh",
+      "token_length": 14
+    },
+    {
+      "id": "ioi_0271__s29__original",
+      "source_id": "ioi_0271",
+      "seed": 29,
+      "template": "original",
+      "language": "zh",
+      "token_length": 14
+    },
+    {
+      "id": "ioi_0175__s29__original",
+      "source_id": "ioi_0175",
+      "seed": 29,
+      "template": "original",
+      "language": "zh",
+      "token_length": 14
+    },
+    {
+      "id": "ioi_0233__s29__original",
+      "source_id": "ioi_0233",
+      "seed": 29,
+      "template": "original",
+      "language": "zh",
+      "token_length": 14
+    },
+    {
+      "id": "ioi_0379__s29__original",
+      "source_id": "ioi_0379",
+      "seed": 29,
+      "template": "original",
+      "language": "zh",
+      "token_length": 14
+    },
+    {
+      "id": "ioi_0033__s29__original",
+      "source_id": "ioi_0033",
+      "seed": 29,
+      "template": "original",
+      "language": "zh",
+      "token_length": 14
+    },
+    {
+      "id": "ioi_0318__s29__original",
+      "source_id": "ioi_0318",
+      "seed": 29,
+      "template": "original",
+      "language": "zh",
+      "token_length": 14
+    },
+    {
+      "id": "ioi_0049__s29__original",
+      "source_id": "ioi_0049",
+      "seed": 29,
+      "template": "original",
+      "language": "zh",
+      "token_length": 14
+    },
+    {
+      "id": "ioi_0457__s29__original",
+      "source_id": "ioi_0457",
+      "seed": 29,
+      "template": "original",
+      "language": "zh",
+      "token_length": 14
+    },
+    {
+      "id": "ioi_0371__s29__original",
+      "source_id": "ioi_0371",
+      "seed": 29,
+      "template": "original",
+      "language": "zh",
+      "token_length": 14
+    },
+    {
+      "id": "ioi_0089__s29__original",
+      "source_id": "ioi_0089",
+      "seed": 29,
+      "template": "original",
+      "language": "zh",
+      "token_length": 14
+    },
+    {
+      "id": "ioi_0483__s29__original",
+      "source_id": "ioi_0483",
+      "seed": 29,
+      "template": "original",
+      "language": "zh",
+      "token_length": 14
+    },
+    {
+      "id": "ioi_0325__s29__original",
+      "source_id": "ioi_0325",
+      "seed": 29,
+      "template": "original",
+      "language": "zh",
+      "token_length": 14
+    },
+    {
+      "id": "ioi_0341__s29__original",
+      "source_id": "ioi_0341",
+      "seed": 29,
+      "template": "original",
+      "language": "zh",
+      "token_length": 14
+    },
+    {
+      "id": "ioi_0416__s29__original",
+      "source_id": "ioi_0416",
+      "seed": 29,
+      "template": "original",
+      "language": "zh",
+      "token_length": 14
+    },
+    {
+      "id": "ioi_0357__s29__framed",
+      "source_id": "ioi_0357",
+      "seed": 29,
+      "template": "framed",
+      "language": "en",
+      "token_length": 20
+    },
+    {
+      "id": "ioi_0406__s29__framed",
+      "source_id": "ioi_0406",
+      "seed": 29,
+      "template": "framed",
+      "language": "en",
+      "token_length": 20
+    },
+    {
+      "id": "ioi_0242__s29__framed",
+      "source_id": "ioi_0242",
+      "seed": 29,
+      "template": "framed",
+      "language": "en",
+      "token_length": 19
+    },
+    {
+      "id": "ioi_0271__s29__framed",
+      "source_id": "ioi_0271",
+      "seed": 29,
+      "template": "framed",
+      "language": "en",
+      "token_length": 19
+    },
+    {
+      "id": "ioi_0175__s29__framed",
+      "source_id": "ioi_0175",
+      "seed": 29,
+      "template": "framed",
+      "language": "en",
+      "token_length": 20
+    },
+    {
+      "id": "ioi_0233__s29__framed",
+      "source_id": "ioi_0233",
+      "seed": 29,
+      "template": "framed",
+      "language": "en",
+      "token_length": 19
+    },
+    {
+      "id": "ioi_0379__s29__framed",
+      "source_id": "ioi_0379",
+      "seed": 29,
+      "template": "framed",
+      "language": "en",
+      "token_length": 19
+    },
+    {
+      "id": "ioi_0033__s29__framed",
+      "source_id": "ioi_0033",
+      "seed": 29,
+      "template": "framed",
+      "language": "en",
+      "token_length": 19
+    },
+    {
+      "id": "ioi_0318__s29__framed",
+      "source_id": "ioi_0318",
+      "seed": 29,
+      "template": "framed",
+      "language": "en",
+      "token_length": 20
+    },
+    {
+      "id": "ioi_0049__s29__framed",
+      "source_id": "ioi_0049",
+      "seed": 29,
+      "template": "framed",
+      "language": "en",
+      "token_length": 19
+    },
+    {
+      "id": "ioi_0457__s29__framed",
+      "source_id": "ioi_0457",
+      "seed": 29,
+      "template": "framed",
+      "language": "en",
+      "token_length": 19
+    },
+    {
+      "id": "ioi_0371__s29__framed",
+      "source_id": "ioi_0371",
+      "seed": 29,
+      "template": "framed",
+      "language": "en",
+      "token_length": 19
+    },
+    {
+      "id": "ioi_0089__s29__framed",
+      "source_id": "ioi_0089",
+      "seed": 29,
+      "template": "framed",
+      "language": "en",
+      "token_length": 19
+    },
+    {
+      "id": "ioi_0483__s29__framed",
+      "source_id": "ioi_0483",
+      "seed": 29,
+      "template": "framed",
+      "language": "en",
+      "token_length": 20
+    },
+    {
+      "id": "ioi_0325__s29__framed",
+      "source_id": "ioi_0325",
+      "seed": 29,
+      "template": "framed",
+      "language": "en",
+      "token_length": 19
+    },
+    {
+      "id": "ioi_0341__s29__framed",
+      "source_id": "ioi_0341",
+      "seed": 29,
+      "template": "framed",
+      "language": "en",
+      "token_length": 19
+    },
+    {
+      "id": "ioi_0416__s29__framed",
+      "source_id": "ioi_0416",
+      "seed": 29,
+      "template": "framed",
+      "language": "en",
+      "token_length": 19
+    },
+    {
+      "id": "ioi_0357__s29__framed",
+      "source_id": "ioi_0357",
+      "seed": 29,
+      "template": "framed",
+      "language": "zh",
+      "token_length": 18
+    },
+    {
+      "id": "ioi_0406__s29__framed",
+      "source_id": "ioi_0406",
+      "seed": 29,
+      "template": "framed",
+      "language": "zh",
+      "token_length": 18
+    },
+    {
+      "id": "ioi_0242__s29__framed",
+      "source_id": "ioi_0242",
+      "seed": 29,
+      "template": "framed",
+      "language": "zh",
+      "token_length": 18
+    },
+    {
+      "id": "ioi_0271__s29__framed",
+      "source_id": "ioi_0271",
+      "seed": 29,
+      "template": "framed",
+      "language": "zh",
+      "token_length": 18
+    },
+    {
+      "id": "ioi_0175__s29__framed",
+      "source_id": "ioi_0175",
+      "seed": 29,
+      "template": "framed",
+      "language": "zh",
+      "token_length": 18
+    },
+    {
+      "id": "ioi_0233__s29__framed",
+      "source_id": "ioi_0233",
+      "seed": 29,
+      "template": "framed",
+      "language": "zh",
+      "token_length": 18
+    },
+    {
+      "id": "ioi_0379__s29__framed",
+      "source_id": "ioi_0379",
+      "seed": 29,
+      "template": "framed",
+      "language": "zh",
+      "token_length": 18
+    },
+    {
+      "id": "ioi_0033__s29__framed",
+      "source_id": "ioi_0033",
+      "seed": 29,
+      "template": "framed",
+      "language": "zh",
+      "token_length": 18
+    },
+    {
+      "id": "ioi_0318__s29__framed",
+      "source_id": "ioi_0318",
+      "seed": 29,
+      "template": "framed",
+      "language": "zh",
+      "token_length": 18
+    },
+    {
+      "id": "ioi_0049__s29__framed",
+      "source_id": "ioi_0049",
+      "seed": 29,
+      "template": "framed",
+      "language": "zh",
+      "token_length": 18
+    },
+    {
+      "id": "ioi_0457__s29__framed",
+      "source_id": "ioi_0457",
+      "seed": 29,
+      "template": "framed",
+      "language": "zh",
+      "token_length": 18
+    },
+    {
+      "id": "ioi_0371__s29__framed",
+      "source_id": "ioi_0371",
+      "seed": 29,
+      "template": "framed",
+      "language": "zh",
+      "token_length": 18
+    },
+    {
+      "id": "ioi_0089__s29__framed",
+      "source_id": "ioi_0089",
+      "seed": 29,
+      "template": "framed",
+      "language": "zh",
+      "token_length": 18
+    },
+    {
+      "id": "ioi_0483__s29__framed",
+      "source_id": "ioi_0483",
+      "seed": 29,
+      "template": "framed",
+      "language": "zh",
+      "token_length": 18
+    },
+    {
+      "id": "ioi_0325__s29__framed",
+      "source_id": "ioi_0325",
+      "seed": 29,
+      "template": "framed",
+      "language": "zh",
+      "token_length": 18
+    },
+    {
+      "id": "ioi_0341__s29__framed",
+      "source_id": "ioi_0341",
+      "seed": 29,
+      "template": "framed",
+      "language": "zh",
+      "token_length": 18
+    },
+    {
+      "id": "ioi_0416__s29__framed",
+      "source_id": "ioi_0416",
+      "seed": 29,
+      "template": "framed",
+      "language": "zh",
+      "token_length": 18
+    }
+  ],
+  "sha256": {
+    "task_s11_original_en.json": "8be1d57a991a21edb4b7abb809dcffbb9204a3498db87780a13b269663fae61d",
+    "task_s11_original_zh.json": "f09b419ce640a3cb66bf1e8fa74215a2257531d8bd5f90f8b6b8c9063b66242b",
+    "task_s11_framed_en.json": "7824eb00edf906a0203d96c1ad7ec87319098744096554c44f0f272bc338916d",
+    "task_s11_framed_zh.json": "ae64d84301d935c461679bf7ee37c9b806ce23ee722039f174e94452839179d8",
+    "task_s29_original_en.json": "d6d1319d62e0553d8c67765bd6038d5d6a6783f074e05727fde1e281866e33c5",
+    "task_s29_original_zh.json": "8529fb648c9bb9112870585a28b898a2620394084dfe191fcc1b0b0f476ed922",
+    "task_s29_framed_en.json": "fcd616ac3dafa3c8d878b325000077595c79b04d8ece3eb83d0cd68cc21fa3bb",
+    "task_s29_framed_zh.json": "0411d590cf4943b33a79dd5b664d617e0d06e569792d2c08f30e2aa05acb5dcc"
+  }
+}
