@@ -1,0 +1,14 @@
+Loading weights:   0%|          | 0/288 [00:00<?, ?it/s]Loading weights:   0%|          | 1/288 [00:01<05:01,  1.05s/it]Loading weights:  28%|██▊       | 80/288 [00:01<00:02, 86.25it/s]Loading weights:  36%|███▋      | 105/288 [00:01<00:02, 85.68it/s]Loading weights:  43%|████▎     | 123/288 [00:01<00:01, 86.79it/s]Loading weights:  48%|████▊     | 138/288 [00:01<00:01, 89.38it/s]Loading weights:  53%|█████▎    | 154/288 [00:02<00:01, 92.65it/s]Loading weights:  58%|█████▊    | 166/288 [00:02<00:01, 96.95it/s]Loading weights:  62%|██████▏   | 178/288 [00:02<00:01, 99.83it/s]Loading weights:  66%|██████▌   | 190/288 [00:02<00:01, 88.33it/s]Loading weights:  69%|██████▉   | 200/288 [00:02<00:00, 89.14it/s]Loading weights:  77%|███████▋  | 221/288 [00:02<00:00, 96.87it/s]Loading weights:  81%|████████  | 232/288 [00:02<00:00, 98.47it/s]Loading weights:  85%|████████▍ | 244/288 [00:02<00:00, 103.13it/s]Loading weights:  89%|████████▉ | 256/288 [00:03<00:00, 85.67it/s] Loading weights:  93%|█████████▎| 267/288 [00:03<00:00, 84.06it/s]Loading weights:  97%|█████████▋| 278/288 [00:03<00:00, 79.80it/s]Loading weights: 100%|██████████| 288/288 [00:03<00:00, 83.79it/s]
+Loaded pretrained model google/gemma-2-2b into HookedTransformer
+cached en 95
+cached zh 95
+done en 20 / 79
+done en 40 / 79
+done en 60 / 79
+done en 79 / 79
+saved /ai/B/1903_project/analysis/cross_language_mechanism_confirm/content_language_cross_en.jsonl
+done zh 20 / 79
+done zh 40 / 79
+done zh 60 / 79
+done zh 79 / 79
+saved /ai/B/1903_project/analysis/cross_language_mechanism_confirm/content_language_cross_zh.jsonl
