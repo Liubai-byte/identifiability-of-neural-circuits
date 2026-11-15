@@ -51,7 +51,7 @@ for lang, task in TASKS.items():
                 hook = HOOKS[layer]
                 source = cache[hook]
                 def patch_at(pos):
-                    def patch(activation, _hook):
+                    def patch(activation, hook):
                         result = activation.clone()
                         result[:, pos, :] = source[:, pos, :]
                         return result
