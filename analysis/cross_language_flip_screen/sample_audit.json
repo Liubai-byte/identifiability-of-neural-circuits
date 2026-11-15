@@ -1,0 +1,502 @@
+{
+  "split": "test",
+  "source": "task.json; seed 0; indices 200:300",
+  "selection": "all template and token eligible prompts in pre-fixed source indices 200:300; actor B replaced by A; no model-output selection",
+  "name_map": {
+    "Adam": "王",
+    "Alice": "李",
+    "Amy": "张",
+    "Anna": "刘",
+    "Ben": "陈",
+    "Beth": "杨",
+    "Bob": "赵",
+    "Carl": "黄",
+    "Chris": "周",
+    "Claire": "吴",
+    "Dan": "徐",
+    "David": "孙",
+    "Diana": "马",
+    "Emma": "朱",
+    "Eva": "胡",
+    "Fiona": "郭",
+    "George": "何",
+    "Grace": "林",
+    "Hannah": "高",
+    "Helen": "罗",
+    "Henry": "郑",
+    "Ian": "梁",
+    "Jack": "谢",
+    "Jake": "宋",
+    "Jane": "唐",
+    "Jen": "许",
+    "John": "韩",
+    "Julia": "冯",
+    "Kate": "邓",
+    "Kevin": "曹",
+    "Laura": "彭",
+    "Lena": "曾",
+    "Leo": "肖",
+    "Lily": "田",
+    "Lucy": "董",
+    "Mark": "袁",
+    "Mary": "潘",
+    "Matt": "于",
+    "Max": "蒋",
+    "Mia": "蔡",
+    "Mike": "余",
+    "Nick": "杜",
+    "Nina": "叶",
+    "Oscar": "程",
+    "Paul": "魏",
+    "Peter": "苏",
+    "Rachel": "吕",
+    "Rob": "丁",
+    "Rose": "任",
+    "Ruth": "卢",
+    "Sam": "姚",
+    "Sarah": "沈"
+  },
+  "samples": [
+    {
+      "id": "ioi_0224",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 11270,
+      "zh_answer_id": 237809
+    },
+    {
+      "id": "ioi_0232",
+      "en_token_length": 16,
+      "zh_token_length": 14,
+      "en_answer_id": 30422,
+      "zh_answer_id": 239768
+    },
+    {
+      "id": "ioi_0371",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 41808,
+      "zh_answer_id": 236063
+    },
+    {
+      "id": "ioi_0379",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 25686,
+      "zh_answer_id": 240161
+    },
+    {
+      "id": "ioi_0357",
+      "en_token_length": 16,
+      "zh_token_length": 14,
+      "en_answer_id": 5485,
+      "zh_answer_id": 240166
+    },
+    {
+      "id": "ioi_0281",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 29047,
+      "zh_answer_id": 236989
+    },
+    {
+      "id": "ioi_0457",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 18597,
+      "zh_answer_id": 236675
+    },
+    {
+      "id": "ioi_0387",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 16165,
+      "zh_answer_id": 237230
+    },
+    {
+      "id": "ioi_0304",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 16423,
+      "zh_answer_id": 236757
+    },
+    {
+      "id": "ioi_0324",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 4082,
+      "zh_answer_id": 239719
+    },
+    {
+      "id": "ioi_0284",
+      "en_token_length": 16,
+      "zh_token_length": 14,
+      "en_answer_id": 36201,
+      "zh_answer_id": 238762
+    },
+    {
+      "id": "ioi_0233",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 36201,
+      "zh_answer_id": 238762
+    },
+    {
+      "id": "ioi_0145",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 19400,
+      "zh_answer_id": 237784
+    },
+    {
+      "id": "ioi_0246",
+      "en_token_length": 16,
+      "zh_token_length": 14,
+      "en_answer_id": 19400,
+      "zh_answer_id": 237784
+    },
+    {
+      "id": "ioi_0318",
+      "en_token_length": 16,
+      "zh_token_length": 14,
+      "en_answer_id": 28470,
+      "zh_answer_id": 238197
+    },
+    {
+      "id": "ioi_0057",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 12931,
+      "zh_answer_id": 236185
+    },
+    {
+      "id": "ioi_0085",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 32758,
+      "zh_answer_id": 239908
+    },
+    {
+      "id": "ioi_0178",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 17769,
+      "zh_answer_id": 235778
+    },
+    {
+      "id": "ioi_0049",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 10137,
+      "zh_answer_id": 238863
+    },
+    {
+      "id": "ioi_0152",
+      "en_token_length": 16,
+      "zh_token_length": 14,
+      "en_answer_id": 30422,
+      "zh_answer_id": 239768
+    },
+    {
+      "id": "ioi_0428",
+      "en_token_length": 16,
+      "zh_token_length": 14,
+      "en_answer_id": 28947,
+      "zh_answer_id": 237576
+    },
+    {
+      "id": "ioi_0106",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 12931,
+      "zh_answer_id": 236185
+    },
+    {
+      "id": "ioi_0191",
+      "en_token_length": 16,
+      "zh_token_length": 14,
+      "en_answer_id": 7473,
+      "zh_answer_id": 239943
+    },
+    {
+      "id": "ioi_0341",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 25686,
+      "zh_answer_id": 240161
+    },
+    {
+      "id": "ioi_0079",
+      "en_token_length": 16,
+      "zh_token_length": 14,
+      "en_answer_id": 48839,
+      "zh_answer_id": 239253
+    },
+    {
+      "id": "ioi_0402",
+      "en_token_length": 16,
+      "zh_token_length": 14,
+      "en_answer_id": 28470,
+      "zh_answer_id": 238197
+    },
+    {
+      "id": "ioi_0033",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 14876,
+      "zh_answer_id": 236025
+    },
+    {
+      "id": "ioi_0475",
+      "en_token_length": 16,
+      "zh_token_length": 14,
+      "en_answer_id": 18597,
+      "zh_answer_id": 236675
+    },
+    {
+      "id": "ioi_0242",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 7473,
+      "zh_answer_id": 239943
+    },
+    {
+      "id": "ioi_0151",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 23037,
+      "zh_answer_id": 236234
+    },
+    {
+      "id": "ioi_0384",
+      "en_token_length": 16,
+      "zh_token_length": 14,
+      "en_answer_id": 41808,
+      "zh_answer_id": 236063
+    },
+    {
+      "id": "ioi_0446",
+      "en_token_length": 16,
+      "zh_token_length": 14,
+      "en_answer_id": 37385,
+      "zh_answer_id": 237772
+    },
+    {
+      "id": "ioi_0195",
+      "en_token_length": 16,
+      "zh_token_length": 14,
+      "en_answer_id": 7373,
+      "zh_answer_id": 235906
+    },
+    {
+      "id": "ioi_0034",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 6814,
+      "zh_answer_id": 237202
+    },
+    {
+      "id": "ioi_0143",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 25890,
+      "zh_answer_id": 238454
+    },
+    {
+      "id": "ioi_0325",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 7473,
+      "zh_answer_id": 239943
+    },
+    {
+      "id": "ioi_0340",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 12931,
+      "zh_answer_id": 236185
+    },
+    {
+      "id": "ioi_0234",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 32758,
+      "zh_answer_id": 239908
+    },
+    {
+      "id": "ioi_0269",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 38807,
+      "zh_answer_id": 237578
+    },
+    {
+      "id": "ioi_0078",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 5485,
+      "zh_answer_id": 240166
+    },
+    {
+      "id": "ioi_0198",
+      "en_token_length": 16,
+      "zh_token_length": 14,
+      "en_answer_id": 24277,
+      "zh_answer_id": 240005
+    },
+    {
+      "id": "ioi_0348",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 37385,
+      "zh_answer_id": 237772
+    },
+    {
+      "id": "ioi_0406",
+      "en_token_length": 16,
+      "zh_token_length": 14,
+      "en_answer_id": 48839,
+      "zh_answer_id": 239253
+    },
+    {
+      "id": "ioi_0209",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 25890,
+      "zh_answer_id": 238454
+    },
+    {
+      "id": "ioi_0482",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 4082,
+      "zh_answer_id": 239719
+    },
+    {
+      "id": "ioi_0089",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 7278,
+      "zh_answer_id": 240084
+    },
+    {
+      "id": "ioi_0445",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 11270,
+      "zh_answer_id": 237809
+    },
+    {
+      "id": "ioi_0271",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 10137,
+      "zh_answer_id": 238863
+    },
+    {
+      "id": "ioi_0175",
+      "en_token_length": 16,
+      "zh_token_length": 14,
+      "en_answer_id": 31918,
+      "zh_answer_id": 240149
+    },
+    {
+      "id": "ioi_0082",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 32758,
+      "zh_answer_id": 239908
+    },
+    {
+      "id": "ioi_0081",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 28470,
+      "zh_answer_id": 238197
+    },
+    {
+      "id": "ioi_0086",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 36201,
+      "zh_answer_id": 238762
+    },
+    {
+      "id": "ioi_0484",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 25890,
+      "zh_answer_id": 238454
+    },
+    {
+      "id": "ioi_0483",
+      "en_token_length": 16,
+      "zh_token_length": 14,
+      "en_answer_id": 18597,
+      "zh_answer_id": 236675
+    },
+    {
+      "id": "ioi_0314",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 27161,
+      "zh_answer_id": 236393
+    },
+    {
+      "id": "ioi_0494",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 37385,
+      "zh_answer_id": 237772
+    },
+    {
+      "id": "ioi_0239",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 32758,
+      "zh_answer_id": 239908
+    },
+    {
+      "id": "ioi_0257",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 7473,
+      "zh_answer_id": 239943
+    },
+    {
+      "id": "ioi_0092",
+      "en_token_length": 16,
+      "zh_token_length": 14,
+      "en_answer_id": 27161,
+      "zh_answer_id": 236393
+    },
+    {
+      "id": "ioi_0403",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 95804,
+      "zh_answer_id": 238614
+    },
+    {
+      "id": "ioi_0416",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 7473,
+      "zh_answer_id": 239943
+    },
+    {
+      "id": "ioi_0374",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 25686,
+      "zh_answer_id": 240161
+    },
+    {
+      "id": "ioi_0365",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 6046,
+      "zh_answer_id": 238120
+    }
+  ]
+}
