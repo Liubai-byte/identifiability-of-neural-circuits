@@ -1,0 +1,9 @@
+pooled 33 rho 0.892 overlap 3
+original 33 rho 0.835 overlap 3
+framed 33 rho 0.856 overlap 3
+s11 16 rho 0.875 overlap 3
+s11_original 16 rho 0.85 overlap 3
+s11_framed 16 rho 0.834 overlap 3
+s29 17 rho 0.824 overlap 3
+s29_original 17 rho 0.79 overlap 3
+s29_framed 17 rho 0.798 overlap 3
