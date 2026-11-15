@@ -1,0 +1,117 @@
+{
+  "split": "discovery",
+  "source": "task_discovery.json",
+  "selection": "first 8 eligible in frozen discovery order",
+  "name_map": {
+    "Adam": "王",
+    "Alice": "李",
+    "Amy": "张",
+    "Anna": "刘",
+    "Ben": "陈",
+    "Beth": "杨",
+    "Bob": "赵",
+    "Carl": "黄",
+    "Chris": "周",
+    "Claire": "吴",
+    "Dan": "徐",
+    "David": "孙",
+    "Diana": "马",
+    "Emma": "朱",
+    "Eva": "胡",
+    "Fiona": "郭",
+    "George": "何",
+    "Grace": "林",
+    "Hannah": "高",
+    "Helen": "罗",
+    "Henry": "郑",
+    "Ian": "梁",
+    "Jack": "谢",
+    "Jake": "宋",
+    "Jane": "唐",
+    "Jen": "许",
+    "John": "韩",
+    "Julia": "冯",
+    "Kate": "邓",
+    "Kevin": "曹",
+    "Laura": "彭",
+    "Lena": "曾",
+    "Leo": "肖",
+    "Lily": "田",
+    "Lucy": "董",
+    "Mark": "袁",
+    "Mary": "潘",
+    "Matt": "于",
+    "Max": "蒋",
+    "Mia": "蔡",
+    "Mike": "余",
+    "Nick": "杜",
+    "Nina": "叶",
+    "Oscar": "程",
+    "Paul": "魏",
+    "Peter": "苏",
+    "Rachel": "吕",
+    "Rob": "丁",
+    "Rose": "任",
+    "Ruth": "卢",
+    "Sam": "姚",
+    "Sarah": "沈"
+  },
+  "samples": [
+    {
+      "id": "ioi_0419",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 25890,
+      "zh_answer_id": 238454
+    },
+    {
+      "id": "ioi_0459",
+      "en_token_length": 16,
+      "zh_token_length": 14,
+      "en_answer_id": 6369,
+      "zh_answer_id": 238882
+    },
+    {
+      "id": "ioi_0130",
+      "en_token_length": 16,
+      "zh_token_length": 14,
+      "en_answer_id": 36891,
+      "zh_answer_id": 236502
+    },
+    {
+      "id": "ioi_0431",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 25890,
+      "zh_answer_id": 238454
+    },
+    {
+      "id": "ioi_0370",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 29349,
+      "zh_answer_id": 237923
+    },
+    {
+      "id": "ioi_0026",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 71659,
+      "zh_answer_id": 237176
+    },
+    {
+      "id": "ioi_0201",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 71659,
+      "zh_answer_id": 237176
+    },
+    {
+      "id": "ioi_0056",
+      "en_token_length": 15,
+      "zh_token_length": 14,
+      "en_answer_id": 19934,
+      "zh_answer_id": 238860
+    }
+  ]
+}

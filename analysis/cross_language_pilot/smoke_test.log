@@ -1,0 +1,6 @@
+GPU smoke: PASS; NVIDIA GeForce RTX 5090; 32607 MiB total; PyTorch CUDA available.
+Model smoke: PASS; google/gemma-2-2b; bfloat16; device cuda:0.
+Input: The capital of France is
+max_new_tokens=3; do_sample=False
+Output: The capital of France is a city of
+Model cache: /ai/B/.cache/huggingface/hub (excluded from Git).
