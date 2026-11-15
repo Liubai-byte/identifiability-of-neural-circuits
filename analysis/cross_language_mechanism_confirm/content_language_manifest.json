@@ -1,0 +1,1043 @@
+{
+  "hypothesis": "For each fixed recipient, patch corrupted donor vectors crossing donor content (same ID vs another ID with disjoint answer pair) and donor language (recipient language vs translation).",
+  "selected_ids": [
+    "ioi_0217",
+    "ioi_0319",
+    "ioi_0011",
+    "ioi_0335",
+    "ioi_0385",
+    "ioi_0399",
+    "ioi_0013",
+    "ioi_0273",
+    "ioi_0293",
+    "ioi_0023",
+    "ioi_0218",
+    "ioi_0087",
+    "ioi_0190",
+    "ioi_0112",
+    "ioi_0138",
+    "ioi_0418",
+    "ioi_0249",
+    "ioi_0059",
+    "ioi_0378",
+    "ioi_0421",
+    "ioi_0042",
+    "ioi_0328",
+    "ioi_0338",
+    "ioi_0426",
+    "ioi_0140",
+    "ioi_0296",
+    "ioi_0110",
+    "ioi_0200",
+    "ioi_0349",
+    "ioi_0408",
+    "ioi_0076",
+    "ioi_0347",
+    "ioi_0045",
+    "ioi_0096",
+    "ioi_0123",
+    "ioi_0294",
+    "ioi_0162",
+    "ioi_0305",
+    "ioi_0398",
+    "ioi_0448",
+    "ioi_0276",
+    "ioi_0487",
+    "ioi_0149",
+    "ioi_0154",
+    "ioi_0046",
+    "ioi_0229",
+    "ioi_0278",
+    "ioi_0467",
+    "ioi_0113",
+    "ioi_0290",
+    "ioi_0489",
+    "ioi_0124",
+    "ioi_0170",
+    "ioi_0320",
+    "ioi_0363",
+    "ioi_0007",
+    "ioi_0133",
+    "ioi_0266",
+    "ioi_0327",
+    "ioi_0312",
+    "ioi_0181",
+    "ioi_0241",
+    "ioi_0435",
+    "ioi_0037",
+    "ioi_0158",
+    "ioi_0361",
+    "ioi_0272",
+    "ioi_0465",
+    "ioi_0128",
+    "ioi_0316",
+    "ioi_0048",
+    "ioi_0144",
+    "ioi_0071",
+    "ioi_0258",
+    "ioi_0111",
+    "ioi_0298",
+    "ioi_0155",
+    "ioi_0401",
+    "ioi_0432"
+  ],
+  "donor_selection": "Among disjoint-answer donors, maximize exact matches in start/place/verb/object, then minimize combined EN+ZH token-length gap, then clean/corrupt baseline margin gap, with ID tie-break. No patch outcome used.",
+  "donors": {
+    "ioi_0217": {
+      "different_id": "ioi_0424",
+      "same_features": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 6.625
+    },
+    "ioi_0319": {
+      "different_id": "ioi_0066",
+      "same_features": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 2.0
+    },
+    "ioi_0011": {
+      "different_id": "ioi_0155",
+      "same_features": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 1.375
+    },
+    "ioi_0335": {
+      "different_id": "ioi_0183",
+      "same_features": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 2.625
+    },
+    "ioi_0385": {
+      "different_id": "ioi_0229",
+      "same_features": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 3.5
+    },
+    "ioi_0399": {
+      "different_id": "ioi_0378",
+      "same_features": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 7.3125
+    },
+    "ioi_0013": {
+      "different_id": "ioi_0424",
+      "same_features": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "lexical_matches": 4,
+      "length_gap": 0,
+      "margin_gap": 2.875
+    },
+    "ioi_0273": {
+      "different_id": "ioi_0243",
+      "same_features": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 3.875
+    },
+    "ioi_0293": {
+      "different_id": "ioi_0158",
+      "same_features": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 1.25
+    },
+    "ioi_0023": {
+      "different_id": "ioi_0363",
+      "same_features": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "lexical_matches": 4,
+      "length_gap": 0,
+      "margin_gap": 3.125
+    },
+    "ioi_0218": {
+      "different_id": "ioi_0182",
+      "same_features": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "lexical_matches": 4,
+      "length_gap": 0,
+      "margin_gap": 3.25
+    },
+    "ioi_0087": {
+      "different_id": "ioi_0338",
+      "same_features": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 2.375
+    },
+    "ioi_0190": {
+      "different_id": "ioi_0335",
+      "same_features": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 3.3125
+    },
+    "ioi_0112": {
+      "different_id": "ioi_0421",
+      "same_features": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "lexical_matches": 4,
+      "length_gap": 0,
+      "margin_gap": 2.875
+    },
+    "ioi_0138": {
+      "different_id": "ioi_0207",
+      "same_features": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 1.625
+    },
+    "ioi_0418": {
+      "different_id": "ioi_0241",
+      "same_features": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 5.875
+    },
+    "ioi_0249": {
+      "different_id": "ioi_0261",
+      "same_features": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 2.8125
+    },
+    "ioi_0059": {
+      "different_id": "ioi_0047",
+      "same_features": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 3.5
+    },
+    "ioi_0378": {
+      "different_id": "ioi_0401",
+      "same_features": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 5.5
+    },
+    "ioi_0421": {
+      "different_id": "ioi_0112",
+      "same_features": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "lexical_matches": 4,
+      "length_gap": 0,
+      "margin_gap": 2.875
+    },
+    "ioi_0042": {
+      "different_id": "ioi_0096",
+      "same_features": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "lexical_matches": 4,
+      "length_gap": 0,
+      "margin_gap": 4.5
+    },
+    "ioi_0328": {
+      "different_id": "ioi_0327",
+      "same_features": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "lexical_matches": 4,
+      "length_gap": 0,
+      "margin_gap": 4.0
+    },
+    "ioi_0338": {
+      "different_id": "ioi_0087",
+      "same_features": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 2.375
+    },
+    "ioi_0426": {
+      "different_id": "ioi_0465",
+      "same_features": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 5.5
+    },
+    "ioi_0140": {
+      "different_id": "ioi_0312",
+      "same_features": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 6.75
+    },
+    "ioi_0296": {
+      "different_id": "ioi_0155",
+      "same_features": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 4.875
+    },
+    "ioi_0110": {
+      "different_id": "ioi_0278",
+      "same_features": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 1.75
+    },
+    "ioi_0200": {
+      "different_id": "ioi_0148",
+      "same_features": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 2.5
+    },
+    "ioi_0349": {
+      "different_id": "ioi_0448",
+      "same_features": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 3.125
+    },
+    "ioi_0408": {
+      "different_id": "ioi_0217",
+      "same_features": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 7.875
+    },
+    "ioi_0076": {
+      "different_id": "ioi_0316",
+      "same_features": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 6.25
+    },
+    "ioi_0347": {
+      "different_id": "ioi_0298",
+      "same_features": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "lexical_matches": 4,
+      "length_gap": 0,
+      "margin_gap": 5.375
+    },
+    "ioi_0045": {
+      "different_id": "ioi_0327",
+      "same_features": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 2.25
+    },
+    "ioi_0096": {
+      "different_id": "ioi_0042",
+      "same_features": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "lexical_matches": 4,
+      "length_gap": 0,
+      "margin_gap": 4.5
+    },
+    "ioi_0123": {
+      "different_id": "ioi_0426",
+      "same_features": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 8.25
+    },
+    "ioi_0294": {
+      "different_id": "ioi_0272",
+      "same_features": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "lexical_matches": 4,
+      "length_gap": 0,
+      "margin_gap": 2.5
+    },
+    "ioi_0162": {
+      "different_id": "ioi_0099",
+      "same_features": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 3.25
+    },
+    "ioi_0305": {
+      "different_id": "ioi_0138",
+      "same_features": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 3.25
+    },
+    "ioi_0398": {
+      "different_id": "ioi_0485",
+      "same_features": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 2.625
+    },
+    "ioi_0448": {
+      "different_id": "ioi_0349",
+      "same_features": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 3.125
+    },
+    "ioi_0276": {
+      "different_id": "ioi_0347",
+      "same_features": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 2.25
+    },
+    "ioi_0487": {
+      "different_id": "ioi_0467",
+      "same_features": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "lexical_matches": 4,
+      "length_gap": 0,
+      "margin_gap": 2.5
+    },
+    "ioi_0149": {
+      "different_id": "ioi_0338",
+      "same_features": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 4.0
+    },
+    "ioi_0154": {
+      "different_id": "ioi_0037",
+      "same_features": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 3.875
+    },
+    "ioi_0046": {
+      "different_id": "ioi_0338",
+      "same_features": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 4.375
+    },
+    "ioi_0229": {
+      "different_id": "ioi_0385",
+      "same_features": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 3.5
+    },
+    "ioi_0278": {
+      "different_id": "ioi_0110",
+      "same_features": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 1.75
+    },
+    "ioi_0467": {
+      "different_id": "ioi_0320",
+      "same_features": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "lexical_matches": 4,
+      "length_gap": 0,
+      "margin_gap": 2.25
+    },
+    "ioi_0113": {
+      "different_id": "ioi_0296",
+      "same_features": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 6.25
+    },
+    "ioi_0290": {
+      "different_id": "ioi_0124",
+      "same_features": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 4.375
+    },
+    "ioi_0489": {
+      "different_id": "ioi_0430",
+      "same_features": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 1.25
+    },
+    "ioi_0124": {
+      "different_id": "ioi_0266",
+      "same_features": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 3.5
+    },
+    "ioi_0170": {
+      "different_id": "ioi_0110",
+      "same_features": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 1.875
+    },
+    "ioi_0320": {
+      "different_id": "ioi_0467",
+      "same_features": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "lexical_matches": 4,
+      "length_gap": 0,
+      "margin_gap": 2.25
+    },
+    "ioi_0363": {
+      "different_id": "ioi_0023",
+      "same_features": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "lexical_matches": 4,
+      "length_gap": 0,
+      "margin_gap": 3.125
+    },
+    "ioi_0007": {
+      "different_id": "ioi_0435",
+      "same_features": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "lexical_matches": 4,
+      "length_gap": 0,
+      "margin_gap": 3.125
+    },
+    "ioi_0133": {
+      "different_id": "ioi_0347",
+      "same_features": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 5.125
+    },
+    "ioi_0266": {
+      "different_id": "ioi_0400",
+      "same_features": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 2.125
+    },
+    "ioi_0327": {
+      "different_id": "ioi_0328",
+      "same_features": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "lexical_matches": 4,
+      "length_gap": 0,
+      "margin_gap": 4.0
+    },
+    "ioi_0312": {
+      "different_id": "ioi_0149",
+      "same_features": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 5.875
+    },
+    "ioi_0181": {
+      "different_id": "ioi_0328",
+      "same_features": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 3.375
+    },
+    "ioi_0241": {
+      "different_id": "ioi_0386",
+      "same_features": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 1.875
+    },
+    "ioi_0435": {
+      "different_id": "ioi_0007",
+      "same_features": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "lexical_matches": 4,
+      "length_gap": 0,
+      "margin_gap": 3.125
+    },
+    "ioi_0037": {
+      "different_id": "ioi_0154",
+      "same_features": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 3.875
+    },
+    "ioi_0158": {
+      "different_id": "ioi_0293",
+      "same_features": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 1.25
+    },
+    "ioi_0361": {
+      "different_id": "ioi_0489",
+      "same_features": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 2.5
+    },
+    "ioi_0272": {
+      "different_id": "ioi_0294",
+      "same_features": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "lexical_matches": 4,
+      "length_gap": 0,
+      "margin_gap": 2.5
+    },
+    "ioi_0465": {
+      "different_id": "ioi_0426",
+      "same_features": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 5.5
+    },
+    "ioi_0128": {
+      "different_id": "ioi_0110",
+      "same_features": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 4.125
+    },
+    "ioi_0316": {
+      "different_id": "ioi_0181",
+      "same_features": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 3.75
+    },
+    "ioi_0048": {
+      "different_id": "ioi_0398",
+      "same_features": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 7.125
+    },
+    "ioi_0144": {
+      "different_id": "ioi_0448",
+      "same_features": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 5.0
+    },
+    "ioi_0071": {
+      "different_id": "ioi_0032",
+      "same_features": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 4.625
+    },
+    "ioi_0258": {
+      "different_id": "ioi_0298",
+      "same_features": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 3.125
+    },
+    "ioi_0111": {
+      "different_id": "ioi_0421",
+      "same_features": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 2.0
+    },
+    "ioi_0298": {
+      "different_id": "ioi_0347",
+      "same_features": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "lexical_matches": 4,
+      "length_gap": 0,
+      "margin_gap": 5.375
+    },
+    "ioi_0155": {
+      "different_id": "ioi_0011",
+      "same_features": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 1.375
+    },
+    "ioi_0401": {
+      "different_id": "ioi_0268",
+      "same_features": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "lexical_matches": 4,
+      "length_gap": 0,
+      "margin_gap": 2.125
+    },
+    "ioi_0432": {
+      "different_id": "ioi_0113",
+      "same_features": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "lexical_matches": 3,
+      "length_gap": 0,
+      "margin_gap": 6.25
+    }
+  },
+  "task_sha256": {
+    "en": "0426585dcf97e4cb687d4a6e2cbdb7f16cb5c0b532cc561324835e407f14c90f",
+    "zh": "663aca87a90cc140dea87eb4a7d0c1fdc19da8428fcacb30173ad649a57c8fcc"
+  },
+  "feature_match_counts": {
+    "3": 59,
+    "4": 20
+  }
+}
