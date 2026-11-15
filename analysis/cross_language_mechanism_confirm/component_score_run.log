@@ -1,0 +1,19 @@
+Loaded pretrained model google/gemma-2-2b into HookedTransformer
+done score en 10 / 79
+done score en 20 / 79
+done score en 30 / 79
+done score en 40 / 79
+done score en 50 / 79
+done score en 60 / 79
+done score en 70 / 79
+done score en 79 / 79
+saved /ai/B/1903_project/analysis/cross_language_mechanism_confirm/component_score_en.jsonl
+done score zh 10 / 79
+done score zh 20 / 79
+done score zh 30 / 79
+done score zh 40 / 79
+done score zh 50 / 79
+done score zh 60 / 79
+done score zh 70 / 79
+done score zh 79 / 79
+saved /ai/B/1903_project/analysis/cross_language_mechanism_confirm/component_score_zh.jsonl
