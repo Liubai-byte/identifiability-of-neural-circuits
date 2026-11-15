@@ -1,0 +1,10 @@
+Loading weights:   0%|          | 0/288 [00:00<?, ?it/s]Loading weights:   0%|          | 1/288 [00:01<05:01,  1.05s/it]Loading weights:  24%|██▍       | 69/288 [00:01<00:02, 73.31it/s]Loading weights:  31%|███       | 89/288 [00:01<00:02, 80.92it/s]Loading weights:  36%|███▋      | 105/288 [00:01<00:02, 80.93it/s]Loading weights:  42%|████▏     | 122/288 [00:01<00:01, 93.19it/s]Loading weights:  47%|████▋     | 136/288 [00:01<00:01, 81.08it/s]Loading weights:  51%|█████▏    | 148/288 [00:02<00:01, 77.93it/s]Loading weights:  58%|█████▊    | 168/288 [00:02<00:01, 87.50it/s]Loading weights:  62%|██████▏   | 179/288 [00:02<00:01, 85.28it/s]Loading weights:  66%|██████▌   | 190/288 [00:02<00:01, 79.20it/s]Loading weights:  70%|██████▉   | 201/288 [00:02<00:01, 78.39it/s]Loading weights:  74%|███████▎  | 212/288 [00:02<00:00, 77.56it/s]Loading weights:  77%|███████▋  | 223/288 [00:03<00:00, 83.03it/s]Loading weights:  81%|████████▏ | 234/288 [00:03<00:00, 72.87it/s]Loading weights:  88%|████████▊ | 254/288 [00:03<00:00, 98.59it/s]Loading weights:  92%|█████████▏| 266/288 [00:03<00:00, 97.69it/s]Loading weights:  96%|█████████▌| 277/288 [00:03<00:00, 87.36it/s]Loading weights: 100%|█████████▉| 287/288 [00:03<00:00, 84.07it/s]Loading weights: 100%|██████████| 288/288 [00:03<00:00, 76.30it/s]
+Loaded pretrained model google/gemma-2-2b into HookedTransformer
+shuffled_s11_original_en.json 16
+shuffled_s11_original_zh.json 16
+shuffled_s11_framed_en.json 16
+shuffled_s11_framed_zh.json 16
+shuffled_s29_original_en.json 17
+shuffled_s29_original_zh.json 17
+shuffled_s29_framed_en.json 17
+shuffled_s29_framed_zh.json 17

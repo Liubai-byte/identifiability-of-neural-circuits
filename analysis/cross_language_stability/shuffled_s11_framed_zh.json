@@ -1,0 +1,120 @@
+{
+  "seed": 11,
+  "template": "framed",
+  "language": "zh",
+  "direction": "unrelated corrupted MLP out into clean final token at layer 25",
+  "rows": [
+    {
+      "id": "ioi_0494__s11__framed",
+      "partner_id": "ioi_0284__s11__framed",
+      "shuffled_margin": 4.25,
+      "shuffled_signed_effect": 0.375,
+      "main_signed_effect": 0.375
+    },
+    {
+      "id": "ioi_0239__s11__framed",
+      "partner_id": "ioi_0195__s11__framed",
+      "shuffled_margin": 2.125,
+      "shuffled_signed_effect": 1.125,
+      "main_signed_effect": -1.125
+    },
+    {
+      "id": "ioi_0151__s11__framed",
+      "partner_id": "ioi_0269__s11__framed",
+      "shuffled_margin": 3.375,
+      "shuffled_signed_effect": 0.0,
+      "main_signed_effect": -0.75
+    },
+    {
+      "id": "ioi_0143__s11__framed",
+      "partner_id": "ioi_0057__s11__framed",
+      "shuffled_margin": 3.75,
+      "shuffled_signed_effect": 0.375,
+      "main_signed_effect": 0.5
+    },
+    {
+      "id": "ioi_0314__s11__framed",
+      "partner_id": "ioi_0348__s11__framed",
+      "shuffled_margin": 5.0,
+      "shuffled_signed_effect": -0.125,
+      "main_signed_effect": 0.75
+    },
+    {
+      "id": "ioi_0340__s11__framed",
+      "partner_id": "ioi_0239__s11__framed",
+      "shuffled_margin": 3.875,
+      "shuffled_signed_effect": 0.25,
+      "main_signed_effect": -0.125
+    },
+    {
+      "id": "ioi_0284__s11__framed",
+      "partner_id": "ioi_0340__s11__framed",
+      "shuffled_margin": 4.875,
+      "shuffled_signed_effect": 0.0,
+      "main_signed_effect": 0.625
+    },
+    {
+      "id": "ioi_0304__s11__framed",
+      "partner_id": "ioi_0484__s11__framed",
+      "shuffled_margin": 3.125,
+      "shuffled_signed_effect": -0.625,
+      "main_signed_effect": 0.0
+    },
+    {
+      "id": "ioi_0403__s11__framed",
+      "partner_id": "ioi_0092__s11__framed",
+      "shuffled_margin": 3.25,
+      "shuffled_signed_effect": -0.375,
+      "main_signed_effect": 0.0
+    },
+    {
+      "id": "ioi_0195__s11__framed",
+      "partner_id": "ioi_0314__s11__framed",
+      "shuffled_margin": 5.0,
+      "shuffled_signed_effect": -0.375,
+      "main_signed_effect": 0.25
+    },
+    {
+      "id": "ioi_0348__s11__framed",
+      "partner_id": "ioi_0143__s11__framed",
+      "shuffled_margin": 3.375,
+      "shuffled_signed_effect": 0.125,
+      "main_signed_effect": 0.0
+    },
+    {
+      "id": "ioi_0269__s11__framed",
+      "partner_id": "ioi_0403__s11__framed",
+      "shuffled_margin": 3.25,
+      "shuffled_signed_effect": -0.75,
+      "main_signed_effect": 0.0
+    },
+    {
+      "id": "ioi_0484__s11__framed",
+      "partner_id": "ioi_0494__s11__framed",
+      "shuffled_margin": 5.6875,
+      "shuffled_signed_effect": 0.0,
+      "main_signed_effect": 0.6875
+    },
+    {
+      "id": "ioi_0281__s11__framed",
+      "partner_id": "ioi_0304__s11__framed",
+      "shuffled_margin": 3.0,
+      "shuffled_signed_effect": 0.125,
+      "main_signed_effect": 0.0
+    },
+    {
+      "id": "ioi_0092__s11__framed",
+      "partner_id": "ioi_0151__s11__framed",
+      "shuffled_margin": 4.0,
+      "shuffled_signed_effect": 0.75,
+      "main_signed_effect": 0.5
+    },
+    {
+      "id": "ioi_0057__s11__framed",
+      "partner_id": "ioi_0281__s11__framed",
+      "shuffled_margin": 3.5,
+      "shuffled_signed_effect": 0.5,
+      "main_signed_effect": 0.0
+    }
+  ]
+}

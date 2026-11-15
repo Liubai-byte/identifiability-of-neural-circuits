@@ -1,0 +1,79 @@
+{
+  "n_source_pairs": 33,
+  "n_template_pairs": 66,
+  "point": {
+    "matched_en": -0.2708333333333333,
+    "matched_zh": 0.13446969696969696,
+    "matched_contrast": -0.4053030303030303,
+    "shuffled_en": -0.08901515151515152,
+    "shuffled_zh": 0.0634469696969697,
+    "shuffled_contrast": -0.15246212121212122,
+    "specific_en": -0.18181818181818182,
+    "specific_zh": 0.07102272727272728,
+    "specific_contrast": -0.2528409090909091
+  },
+  "ci95": {
+    "matched_en": [
+      -0.4091382575757576,
+      -0.15151515151515152
+    ],
+    "matched_zh": [
+      -0.0057291666666666645,
+      0.2614109848484846
+    ],
+    "matched_contrast": [
+      -0.5549242424242424,
+      -0.2481060606060606
+    ],
+    "shuffled_en": [
+      -0.2159090909090909,
+      0.03787878787878788
+    ],
+    "shuffled_zh": [
+      -0.08522727272727272,
+      0.21403882575757563
+    ],
+    "shuffled_contrast": [
+      -0.37312973484848483,
+      0.0625
+    ],
+    "specific_en": [
+      -0.3693655303030303,
+      -0.011316287878788137
+    ],
+    "specific_zh": [
+      -0.12878787878787878,
+      0.2509469696969697
+    ],
+    "specific_contrast": [
+      -0.5303503787878787,
+      0.045454545454545456
+    ]
+  },
+  "direction_counts": {
+    "matched_en": {
+      "negative": 49,
+      "positive": 9
+    },
+    "matched_zh": {
+      "negative": 16,
+      "positive": 39
+    },
+    "shuffled_en": {
+      "negative": 35,
+      "positive": 23
+    },
+    "shuffled_zh": {
+      "negative": 27,
+      "positive": 30
+    },
+    "specific_en": {
+      "negative": 35,
+      "positive": 24
+    },
+    "specific_zh": {
+      "negative": 22,
+      "positive": 39
+    }
+  }
+}

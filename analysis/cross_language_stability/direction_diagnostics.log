@@ -1,0 +1,220 @@
+{
+  "pooled": {
+    "n": 66,
+    "mean_en": -0.2708333333333333,
+    "mean_zh": 0.13446969696969696,
+    "mean_contrast": -0.4053030303030303,
+    "en_signs": {
+      "negative": 49,
+      "zero": 8,
+      "positive": 9,
+      "median": -0.25
+    },
+    "zh_signs": {
+      "negative": 16,
+      "zero": 11,
+      "positive": 39,
+      "median": 0.125
+    },
+    "opposite_en_negative_zh_positive": 26,
+    "mean_en_control": 0.0,
+    "mean_zh_control": 0.0,
+    "mean_en_effect_minus_control": -0.2708333333333333,
+    "mean_zh_effect_minus_control": 0.13446969696969696,
+    "mean_en_clean_margin": 5.020833333333333,
+    "mean_zh_clean_margin": 3.9981060606060606,
+    "mean_en_corrupted_margin": -3.882575757575758,
+    "mean_zh_corrupted_margin": -4.632575757575758
+  },
+  "ci95": {
+    "mean_en": [
+      -0.4091382575757576,
+      -0.15151515151515152
+    ],
+    "mean_zh": [
+      -0.0057291666666666645,
+      0.2614109848484846
+    ],
+    "mean_contrast": [
+      -0.5549242424242424,
+      -0.2481060606060606
+    ],
+    "mean_en_control": [
+      0.0,
+      0.0
+    ],
+    "mean_zh_control": [
+      0.0,
+      0.0
+    ],
+    "mean_en_effect_minus_control": [
+      -0.4091382575757576,
+      -0.15151515151515152
+    ],
+    "mean_zh_effect_minus_control": [
+      -0.0057291666666666645,
+      0.2614109848484846
+    ]
+  },
+  "original": {
+    "n": 33,
+    "mean_en": -0.3143939393939394,
+    "mean_zh": 0.14583333333333334,
+    "mean_contrast": -0.4602272727272727,
+    "en_signs": {
+      "negative": 27,
+      "zero": 3,
+      "positive": 3,
+      "median": -0.25
+    },
+    "zh_signs": {
+      "negative": 8,
+      "zero": 4,
+      "positive": 21,
+      "median": 0.125
+    },
+    "opposite_en_negative_zh_positive": 16,
+    "mean_en_control": 0.0,
+    "mean_zh_control": 0.0,
+    "mean_en_effect_minus_control": -0.3143939393939394,
+    "mean_zh_effect_minus_control": 0.14583333333333334,
+    "mean_en_clean_margin": 4.8522727272727275,
+    "mean_zh_clean_margin": 4.017045454545454,
+    "mean_en_corrupted_margin": -3.7045454545454546,
+    "mean_zh_corrupted_margin": -4.607954545454546
+  },
+  "framed": {
+    "n": 33,
+    "mean_en": -0.22727272727272727,
+    "mean_zh": 0.12310606060606061,
+    "mean_contrast": -0.3503787878787879,
+    "en_signs": {
+      "negative": 22,
+      "zero": 5,
+      "positive": 6,
+      "median": -0.125
+    },
+    "zh_signs": {
+      "negative": 8,
+      "zero": 7,
+      "positive": 18,
+      "median": 0.125
+    },
+    "opposite_en_negative_zh_positive": 10,
+    "mean_en_control": 0.0,
+    "mean_zh_control": 0.0,
+    "mean_en_effect_minus_control": -0.22727272727272727,
+    "mean_zh_effect_minus_control": 0.12310606060606061,
+    "mean_en_clean_margin": 5.1893939393939394,
+    "mean_zh_clean_margin": 3.9791666666666665,
+    "mean_en_corrupted_margin": -4.0606060606060606,
+    "mean_zh_corrupted_margin": -4.65719696969697
+  },
+  "seed11": {
+    "n": 32,
+    "mean_en": -0.25,
+    "mean_zh": 0.109375,
+    "mean_contrast": -0.359375,
+    "en_signs": {
+      "negative": 26,
+      "zero": 4,
+      "positive": 2,
+      "median": -0.1875
+    },
+    "zh_signs": {
+      "negative": 7,
+      "zero": 9,
+      "positive": 16,
+      "median": 0.0625
+    },
+    "opposite_en_negative_zh_positive": 13,
+    "mean_en_control": 0.0,
+    "mean_zh_control": 0.0,
+    "mean_en_effect_minus_control": -0.25,
+    "mean_zh_effect_minus_control": 0.109375,
+    "mean_en_clean_margin": 5.11328125,
+    "mean_zh_clean_margin": 4.03515625,
+    "mean_en_corrupted_margin": -3.8984375,
+    "mean_zh_corrupted_margin": -4.703125
+  },
+  "seed29": {
+    "n": 34,
+    "mean_en": -0.29044117647058826,
+    "mean_zh": 0.15808823529411764,
+    "mean_contrast": -0.4485294117647059,
+    "en_signs": {
+      "negative": 23,
+      "zero": 4,
+      "positive": 7,
+      "median": -0.25
+    },
+    "zh_signs": {
+      "negative": 9,
+      "zero": 2,
+      "positive": 23,
+      "median": 0.1875
+    },
+    "opposite_en_negative_zh_positive": 13,
+    "mean_en_control": 0.0,
+    "mean_zh_control": 0.0,
+    "mean_en_effect_minus_control": -0.29044117647058826,
+    "mean_zh_effect_minus_control": 0.15808823529411764,
+    "mean_en_clean_margin": 4.9338235294117645,
+    "mean_zh_clean_margin": 3.963235294117647,
+    "mean_en_corrupted_margin": -3.8676470588235294,
+    "mean_zh_corrupted_margin": -4.5661764705882355
+  },
+  "source_average": {
+    "n": 33,
+    "mean_en": -0.2708333333333333,
+    "mean_zh": 0.13446969696969696,
+    "mean_contrast": -0.4053030303030303,
+    "en_signs": {
+      "negative": 27,
+      "zero": 1,
+      "positive": 5,
+      "median": -0.1875
+    },
+    "zh_signs": {
+      "negative": 8,
+      "zero": 5,
+      "positive": 20,
+      "median": 0.1875
+    },
+    "opposite_en_negative_zh_positive": 15,
+    "mean_en_control": 0.0,
+    "mean_zh_control": 0.0,
+    "mean_en_effect_minus_control": -0.2708333333333333,
+    "mean_zh_effect_minus_control": 0.13446969696969696,
+    "mean_en_clean_margin": 5.020833333333333,
+    "mean_zh_clean_margin": 3.9981060606060606,
+    "mean_en_corrupted_margin": -3.882575757575758,
+    "mean_zh_corrupted_margin": -4.632575757575758
+  },
+  "leave_one_source_out_contrast_range": [
+    -0.443359375,
+    -0.3671875
+  ],
+  "template_sign_agreement": {
+    "en": 23,
+    "zh": 29
+  },
+  "source_ids": 33,
+  "paired_template_rows": 66
+}
+MOST NEGATIVE CONTRASTS
+ioi_0341 framed EN -1.5 ZH 0.125 EN_CTRL 0.0 ZH_CTRL 0.0
+ EN: In this story, When Kate and Sam went to the park, Sam gave the drink to
+ ZH: 在这个故事里，当邓和姚去了公园时，姚把饮料递给了
+ioi_0341 original EN -1.375 ZH 0.25 EN_CTRL 0.0 ZH_CTRL 0.0
+ EN: When Kate and Sam went to the park, Sam gave the drink to
+ ZH: 当邓和姚去了公园时，姚把饮料递给了
+ioi_0033 original EN -1.375 ZH -0.25 EN_CTRL 0.0 ZH_CTRL 0.0
+ EN: After Adam and Rose went to the market, Rose gave a letter to
+ ZH: 后来，王和任去了市场。任把信递给了
+ioi_0304 original EN -1.125 ZH 0.0 EN_CTRL 0.0 ZH_CTRL 0.0
+ EN: When Jen and Dan went to the museum, Dan gave the ball to
+ ZH: 当许和徐去了博物馆时，徐把球递给了
+ioi_0314 framed EN -0.375 ZH 0.75 EN_CTRL 0.0 ZH_CTRL 0.0
+ EN: In this story, After Amy and Max went to the park, Max gave a bag to
+ ZH: 在这个故事里，后来，张和蒋去了公园。蒋把包递给了
