@@ -1,0 +1,205 @@
+{
+  "split": "test",
+  "sample_count_per_language": 40,
+  "component_count": 26,
+  "metric": "mean absolute clean minus patched answer-token logit margin change",
+  "patch_direction": "clean MLP output replaced with corrupted MLP output",
+  "spearman_26_layers": 0.9332077547373879,
+  "kendall_26_layers": 0.80499317928265,
+  "top_k": {
+    "3": {
+      "en": [
+        25,
+        24,
+        22
+      ],
+      "zh": [
+        25,
+        17,
+        23
+      ],
+      "overlap": [
+        25
+      ],
+      "jaccard": 0.2
+    },
+    "5": {
+      "en": [
+        25,
+        24,
+        22,
+        17,
+        20
+      ],
+      "zh": [
+        25,
+        17,
+        23,
+        24,
+        18
+      ],
+      "overlap": [
+        17,
+        24,
+        25
+      ],
+      "jaccard": 0.42857142857142855
+    },
+    "10": {
+      "en": [
+        25,
+        24,
+        22,
+        17,
+        20,
+        18,
+        21,
+        19,
+        15,
+        16
+      ],
+      "zh": [
+        25,
+        17,
+        23,
+        24,
+        18,
+        21,
+        22,
+        19,
+        20,
+        13
+      ],
+      "overlap": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        24,
+        25
+      ],
+      "jaccard": 0.6666666666666666
+    }
+  },
+  "language": {
+    "en": {
+      "clean_positive": 40,
+      "corrupted_negative": 16,
+      "corrupted_zero": 0,
+      "clean_margin_mean": 4.659375,
+      "corrupted_margin_mean": 0.29375,
+      "top5_primary_abs_mean": 0.2075,
+      "top5_random_position_abs_mean": 0.031875,
+      "half_top5": [
+        [
+          25,
+          24,
+          22,
+          20,
+          17
+        ],
+        [
+          25,
+          24,
+          22,
+          17,
+          18
+        ]
+      ],
+      "top5_layers": [
+        {
+          "layer": 25,
+          "abs_score": 0.26875,
+          "signed_mean": -0.1,
+          "positive_effect_count": 14
+        },
+        {
+          "layer": 24,
+          "abs_score": 0.23125,
+          "signed_mean": -0.05,
+          "positive_effect_count": 16
+        },
+        {
+          "layer": 22,
+          "abs_score": 0.21875,
+          "signed_mean": 0.00625,
+          "positive_effect_count": 18
+        },
+        {
+          "layer": 17,
+          "abs_score": 0.159375,
+          "signed_mean": 0.078125,
+          "positive_effect_count": 18
+        },
+        {
+          "layer": 20,
+          "abs_score": 0.159375,
+          "signed_mean": 0.059375,
+          "positive_effect_count": 17
+        }
+      ],
+      "max_reproduction_error": 0.0
+    },
+    "zh": {
+      "clean_positive": 40,
+      "corrupted_negative": 18,
+      "corrupted_zero": 1,
+      "clean_margin_mean": 4.0875,
+      "corrupted_margin_mean": -0.0875,
+      "top5_primary_abs_mean": 0.230625,
+      "top5_random_position_abs_mean": 0.0425,
+      "half_top5": [
+        [
+          25,
+          23,
+          24,
+          17,
+          22
+        ],
+        [
+          25,
+          17,
+          18,
+          21,
+          20
+        ]
+      ],
+      "top5_layers": [
+        {
+          "layer": 25,
+          "abs_score": 0.3265625,
+          "signed_mean": -0.0984375,
+          "positive_effect_count": 13
+        },
+        {
+          "layer": 17,
+          "abs_score": 0.2265625,
+          "signed_mean": 0.0421875,
+          "positive_effect_count": 19
+        },
+        {
+          "layer": 23,
+          "abs_score": 0.2140625,
+          "signed_mean": 0.0078125,
+          "positive_effect_count": 18
+        },
+        {
+          "layer": 24,
+          "abs_score": 0.2046875,
+          "signed_mean": 0.0859375,
+          "positive_effect_count": 21
+        },
+        {
+          "layer": 18,
+          "abs_score": 0.18125,
+          "signed_mean": 0.03125,
+          "positive_effect_count": 18
+        }
+      ],
+      "max_reproduction_error": 0.0
+    }
+  },
+  "paired_corrupted_negative": 4
+}
