@@ -1,0 +1,363 @@
+{
+  "schema_version": "1.0",
+  "task": "ioi",
+  "model_name": "google/gemma-2-2b",
+  "transcoders": "google/gemma-scope-2b-pt-res",
+  "metric": "logit_diff",
+  "component_scope": {
+    "unit": "mlp_layer_token",
+    "layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "token_positions": [
+      13
+    ]
+  },
+  "prompts": [
+    {
+      "id": "ioi_0383",
+      "clean": "后来，高和宋去了商店。宋把书递给了",
+      "corrupted": "后来，黄和林去了商店。林把书递给了",
+      "answer_token": "高",
+      "incorrect_answer_token": "宋",
+      "answer_position": 13
+    },
+    {
+      "id": "ioi_0444",
+      "clean": "后来，吴和苏去了图书馆。苏把钥匙递给了",
+      "corrupted": "后来，何和于去了图书馆。于把钥匙递给了",
+      "answer_token": "吴",
+      "incorrect_answer_token": "苏",
+      "answer_position": 13
+    },
+    {
+      "id": "ioi_0167",
+      "clean": "当蒋和肖去了办公室时，肖把包递给了",
+      "corrupted": "当罗和刘去了办公室时，刘把包递给了",
+      "answer_token": "蒋",
+      "incorrect_answer_token": "肖",
+      "answer_position": 13
+    },
+    {
+      "id": "ioi_0184",
+      "clean": "随后，姚和韩去了博物馆。韩把饮料递给了",
+      "corrupted": "随后，张和卢去了博物馆。卢把饮料递给了",
+      "answer_token": "姚",
+      "incorrect_answer_token": "韩",
+      "answer_position": 13
+    },
+    {
+      "id": "ioi_0292",
+      "clean": "随后，张和赵去了商店。赵把球递给了",
+      "corrupted": "随后，吕和沈去了商店。沈把球递给了",
+      "answer_token": "张",
+      "incorrect_answer_token": "赵",
+      "answer_position": 13
+    },
+    {
+      "id": "ioi_0136",
+      "clean": "随后，韩和任去了商店。任把钥匙递给了",
+      "corrupted": "随后，彭和杜去了商店。杜把钥匙递给了",
+      "answer_token": "韩",
+      "incorrect_answer_token": "任",
+      "answer_position": 13
+    },
+    {
+      "id": "ioi_0203",
+      "clean": "后来，黄和程去了市场。程把书递给了",
+      "corrupted": "后来，罗和蔡去了市场。蔡把书递给了",
+      "answer_token": "黄",
+      "incorrect_answer_token": "程",
+      "answer_position": 13
+    },
+    {
+      "id": "ioi_0331",
+      "clean": "当田和刘去了市场时，刘把饮料递给了",
+      "corrupted": "当梁和孙去了市场时，孙把饮料递给了",
+      "answer_token": "田",
+      "incorrect_answer_token": "刘",
+      "answer_position": 13
+    },
+    {
+      "id": "ioi_0165",
+      "clean": "随后，何和林去了博物馆。林把手机递给了",
+      "corrupted": "随后，蔡和丁去了博物馆。丁把手机递给了",
+      "answer_token": "何",
+      "incorrect_answer_token": "林",
+      "answer_position": 13
+    },
+    {
+      "id": "ioi_0321",
+      "clean": "后来，于和黄去了图书馆。黄把票递给了",
+      "corrupted": "后来，潘和赵去了图书馆。赵把票递给了",
+      "answer_token": "于",
+      "incorrect_answer_token": "黄",
+      "answer_position": 13
+    },
+    {
+      "id": "ioi_0131",
+      "clean": "后来，林和吴去了办公室。吴把信递给了",
+      "corrupted": "后来，张和卢去了办公室。卢把信递给了",
+      "answer_token": "林",
+      "incorrect_answer_token": "吴",
+      "answer_position": 13
+    },
+    {
+      "id": "ioi_0288",
+      "clean": "当梁和宋去了银行时，宋把票递给了",
+      "corrupted": "当姚和余去了银行时，余把票递给了",
+      "answer_token": "梁",
+      "incorrect_answer_token": "宋",
+      "answer_position": 13
+    },
+    {
+      "id": "ioi_0375",
+      "clean": "随后，陈和罗去了博物馆。罗把书递给了",
+      "corrupted": "随后，曾和周去了博物馆。周把书递给了",
+      "answer_token": "陈",
+      "incorrect_answer_token": "罗",
+      "answer_position": 13
+    },
+    {
+      "id": "ioi_0497",
+      "clean": "当孙和彭去了办公室时，彭把饮料递给了",
+      "corrupted": "当何和许去了办公室时，许把饮料递给了",
+      "answer_token": "孙",
+      "incorrect_answer_token": "彭",
+      "answer_position": 13
+    },
+    {
+      "id": "ioi_0205",
+      "clean": "后来，蔡和曾去了博物馆。曾把票递给了",
+      "corrupted": "后来，余和程去了博物馆。程把票递给了",
+      "answer_token": "蔡",
+      "incorrect_answer_token": "曾",
+      "answer_position": 13
+    },
+    {
+      "id": "ioi_0297",
+      "clean": "随后，吴和何去了市场。何把饮料递给了",
+      "corrupted": "随后，郭和徐去了市场。徐把饮料递给了",
+      "answer_token": "吴",
+      "incorrect_answer_token": "何",
+      "answer_position": 13
+    },
+    {
+      "id": "ioi_0053",
+      "clean": "随后，何和王去了银行。王把票递给了",
+      "corrupted": "随后，曾和丁去了银行。丁把票递给了",
+      "answer_token": "何",
+      "incorrect_answer_token": "王",
+      "answer_position": 13
+    },
+    {
+      "id": "ioi_0117",
+      "clean": "随后，周和林去了办公室。林把球递给了",
+      "corrupted": "随后，彭和赵去了办公室。赵把球递给了",
+      "answer_token": "周",
+      "incorrect_answer_token": "林",
+      "answer_position": 13
+    },
+    {
+      "id": "ioi_0259",
+      "clean": "后来，韩和许去了银行。许把饮料递给了",
+      "corrupted": "后来，郑和叶去了银行。叶把饮料递给了",
+      "answer_token": "韩",
+      "incorrect_answer_token": "许",
+      "answer_position": 13
+    },
+    {
+      "id": "ioi_0052",
+      "clean": "后来，宋和高去了商店。高把手机递给了",
+      "corrupted": "后来，张和卢去了商店。卢把手机递给了",
+      "answer_token": "宋",
+      "incorrect_answer_token": "高",
+      "answer_position": 13
+    },
+    {
+      "id": "ioi_0211",
+      "clean": "随后，李和宋去了办公室。宋把钥匙递给了",
+      "corrupted": "随后，吴和林去了办公室。林把钥匙递给了",
+      "answer_token": "李",
+      "incorrect_answer_token": "宋",
+      "answer_position": 13
+    },
+    {
+      "id": "ioi_0010",
+      "clean": "随后，赵和高去了图书馆。高把球递给了",
+      "corrupted": "随后，郑和马去了图书馆。马把球递给了",
+      "answer_token": "赵",
+      "incorrect_answer_token": "高",
+      "answer_position": 13
+    },
+    {
+      "id": "ioi_0351",
+      "clean": "随后，黄和邓去了博物馆。邓把票递给了",
+      "corrupted": "随后，董和张去了博物馆。张把票递给了",
+      "answer_token": "黄",
+      "incorrect_answer_token": "邓",
+      "answer_position": 13
+    },
+    {
+      "id": "ioi_0283",
+      "clean": "当王和何去了公园时，何把包递给了",
+      "corrupted": "当梁和郭去了公园时，郭把包递给了",
+      "answer_token": "王",
+      "incorrect_answer_token": "何",
+      "answer_position": 13
+    },
+    {
+      "id": "ioi_0356",
+      "clean": "当马和魏去了办公室时，魏把钥匙递给了",
+      "corrupted": "当叶和潘去了办公室时，潘把钥匙递给了",
+      "answer_token": "马",
+      "incorrect_answer_token": "魏",
+      "answer_position": 13
+    },
+    {
+      "id": "ioi_0005",
+      "clean": "当任和杜去了学校时，杜把钥匙递给了",
+      "corrupted": "当高和王去了学校时，王把钥匙递给了",
+      "answer_token": "任",
+      "incorrect_answer_token": "杜",
+      "answer_position": 13
+    },
+    {
+      "id": "ioi_0352",
+      "clean": "随后，徐和吴去了图书馆。吴把球递给了",
+      "corrupted": "随后，郭和高去了图书馆。高把球递给了",
+      "answer_token": "徐",
+      "incorrect_answer_token": "吴",
+      "answer_position": 13
+    },
+    {
+      "id": "ioi_0101",
+      "clean": "当曹和谢去了图书馆时，谢把包递给了",
+      "corrupted": "当梁和韩去了图书馆时，韩把包递给了",
+      "answer_token": "曹",
+      "incorrect_answer_token": "谢",
+      "answer_position": 13
+    },
+    {
+      "id": "ioi_0345",
+      "clean": "随后，罗和高去了博物馆。高把手机递给了",
+      "corrupted": "随后，袁和马去了博物馆。马把手机递给了",
+      "answer_token": "罗",
+      "incorrect_answer_token": "高",
+      "answer_position": 13
+    },
+    {
+      "id": "ioi_0462",
+      "clean": "后来，余和魏去了博物馆。魏把手机递给了",
+      "corrupted": "后来，林和陈去了博物馆。陈把手机递给了",
+      "answer_token": "余",
+      "incorrect_answer_token": "魏",
+      "answer_position": 13
+    },
+    {
+      "id": "ioi_0030",
+      "clean": "随后，郭和黄去了商店。黄把信递给了",
+      "corrupted": "随后，魏和蔡去了商店。蔡把信递给了",
+      "answer_token": "郭",
+      "incorrect_answer_token": "黄",
+      "answer_position": 13
+    },
+    {
+      "id": "ioi_0185",
+      "clean": "随后，任和韩去了商店。韩把饮料递给了",
+      "corrupted": "随后，于和叶去了商店。叶把饮料递给了",
+      "answer_token": "任",
+      "incorrect_answer_token": "韩",
+      "answer_position": 13
+    },
+    {
+      "id": "ioi_0025",
+      "clean": "当邓和袁去了图书馆时，袁把书递给了",
+      "corrupted": "当梁和孙去了图书馆时，孙把书递给了",
+      "answer_token": "邓",
+      "incorrect_answer_token": "袁",
+      "answer_position": 13
+    },
+    {
+      "id": "ioi_0054",
+      "clean": "随后，魏和张去了商店。张把信递给了",
+      "corrupted": "随后，蒋和姚去了商店。姚把信递给了",
+      "answer_token": "魏",
+      "incorrect_answer_token": "张",
+      "answer_position": 13
+    },
+    {
+      "id": "ioi_0213",
+      "clean": "当冯和杜去了市场时，杜把饮料递给了",
+      "corrupted": "当陈和姚去了市场时，姚把饮料递给了",
+      "answer_token": "冯",
+      "incorrect_answer_token": "杜",
+      "answer_position": 13
+    },
+    {
+      "id": "ioi_0353",
+      "clean": "随后，唐和冯去了办公室。冯把包递给了",
+      "corrupted": "随后，孙和肖去了办公室。肖把包递给了",
+      "answer_token": "唐",
+      "incorrect_answer_token": "冯",
+      "answer_position": 13
+    },
+    {
+      "id": "ioi_0119",
+      "clean": "当袁和曹去了办公室时，曹把书递给了",
+      "corrupted": "当杜和吴去了办公室时，吴把书递给了",
+      "answer_token": "袁",
+      "incorrect_answer_token": "曹",
+      "answer_position": 13
+    },
+    {
+      "id": "ioi_0009",
+      "clean": "随后，郑和胡去了办公室。胡把钥匙递给了",
+      "corrupted": "随后，唐和余去了办公室。余把钥匙递给了",
+      "answer_token": "郑",
+      "incorrect_answer_token": "胡",
+      "answer_position": 13
+    },
+    {
+      "id": "ioi_0410",
+      "clean": "随后，邓和杜去了博物馆。杜把信递给了",
+      "corrupted": "随后，唐和陈去了博物馆。陈把信递给了",
+      "answer_token": "邓",
+      "incorrect_answer_token": "杜",
+      "answer_position": 13
+    },
+    {
+      "id": "ioi_0135",
+      "clean": "当吴和姚去了图书馆时，姚把饮料递给了",
+      "corrupted": "当谢和曹去了图书馆时，曹把饮料递给了",
+      "answer_token": "吴",
+      "incorrect_answer_token": "姚",
+      "answer_position": 13
+    }
+  ]
+}
