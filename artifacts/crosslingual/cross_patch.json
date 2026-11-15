@@ -1,0 +1,92 @@
+[
+  {
+    "layer": 17,
+    "role": "io",
+    "delta_self": 0.000625,
+    "delta_cross": -0.38375,
+    "ratio": 613.0191693290734,
+    "delta_ctrl_pos": -0.599375,
+    "delta_ctrl_prompt": -0.420625
+  },
+  {
+    "layer": 14,
+    "role": "io",
+    "delta_self": 0.0025,
+    "delta_cross": -0.18125,
+    "ratio": 72.47101159536184,
+    "delta_ctrl_pos": -0.033125,
+    "delta_ctrl_prompt": -0.13
+  },
+  {
+    "layer": 18,
+    "role": "io",
+    "delta_self": -0.111875,
+    "delta_cross": -0.508125,
+    "ratio": 4.541858843719833,
+    "delta_ctrl_pos": -0.34875,
+    "delta_ctrl_prompt": -0.525
+  },
+  {
+    "layer": 16,
+    "role": "s1",
+    "delta_self": 0.0925,
+    "delta_cross": 0.37,
+    "ratio": 3.999956757224246,
+    "delta_ctrl_pos": 0.84625,
+    "delta_ctrl_prompt": 0.3725
+  },
+  {
+    "layer": 17,
+    "role": "s1",
+    "delta_self": 0.208125,
+    "delta_cross": 0.548125,
+    "ratio": 2.6336209795988967,
+    "delta_ctrl_pos": 0.840625,
+    "delta_ctrl_prompt": 0.558125
+  },
+  {
+    "layer": 18,
+    "role": "s1",
+    "delta_self": 0.289375,
+    "delta_cross": 0.750625,
+    "ratio": 2.5939435198496077,
+    "delta_ctrl_pos": 0.6625,
+    "delta_ctrl_prompt": 0.73625
+  },
+  {
+    "layer": 16,
+    "role": "io",
+    "delta_self": 0.03,
+    "delta_cross": 0.05375,
+    "ratio": 1.7916069464351188,
+    "delta_ctrl_pos": -0.149375,
+    "delta_ctrl_prompt": 0.07125
+  },
+  {
+    "layer": 12,
+    "role": "io",
+    "delta_self": -0.050625,
+    "delta_cross": -0.083125,
+    "ratio": 1.6419428752024652,
+    "delta_ctrl_pos": -0.191875,
+    "delta_ctrl_prompt": -0.10125
+  },
+  {
+    "layer": 15,
+    "role": "io",
+    "delta_self": -0.1,
+    "delta_cross": -0.0725,
+    "ratio": 0.7249927500724992,
+    "delta_ctrl_pos": -0.044375,
+    "delta_ctrl_prompt": -0.075
+  },
+  {
+    "layer": 14,
+    "role": "s2",
+    "delta_self": -0.034375,
+    "delta_cross": 0.006875,
+    "ratio": 0.19999418198743307,
+    "delta_ctrl_pos": 0.019375,
+    "delta_ctrl_prompt": 0.0075
+  }
+]
