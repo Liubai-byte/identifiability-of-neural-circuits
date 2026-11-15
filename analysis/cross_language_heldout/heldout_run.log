@@ -1,0 +1,10 @@
+Loading HookedTransformer once from /ai/B/.cache/huggingface/hub/models--google--gemma-2-2b/snapshots/c5ebcd40d208330abc697524c919956e692655cf
+Loading weights:   0%|          | 0/288 [00:00<?, ?it/s]Loading weights:   0%|          | 1/288 [00:01<05:57,  1.24s/it]Loading weights:  27%|██▋       | 77/288 [00:01<00:02, 79.00it/s]Loading weights:  42%|████▏     | 122/288 [00:01<00:02, 79.12it/s]Loading weights:  52%|█████▏    | 150/288 [00:02<00:01, 76.01it/s]Loading weights:  59%|█████▉    | 170/288 [00:02<00:01, 79.45it/s]Loading weights:  65%|██████▍   | 186/288 [00:02<00:01, 85.57it/s]Loading weights:  70%|██████▉   | 201/288 [00:02<00:01, 74.22it/s]Loading weights:  74%|███████▍  | 213/288 [00:03<00:01, 73.94it/s]Loading weights:  80%|███████▉  | 230/288 [00:03<00:00, 87.55it/s]Loading weights:  84%|████████▍ | 243/288 [00:03<00:00, 90.29it/s]Loading weights:  89%|████████▊ | 255/288 [00:03<00:00, 86.17it/s]Loading weights:  92%|█████████▏| 266/288 [00:03<00:00, 88.92it/s]Loading weights:  97%|█████████▋| 278/288 [00:03<00:00, 74.98it/s]Loading weights: 100%|██████████| 288/288 [00:03<00:00, 74.64it/s]
+Loaded pretrained model google/gemma-2-2b into HookedTransformer
+Starting en n= 40
+en baseline positive rate 1.0
+en saved /ai/B/1903_project/analysis/cross_language_heldout/scores_activation_patching_en_test.json components 26
+Starting zh n= 40
+zh baseline positive rate 1.0
+zh saved /ai/B/1903_project/analysis/cross_language_heldout/scores_activation_patching_zh_test.json components 26
+DONE
