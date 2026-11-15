@@ -51,6 +51,19 @@ def run(phase, limit, exact_frame_only):
                     answer = model.to_single_token(p.answer_token)
                     wrong = model.to_single_token(p.incorrect_answer_token)
                     base_margin = {condition: float(logits[answer] - logits[wrong]) for condition, logits in baseline.items()}
+                    if phase == 'generation':
+                        for condition in ('clean', 'corrupted'):
+                            generated = model.generate(toks[condition], max_new_tokens=12, stop_at_eos=True,
+                                                       do_sample=False, verbose=False)
+                            new_ids = generated[0, toks[condition].shape[1]:].detach().cpu().tolist()
+                            assert new_ids and new_ids[0] == int(baseline[condition].argmax())
+                            text = model.tokenizer.decode(new_ids, skip_special_tokens=True)
+                            row = {'source_id': sid, 'language': lang, 'component': 'baseline',
+                                   'hook': None, 'intervention': 'baseline', 'recipient': condition,
+                                   'clean_margin': base_margin['clean'], 'corrupted_margin': base_margin['corrupted'],
+                                   'generated_token_ids': new_ids, 'generated_text': text,
+                                   'classification': classify(text, p.answer_token, p.incorrect_answer_token)}
+                            output.write(json.dumps(row, ensure_ascii=False) + chr(10))
                     for label, hook in HOOKS.items():
                         for intervention in ('zero_on_clean', 'corrupted_on_clean', 'clean_on_corrupted'):
                             recipient = 'corrupted' if intervention == 'clean_on_corrupted' else 'clean'

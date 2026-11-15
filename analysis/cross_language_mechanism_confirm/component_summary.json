@@ -1181,5 +1181,315 @@
         }
       }
     }
+  },
+  "generation": {
+    "en": {
+      "baseline": {
+        "clean": {
+          "answer": 20,
+          "alternative": 0,
+          "ambiguous": 0
+        },
+        "corrupted": {
+          "answer": 0,
+          "alternative": 20,
+          "ambiguous": 0
+        }
+      },
+      "components": {
+        "mlp23": {
+          "zero_on_clean": {
+            "answer": 20,
+            "alternative": 0,
+            "ambiguous": 0,
+            "changed_from_baseline": 0,
+            "changed_first_token": 0
+          },
+          "corrupted_on_clean": {
+            "answer": 20,
+            "alternative": 0,
+            "ambiguous": 0,
+            "changed_from_baseline": 0,
+            "changed_first_token": 0
+          },
+          "clean_on_corrupted": {
+            "answer": 0,
+            "alternative": 20,
+            "ambiguous": 0,
+            "changed_from_baseline": 0,
+            "changed_first_token": 0
+          }
+        },
+        "mlp24": {
+          "zero_on_clean": {
+            "answer": 20,
+            "alternative": 0,
+            "ambiguous": 0,
+            "changed_from_baseline": 0,
+            "changed_first_token": 0
+          },
+          "corrupted_on_clean": {
+            "answer": 20,
+            "alternative": 0,
+            "ambiguous": 0,
+            "changed_from_baseline": 0,
+            "changed_first_token": 0
+          },
+          "clean_on_corrupted": {
+            "answer": 0,
+            "alternative": 19,
+            "ambiguous": 1,
+            "changed_from_baseline": 1,
+            "changed_first_token": 1
+          }
+        },
+        "mlp25": {
+          "zero_on_clean": {
+            "answer": 20,
+            "alternative": 0,
+            "ambiguous": 0,
+            "changed_from_baseline": 0,
+            "changed_first_token": 0
+          },
+          "corrupted_on_clean": {
+            "answer": 20,
+            "alternative": 0,
+            "ambiguous": 0,
+            "changed_from_baseline": 0,
+            "changed_first_token": 0
+          },
+          "clean_on_corrupted": {
+            "answer": 0,
+            "alternative": 20,
+            "ambiguous": 0,
+            "changed_from_baseline": 0,
+            "changed_first_token": 0
+          }
+        },
+        "attn23": {
+          "zero_on_clean": {
+            "answer": 20,
+            "alternative": 0,
+            "ambiguous": 0,
+            "changed_from_baseline": 0,
+            "changed_first_token": 0
+          },
+          "corrupted_on_clean": {
+            "answer": 20,
+            "alternative": 0,
+            "ambiguous": 0,
+            "changed_from_baseline": 0,
+            "changed_first_token": 0
+          },
+          "clean_on_corrupted": {
+            "answer": 0,
+            "alternative": 20,
+            "ambiguous": 0,
+            "changed_from_baseline": 0,
+            "changed_first_token": 0
+          }
+        },
+        "attn24": {
+          "zero_on_clean": {
+            "answer": 20,
+            "alternative": 0,
+            "ambiguous": 0,
+            "changed_from_baseline": 0,
+            "changed_first_token": 0
+          },
+          "corrupted_on_clean": {
+            "answer": 20,
+            "alternative": 0,
+            "ambiguous": 0,
+            "changed_from_baseline": 0,
+            "changed_first_token": 0
+          },
+          "clean_on_corrupted": {
+            "answer": 0,
+            "alternative": 20,
+            "ambiguous": 0,
+            "changed_from_baseline": 0,
+            "changed_first_token": 0
+          }
+        },
+        "attn25": {
+          "zero_on_clean": {
+            "answer": 16,
+            "alternative": 0,
+            "ambiguous": 4,
+            "changed_from_baseline": 4,
+            "changed_first_token": 4
+          },
+          "corrupted_on_clean": {
+            "answer": 20,
+            "alternative": 0,
+            "ambiguous": 0,
+            "changed_from_baseline": 0,
+            "changed_first_token": 0
+          },
+          "clean_on_corrupted": {
+            "answer": 0,
+            "alternative": 20,
+            "ambiguous": 0,
+            "changed_from_baseline": 0,
+            "changed_first_token": 0
+          }
+        }
+      }
+    },
+    "zh": {
+      "baseline": {
+        "clean": {
+          "answer": 20,
+          "alternative": 0,
+          "ambiguous": 0
+        },
+        "corrupted": {
+          "answer": 0,
+          "alternative": 20,
+          "ambiguous": 0
+        }
+      },
+      "components": {
+        "mlp23": {
+          "zero_on_clean": {
+            "answer": 20,
+            "alternative": 0,
+            "ambiguous": 0,
+            "changed_from_baseline": 0,
+            "changed_first_token": 0
+          },
+          "corrupted_on_clean": {
+            "answer": 20,
+            "alternative": 0,
+            "ambiguous": 0,
+            "changed_from_baseline": 0,
+            "changed_first_token": 0
+          },
+          "clean_on_corrupted": {
+            "answer": 0,
+            "alternative": 20,
+            "ambiguous": 0,
+            "changed_from_baseline": 0,
+            "changed_first_token": 0
+          }
+        },
+        "mlp24": {
+          "zero_on_clean": {
+            "answer": 20,
+            "alternative": 0,
+            "ambiguous": 0,
+            "changed_from_baseline": 0,
+            "changed_first_token": 0
+          },
+          "corrupted_on_clean": {
+            "answer": 20,
+            "alternative": 0,
+            "ambiguous": 0,
+            "changed_from_baseline": 0,
+            "changed_first_token": 0
+          },
+          "clean_on_corrupted": {
+            "answer": 0,
+            "alternative": 20,
+            "ambiguous": 0,
+            "changed_from_baseline": 0,
+            "changed_first_token": 0
+          }
+        },
+        "mlp25": {
+          "zero_on_clean": {
+            "answer": 19,
+            "alternative": 0,
+            "ambiguous": 1,
+            "changed_from_baseline": 1,
+            "changed_first_token": 1
+          },
+          "corrupted_on_clean": {
+            "answer": 20,
+            "alternative": 0,
+            "ambiguous": 0,
+            "changed_from_baseline": 0,
+            "changed_first_token": 0
+          },
+          "clean_on_corrupted": {
+            "answer": 0,
+            "alternative": 20,
+            "ambiguous": 0,
+            "changed_from_baseline": 0,
+            "changed_first_token": 0
+          }
+        },
+        "attn23": {
+          "zero_on_clean": {
+            "answer": 20,
+            "alternative": 0,
+            "ambiguous": 0,
+            "changed_from_baseline": 0,
+            "changed_first_token": 0
+          },
+          "corrupted_on_clean": {
+            "answer": 20,
+            "alternative": 0,
+            "ambiguous": 0,
+            "changed_from_baseline": 0,
+            "changed_first_token": 0
+          },
+          "clean_on_corrupted": {
+            "answer": 0,
+            "alternative": 20,
+            "ambiguous": 0,
+            "changed_from_baseline": 0,
+            "changed_first_token": 0
+          }
+        },
+        "attn24": {
+          "zero_on_clean": {
+            "answer": 20,
+            "alternative": 0,
+            "ambiguous": 0,
+            "changed_from_baseline": 0,
+            "changed_first_token": 0
+          },
+          "corrupted_on_clean": {
+            "answer": 20,
+            "alternative": 0,
+            "ambiguous": 0,
+            "changed_from_baseline": 0,
+            "changed_first_token": 0
+          },
+          "clean_on_corrupted": {
+            "answer": 0,
+            "alternative": 20,
+            "ambiguous": 0,
+            "changed_from_baseline": 0,
+            "changed_first_token": 0
+          }
+        },
+        "attn25": {
+          "zero_on_clean": {
+            "answer": 19,
+            "alternative": 0,
+            "ambiguous": 1,
+            "changed_from_baseline": 1,
+            "changed_first_token": 1
+          },
+          "corrupted_on_clean": {
+            "answer": 20,
+            "alternative": 0,
+            "ambiguous": 0,
+            "changed_from_baseline": 0,
+            "changed_first_token": 0
+          },
+          "clean_on_corrupted": {
+            "answer": 0,
+            "alternative": 20,
+            "ambiguous": 0,
+            "changed_from_baseline": 0,
+            "changed_first_token": 0
+          }
+        }
+      }
+    }
   }
 }

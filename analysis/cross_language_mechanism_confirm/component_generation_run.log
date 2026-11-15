@@ -1,0 +1,7 @@
+Loaded pretrained model google/gemma-2-2b into HookedTransformer
+done generation en 10 / 20
+done generation en 20 / 20
+saved /ai/B/1903_project/analysis/cross_language_mechanism_confirm/component_generation_en_exactframe20.jsonl
+done generation zh 10 / 20
+done generation zh 20 / 20
+saved /ai/B/1903_project/analysis/cross_language_mechanism_confirm/component_generation_zh_exactframe20.jsonl
