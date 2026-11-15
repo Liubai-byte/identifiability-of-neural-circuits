@@ -1,0 +1,24 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# 输出与结果
+results/
+
+# 大文件 / 数据 / 模型权重（按需取消注释）
+data/*.json
+data/*.csv
+data/*.parquet
+data/*.safetensors
+*.bin
+*.pt
+*.ckpt
+
+# 系统
+.DS_Store
+.ipynb_checkpoints/

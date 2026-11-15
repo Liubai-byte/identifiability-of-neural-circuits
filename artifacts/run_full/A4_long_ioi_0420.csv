@@ -1,0 +1,981 @@
+method,example_id,layer,position,token_str,feature_index,score,score_type,is_error_node
+attribution_graph,ioi_0420,0,1,After,101,-0.1162109375,signed_sum,False
+attribution_graph,ioi_0420,0,1,After,101,0.1162109375,abs_sum,False
+attribution_graph,ioi_0420,0,1,After,3205,-0.138671875,signed_sum,False
+attribution_graph,ioi_0420,0,1,After,3205,0.138671875,abs_sum,False
+attribution_graph,ioi_0420,0,1,After,4064,-0.134765625,signed_sum,False
+attribution_graph,ioi_0420,0,1,After,4064,0.134765625,abs_sum,False
+attribution_graph,ioi_0420,0,1,After,9761,0.1201171875,signed_sum,False
+attribution_graph,ioi_0420,0,1,After,9761,0.1201171875,abs_sum,False
+attribution_graph,ioi_0420,0,2, Rose,393,-0.1298828125,signed_sum,False
+attribution_graph,ioi_0420,0,2, Rose,393,0.1298828125,abs_sum,False
+attribution_graph,ioi_0420,0,2, Rose,1661,0.142578125,signed_sum,False
+attribution_graph,ioi_0420,0,2, Rose,1661,0.142578125,abs_sum,False
+attribution_graph,ioi_0420,0,2, Rose,1871,0.169921875,signed_sum,False
+attribution_graph,ioi_0420,0,2, Rose,1871,0.169921875,abs_sum,False
+attribution_graph,ioi_0420,0,2, Rose,1994,-0.20703125,signed_sum,False
+attribution_graph,ioi_0420,0,2, Rose,1994,0.20703125,abs_sum,False
+attribution_graph,ioi_0420,0,2, Rose,4375,0.1337890625,signed_sum,False
+attribution_graph,ioi_0420,0,2, Rose,4375,0.1337890625,abs_sum,False
+attribution_graph,ioi_0420,0,2, Rose,6093,0.251953125,signed_sum,False
+attribution_graph,ioi_0420,0,2, Rose,6093,0.251953125,abs_sum,False
+attribution_graph,ioi_0420,0,2, Rose,7459,-0.123046875,signed_sum,False
+attribution_graph,ioi_0420,0,2, Rose,7459,0.123046875,abs_sum,False
+attribution_graph,ioi_0420,0,2, Rose,8697,0.1142578125,signed_sum,False
+attribution_graph,ioi_0420,0,2, Rose,8697,0.1142578125,abs_sum,False
+attribution_graph,ioi_0420,0,2, Rose,9203,0.173828125,signed_sum,False
+attribution_graph,ioi_0420,0,2, Rose,9203,0.173828125,abs_sum,False
+attribution_graph,ioi_0420,0,2, Rose,9289,0.126953125,signed_sum,False
+attribution_graph,ioi_0420,0,2, Rose,9289,0.126953125,abs_sum,False
+attribution_graph,ioi_0420,0,2, Rose,9296,0.16015625,signed_sum,False
+attribution_graph,ioi_0420,0,2, Rose,9296,0.16015625,abs_sum,False
+attribution_graph,ioi_0420,0,2, Rose,11282,0.1201171875,signed_sum,False
+attribution_graph,ioi_0420,0,2, Rose,11282,0.1201171875,abs_sum,False
+attribution_graph,ioi_0420,0,2, Rose,12241,0.15625,signed_sum,False
+attribution_graph,ioi_0420,0,2, Rose,12241,0.15625,abs_sum,False
+attribution_graph,ioi_0420,0,2, Rose,14207,0.21875,signed_sum,False
+attribution_graph,ioi_0420,0,2, Rose,14207,0.21875,abs_sum,False
+attribution_graph,ioi_0420,0,3, and,2870,-0.18359375,signed_sum,False
+attribution_graph,ioi_0420,0,3, and,2870,0.18359375,abs_sum,False
+attribution_graph,ioi_0420,0,3, and,7081,0.2001953125,signed_sum,False
+attribution_graph,ioi_0420,0,3, and,7081,0.2001953125,abs_sum,False
+attribution_graph,ioi_0420,0,4, Ian,802,-0.1494140625,signed_sum,False
+attribution_graph,ioi_0420,0,4, Ian,802,0.1494140625,abs_sum,False
+attribution_graph,ioi_0420,0,4, Ian,5736,0.173828125,signed_sum,False
+attribution_graph,ioi_0420,0,4, Ian,5736,0.173828125,abs_sum,False
+attribution_graph,ioi_0420,0,8, bank,7117,-0.173828125,signed_sum,False
+attribution_graph,ioi_0420,0,8, bank,7117,0.173828125,abs_sum,False
+attribution_graph,ioi_0420,0,8, bank,10623,-0.1328125,signed_sum,False
+attribution_graph,ioi_0420,0,8, bank,10623,0.1328125,abs_sum,False
+attribution_graph,ioi_0420,0,8, bank,16273,-0.25,signed_sum,False
+attribution_graph,ioi_0420,0,8, bank,16273,0.25,abs_sum,False
+attribution_graph,ioi_0420,0,10, Ian,802,0.23046875,signed_sum,False
+attribution_graph,ioi_0420,0,10, Ian,802,0.23046875,abs_sum,False
+attribution_graph,ioi_0420,0,10, Ian,5736,0.15625,signed_sum,False
+attribution_graph,ioi_0420,0,10, Ian,5736,0.15625,abs_sum,False
+attribution_graph,ioi_0420,0,10, Ian,7081,-0.208984375,signed_sum,False
+attribution_graph,ioi_0420,0,10, Ian,7081,0.208984375,abs_sum,False
+attribution_graph,ioi_0420,0,10, Ian,8237,0.125,signed_sum,False
+attribution_graph,ioi_0420,0,10, Ian,8237,0.125,abs_sum,False
+attribution_graph,ioi_0420,0,10, Ian,11421,0.1298828125,signed_sum,False
+attribution_graph,ioi_0420,0,10, Ian,11421,0.1298828125,abs_sum,False
+attribution_graph,ioi_0420,0,10, Ian,11924,0.119140625,signed_sum,False
+attribution_graph,ioi_0420,0,10, Ian,11924,0.119140625,abs_sum,False
+attribution_graph,ioi_0420,0,11, gave,2022,-0.119140625,signed_sum,False
+attribution_graph,ioi_0420,0,11, gave,2022,0.119140625,abs_sum,False
+attribution_graph,ioi_0420,0,14, to,7081,-0.7890625,signed_sum,False
+attribution_graph,ioi_0420,0,14, to,7081,0.7890625,abs_sum,False
+attribution_graph,ioi_0420,0,14, to,16252,-0.1875,signed_sum,False
+attribution_graph,ioi_0420,0,14, to,16252,0.1875,abs_sum,False
+attribution_graph,ioi_0420,1,2, Rose,9080,0.28515625,signed_sum,False
+attribution_graph,ioi_0420,1,2, Rose,9080,0.28515625,abs_sum,False
+attribution_graph,ioi_0420,1,2, Rose,9366,0.35546875,signed_sum,False
+attribution_graph,ioi_0420,1,2, Rose,9366,0.35546875,abs_sum,False
+attribution_graph,ioi_0420,1,4, Ian,1137,-0.1484375,signed_sum,False
+attribution_graph,ioi_0420,1,4, Ian,1137,0.1484375,abs_sum,False
+attribution_graph,ioi_0420,1,4, Ian,10931,-0.16015625,signed_sum,False
+attribution_graph,ioi_0420,1,4, Ian,10931,0.16015625,abs_sum,False
+attribution_graph,ioi_0420,1,6, to,411,0.1162109375,signed_sum,False
+attribution_graph,ioi_0420,1,6, to,411,0.1162109375,abs_sum,False
+attribution_graph,ioi_0420,1,8, bank,1063,-0.1494140625,signed_sum,False
+attribution_graph,ioi_0420,1,8, bank,1063,0.1494140625,abs_sum,False
+attribution_graph,ioi_0420,1,10, Ian,3148,-0.1279296875,signed_sum,False
+attribution_graph,ioi_0420,1,10, Ian,3148,0.1279296875,abs_sum,False
+attribution_graph,ioi_0420,1,10, Ian,3872,-0.1318359375,signed_sum,False
+attribution_graph,ioi_0420,1,10, Ian,3872,0.1318359375,abs_sum,False
+attribution_graph,ioi_0420,1,10, Ian,5852,0.11328125,signed_sum,False
+attribution_graph,ioi_0420,1,10, Ian,5852,0.11328125,abs_sum,False
+attribution_graph,ioi_0420,1,10, Ian,10931,0.1376953125,signed_sum,False
+attribution_graph,ioi_0420,1,10, Ian,10931,0.1376953125,abs_sum,False
+attribution_graph,ioi_0420,1,14, to,3872,-0.21875,signed_sum,False
+attribution_graph,ioi_0420,1,14, to,3872,0.21875,abs_sum,False
+attribution_graph,ioi_0420,2,2, Rose,9159,1.4765625,signed_sum,False
+attribution_graph,ioi_0420,2,2, Rose,9159,1.4765625,abs_sum,False
+attribution_graph,ioi_0420,2,4, Ian,9786,-1.0078125,signed_sum,False
+attribution_graph,ioi_0420,2,4, Ian,9786,1.0078125,abs_sum,False
+attribution_graph,ioi_0420,2,10, Ian,9786,0.9453125,signed_sum,False
+attribution_graph,ioi_0420,2,10, Ian,9786,0.9453125,abs_sum,False
+attribution_graph,ioi_0420,3,14, to,308,-0.26953125,signed_sum,False
+attribution_graph,ioi_0420,3,14, to,308,0.26953125,abs_sum,False
+attribution_graph,ioi_0420,3,14, to,717,0.125,signed_sum,False
+attribution_graph,ioi_0420,3,14, to,717,0.125,abs_sum,False
+attribution_graph,ioi_0420,3,14, to,4049,0.1572265625,signed_sum,False
+attribution_graph,ioi_0420,3,14, to,4049,0.1572265625,abs_sum,False
+attribution_graph,ioi_0420,4,2, Rose,11446,8.0,signed_sum,False
+attribution_graph,ioi_0420,4,2, Rose,11446,8.0,abs_sum,False
+attribution_graph,ioi_0420,4,2, Rose,14177,0.17578125,signed_sum,False
+attribution_graph,ioi_0420,4,2, Rose,14177,0.17578125,abs_sum,False
+attribution_graph,ioi_0420,4,4, Ian,6704,-0.232421875,signed_sum,False
+attribution_graph,ioi_0420,4,4, Ian,6704,0.232421875,abs_sum,False
+attribution_graph,ioi_0420,4,8, bank,438,-0.11767578125,signed_sum,False
+attribution_graph,ioi_0420,4,8, bank,438,0.11767578125,abs_sum,False
+attribution_graph,ioi_0420,4,14, to,5328,-0.421875,signed_sum,False
+attribution_graph,ioi_0420,4,14, to,5328,0.421875,abs_sum,False
+attribution_graph,ioi_0420,4,14, to,7503,-0.16796875,signed_sum,False
+attribution_graph,ioi_0420,4,14, to,7503,0.16796875,abs_sum,False
+attribution_graph,ioi_0420,4,14, to,10334,-0.146484375,signed_sum,False
+attribution_graph,ioi_0420,4,14, to,10334,0.146484375,abs_sum,False
+attribution_graph,ioi_0420,5,1,After,9533,0.177734375,signed_sum,False
+attribution_graph,ioi_0420,5,1,After,9533,0.177734375,abs_sum,False
+attribution_graph,ioi_0420,5,3, and,1394,0.1201171875,signed_sum,False
+attribution_graph,ioi_0420,5,3, and,1394,0.1201171875,abs_sum,False
+attribution_graph,ioi_0420,6,2, Rose,3460,0.228515625,signed_sum,False
+attribution_graph,ioi_0420,6,2, Rose,3460,0.228515625,abs_sum,False
+attribution_graph,ioi_0420,6,9,",",6018,-0.1328125,signed_sum,False
+attribution_graph,ioi_0420,6,9,",",6018,0.1328125,abs_sum,False
+attribution_graph,ioi_0420,6,9,",",15655,0.1181640625,signed_sum,False
+attribution_graph,ioi_0420,6,9,",",15655,0.1181640625,abs_sum,False
+attribution_graph,ioi_0420,6,14, to,12250,0.1728515625,signed_sum,False
+attribution_graph,ioi_0420,6,14, to,12250,0.1728515625,abs_sum,False
+attribution_graph,ioi_0420,7,14, to,3797,0.1865234375,signed_sum,False
+attribution_graph,ioi_0420,7,14, to,3797,0.1865234375,abs_sum,False
+attribution_graph,ioi_0420,7,14, to,6790,-0.1220703125,signed_sum,False
+attribution_graph,ioi_0420,7,14, to,6790,0.1220703125,abs_sum,False
+attribution_graph,ioi_0420,8,11, gave,9741,0.11279296875,signed_sum,False
+attribution_graph,ioi_0420,8,11, gave,9741,0.11279296875,abs_sum,False
+attribution_graph,ioi_0420,8,14, to,1396,-0.25390625,signed_sum,False
+attribution_graph,ioi_0420,8,14, to,1396,0.25390625,abs_sum,False
+attribution_graph,ioi_0420,8,14, to,1803,-0.2333984375,signed_sum,False
+attribution_graph,ioi_0420,8,14, to,1803,0.2333984375,abs_sum,False
+attribution_graph,ioi_0420,9,14, to,12614,-0.205078125,signed_sum,False
+attribution_graph,ioi_0420,9,14, to,12614,0.205078125,abs_sum,False
+attribution_graph,ioi_0420,12,14, to,11456,0.1123046875,signed_sum,False
+attribution_graph,ioi_0420,12,14, to,11456,0.1123046875,abs_sum,False
+attribution_graph,ioi_0420,13,4, Ian,11665,-0.9140625,signed_sum,False
+attribution_graph,ioi_0420,13,4, Ian,11665,0.9140625,abs_sum,False
+attribution_graph,ioi_0420,13,10, Ian,11665,0.171875,signed_sum,False
+attribution_graph,ioi_0420,13,10, Ian,11665,0.171875,abs_sum,False
+attribution_graph,ioi_0420,14,14, to,1429,0.166015625,signed_sum,False
+attribution_graph,ioi_0420,14,14, to,1429,0.166015625,abs_sum,False
+attribution_graph,ioi_0420,15,9,",",11049,0.119140625,signed_sum,False
+attribution_graph,ioi_0420,15,9,",",11049,0.119140625,abs_sum,False
+attribution_graph,ioi_0420,15,14, to,8304,0.1708984375,signed_sum,False
+attribution_graph,ioi_0420,15,14, to,8304,0.1708984375,abs_sum,False
+attribution_graph,ioi_0420,16,14, to,12753,0.1494140625,signed_sum,False
+attribution_graph,ioi_0420,16,14, to,12753,0.1494140625,abs_sum,False
+attribution_graph,ioi_0420,16,14, to,13564,0.17578125,signed_sum,False
+attribution_graph,ioi_0420,16,14, to,13564,0.17578125,abs_sum,False
+attribution_graph,ioi_0420,17,2, Rose,9584,5.28125,signed_sum,False
+attribution_graph,ioi_0420,17,2, Rose,9584,5.28125,abs_sum,False
+attribution_graph,ioi_0420,17,2, Rose,12044,0.255859375,signed_sum,False
+attribution_graph,ioi_0420,17,2, Rose,12044,0.255859375,abs_sum,False
+attribution_graph,ioi_0420,17,4, Ian,9358,-0.484375,signed_sum,False
+attribution_graph,ioi_0420,17,4, Ian,9358,0.484375,abs_sum,False
+attribution_graph,ioi_0420,17,4, Ian,13788,-0.7421875,signed_sum,False
+attribution_graph,ioi_0420,17,4, Ian,13788,0.7421875,abs_sum,False
+attribution_graph,ioi_0420,17,14, to,16172,0.17578125,signed_sum,False
+attribution_graph,ioi_0420,17,14, to,16172,0.17578125,abs_sum,False
+attribution_graph,ioi_0420,18,2, Rose,7753,0.1357421875,signed_sum,False
+attribution_graph,ioi_0420,18,2, Rose,7753,0.1357421875,abs_sum,False
+attribution_graph,ioi_0420,18,2, Rose,12119,0.3515625,signed_sum,False
+attribution_graph,ioi_0420,18,2, Rose,12119,0.3515625,abs_sum,False
+attribution_graph,ioi_0420,18,3, and,9223,-0.216796875,signed_sum,False
+attribution_graph,ioi_0420,18,3, and,9223,0.216796875,abs_sum,False
+attribution_graph,ioi_0420,18,4, Ian,10564,-0.5390625,signed_sum,False
+attribution_graph,ioi_0420,18,4, Ian,10564,0.5390625,abs_sum,False
+attribution_graph,ioi_0420,18,14, to,6267,0.3359375,signed_sum,False
+attribution_graph,ioi_0420,18,14, to,6267,0.3359375,abs_sum,False
+attribution_graph,ioi_0420,18,14, to,11620,0.59375,signed_sum,False
+attribution_graph,ioi_0420,18,14, to,11620,0.59375,abs_sum,False
+attribution_graph,ioi_0420,18,14, to,16095,0.1611328125,signed_sum,False
+attribution_graph,ioi_0420,18,14, to,16095,0.1611328125,abs_sum,False
+attribution_graph,ioi_0420,19,2, Rose,126,0.15625,signed_sum,False
+attribution_graph,ioi_0420,19,2, Rose,126,0.15625,abs_sum,False
+attribution_graph,ioi_0420,21,3, and,8413,-0.16015625,signed_sum,False
+attribution_graph,ioi_0420,21,3, and,8413,0.16015625,abs_sum,False
+attribution_graph,ioi_0420,21,14, to,7464,0.1748046875,signed_sum,False
+attribution_graph,ioi_0420,21,14, to,7464,0.1748046875,abs_sum,False
+attribution_graph,ioi_0420,21,14, to,10195,0.11865234375,signed_sum,False
+attribution_graph,ioi_0420,21,14, to,10195,0.11865234375,abs_sum,False
+attribution_graph,ioi_0420,21,14, to,14462,-0.11328125,signed_sum,False
+attribution_graph,ioi_0420,21,14, to,14462,0.11328125,abs_sum,False
+attribution_graph,ioi_0420,22,14, to,13173,-0.68359375,signed_sum,False
+attribution_graph,ioi_0420,22,14, to,13173,0.68359375,abs_sum,False
+attribution_graph,ioi_0420,23,14, to,6243,-0.1826171875,signed_sum,False
+attribution_graph,ioi_0420,23,14, to,6243,0.1826171875,abs_sum,False
+attribution_graph,ioi_0420,24,14, to,8520,0.1953125,signed_sum,False
+attribution_graph,ioi_0420,24,14, to,8520,0.1953125,abs_sum,False
+attribution_graph,ioi_0420,25,14, to,11313,-5.625,signed_sum,False
+attribution_graph,ioi_0420,25,14, to,11313,5.625,abs_sum,False
+attribution_graph,ioi_0420,25,14, to,16257,-0.2392578125,signed_sum,False
+attribution_graph,ioi_0420,25,14, to,16257,0.2392578125,abs_sum,False
+attribution_graph,ioi_0420,0,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,ioi_0420,0,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,ioi_0420,0,1,After,-1,0.00640869140625,signed_sum,True
+attribution_graph,ioi_0420,0,1,After,-1,0.00640869140625,abs_sum,True
+attribution_graph,ioi_0420,0,2, Rose,-1,-0.10205078125,signed_sum,True
+attribution_graph,ioi_0420,0,2, Rose,-1,0.10205078125,abs_sum,True
+attribution_graph,ioi_0420,0,3, and,-1,-0.049072265625,signed_sum,True
+attribution_graph,ioi_0420,0,3, and,-1,0.049072265625,abs_sum,True
+attribution_graph,ioi_0420,0,4, Ian,-1,-0.158203125,signed_sum,True
+attribution_graph,ioi_0420,0,4, Ian,-1,0.158203125,abs_sum,True
+attribution_graph,ioi_0420,0,5, went,-1,-0.061279296875,signed_sum,True
+attribution_graph,ioi_0420,0,5, went,-1,0.061279296875,abs_sum,True
+attribution_graph,ioi_0420,0,6, to,-1,0.0038604736328125,signed_sum,True
+attribution_graph,ioi_0420,0,6, to,-1,0.0038604736328125,abs_sum,True
+attribution_graph,ioi_0420,0,7, the,-1,0.019775390625,signed_sum,True
+attribution_graph,ioi_0420,0,7, the,-1,0.019775390625,abs_sum,True
+attribution_graph,ioi_0420,0,8, bank,-1,-0.13671875,signed_sum,True
+attribution_graph,ioi_0420,0,8, bank,-1,0.13671875,abs_sum,True
+attribution_graph,ioi_0420,0,9,",",-1,-0.01422119140625,signed_sum,True
+attribution_graph,ioi_0420,0,9,",",-1,0.01422119140625,abs_sum,True
+attribution_graph,ioi_0420,0,10, Ian,-1,0.1162109375,signed_sum,True
+attribution_graph,ioi_0420,0,10, Ian,-1,0.1162109375,abs_sum,True
+attribution_graph,ioi_0420,0,11, gave,-1,-0.107421875,signed_sum,True
+attribution_graph,ioi_0420,0,11, gave,-1,0.107421875,abs_sum,True
+attribution_graph,ioi_0420,0,12, a,-1,-0.0126953125,signed_sum,True
+attribution_graph,ioi_0420,0,12, a,-1,0.0126953125,abs_sum,True
+attribution_graph,ioi_0420,0,13, book,-1,0.0147705078125,signed_sum,True
+attribution_graph,ioi_0420,0,13, book,-1,0.0147705078125,abs_sum,True
+attribution_graph,ioi_0420,0,14, to,-1,-0.03955078125,signed_sum,True
+attribution_graph,ioi_0420,0,14, to,-1,0.03955078125,abs_sum,True
+attribution_graph,ioi_0420,1,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,ioi_0420,1,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,ioi_0420,1,1,After,-1,0.0291748046875,signed_sum,True
+attribution_graph,ioi_0420,1,1,After,-1,0.0291748046875,abs_sum,True
+attribution_graph,ioi_0420,1,2, Rose,-1,-0.2578125,signed_sum,True
+attribution_graph,ioi_0420,1,2, Rose,-1,0.2578125,abs_sum,True
+attribution_graph,ioi_0420,1,3, and,-1,0.017578125,signed_sum,True
+attribution_graph,ioi_0420,1,3, and,-1,0.017578125,abs_sum,True
+attribution_graph,ioi_0420,1,4, Ian,-1,-0.04638671875,signed_sum,True
+attribution_graph,ioi_0420,1,4, Ian,-1,0.04638671875,abs_sum,True
+attribution_graph,ioi_0420,1,5, went,-1,0.1796875,signed_sum,True
+attribution_graph,ioi_0420,1,5, went,-1,0.1796875,abs_sum,True
+attribution_graph,ioi_0420,1,6, to,-1,0.003692626953125,signed_sum,True
+attribution_graph,ioi_0420,1,6, to,-1,0.003692626953125,abs_sum,True
+attribution_graph,ioi_0420,1,7, the,-1,0.00958251953125,signed_sum,True
+attribution_graph,ioi_0420,1,7, the,-1,0.00958251953125,abs_sum,True
+attribution_graph,ioi_0420,1,8, bank,-1,0.052001953125,signed_sum,True
+attribution_graph,ioi_0420,1,8, bank,-1,0.052001953125,abs_sum,True
+attribution_graph,ioi_0420,1,9,",",-1,0.041015625,signed_sum,True
+attribution_graph,ioi_0420,1,9,",",-1,0.041015625,abs_sum,True
+attribution_graph,ioi_0420,1,10, Ian,-1,0.2412109375,signed_sum,True
+attribution_graph,ioi_0420,1,10, Ian,-1,0.2412109375,abs_sum,True
+attribution_graph,ioi_0420,1,11, gave,-1,0.10009765625,signed_sum,True
+attribution_graph,ioi_0420,1,11, gave,-1,0.10009765625,abs_sum,True
+attribution_graph,ioi_0420,1,12, a,-1,-0.0002384185791015625,signed_sum,True
+attribution_graph,ioi_0420,1,12, a,-1,0.0002384185791015625,abs_sum,True
+attribution_graph,ioi_0420,1,13, book,-1,-0.0732421875,signed_sum,True
+attribution_graph,ioi_0420,1,13, book,-1,0.0732421875,abs_sum,True
+attribution_graph,ioi_0420,1,14, to,-1,0.05810546875,signed_sum,True
+attribution_graph,ioi_0420,1,14, to,-1,0.05810546875,abs_sum,True
+attribution_graph,ioi_0420,2,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,ioi_0420,2,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,ioi_0420,2,1,After,-1,0.0206298828125,signed_sum,True
+attribution_graph,ioi_0420,2,1,After,-1,0.0206298828125,abs_sum,True
+attribution_graph,ioi_0420,2,2, Rose,-1,0.423828125,signed_sum,True
+attribution_graph,ioi_0420,2,2, Rose,-1,0.423828125,abs_sum,True
+attribution_graph,ioi_0420,2,3, and,-1,-0.0054931640625,signed_sum,True
+attribution_graph,ioi_0420,2,3, and,-1,0.0054931640625,abs_sum,True
+attribution_graph,ioi_0420,2,4, Ian,-1,-0.053466796875,signed_sum,True
+attribution_graph,ioi_0420,2,4, Ian,-1,0.053466796875,abs_sum,True
+attribution_graph,ioi_0420,2,5, went,-1,-0.056884765625,signed_sum,True
+attribution_graph,ioi_0420,2,5, went,-1,0.056884765625,abs_sum,True
+attribution_graph,ioi_0420,2,6, to,-1,-0.032958984375,signed_sum,True
+attribution_graph,ioi_0420,2,6, to,-1,0.032958984375,abs_sum,True
+attribution_graph,ioi_0420,2,7, the,-1,-0.01708984375,signed_sum,True
+attribution_graph,ioi_0420,2,7, the,-1,0.01708984375,abs_sum,True
+attribution_graph,ioi_0420,2,8, bank,-1,-0.189453125,signed_sum,True
+attribution_graph,ioi_0420,2,8, bank,-1,0.189453125,abs_sum,True
+attribution_graph,ioi_0420,2,9,",",-1,-0.15625,signed_sum,True
+attribution_graph,ioi_0420,2,9,",",-1,0.15625,abs_sum,True
+attribution_graph,ioi_0420,2,10, Ian,-1,0.08447265625,signed_sum,True
+attribution_graph,ioi_0420,2,10, Ian,-1,0.08447265625,abs_sum,True
+attribution_graph,ioi_0420,2,11, gave,-1,0.05712890625,signed_sum,True
+attribution_graph,ioi_0420,2,11, gave,-1,0.05712890625,abs_sum,True
+attribution_graph,ioi_0420,2,12, a,-1,-0.0257568359375,signed_sum,True
+attribution_graph,ioi_0420,2,12, a,-1,0.0257568359375,abs_sum,True
+attribution_graph,ioi_0420,2,13, book,-1,0.0162353515625,signed_sum,True
+attribution_graph,ioi_0420,2,13, book,-1,0.0162353515625,abs_sum,True
+attribution_graph,ioi_0420,2,14, to,-1,-0.053955078125,signed_sum,True
+attribution_graph,ioi_0420,2,14, to,-1,0.053955078125,abs_sum,True
+attribution_graph,ioi_0420,3,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,ioi_0420,3,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,ioi_0420,3,1,After,-1,-0.004425048828125,signed_sum,True
+attribution_graph,ioi_0420,3,1,After,-1,0.004425048828125,abs_sum,True
+attribution_graph,ioi_0420,3,2, Rose,-1,-0.373046875,signed_sum,True
+attribution_graph,ioi_0420,3,2, Rose,-1,0.373046875,abs_sum,True
+attribution_graph,ioi_0420,3,3, and,-1,-0.00390625,signed_sum,True
+attribution_graph,ioi_0420,3,3, and,-1,0.00390625,abs_sum,True
+attribution_graph,ioi_0420,3,4, Ian,-1,0.224609375,signed_sum,True
+attribution_graph,ioi_0420,3,4, Ian,-1,0.224609375,abs_sum,True
+attribution_graph,ioi_0420,3,5, went,-1,0.01055908203125,signed_sum,True
+attribution_graph,ioi_0420,3,5, went,-1,0.01055908203125,abs_sum,True
+attribution_graph,ioi_0420,3,6, to,-1,-0.0712890625,signed_sum,True
+attribution_graph,ioi_0420,3,6, to,-1,0.0712890625,abs_sum,True
+attribution_graph,ioi_0420,3,7, the,-1,-0.0093994140625,signed_sum,True
+attribution_graph,ioi_0420,3,7, the,-1,0.0093994140625,abs_sum,True
+attribution_graph,ioi_0420,3,8, bank,-1,0.061279296875,signed_sum,True
+attribution_graph,ioi_0420,3,8, bank,-1,0.061279296875,abs_sum,True
+attribution_graph,ioi_0420,3,9,",",-1,0.008544921875,signed_sum,True
+attribution_graph,ioi_0420,3,9,",",-1,0.008544921875,abs_sum,True
+attribution_graph,ioi_0420,3,10, Ian,-1,-0.2333984375,signed_sum,True
+attribution_graph,ioi_0420,3,10, Ian,-1,0.2333984375,abs_sum,True
+attribution_graph,ioi_0420,3,11, gave,-1,-0.201171875,signed_sum,True
+attribution_graph,ioi_0420,3,11, gave,-1,0.201171875,abs_sum,True
+attribution_graph,ioi_0420,3,12, a,-1,-0.0299072265625,signed_sum,True
+attribution_graph,ioi_0420,3,12, a,-1,0.0299072265625,abs_sum,True
+attribution_graph,ioi_0420,3,13, book,-1,-0.03369140625,signed_sum,True
+attribution_graph,ioi_0420,3,13, book,-1,0.03369140625,abs_sum,True
+attribution_graph,ioi_0420,3,14, to,-1,-0.1064453125,signed_sum,True
+attribution_graph,ioi_0420,3,14, to,-1,0.1064453125,abs_sum,True
+attribution_graph,ioi_0420,4,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,ioi_0420,4,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,ioi_0420,4,1,After,-1,0.0120849609375,signed_sum,True
+attribution_graph,ioi_0420,4,1,After,-1,0.0120849609375,abs_sum,True
+attribution_graph,ioi_0420,4,2, Rose,-1,0.173828125,signed_sum,True
+attribution_graph,ioi_0420,4,2, Rose,-1,0.173828125,abs_sum,True
+attribution_graph,ioi_0420,4,3, and,-1,-0.0137939453125,signed_sum,True
+attribution_graph,ioi_0420,4,3, and,-1,0.0137939453125,abs_sum,True
+attribution_graph,ioi_0420,4,4, Ian,-1,-0.232421875,signed_sum,True
+attribution_graph,ioi_0420,4,4, Ian,-1,0.232421875,abs_sum,True
+attribution_graph,ioi_0420,4,5, went,-1,0.05126953125,signed_sum,True
+attribution_graph,ioi_0420,4,5, went,-1,0.05126953125,abs_sum,True
+attribution_graph,ioi_0420,4,6, to,-1,0.0267333984375,signed_sum,True
+attribution_graph,ioi_0420,4,6, to,-1,0.0267333984375,abs_sum,True
+attribution_graph,ioi_0420,4,7, the,-1,-0.0189208984375,signed_sum,True
+attribution_graph,ioi_0420,4,7, the,-1,0.0189208984375,abs_sum,True
+attribution_graph,ioi_0420,4,8, bank,-1,0.17578125,signed_sum,True
+attribution_graph,ioi_0420,4,8, bank,-1,0.17578125,abs_sum,True
+attribution_graph,ioi_0420,4,9,",",-1,0.18359375,signed_sum,True
+attribution_graph,ioi_0420,4,9,",",-1,0.18359375,abs_sum,True
+attribution_graph,ioi_0420,4,10, Ian,-1,0.259765625,signed_sum,True
+attribution_graph,ioi_0420,4,10, Ian,-1,0.259765625,abs_sum,True
+attribution_graph,ioi_0420,4,11, gave,-1,0.216796875,signed_sum,True
+attribution_graph,ioi_0420,4,11, gave,-1,0.216796875,abs_sum,True
+attribution_graph,ioi_0420,4,12, a,-1,0.08349609375,signed_sum,True
+attribution_graph,ioi_0420,4,12, a,-1,0.08349609375,abs_sum,True
+attribution_graph,ioi_0420,4,13, book,-1,-0.1044921875,signed_sum,True
+attribution_graph,ioi_0420,4,13, book,-1,0.1044921875,abs_sum,True
+attribution_graph,ioi_0420,4,14, to,-1,0.5390625,signed_sum,True
+attribution_graph,ioi_0420,4,14, to,-1,0.5390625,abs_sum,True
+attribution_graph,ioi_0420,5,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,ioi_0420,5,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,ioi_0420,5,1,After,-1,-0.004547119140625,signed_sum,True
+attribution_graph,ioi_0420,5,1,After,-1,0.004547119140625,abs_sum,True
+attribution_graph,ioi_0420,5,2, Rose,-1,0.057373046875,signed_sum,True
+attribution_graph,ioi_0420,5,2, Rose,-1,0.057373046875,abs_sum,True
+attribution_graph,ioi_0420,5,3, and,-1,0.390625,signed_sum,True
+attribution_graph,ioi_0420,5,3, and,-1,0.390625,abs_sum,True
+attribution_graph,ioi_0420,5,4, Ian,-1,-0.083984375,signed_sum,True
+attribution_graph,ioi_0420,5,4, Ian,-1,0.083984375,abs_sum,True
+attribution_graph,ioi_0420,5,5, went,-1,0.0299072265625,signed_sum,True
+attribution_graph,ioi_0420,5,5, went,-1,0.0299072265625,abs_sum,True
+attribution_graph,ioi_0420,5,6, to,-1,0.103515625,signed_sum,True
+attribution_graph,ioi_0420,5,6, to,-1,0.103515625,abs_sum,True
+attribution_graph,ioi_0420,5,7, the,-1,0.00848388671875,signed_sum,True
+attribution_graph,ioi_0420,5,7, the,-1,0.00848388671875,abs_sum,True
+attribution_graph,ioi_0420,5,8, bank,-1,0.003814697265625,signed_sum,True
+attribution_graph,ioi_0420,5,8, bank,-1,0.003814697265625,abs_sum,True
+attribution_graph,ioi_0420,5,9,",",-1,0.0693359375,signed_sum,True
+attribution_graph,ioi_0420,5,9,",",-1,0.0693359375,abs_sum,True
+attribution_graph,ioi_0420,5,10, Ian,-1,-0.0031280517578125,signed_sum,True
+attribution_graph,ioi_0420,5,10, Ian,-1,0.0031280517578125,abs_sum,True
+attribution_graph,ioi_0420,5,11, gave,-1,-0.052978515625,signed_sum,True
+attribution_graph,ioi_0420,5,11, gave,-1,0.052978515625,abs_sum,True
+attribution_graph,ioi_0420,5,12, a,-1,-0.0123291015625,signed_sum,True
+attribution_graph,ioi_0420,5,12, a,-1,0.0123291015625,abs_sum,True
+attribution_graph,ioi_0420,5,13, book,-1,0.1171875,signed_sum,True
+attribution_graph,ioi_0420,5,13, book,-1,0.1171875,abs_sum,True
+attribution_graph,ioi_0420,5,14, to,-1,0.162109375,signed_sum,True
+attribution_graph,ioi_0420,5,14, to,-1,0.162109375,abs_sum,True
+attribution_graph,ioi_0420,6,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,ioi_0420,6,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,ioi_0420,6,1,After,-1,0.034912109375,signed_sum,True
+attribution_graph,ioi_0420,6,1,After,-1,0.034912109375,abs_sum,True
+attribution_graph,ioi_0420,6,2, Rose,-1,0.63671875,signed_sum,True
+attribution_graph,ioi_0420,6,2, Rose,-1,0.63671875,abs_sum,True
+attribution_graph,ioi_0420,6,3, and,-1,-0.25,signed_sum,True
+attribution_graph,ioi_0420,6,3, and,-1,0.25,abs_sum,True
+attribution_graph,ioi_0420,6,4, Ian,-1,-0.2392578125,signed_sum,True
+attribution_graph,ioi_0420,6,4, Ian,-1,0.2392578125,abs_sum,True
+attribution_graph,ioi_0420,6,5, went,-1,-0.0732421875,signed_sum,True
+attribution_graph,ioi_0420,6,5, went,-1,0.0732421875,abs_sum,True
+attribution_graph,ioi_0420,6,6, to,-1,0.0849609375,signed_sum,True
+attribution_graph,ioi_0420,6,6, to,-1,0.0849609375,abs_sum,True
+attribution_graph,ioi_0420,6,7, the,-1,0.0218505859375,signed_sum,True
+attribution_graph,ioi_0420,6,7, the,-1,0.0218505859375,abs_sum,True
+attribution_graph,ioi_0420,6,8, bank,-1,-0.03173828125,signed_sum,True
+attribution_graph,ioi_0420,6,8, bank,-1,0.03173828125,abs_sum,True
+attribution_graph,ioi_0420,6,9,",",-1,0.0869140625,signed_sum,True
+attribution_graph,ioi_0420,6,9,",",-1,0.0869140625,abs_sum,True
+attribution_graph,ioi_0420,6,10, Ian,-1,-0.04248046875,signed_sum,True
+attribution_graph,ioi_0420,6,10, Ian,-1,0.04248046875,abs_sum,True
+attribution_graph,ioi_0420,6,11, gave,-1,-0.0152587890625,signed_sum,True
+attribution_graph,ioi_0420,6,11, gave,-1,0.0152587890625,abs_sum,True
+attribution_graph,ioi_0420,6,12, a,-1,-0.00567626953125,signed_sum,True
+attribution_graph,ioi_0420,6,12, a,-1,0.00567626953125,abs_sum,True
+attribution_graph,ioi_0420,6,13, book,-1,-0.11376953125,signed_sum,True
+attribution_graph,ioi_0420,6,13, book,-1,0.11376953125,abs_sum,True
+attribution_graph,ioi_0420,6,14, to,-1,0.01373291015625,signed_sum,True
+attribution_graph,ioi_0420,6,14, to,-1,0.01373291015625,abs_sum,True
+attribution_graph,ioi_0420,7,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,ioi_0420,7,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,ioi_0420,7,1,After,-1,0.0014801025390625,signed_sum,True
+attribution_graph,ioi_0420,7,1,After,-1,0.0014801025390625,abs_sum,True
+attribution_graph,ioi_0420,7,2, Rose,-1,0.1328125,signed_sum,True
+attribution_graph,ioi_0420,7,2, Rose,-1,0.1328125,abs_sum,True
+attribution_graph,ioi_0420,7,3, and,-1,-0.005401611328125,signed_sum,True
+attribution_graph,ioi_0420,7,3, and,-1,0.005401611328125,abs_sum,True
+attribution_graph,ioi_0420,7,4, Ian,-1,0.181640625,signed_sum,True
+attribution_graph,ioi_0420,7,4, Ian,-1,0.181640625,abs_sum,True
+attribution_graph,ioi_0420,7,5, went,-1,0.07666015625,signed_sum,True
+attribution_graph,ioi_0420,7,5, went,-1,0.07666015625,abs_sum,True
+attribution_graph,ioi_0420,7,6, to,-1,-0.035400390625,signed_sum,True
+attribution_graph,ioi_0420,7,6, to,-1,0.035400390625,abs_sum,True
+attribution_graph,ioi_0420,7,7, the,-1,-0.033447265625,signed_sum,True
+attribution_graph,ioi_0420,7,7, the,-1,0.033447265625,abs_sum,True
+attribution_graph,ioi_0420,7,8, bank,-1,0.05224609375,signed_sum,True
+attribution_graph,ioi_0420,7,8, bank,-1,0.05224609375,abs_sum,True
+attribution_graph,ioi_0420,7,9,",",-1,-0.0859375,signed_sum,True
+attribution_graph,ioi_0420,7,9,",",-1,0.0859375,abs_sum,True
+attribution_graph,ioi_0420,7,10, Ian,-1,-0.0218505859375,signed_sum,True
+attribution_graph,ioi_0420,7,10, Ian,-1,0.0218505859375,abs_sum,True
+attribution_graph,ioi_0420,7,11, gave,-1,-0.07275390625,signed_sum,True
+attribution_graph,ioi_0420,7,11, gave,-1,0.07275390625,abs_sum,True
+attribution_graph,ioi_0420,7,12, a,-1,0.0673828125,signed_sum,True
+attribution_graph,ioi_0420,7,12, a,-1,0.0673828125,abs_sum,True
+attribution_graph,ioi_0420,7,13, book,-1,0.06591796875,signed_sum,True
+attribution_graph,ioi_0420,7,13, book,-1,0.06591796875,abs_sum,True
+attribution_graph,ioi_0420,7,14, to,-1,-0.2158203125,signed_sum,True
+attribution_graph,ioi_0420,7,14, to,-1,0.2158203125,abs_sum,True
+attribution_graph,ioi_0420,8,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,ioi_0420,8,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,ioi_0420,8,1,After,-1,-0.0079345703125,signed_sum,True
+attribution_graph,ioi_0420,8,1,After,-1,0.0079345703125,abs_sum,True
+attribution_graph,ioi_0420,8,2, Rose,-1,0.244140625,signed_sum,True
+attribution_graph,ioi_0420,8,2, Rose,-1,0.244140625,abs_sum,True
+attribution_graph,ioi_0420,8,3, and,-1,-0.0194091796875,signed_sum,True
+attribution_graph,ioi_0420,8,3, and,-1,0.0194091796875,abs_sum,True
+attribution_graph,ioi_0420,8,4, Ian,-1,-0.005615234375,signed_sum,True
+attribution_graph,ioi_0420,8,4, Ian,-1,0.005615234375,abs_sum,True
+attribution_graph,ioi_0420,8,5, went,-1,0.00299072265625,signed_sum,True
+attribution_graph,ioi_0420,8,5, went,-1,0.00299072265625,abs_sum,True
+attribution_graph,ioi_0420,8,6, to,-1,-0.0113525390625,signed_sum,True
+attribution_graph,ioi_0420,8,6, to,-1,0.0113525390625,abs_sum,True
+attribution_graph,ioi_0420,8,7, the,-1,0.00933837890625,signed_sum,True
+attribution_graph,ioi_0420,8,7, the,-1,0.00933837890625,abs_sum,True
+attribution_graph,ioi_0420,8,8, bank,-1,0.1396484375,signed_sum,True
+attribution_graph,ioi_0420,8,8, bank,-1,0.1396484375,abs_sum,True
+attribution_graph,ioi_0420,8,9,",",-1,0.107421875,signed_sum,True
+attribution_graph,ioi_0420,8,9,",",-1,0.107421875,abs_sum,True
+attribution_graph,ioi_0420,8,10, Ian,-1,-0.033447265625,signed_sum,True
+attribution_graph,ioi_0420,8,10, Ian,-1,0.033447265625,abs_sum,True
+attribution_graph,ioi_0420,8,11, gave,-1,0.06005859375,signed_sum,True
+attribution_graph,ioi_0420,8,11, gave,-1,0.06005859375,abs_sum,True
+attribution_graph,ioi_0420,8,12, a,-1,-0.072265625,signed_sum,True
+attribution_graph,ioi_0420,8,12, a,-1,0.072265625,abs_sum,True
+attribution_graph,ioi_0420,8,13, book,-1,-0.11962890625,signed_sum,True
+attribution_graph,ioi_0420,8,13, book,-1,0.11962890625,abs_sum,True
+attribution_graph,ioi_0420,8,14, to,-1,0.06787109375,signed_sum,True
+attribution_graph,ioi_0420,8,14, to,-1,0.06787109375,abs_sum,True
+attribution_graph,ioi_0420,9,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,ioi_0420,9,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,ioi_0420,9,1,After,-1,0.00445556640625,signed_sum,True
+attribution_graph,ioi_0420,9,1,After,-1,0.00445556640625,abs_sum,True
+attribution_graph,ioi_0420,9,2, Rose,-1,0.04248046875,signed_sum,True
+attribution_graph,ioi_0420,9,2, Rose,-1,0.04248046875,abs_sum,True
+attribution_graph,ioi_0420,9,3, and,-1,-0.021484375,signed_sum,True
+attribution_graph,ioi_0420,9,3, and,-1,0.021484375,abs_sum,True
+attribution_graph,ioi_0420,9,4, Ian,-1,0.030517578125,signed_sum,True
+attribution_graph,ioi_0420,9,4, Ian,-1,0.030517578125,abs_sum,True
+attribution_graph,ioi_0420,9,5, went,-1,-0.0296630859375,signed_sum,True
+attribution_graph,ioi_0420,9,5, went,-1,0.0296630859375,abs_sum,True
+attribution_graph,ioi_0420,9,6, to,-1,-0.0152587890625,signed_sum,True
+attribution_graph,ioi_0420,9,6, to,-1,0.0152587890625,abs_sum,True
+attribution_graph,ioi_0420,9,7, the,-1,-0.039794921875,signed_sum,True
+attribution_graph,ioi_0420,9,7, the,-1,0.039794921875,abs_sum,True
+attribution_graph,ioi_0420,9,8, bank,-1,-0.1328125,signed_sum,True
+attribution_graph,ioi_0420,9,8, bank,-1,0.1328125,abs_sum,True
+attribution_graph,ioi_0420,9,9,",",-1,-0.275390625,signed_sum,True
+attribution_graph,ioi_0420,9,9,",",-1,0.275390625,abs_sum,True
+attribution_graph,ioi_0420,9,10, Ian,-1,-0.047607421875,signed_sum,True
+attribution_graph,ioi_0420,9,10, Ian,-1,0.047607421875,abs_sum,True
+attribution_graph,ioi_0420,9,11, gave,-1,-0.0869140625,signed_sum,True
+attribution_graph,ioi_0420,9,11, gave,-1,0.0869140625,abs_sum,True
+attribution_graph,ioi_0420,9,12, a,-1,-0.03271484375,signed_sum,True
+attribution_graph,ioi_0420,9,12, a,-1,0.03271484375,abs_sum,True
+attribution_graph,ioi_0420,9,13, book,-1,-0.035400390625,signed_sum,True
+attribution_graph,ioi_0420,9,13, book,-1,0.035400390625,abs_sum,True
+attribution_graph,ioi_0420,9,14, to,-1,-0.50390625,signed_sum,True
+attribution_graph,ioi_0420,9,14, to,-1,0.50390625,abs_sum,True
+attribution_graph,ioi_0420,10,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,ioi_0420,10,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,ioi_0420,10,1,After,-1,7.390975952148438e-05,signed_sum,True
+attribution_graph,ioi_0420,10,1,After,-1,7.390975952148438e-05,abs_sum,True
+attribution_graph,ioi_0420,10,2, Rose,-1,-0.189453125,signed_sum,True
+attribution_graph,ioi_0420,10,2, Rose,-1,0.189453125,abs_sum,True
+attribution_graph,ioi_0420,10,3, and,-1,-0.06689453125,signed_sum,True
+attribution_graph,ioi_0420,10,3, and,-1,0.06689453125,abs_sum,True
+attribution_graph,ioi_0420,10,4, Ian,-1,0.0211181640625,signed_sum,True
+attribution_graph,ioi_0420,10,4, Ian,-1,0.0211181640625,abs_sum,True
+attribution_graph,ioi_0420,10,5, went,-1,-0.12890625,signed_sum,True
+attribution_graph,ioi_0420,10,5, went,-1,0.12890625,abs_sum,True
+attribution_graph,ioi_0420,10,6, to,-1,-0.04736328125,signed_sum,True
+attribution_graph,ioi_0420,10,6, to,-1,0.04736328125,abs_sum,True
+attribution_graph,ioi_0420,10,7, the,-1,-0.01708984375,signed_sum,True
+attribution_graph,ioi_0420,10,7, the,-1,0.01708984375,abs_sum,True
+attribution_graph,ioi_0420,10,8, bank,-1,0.05126953125,signed_sum,True
+attribution_graph,ioi_0420,10,8, bank,-1,0.05126953125,abs_sum,True
+attribution_graph,ioi_0420,10,9,",",-1,0.171875,signed_sum,True
+attribution_graph,ioi_0420,10,9,",",-1,0.171875,abs_sum,True
+attribution_graph,ioi_0420,10,10, Ian,-1,0.01385498046875,signed_sum,True
+attribution_graph,ioi_0420,10,10, Ian,-1,0.01385498046875,abs_sum,True
+attribution_graph,ioi_0420,10,11, gave,-1,0.013671875,signed_sum,True
+attribution_graph,ioi_0420,10,11, gave,-1,0.013671875,abs_sum,True
+attribution_graph,ioi_0420,10,12, a,-1,0.047607421875,signed_sum,True
+attribution_graph,ioi_0420,10,12, a,-1,0.047607421875,abs_sum,True
+attribution_graph,ioi_0420,10,13, book,-1,-0.061767578125,signed_sum,True
+attribution_graph,ioi_0420,10,13, book,-1,0.061767578125,abs_sum,True
+attribution_graph,ioi_0420,10,14, to,-1,0.27734375,signed_sum,True
+attribution_graph,ioi_0420,10,14, to,-1,0.27734375,abs_sum,True
+attribution_graph,ioi_0420,11,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,ioi_0420,11,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,ioi_0420,11,1,After,-1,0.0010986328125,signed_sum,True
+attribution_graph,ioi_0420,11,1,After,-1,0.0010986328125,abs_sum,True
+attribution_graph,ioi_0420,11,2, Rose,-1,-0.044921875,signed_sum,True
+attribution_graph,ioi_0420,11,2, Rose,-1,0.044921875,abs_sum,True
+attribution_graph,ioi_0420,11,3, and,-1,0.06494140625,signed_sum,True
+attribution_graph,ioi_0420,11,3, and,-1,0.06494140625,abs_sum,True
+attribution_graph,ioi_0420,11,4, Ian,-1,0.050537109375,signed_sum,True
+attribution_graph,ioi_0420,11,4, Ian,-1,0.050537109375,abs_sum,True
+attribution_graph,ioi_0420,11,5, went,-1,0.031494140625,signed_sum,True
+attribution_graph,ioi_0420,11,5, went,-1,0.031494140625,abs_sum,True
+attribution_graph,ioi_0420,11,6, to,-1,0.031982421875,signed_sum,True
+attribution_graph,ioi_0420,11,6, to,-1,0.031982421875,abs_sum,True
+attribution_graph,ioi_0420,11,7, the,-1,0.005218505859375,signed_sum,True
+attribution_graph,ioi_0420,11,7, the,-1,0.005218505859375,abs_sum,True
+attribution_graph,ioi_0420,11,8, bank,-1,-0.038330078125,signed_sum,True
+attribution_graph,ioi_0420,11,8, bank,-1,0.038330078125,abs_sum,True
+attribution_graph,ioi_0420,11,9,",",-1,0.09228515625,signed_sum,True
+attribution_graph,ioi_0420,11,9,",",-1,0.09228515625,abs_sum,True
+attribution_graph,ioi_0420,11,10, Ian,-1,-0.1923828125,signed_sum,True
+attribution_graph,ioi_0420,11,10, Ian,-1,0.1923828125,abs_sum,True
+attribution_graph,ioi_0420,11,11, gave,-1,-0.06884765625,signed_sum,True
+attribution_graph,ioi_0420,11,11, gave,-1,0.06884765625,abs_sum,True
+attribution_graph,ioi_0420,11,12, a,-1,0.0181884765625,signed_sum,True
+attribution_graph,ioi_0420,11,12, a,-1,0.0181884765625,abs_sum,True
+attribution_graph,ioi_0420,11,13, book,-1,0.0654296875,signed_sum,True
+attribution_graph,ioi_0420,11,13, book,-1,0.0654296875,abs_sum,True
+attribution_graph,ioi_0420,11,14, to,-1,0.2060546875,signed_sum,True
+attribution_graph,ioi_0420,11,14, to,-1,0.2060546875,abs_sum,True
+attribution_graph,ioi_0420,12,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,ioi_0420,12,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,ioi_0420,12,1,After,-1,0.0020294189453125,signed_sum,True
+attribution_graph,ioi_0420,12,1,After,-1,0.0020294189453125,abs_sum,True
+attribution_graph,ioi_0420,12,2, Rose,-1,0.09912109375,signed_sum,True
+attribution_graph,ioi_0420,12,2, Rose,-1,0.09912109375,abs_sum,True
+attribution_graph,ioi_0420,12,3, and,-1,0.1171875,signed_sum,True
+attribution_graph,ioi_0420,12,3, and,-1,0.1171875,abs_sum,True
+attribution_graph,ioi_0420,12,4, Ian,-1,-0.08203125,signed_sum,True
+attribution_graph,ioi_0420,12,4, Ian,-1,0.08203125,abs_sum,True
+attribution_graph,ioi_0420,12,5, went,-1,0.01531982421875,signed_sum,True
+attribution_graph,ioi_0420,12,5, went,-1,0.01531982421875,abs_sum,True
+attribution_graph,ioi_0420,12,6, to,-1,0.00482177734375,signed_sum,True
+attribution_graph,ioi_0420,12,6, to,-1,0.00482177734375,abs_sum,True
+attribution_graph,ioi_0420,12,7, the,-1,0.00921630859375,signed_sum,True
+attribution_graph,ioi_0420,12,7, the,-1,0.00921630859375,abs_sum,True
+attribution_graph,ioi_0420,12,8, bank,-1,-0.04833984375,signed_sum,True
+attribution_graph,ioi_0420,12,8, bank,-1,0.04833984375,abs_sum,True
+attribution_graph,ioi_0420,12,9,",",-1,0.154296875,signed_sum,True
+attribution_graph,ioi_0420,12,9,",",-1,0.154296875,abs_sum,True
+attribution_graph,ioi_0420,12,10, Ian,-1,0.384765625,signed_sum,True
+attribution_graph,ioi_0420,12,10, Ian,-1,0.384765625,abs_sum,True
+attribution_graph,ioi_0420,12,11, gave,-1,0.04052734375,signed_sum,True
+attribution_graph,ioi_0420,12,11, gave,-1,0.04052734375,abs_sum,True
+attribution_graph,ioi_0420,12,12, a,-1,0.01177978515625,signed_sum,True
+attribution_graph,ioi_0420,12,12, a,-1,0.01177978515625,abs_sum,True
+attribution_graph,ioi_0420,12,13, book,-1,-0.050048828125,signed_sum,True
+attribution_graph,ioi_0420,12,13, book,-1,0.050048828125,abs_sum,True
+attribution_graph,ioi_0420,12,14, to,-1,-0.130859375,signed_sum,True
+attribution_graph,ioi_0420,12,14, to,-1,0.130859375,abs_sum,True
+attribution_graph,ioi_0420,13,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,ioi_0420,13,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,ioi_0420,13,1,After,-1,0.0038604736328125,signed_sum,True
+attribution_graph,ioi_0420,13,1,After,-1,0.0038604736328125,abs_sum,True
+attribution_graph,ioi_0420,13,2, Rose,-1,0.06494140625,signed_sum,True
+attribution_graph,ioi_0420,13,2, Rose,-1,0.06494140625,abs_sum,True
+attribution_graph,ioi_0420,13,3, and,-1,-0.11767578125,signed_sum,True
+attribution_graph,ioi_0420,13,3, and,-1,0.11767578125,abs_sum,True
+attribution_graph,ioi_0420,13,4, Ian,-1,0.12890625,signed_sum,True
+attribution_graph,ioi_0420,13,4, Ian,-1,0.12890625,abs_sum,True
+attribution_graph,ioi_0420,13,5, went,-1,-0.04443359375,signed_sum,True
+attribution_graph,ioi_0420,13,5, went,-1,0.04443359375,abs_sum,True
+attribution_graph,ioi_0420,13,6, to,-1,-0.011474609375,signed_sum,True
+attribution_graph,ioi_0420,13,6, to,-1,0.011474609375,abs_sum,True
+attribution_graph,ioi_0420,13,7, the,-1,-0.01031494140625,signed_sum,True
+attribution_graph,ioi_0420,13,7, the,-1,0.01031494140625,abs_sum,True
+attribution_graph,ioi_0420,13,8, bank,-1,-0.068359375,signed_sum,True
+attribution_graph,ioi_0420,13,8, bank,-1,0.068359375,abs_sum,True
+attribution_graph,ioi_0420,13,9,",",-1,0.19921875,signed_sum,True
+attribution_graph,ioi_0420,13,9,",",-1,0.19921875,abs_sum,True
+attribution_graph,ioi_0420,13,10, Ian,-1,-0.2314453125,signed_sum,True
+attribution_graph,ioi_0420,13,10, Ian,-1,0.2314453125,abs_sum,True
+attribution_graph,ioi_0420,13,11, gave,-1,0.1025390625,signed_sum,True
+attribution_graph,ioi_0420,13,11, gave,-1,0.1025390625,abs_sum,True
+attribution_graph,ioi_0420,13,12, a,-1,-0.025146484375,signed_sum,True
+attribution_graph,ioi_0420,13,12, a,-1,0.025146484375,abs_sum,True
+attribution_graph,ioi_0420,13,13, book,-1,0.02001953125,signed_sum,True
+attribution_graph,ioi_0420,13,13, book,-1,0.02001953125,abs_sum,True
+attribution_graph,ioi_0420,13,14, to,-1,0.30859375,signed_sum,True
+attribution_graph,ioi_0420,13,14, to,-1,0.30859375,abs_sum,True
+attribution_graph,ioi_0420,14,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,ioi_0420,14,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,ioi_0420,14,1,After,-1,-0.00836181640625,signed_sum,True
+attribution_graph,ioi_0420,14,1,After,-1,0.00836181640625,abs_sum,True
+attribution_graph,ioi_0420,14,2, Rose,-1,0.72265625,signed_sum,True
+attribution_graph,ioi_0420,14,2, Rose,-1,0.72265625,abs_sum,True
+attribution_graph,ioi_0420,14,3, and,-1,0.0146484375,signed_sum,True
+attribution_graph,ioi_0420,14,3, and,-1,0.0146484375,abs_sum,True
+attribution_graph,ioi_0420,14,4, Ian,-1,-0.126953125,signed_sum,True
+attribution_graph,ioi_0420,14,4, Ian,-1,0.126953125,abs_sum,True
+attribution_graph,ioi_0420,14,5, went,-1,0.039306640625,signed_sum,True
+attribution_graph,ioi_0420,14,5, went,-1,0.039306640625,abs_sum,True
+attribution_graph,ioi_0420,14,6, to,-1,0.01007080078125,signed_sum,True
+attribution_graph,ioi_0420,14,6, to,-1,0.01007080078125,abs_sum,True
+attribution_graph,ioi_0420,14,7, the,-1,0.01129150390625,signed_sum,True
+attribution_graph,ioi_0420,14,7, the,-1,0.01129150390625,abs_sum,True
+attribution_graph,ioi_0420,14,8, bank,-1,-0.040771484375,signed_sum,True
+attribution_graph,ioi_0420,14,8, bank,-1,0.040771484375,abs_sum,True
+attribution_graph,ioi_0420,14,9,",",-1,-0.2001953125,signed_sum,True
+attribution_graph,ioi_0420,14,9,",",-1,0.2001953125,abs_sum,True
+attribution_graph,ioi_0420,14,10, Ian,-1,-0.41796875,signed_sum,True
+attribution_graph,ioi_0420,14,10, Ian,-1,0.41796875,abs_sum,True
+attribution_graph,ioi_0420,14,11, gave,-1,0.005523681640625,signed_sum,True
+attribution_graph,ioi_0420,14,11, gave,-1,0.005523681640625,abs_sum,True
+attribution_graph,ioi_0420,14,12, a,-1,-0.0089111328125,signed_sum,True
+attribution_graph,ioi_0420,14,12, a,-1,0.0089111328125,abs_sum,True
+attribution_graph,ioi_0420,14,13, book,-1,0.060791015625,signed_sum,True
+attribution_graph,ioi_0420,14,13, book,-1,0.060791015625,abs_sum,True
+attribution_graph,ioi_0420,14,14, to,-1,-0.8671875,signed_sum,True
+attribution_graph,ioi_0420,14,14, to,-1,0.8671875,abs_sum,True
+attribution_graph,ioi_0420,15,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,ioi_0420,15,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,ioi_0420,15,1,After,-1,0.000881195068359375,signed_sum,True
+attribution_graph,ioi_0420,15,1,After,-1,0.000881195068359375,abs_sum,True
+attribution_graph,ioi_0420,15,2, Rose,-1,0.07568359375,signed_sum,True
+attribution_graph,ioi_0420,15,2, Rose,-1,0.07568359375,abs_sum,True
+attribution_graph,ioi_0420,15,3, and,-1,-0.140625,signed_sum,True
+attribution_graph,ioi_0420,15,3, and,-1,0.140625,abs_sum,True
+attribution_graph,ioi_0420,15,4, Ian,-1,-0.03564453125,signed_sum,True
+attribution_graph,ioi_0420,15,4, Ian,-1,0.03564453125,abs_sum,True
+attribution_graph,ioi_0420,15,5, went,-1,-0.027587890625,signed_sum,True
+attribution_graph,ioi_0420,15,5, went,-1,0.027587890625,abs_sum,True
+attribution_graph,ioi_0420,15,6, to,-1,-0.01434326171875,signed_sum,True
+attribution_graph,ioi_0420,15,6, to,-1,0.01434326171875,abs_sum,True
+attribution_graph,ioi_0420,15,7, the,-1,-0.01190185546875,signed_sum,True
+attribution_graph,ioi_0420,15,7, the,-1,0.01190185546875,abs_sum,True
+attribution_graph,ioi_0420,15,8, bank,-1,-0.03466796875,signed_sum,True
+attribution_graph,ioi_0420,15,8, bank,-1,0.03466796875,abs_sum,True
+attribution_graph,ioi_0420,15,9,",",-1,-0.1513671875,signed_sum,True
+attribution_graph,ioi_0420,15,9,",",-1,0.1513671875,abs_sum,True
+attribution_graph,ioi_0420,15,10, Ian,-1,0.158203125,signed_sum,True
+attribution_graph,ioi_0420,15,10, Ian,-1,0.158203125,abs_sum,True
+attribution_graph,ioi_0420,15,11, gave,-1,0.022216796875,signed_sum,True
+attribution_graph,ioi_0420,15,11, gave,-1,0.022216796875,abs_sum,True
+attribution_graph,ioi_0420,15,12, a,-1,0.01226806640625,signed_sum,True
+attribution_graph,ioi_0420,15,12, a,-1,0.01226806640625,abs_sum,True
+attribution_graph,ioi_0420,15,13, book,-1,-0.032470703125,signed_sum,True
+attribution_graph,ioi_0420,15,13, book,-1,0.032470703125,abs_sum,True
+attribution_graph,ioi_0420,15,14, to,-1,-0.267578125,signed_sum,True
+attribution_graph,ioi_0420,15,14, to,-1,0.267578125,abs_sum,True
+attribution_graph,ioi_0420,16,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,ioi_0420,16,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,ioi_0420,16,1,After,-1,-0.0026092529296875,signed_sum,True
+attribution_graph,ioi_0420,16,1,After,-1,0.0026092529296875,abs_sum,True
+attribution_graph,ioi_0420,16,2, Rose,-1,0.361328125,signed_sum,True
+attribution_graph,ioi_0420,16,2, Rose,-1,0.361328125,abs_sum,True
+attribution_graph,ioi_0420,16,3, and,-1,-0.1650390625,signed_sum,True
+attribution_graph,ioi_0420,16,3, and,-1,0.1650390625,abs_sum,True
+attribution_graph,ioi_0420,16,4, Ian,-1,0.0654296875,signed_sum,True
+attribution_graph,ioi_0420,16,4, Ian,-1,0.0654296875,abs_sum,True
+attribution_graph,ioi_0420,16,5, went,-1,-0.0096435546875,signed_sum,True
+attribution_graph,ioi_0420,16,5, went,-1,0.0096435546875,abs_sum,True
+attribution_graph,ioi_0420,16,6, to,-1,0.0038299560546875,signed_sum,True
+attribution_graph,ioi_0420,16,6, to,-1,0.0038299560546875,abs_sum,True
+attribution_graph,ioi_0420,16,7, the,-1,0.00787353515625,signed_sum,True
+attribution_graph,ioi_0420,16,7, the,-1,0.00787353515625,abs_sum,True
+attribution_graph,ioi_0420,16,8, bank,-1,-0.0101318359375,signed_sum,True
+attribution_graph,ioi_0420,16,8, bank,-1,0.0101318359375,abs_sum,True
+attribution_graph,ioi_0420,16,9,",",-1,-0.2041015625,signed_sum,True
+attribution_graph,ioi_0420,16,9,",",-1,0.2041015625,abs_sum,True
+attribution_graph,ioi_0420,16,10, Ian,-1,-0.07763671875,signed_sum,True
+attribution_graph,ioi_0420,16,10, Ian,-1,0.07763671875,abs_sum,True
+attribution_graph,ioi_0420,16,11, gave,-1,-0.134765625,signed_sum,True
+attribution_graph,ioi_0420,16,11, gave,-1,0.134765625,abs_sum,True
+attribution_graph,ioi_0420,16,12, a,-1,0.00286865234375,signed_sum,True
+attribution_graph,ioi_0420,16,12, a,-1,0.00286865234375,abs_sum,True
+attribution_graph,ioi_0420,16,13, book,-1,-0.1220703125,signed_sum,True
+attribution_graph,ioi_0420,16,13, book,-1,0.1220703125,abs_sum,True
+attribution_graph,ioi_0420,16,14, to,-1,-0.376953125,signed_sum,True
+attribution_graph,ioi_0420,16,14, to,-1,0.376953125,abs_sum,True
+attribution_graph,ioi_0420,17,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,ioi_0420,17,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,ioi_0420,17,1,After,-1,0.00160980224609375,signed_sum,True
+attribution_graph,ioi_0420,17,1,After,-1,0.00160980224609375,abs_sum,True
+attribution_graph,ioi_0420,17,2, Rose,-1,0.158203125,signed_sum,True
+attribution_graph,ioi_0420,17,2, Rose,-1,0.158203125,abs_sum,True
+attribution_graph,ioi_0420,17,3, and,-1,-0.11572265625,signed_sum,True
+attribution_graph,ioi_0420,17,3, and,-1,0.11572265625,abs_sum,True
+attribution_graph,ioi_0420,17,4, Ian,-1,0.0673828125,signed_sum,True
+attribution_graph,ioi_0420,17,4, Ian,-1,0.0673828125,abs_sum,True
+attribution_graph,ioi_0420,17,5, went,-1,-0.008056640625,signed_sum,True
+attribution_graph,ioi_0420,17,5, went,-1,0.008056640625,abs_sum,True
+attribution_graph,ioi_0420,17,6, to,-1,-0.0036773681640625,signed_sum,True
+attribution_graph,ioi_0420,17,6, to,-1,0.0036773681640625,abs_sum,True
+attribution_graph,ioi_0420,17,7, the,-1,-1.9669532775878906e-05,signed_sum,True
+attribution_graph,ioi_0420,17,7, the,-1,1.9669532775878906e-05,abs_sum,True
+attribution_graph,ioi_0420,17,8, bank,-1,0.020263671875,signed_sum,True
+attribution_graph,ioi_0420,17,8, bank,-1,0.020263671875,abs_sum,True
+attribution_graph,ioi_0420,17,9,",",-1,0.51953125,signed_sum,True
+attribution_graph,ioi_0420,17,9,",",-1,0.51953125,abs_sum,True
+attribution_graph,ioi_0420,17,10, Ian,-1,0.45703125,signed_sum,True
+attribution_graph,ioi_0420,17,10, Ian,-1,0.45703125,abs_sum,True
+attribution_graph,ioi_0420,17,11, gave,-1,0.125,signed_sum,True
+attribution_graph,ioi_0420,17,11, gave,-1,0.125,abs_sum,True
+attribution_graph,ioi_0420,17,12, a,-1,0.012451171875,signed_sum,True
+attribution_graph,ioi_0420,17,12, a,-1,0.012451171875,abs_sum,True
+attribution_graph,ioi_0420,17,13, book,-1,-0.007720947265625,signed_sum,True
+attribution_graph,ioi_0420,17,13, book,-1,0.007720947265625,abs_sum,True
+attribution_graph,ioi_0420,17,14, to,-1,-0.07373046875,signed_sum,True
+attribution_graph,ioi_0420,17,14, to,-1,0.07373046875,abs_sum,True
+attribution_graph,ioi_0420,18,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,ioi_0420,18,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,ioi_0420,18,1,After,-1,-0.00016498565673828125,signed_sum,True
+attribution_graph,ioi_0420,18,1,After,-1,0.00016498565673828125,abs_sum,True
+attribution_graph,ioi_0420,18,2, Rose,-1,0.5625,signed_sum,True
+attribution_graph,ioi_0420,18,2, Rose,-1,0.5625,abs_sum,True
+attribution_graph,ioi_0420,18,3, and,-1,-0.166015625,signed_sum,True
+attribution_graph,ioi_0420,18,3, and,-1,0.166015625,abs_sum,True
+attribution_graph,ioi_0420,18,4, Ian,-1,-0.1708984375,signed_sum,True
+attribution_graph,ioi_0420,18,4, Ian,-1,0.1708984375,abs_sum,True
+attribution_graph,ioi_0420,18,5, went,-1,0.003936767578125,signed_sum,True
+attribution_graph,ioi_0420,18,5, went,-1,0.003936767578125,abs_sum,True
+attribution_graph,ioi_0420,18,6, to,-1,0.005859375,signed_sum,True
+attribution_graph,ioi_0420,18,6, to,-1,0.005859375,abs_sum,True
+attribution_graph,ioi_0420,18,7, the,-1,0.01611328125,signed_sum,True
+attribution_graph,ioi_0420,18,7, the,-1,0.01611328125,abs_sum,True
+attribution_graph,ioi_0420,18,8, bank,-1,0.008544921875,signed_sum,True
+attribution_graph,ioi_0420,18,8, bank,-1,0.008544921875,abs_sum,True
+attribution_graph,ioi_0420,18,9,",",-1,-0.34375,signed_sum,True
+attribution_graph,ioi_0420,18,9,",",-1,0.34375,abs_sum,True
+attribution_graph,ioi_0420,18,10, Ian,-1,0.197265625,signed_sum,True
+attribution_graph,ioi_0420,18,10, Ian,-1,0.197265625,abs_sum,True
+attribution_graph,ioi_0420,18,11, gave,-1,-0.138671875,signed_sum,True
+attribution_graph,ioi_0420,18,11, gave,-1,0.138671875,abs_sum,True
+attribution_graph,ioi_0420,18,12, a,-1,-0.008056640625,signed_sum,True
+attribution_graph,ioi_0420,18,12, a,-1,0.008056640625,abs_sum,True
+attribution_graph,ioi_0420,18,13, book,-1,-0.0478515625,signed_sum,True
+attribution_graph,ioi_0420,18,13, book,-1,0.0478515625,abs_sum,True
+attribution_graph,ioi_0420,18,14, to,-1,-1.109375,signed_sum,True
+attribution_graph,ioi_0420,18,14, to,-1,1.109375,abs_sum,True
+attribution_graph,ioi_0420,19,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,ioi_0420,19,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,ioi_0420,19,1,After,-1,-0.000728607177734375,signed_sum,True
+attribution_graph,ioi_0420,19,1,After,-1,0.000728607177734375,abs_sum,True
+attribution_graph,ioi_0420,19,2, Rose,-1,0.435546875,signed_sum,True
+attribution_graph,ioi_0420,19,2, Rose,-1,0.435546875,abs_sum,True
+attribution_graph,ioi_0420,19,3, and,-1,-0.1904296875,signed_sum,True
+attribution_graph,ioi_0420,19,3, and,-1,0.1904296875,abs_sum,True
+attribution_graph,ioi_0420,19,4, Ian,-1,-0.00909423828125,signed_sum,True
+attribution_graph,ioi_0420,19,4, Ian,-1,0.00909423828125,abs_sum,True
+attribution_graph,ioi_0420,19,5, went,-1,0.00543212890625,signed_sum,True
+attribution_graph,ioi_0420,19,5, went,-1,0.00543212890625,abs_sum,True
+attribution_graph,ioi_0420,19,6, to,-1,0.004608154296875,signed_sum,True
+attribution_graph,ioi_0420,19,6, to,-1,0.004608154296875,abs_sum,True
+attribution_graph,ioi_0420,19,7, the,-1,0.01019287109375,signed_sum,True
+attribution_graph,ioi_0420,19,7, the,-1,0.01019287109375,abs_sum,True
+attribution_graph,ioi_0420,19,8, bank,-1,0.01324462890625,signed_sum,True
+attribution_graph,ioi_0420,19,8, bank,-1,0.01324462890625,abs_sum,True
+attribution_graph,ioi_0420,19,9,",",-1,-0.01007080078125,signed_sum,True
+attribution_graph,ioi_0420,19,9,",",-1,0.01007080078125,abs_sum,True
+attribution_graph,ioi_0420,19,10, Ian,-1,-0.0439453125,signed_sum,True
+attribution_graph,ioi_0420,19,10, Ian,-1,0.0439453125,abs_sum,True
+attribution_graph,ioi_0420,19,11, gave,-1,-0.08447265625,signed_sum,True
+attribution_graph,ioi_0420,19,11, gave,-1,0.08447265625,abs_sum,True
+attribution_graph,ioi_0420,19,12, a,-1,0.00927734375,signed_sum,True
+attribution_graph,ioi_0420,19,12, a,-1,0.00927734375,abs_sum,True
+attribution_graph,ioi_0420,19,13, book,-1,-0.029541015625,signed_sum,True
+attribution_graph,ioi_0420,19,13, book,-1,0.029541015625,abs_sum,True
+attribution_graph,ioi_0420,19,14, to,-1,-0.93359375,signed_sum,True
+attribution_graph,ioi_0420,19,14, to,-1,0.93359375,abs_sum,True
+attribution_graph,ioi_0420,20,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,ioi_0420,20,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,ioi_0420,20,1,After,-1,0.0003185272216796875,signed_sum,True
+attribution_graph,ioi_0420,20,1,After,-1,0.0003185272216796875,abs_sum,True
+attribution_graph,ioi_0420,20,2, Rose,-1,0.66015625,signed_sum,True
+attribution_graph,ioi_0420,20,2, Rose,-1,0.66015625,abs_sum,True
+attribution_graph,ioi_0420,20,3, and,-1,-0.09375,signed_sum,True
+attribution_graph,ioi_0420,20,3, and,-1,0.09375,abs_sum,True
+attribution_graph,ioi_0420,20,4, Ian,-1,-0.0634765625,signed_sum,True
+attribution_graph,ioi_0420,20,4, Ian,-1,0.0634765625,abs_sum,True
+attribution_graph,ioi_0420,20,5, went,-1,-0.0033416748046875,signed_sum,True
+attribution_graph,ioi_0420,20,5, went,-1,0.0033416748046875,abs_sum,True
+attribution_graph,ioi_0420,20,6, to,-1,0.002777099609375,signed_sum,True
+attribution_graph,ioi_0420,20,6, to,-1,0.002777099609375,abs_sum,True
+attribution_graph,ioi_0420,20,7, the,-1,-0.0004558563232421875,signed_sum,True
+attribution_graph,ioi_0420,20,7, the,-1,0.0004558563232421875,abs_sum,True
+attribution_graph,ioi_0420,20,8, bank,-1,-0.006683349609375,signed_sum,True
+attribution_graph,ioi_0420,20,8, bank,-1,0.006683349609375,abs_sum,True
+attribution_graph,ioi_0420,20,9,",",-1,-0.0296630859375,signed_sum,True
+attribution_graph,ioi_0420,20,9,",",-1,0.0296630859375,abs_sum,True
+attribution_graph,ioi_0420,20,10, Ian,-1,0.0380859375,signed_sum,True
+attribution_graph,ioi_0420,20,10, Ian,-1,0.0380859375,abs_sum,True
+attribution_graph,ioi_0420,20,11, gave,-1,-0.0076904296875,signed_sum,True
+attribution_graph,ioi_0420,20,11, gave,-1,0.0076904296875,abs_sum,True
+attribution_graph,ioi_0420,20,12, a,-1,0.0019989013671875,signed_sum,True
+attribution_graph,ioi_0420,20,12, a,-1,0.0019989013671875,abs_sum,True
+attribution_graph,ioi_0420,20,13, book,-1,-0.01324462890625,signed_sum,True
+attribution_graph,ioi_0420,20,13, book,-1,0.01324462890625,abs_sum,True
+attribution_graph,ioi_0420,20,14, to,-1,0.162109375,signed_sum,True
+attribution_graph,ioi_0420,20,14, to,-1,0.162109375,abs_sum,True
+attribution_graph,ioi_0420,21,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,ioi_0420,21,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,ioi_0420,21,1,After,-1,0.0008087158203125,signed_sum,True
+attribution_graph,ioi_0420,21,1,After,-1,0.0008087158203125,abs_sum,True
+attribution_graph,ioi_0420,21,2, Rose,-1,0.59375,signed_sum,True
+attribution_graph,ioi_0420,21,2, Rose,-1,0.59375,abs_sum,True
+attribution_graph,ioi_0420,21,3, and,-1,-0.08349609375,signed_sum,True
+attribution_graph,ioi_0420,21,3, and,-1,0.08349609375,abs_sum,True
+attribution_graph,ioi_0420,21,4, Ian,-1,0.005706787109375,signed_sum,True
+attribution_graph,ioi_0420,21,4, Ian,-1,0.005706787109375,abs_sum,True
+attribution_graph,ioi_0420,21,5, went,-1,-0.00112152099609375,signed_sum,True
+attribution_graph,ioi_0420,21,5, went,-1,0.00112152099609375,abs_sum,True
+attribution_graph,ioi_0420,21,6, to,-1,-0.0020751953125,signed_sum,True
+attribution_graph,ioi_0420,21,6, to,-1,0.0020751953125,abs_sum,True
+attribution_graph,ioi_0420,21,7, the,-1,-0.008544921875,signed_sum,True
+attribution_graph,ioi_0420,21,7, the,-1,0.008544921875,abs_sum,True
+attribution_graph,ioi_0420,21,8, bank,-1,0.002410888671875,signed_sum,True
+attribution_graph,ioi_0420,21,8, bank,-1,0.002410888671875,abs_sum,True
+attribution_graph,ioi_0420,21,9,",",-1,-0.1240234375,signed_sum,True
+attribution_graph,ioi_0420,21,9,",",-1,0.1240234375,abs_sum,True
+attribution_graph,ioi_0420,21,10, Ian,-1,0.11962890625,signed_sum,True
+attribution_graph,ioi_0420,21,10, Ian,-1,0.11962890625,abs_sum,True
+attribution_graph,ioi_0420,21,11, gave,-1,0.01953125,signed_sum,True
+attribution_graph,ioi_0420,21,11, gave,-1,0.01953125,abs_sum,True
+attribution_graph,ioi_0420,21,12, a,-1,0.004425048828125,signed_sum,True
+attribution_graph,ioi_0420,21,12, a,-1,0.004425048828125,abs_sum,True
+attribution_graph,ioi_0420,21,13, book,-1,-0.004180908203125,signed_sum,True
+attribution_graph,ioi_0420,21,13, book,-1,0.004180908203125,abs_sum,True
+attribution_graph,ioi_0420,21,14, to,-1,-0.2294921875,signed_sum,True
+attribution_graph,ioi_0420,21,14, to,-1,0.2294921875,abs_sum,True
+attribution_graph,ioi_0420,22,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,ioi_0420,22,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,ioi_0420,22,1,After,-1,-0.0003223419189453125,signed_sum,True
+attribution_graph,ioi_0420,22,1,After,-1,0.0003223419189453125,abs_sum,True
+attribution_graph,ioi_0420,22,2, Rose,-1,0.10400390625,signed_sum,True
+attribution_graph,ioi_0420,22,2, Rose,-1,0.10400390625,abs_sum,True
+attribution_graph,ioi_0420,22,3, and,-1,-0.02978515625,signed_sum,True
+attribution_graph,ioi_0420,22,3, and,-1,0.02978515625,abs_sum,True
+attribution_graph,ioi_0420,22,4, Ian,-1,-0.01556396484375,signed_sum,True
+attribution_graph,ioi_0420,22,4, Ian,-1,0.01556396484375,abs_sum,True
+attribution_graph,ioi_0420,22,5, went,-1,0.004058837890625,signed_sum,True
+attribution_graph,ioi_0420,22,5, went,-1,0.004058837890625,abs_sum,True
+attribution_graph,ioi_0420,22,6, to,-1,-0.00018596649169921875,signed_sum,True
+attribution_graph,ioi_0420,22,6, to,-1,0.00018596649169921875,abs_sum,True
+attribution_graph,ioi_0420,22,7, the,-1,0.00244140625,signed_sum,True
+attribution_graph,ioi_0420,22,7, the,-1,0.00244140625,abs_sum,True
+attribution_graph,ioi_0420,22,8, bank,-1,-0.00130462646484375,signed_sum,True
+attribution_graph,ioi_0420,22,8, bank,-1,0.00130462646484375,abs_sum,True
+attribution_graph,ioi_0420,22,9,",",-1,-0.0230712890625,signed_sum,True
+attribution_graph,ioi_0420,22,9,",",-1,0.0230712890625,abs_sum,True
+attribution_graph,ioi_0420,22,10, Ian,-1,0.05126953125,signed_sum,True
+attribution_graph,ioi_0420,22,10, Ian,-1,0.05126953125,abs_sum,True
+attribution_graph,ioi_0420,22,11, gave,-1,-0.0986328125,signed_sum,True
+attribution_graph,ioi_0420,22,11, gave,-1,0.0986328125,abs_sum,True
+attribution_graph,ioi_0420,22,12, a,-1,0.00860595703125,signed_sum,True
+attribution_graph,ioi_0420,22,12, a,-1,0.00860595703125,abs_sum,True
+attribution_graph,ioi_0420,22,13, book,-1,-0.004730224609375,signed_sum,True
+attribution_graph,ioi_0420,22,13, book,-1,0.004730224609375,abs_sum,True
+attribution_graph,ioi_0420,22,14, to,-1,-1.03125,signed_sum,True
+attribution_graph,ioi_0420,22,14, to,-1,1.03125,abs_sum,True
+attribution_graph,ioi_0420,23,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,ioi_0420,23,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,ioi_0420,23,1,After,-1,0.0005340576171875,signed_sum,True
+attribution_graph,ioi_0420,23,1,After,-1,0.0005340576171875,abs_sum,True
+attribution_graph,ioi_0420,23,2, Rose,-1,0.01519775390625,signed_sum,True
+attribution_graph,ioi_0420,23,2, Rose,-1,0.01519775390625,abs_sum,True
+attribution_graph,ioi_0420,23,3, and,-1,0.115234375,signed_sum,True
+attribution_graph,ioi_0420,23,3, and,-1,0.115234375,abs_sum,True
+attribution_graph,ioi_0420,23,4, Ian,-1,0.0216064453125,signed_sum,True
+attribution_graph,ioi_0420,23,4, Ian,-1,0.0216064453125,abs_sum,True
+attribution_graph,ioi_0420,23,5, went,-1,0.0002460479736328125,signed_sum,True
+attribution_graph,ioi_0420,23,5, went,-1,0.0002460479736328125,abs_sum,True
+attribution_graph,ioi_0420,23,6, to,-1,0.000232696533203125,signed_sum,True
+attribution_graph,ioi_0420,23,6, to,-1,0.000232696533203125,abs_sum,True
+attribution_graph,ioi_0420,23,7, the,-1,0.004364013671875,signed_sum,True
+attribution_graph,ioi_0420,23,7, the,-1,0.004364013671875,abs_sum,True
+attribution_graph,ioi_0420,23,8, bank,-1,-0.007568359375,signed_sum,True
+attribution_graph,ioi_0420,23,8, bank,-1,0.007568359375,abs_sum,True
+attribution_graph,ioi_0420,23,9,",",-1,-0.0615234375,signed_sum,True
+attribution_graph,ioi_0420,23,9,",",-1,0.0615234375,abs_sum,True
+attribution_graph,ioi_0420,23,10, Ian,-1,0.0380859375,signed_sum,True
+attribution_graph,ioi_0420,23,10, Ian,-1,0.0380859375,abs_sum,True
+attribution_graph,ioi_0420,23,11, gave,-1,0.01611328125,signed_sum,True
+attribution_graph,ioi_0420,23,11, gave,-1,0.01611328125,abs_sum,True
+attribution_graph,ioi_0420,23,12, a,-1,0.005096435546875,signed_sum,True
+attribution_graph,ioi_0420,23,12, a,-1,0.005096435546875,abs_sum,True
+attribution_graph,ioi_0420,23,13, book,-1,-0.000431060791015625,signed_sum,True
+attribution_graph,ioi_0420,23,13, book,-1,0.000431060791015625,abs_sum,True
+attribution_graph,ioi_0420,23,14, to,-1,-0.0390625,signed_sum,True
+attribution_graph,ioi_0420,23,14, to,-1,0.0390625,abs_sum,True
+attribution_graph,ioi_0420,24,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,ioi_0420,24,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,ioi_0420,24,1,After,-1,-0.000782012939453125,signed_sum,True
+attribution_graph,ioi_0420,24,1,After,-1,0.000782012939453125,abs_sum,True
+attribution_graph,ioi_0420,24,2, Rose,-1,0.025390625,signed_sum,True
+attribution_graph,ioi_0420,24,2, Rose,-1,0.025390625,abs_sum,True
+attribution_graph,ioi_0420,24,3, and,-1,0.10400390625,signed_sum,True
+attribution_graph,ioi_0420,24,3, and,-1,0.10400390625,abs_sum,True
+attribution_graph,ioi_0420,24,4, Ian,-1,0.0002727508544921875,signed_sum,True
+attribution_graph,ioi_0420,24,4, Ian,-1,0.0002727508544921875,abs_sum,True
+attribution_graph,ioi_0420,24,5, went,-1,-0.000675201416015625,signed_sum,True
+attribution_graph,ioi_0420,24,5, went,-1,0.000675201416015625,abs_sum,True
+attribution_graph,ioi_0420,24,6, to,-1,0.0006256103515625,signed_sum,True
+attribution_graph,ioi_0420,24,6, to,-1,0.0006256103515625,abs_sum,True
+attribution_graph,ioi_0420,24,7, the,-1,0.0032806396484375,signed_sum,True
+attribution_graph,ioi_0420,24,7, the,-1,0.0032806396484375,abs_sum,True
+attribution_graph,ioi_0420,24,8, bank,-1,-0.0036773681640625,signed_sum,True
+attribution_graph,ioi_0420,24,8, bank,-1,0.0036773681640625,abs_sum,True
+attribution_graph,ioi_0420,24,9,",",-1,0.06787109375,signed_sum,True
+attribution_graph,ioi_0420,24,9,",",-1,0.06787109375,abs_sum,True
+attribution_graph,ioi_0420,24,10, Ian,-1,0.01025390625,signed_sum,True
+attribution_graph,ioi_0420,24,10, Ian,-1,0.01025390625,abs_sum,True
+attribution_graph,ioi_0420,24,11, gave,-1,0.025390625,signed_sum,True
+attribution_graph,ioi_0420,24,11, gave,-1,0.025390625,abs_sum,True
+attribution_graph,ioi_0420,24,12, a,-1,0.00112152099609375,signed_sum,True
+attribution_graph,ioi_0420,24,12, a,-1,0.00112152099609375,abs_sum,True
+attribution_graph,ioi_0420,24,13, book,-1,-0.01123046875,signed_sum,True
+attribution_graph,ioi_0420,24,13, book,-1,0.01123046875,abs_sum,True
+attribution_graph,ioi_0420,24,14, to,-1,-1.2578125,signed_sum,True
+attribution_graph,ioi_0420,24,14, to,-1,1.2578125,abs_sum,True
+attribution_graph,ioi_0420,25,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,ioi_0420,25,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,ioi_0420,25,1,After,-1,0.0,signed_sum,True
+attribution_graph,ioi_0420,25,1,After,-1,0.0,abs_sum,True
+attribution_graph,ioi_0420,25,2, Rose,-1,0.0,signed_sum,True
+attribution_graph,ioi_0420,25,2, Rose,-1,0.0,abs_sum,True
+attribution_graph,ioi_0420,25,3, and,-1,0.0,signed_sum,True
+attribution_graph,ioi_0420,25,3, and,-1,0.0,abs_sum,True
+attribution_graph,ioi_0420,25,4, Ian,-1,0.0,signed_sum,True
+attribution_graph,ioi_0420,25,4, Ian,-1,0.0,abs_sum,True
+attribution_graph,ioi_0420,25,5, went,-1,0.0,signed_sum,True
+attribution_graph,ioi_0420,25,5, went,-1,0.0,abs_sum,True
+attribution_graph,ioi_0420,25,6, to,-1,0.0,signed_sum,True
+attribution_graph,ioi_0420,25,6, to,-1,0.0,abs_sum,True
+attribution_graph,ioi_0420,25,7, the,-1,0.0,signed_sum,True
+attribution_graph,ioi_0420,25,7, the,-1,0.0,abs_sum,True
+attribution_graph,ioi_0420,25,8, bank,-1,0.0,signed_sum,True
+attribution_graph,ioi_0420,25,8, bank,-1,0.0,abs_sum,True
+attribution_graph,ioi_0420,25,9,",",-1,0.0,signed_sum,True
+attribution_graph,ioi_0420,25,9,",",-1,0.0,abs_sum,True
+attribution_graph,ioi_0420,25,10, Ian,-1,0.0,signed_sum,True
+attribution_graph,ioi_0420,25,10, Ian,-1,0.0,abs_sum,True
+attribution_graph,ioi_0420,25,11, gave,-1,0.0,signed_sum,True
+attribution_graph,ioi_0420,25,11, gave,-1,0.0,abs_sum,True
+attribution_graph,ioi_0420,25,12, a,-1,0.0,signed_sum,True
+attribution_graph,ioi_0420,25,12, a,-1,0.0,abs_sum,True
+attribution_graph,ioi_0420,25,13, book,-1,0.0,signed_sum,True
+attribution_graph,ioi_0420,25,13, book,-1,0.0,abs_sum,True
+attribution_graph,ioi_0420,25,14, to,-1,-1.203125,signed_sum,True
+attribution_graph,ioi_0420,25,14, to,-1,1.203125,abs_sum,True

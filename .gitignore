@@ -1,37 +1,7 @@
-# Python
+hf_cache/
 .venv/
-__pycache__/
-*.py[cod]
-*.egg-info/
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-
-# 第三方库（circuit-tracer 按 commit hash 锁定，见 requirements.lock 头部）
-third_party/
-
-# 日志与临时文件
 logs/
-*.log
-*.tmp
-
-# 模型权重 / 大文件（一律从 HuggingFace 下载，不入库）
-*.safetensors
-*.bin
-*.pt
-*.pth
-*.ckpt
-*.gguf
-*.onnx
-
-# 密钥（HF token 等，禁止入库）
-.env
-.env.*
-
-# macOS
-.DS_Store
-
-# 内部文档（不提交到远程）
-A任务书.md
-1903_Proposal_回路一致性.md
-AIE1903_Proposal .docx
+__pycache__/
+*.pyc
+artifacts/**/*.pt
+artifacts/**/*.safetensors

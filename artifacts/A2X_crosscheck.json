@@ -1,0 +1,50 @@
+[
+  {
+    "example_id": "ioi_0000",
+    "n_pos": 15,
+    "logit_diff_direct": 3.25,
+    "logit_diff_handwritten": -1.3125,
+    "argmax_direct_token": " Mary",
+    "argmax_handwritten_token": " the",
+    "argmax_agree": 0,
+    "max_abs_delta_logits": 27.4375,
+    "mean_abs_delta_logits": 7.339107036590576,
+    "recon_max_delta_all": 3184.0,
+    "recon_max_delta_nonbos": 640.0,
+    "recon_mean_delta_nonbos": 77.5,
+    "mean_err_ratio": 0.458984375,
+    "wall_seconds": 16.8
+  },
+  {
+    "example_id": "ioi_0001",
+    "n_pos": 15,
+    "logit_diff_direct": 4.125,
+    "logit_diff_handwritten": -9.03125,
+    "argmax_direct_token": " Sarah",
+    "argmax_handwritten_token": " the",
+    "argmax_agree": 0,
+    "max_abs_delta_logits": 20.125,
+    "mean_abs_delta_logits": 3.813408374786377,
+    "recon_max_delta_all": 3184.0,
+    "recon_max_delta_nonbos": 612.0,
+    "recon_mean_delta_nonbos": 78.5,
+    "mean_err_ratio": 0.4609375,
+    "wall_seconds": 9.9
+  },
+  {
+    "example_id": "ioi_0002",
+    "n_pos": 15,
+    "logit_diff_direct": 4.625,
+    "logit_diff_handwritten": -3.3125,
+    "argmax_direct_token": " Alice",
+    "argmax_handwritten_token": " the",
+    "argmax_agree": 0,
+    "max_abs_delta_logits": 27.25,
+    "mean_abs_delta_logits": 6.031163215637207,
+    "recon_max_delta_all": 3184.0,
+    "recon_max_delta_nonbos": 560.0,
+    "recon_mean_delta_nonbos": 73.0,
+    "mean_err_ratio": 0.4765625,
+    "wall_seconds": 10.9
+  }
+]
