@@ -1,0 +1,126 @@
+Loading weights:   0%|          | 0/288 [00:00<?, ?it/s]Loading weights:   0%|          | 1/288 [00:01<06:14,  1.30s/it]Loading weights:  32%|███▏      | 91/288 [00:01<00:02, 84.68it/s]Loading weights:  43%|████▎     | 125/288 [00:01<00:01, 92.23it/s]Loading weights:  52%|█████▏    | 149/288 [00:01<00:01, 96.52it/s]Loading weights:  58%|█████▊    | 168/288 [00:02<00:01, 98.27it/s]Loading weights:  64%|██████▍   | 184/288 [00:02<00:01, 101.87it/s]Loading weights:  69%|██████▉   | 199/288 [00:02<00:00, 98.98it/s] Loading weights:  74%|███████▎  | 212/288 [00:02<00:00, 89.35it/s]Loading weights:  77%|███████▋  | 223/288 [00:02<00:00, 87.33it/s]Loading weights:  81%|████████▏ | 234/288 [00:02<00:00, 82.11it/s]Loading weights:  85%|████████▌ | 245/288 [00:03<00:00, 80.90it/s]Loading weights:  89%|████████▉ | 256/288 [00:03<00:00, 77.58it/s]Loading weights:  93%|█████████▎| 267/288 [00:03<00:00, 79.99it/s]Loading weights:  97%|█████████▋| 278/288 [00:03<00:00, 71.96it/s]Loading weights: 100%|██████████| 288/288 [00:03<00:00, 80.36it/s]
+Loaded pretrained model google/gemma-2-2b into HookedTransformer
+START original en 29
+DONE original en 1 / 29 ioi_0034_original
+DONE original en 2 / 29 ioi_0078_original
+DONE original en 3 / 29 ioi_0079_original
+DONE original en 4 / 29 ioi_0081_original
+DONE original en 5 / 29 ioi_0082_original
+DONE original en 6 / 29 ioi_0085_original
+DONE original en 7 / 29 ioi_0086_original
+DONE original en 8 / 29 ioi_0106_original
+DONE original en 9 / 29 ioi_0145_original
+DONE original en 10 / 29 ioi_0152_original
+DONE original en 11 / 29 ioi_0178_original
+DONE original en 12 / 29 ioi_0191_original
+DONE original en 13 / 29 ioi_0198_original
+DONE original en 14 / 29 ioi_0209_original
+DONE original en 15 / 29 ioi_0224_original
+DONE original en 16 / 29 ioi_0232_original
+DONE original en 17 / 29 ioi_0234_original
+DONE original en 18 / 29 ioi_0246_original
+DONE original en 19 / 29 ioi_0257_original
+DONE original en 20 / 29 ioi_0324_original
+DONE original en 21 / 29 ioi_0365_original
+DONE original en 22 / 29 ioi_0374_original
+DONE original en 23 / 29 ioi_0384_original
+DONE original en 24 / 29 ioi_0387_original
+DONE original en 25 / 29 ioi_0402_original
+DONE original en 26 / 29 ioi_0445_original
+DONE original en 27 / 29 ioi_0446_original
+DONE original en 28 / 29 ioi_0475_original
+DONE original en 29 / 29 ioi_0482_original
+SAVED results_original_en.json 29
+START original zh 29
+DONE original zh 1 / 29 ioi_0034_original
+DONE original zh 2 / 29 ioi_0078_original
+DONE original zh 3 / 29 ioi_0079_original
+DONE original zh 4 / 29 ioi_0081_original
+DONE original zh 5 / 29 ioi_0082_original
+DONE original zh 6 / 29 ioi_0085_original
+DONE original zh 7 / 29 ioi_0086_original
+DONE original zh 8 / 29 ioi_0106_original
+DONE original zh 9 / 29 ioi_0145_original
+DONE original zh 10 / 29 ioi_0152_original
+DONE original zh 11 / 29 ioi_0178_original
+DONE original zh 12 / 29 ioi_0191_original
+DONE original zh 13 / 29 ioi_0198_original
+DONE original zh 14 / 29 ioi_0209_original
+DONE original zh 15 / 29 ioi_0224_original
+DONE original zh 16 / 29 ioi_0232_original
+DONE original zh 17 / 29 ioi_0234_original
+DONE original zh 18 / 29 ioi_0246_original
+DONE original zh 19 / 29 ioi_0257_original
+DONE original zh 20 / 29 ioi_0324_original
+DONE original zh 21 / 29 ioi_0365_original
+DONE original zh 22 / 29 ioi_0374_original
+DONE original zh 23 / 29 ioi_0384_original
+DONE original zh 24 / 29 ioi_0387_original
+DONE original zh 25 / 29 ioi_0402_original
+DONE original zh 26 / 29 ioi_0445_original
+DONE original zh 27 / 29 ioi_0446_original
+DONE original zh 28 / 29 ioi_0475_original
+DONE original zh 29 / 29 ioi_0482_original
+SAVED results_original_zh.json 29
+START framed en 29
+DONE framed en 1 / 29 ioi_0034_framed
+DONE framed en 2 / 29 ioi_0078_framed
+DONE framed en 3 / 29 ioi_0079_framed
+DONE framed en 4 / 29 ioi_0081_framed
+DONE framed en 5 / 29 ioi_0082_framed
+DONE framed en 6 / 29 ioi_0085_framed
+DONE framed en 7 / 29 ioi_0086_framed
+DONE framed en 8 / 29 ioi_0106_framed
+DONE framed en 9 / 29 ioi_0145_framed
+DONE framed en 10 / 29 ioi_0152_framed
+DONE framed en 11 / 29 ioi_0178_framed
+DONE framed en 12 / 29 ioi_0191_framed
+DONE framed en 13 / 29 ioi_0198_framed
+DONE framed en 14 / 29 ioi_0209_framed
+DONE framed en 15 / 29 ioi_0224_framed
+DONE framed en 16 / 29 ioi_0232_framed
+DONE framed en 17 / 29 ioi_0234_framed
+DONE framed en 18 / 29 ioi_0246_framed
+DONE framed en 19 / 29 ioi_0257_framed
+DONE framed en 20 / 29 ioi_0324_framed
+DONE framed en 21 / 29 ioi_0365_framed
+DONE framed en 22 / 29 ioi_0374_framed
+DONE framed en 23 / 29 ioi_0384_framed
+DONE framed en 24 / 29 ioi_0387_framed
+DONE framed en 25 / 29 ioi_0402_framed
+DONE framed en 26 / 29 ioi_0445_framed
+DONE framed en 27 / 29 ioi_0446_framed
+DONE framed en 28 / 29 ioi_0475_framed
+DONE framed en 29 / 29 ioi_0482_framed
+SAVED results_framed_en.json 29
+START framed zh 29
+DONE framed zh 1 / 29 ioi_0034_framed
+DONE framed zh 2 / 29 ioi_0078_framed
+DONE framed zh 3 / 29 ioi_0079_framed
+DONE framed zh 4 / 29 ioi_0081_framed
+DONE framed zh 5 / 29 ioi_0082_framed
+DONE framed zh 6 / 29 ioi_0085_framed
+DONE framed zh 7 / 29 ioi_0086_framed
+DONE framed zh 8 / 29 ioi_0106_framed
+DONE framed zh 9 / 29 ioi_0145_framed
+DONE framed zh 10 / 29 ioi_0152_framed
+DONE framed zh 11 / 29 ioi_0178_framed
+DONE framed zh 12 / 29 ioi_0191_framed
+DONE framed zh 13 / 29 ioi_0198_framed
+DONE framed zh 14 / 29 ioi_0209_framed
+DONE framed zh 15 / 29 ioi_0224_framed
+DONE framed zh 16 / 29 ioi_0232_framed
+DONE framed zh 17 / 29 ioi_0234_framed
+DONE framed zh 18 / 29 ioi_0246_framed
+DONE framed zh 19 / 29 ioi_0257_framed
+DONE framed zh 20 / 29 ioi_0324_framed
+DONE framed zh 21 / 29 ioi_0365_framed
+DONE framed zh 22 / 29 ioi_0374_framed
+DONE framed zh 23 / 29 ioi_0384_framed
+DONE framed zh 24 / 29 ioi_0387_framed
+DONE framed zh 25 / 29 ioi_0402_framed
+DONE framed zh 26 / 29 ioi_0445_framed
+DONE framed zh 27 / 29 ioi_0446_framed
+DONE framed zh 28 / 29 ioi_0475_framed
+DONE framed zh 29 / 29 ioi_0482_framed
+SAVED results_framed_zh.json 29
