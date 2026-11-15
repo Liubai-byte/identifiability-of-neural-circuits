@@ -1,0 +1,10 @@
+# D 生成 task.json 的配置
+# 用法：uv run identifiability make-task --config configs/make_task.yaml
+
+model_name: "google/gemma-2-2b"
+n: 500              # 生成 prompt 数量
+seed: 0             # 随机种子（保证可复现）
+out: "task.json"    # 输出路径
+
+# 可选：transcoder 字典名（方法一「归因图」用；现在不填 = 用数据模块默认值）
+transcoders: null

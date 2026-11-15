@@ -1,0 +1,10 @@
+# 切分 task.json：给 A/B/C 的归因集（discovery）+ D 私有消融集（test）
+# 用法：uv run identifiability split --config configs/split.yaml
+# 优先级：默认 < YAML < 命令行参数
+
+task: "task.json"     # 输入（也可命令行第一个参数传）
+discovery: 100        # A/B/C 归因集条数（三人共享同一份）
+validation: 0         # 可选，方法调参集（0 = 不切）
+test: 100             # D 私有消融集条数（RQ3 因果有效性用）
+seed: 0               # 随机种子（保证切分可复现）
+out_dir: "."          # 输出目录（默认输入文件同目录）

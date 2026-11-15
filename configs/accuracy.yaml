@@ -1,0 +1,8 @@
+# D 测 accuracy 的配置
+# 用法：uv run python scripts/test_accuracy.py --config configs/accuracy.yaml
+
+task: "task.json"       # 要测的 task.json
+n: 0                    # 只测前 n 条；0 = 全部
+dtype: "bfloat16"       # bfloat16 / float16 / float32
+device: null            # null = 自动（Apple Silicon 走 mps，否则 cpu）
+out: "results/accuracy.json"
