@@ -1,4 +1,4 @@
-"""Create paired IOI discovery pilot without editing the frozen source task."""
+"""Freeze disjoint bilingual actor-swap prompts without model-output selection."""
 import json
 import re
 import random

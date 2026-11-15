@@ -1,0 +1,8 @@
+Loading HookedTransformer once from /ai/B/.cache/huggingface/hub/models--google--gemma-2-2b/snapshots/c5ebcd40d208330abc697524c919956e692655cf
+Loading weights:   0%|          | 0/288 [00:00<?, ?it/s]Loading weights:   0%|          | 1/288 [00:01<07:54,  1.65s/it]Loading weights:  35%|███▌      | 102/288 [00:01<00:02, 77.98it/s]Loading weights:  50%|████▉     | 143/288 [00:02<00:01, 89.15it/s]Loading weights:  59%|█████▉    | 171/288 [00:02<00:01, 79.05it/s]Loading weights:  66%|██████▋   | 191/288 [00:03<00:01, 70.25it/s]Loading weights:  71%|███████   | 205/288 [00:03<00:01, 74.67it/s]Loading weights:  77%|███████▋  | 223/288 [00:03<00:00, 73.77it/s]Loading weights:  81%|████████▏ | 234/288 [00:03<00:00, 76.29it/s]Loading weights:  85%|████████▌ | 245/288 [00:03<00:00, 71.85it/s]Loading weights:  89%|████████▉ | 256/288 [00:03<00:00, 75.95it/s]Loading weights:  93%|█████████▎| 267/288 [00:03<00:00, 79.68it/s]Loading weights:  96%|█████████▌| 277/288 [00:04<00:00, 81.77it/s]Loading weights: 100%|██████████| 288/288 [00:04<00:00, 69.98it/s]
+Loaded pretrained model google/gemma-2-2b into HookedTransformer
+Starting raw model en n= 63
+DONE en flipped 63 / 63 saved /ai/B/1903_project/analysis/cross_language_flip_screen/baseline_en_test.json
+Starting raw model zh n= 63
+DONE zh flipped 62 / 63 saved /ai/B/1903_project/analysis/cross_language_flip_screen/baseline_zh_test.json
+BASELINE SCREEN DONE

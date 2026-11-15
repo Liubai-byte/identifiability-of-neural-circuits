@@ -1,0 +1,13 @@
+{
+  "model": "google/gemma-2-2b",
+  "dtype": "bfloat16",
+  "device": "cuda:0",
+  "metric": "logit(A)-logit(B)",
+  "screening_rule": "clean > 0 and corrupted < 0",
+  "candidate_count": 63,
+  "task_sha256": {
+    "en": "7f03f7e260cb0cda1b7f757924ad8fd0abfdc8fc31da6b7e20ba5cc1eb807dd3",
+    "zh": "c6c0aeb7c0700b758c8c1bc8a36f925ccabdc8c108c8c760779c07278fd389d3"
+  },
+  "git_commit": "7425061493ef7e6b1dc0b5669a288cb5cab7b5df"
+}
