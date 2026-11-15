@@ -1,0 +1,6 @@
+Loading weights:   0%|          | 0/288 [00:00<?, ?it/s]Loading weights:   0%|          | 1/288 [00:01<07:26,  1.56s/it]Loading weights:  34%|███▍      | 99/288 [00:01<00:02, 82.91it/s]Loading weights:  54%|█████▍    | 156/288 [00:02<00:01, 86.45it/s]Loading weights:  67%|██████▋   | 192/288 [00:02<00:01, 78.41it/s]Loading weights:  75%|███████▌  | 216/288 [00:02<00:00, 90.62it/s]Loading weights:  83%|████████▎ | 239/288 [00:03<00:00, 87.90it/s]Loading weights:  89%|████████▉ | 257/288 [00:03<00:00, 87.91it/s]Loading weights:  94%|█████████▍| 272/288 [00:03<00:00, 93.30it/s]Loading weights: 100%|██████████| 288/288 [00:03<00:00, 78.74it/s]
+Loaded pretrained model google/gemma-2-2b into HookedTransformer
+START original en 2
+DONE original en 1 / 2 ioi_0034_original
+DONE original en 2 / 2 ioi_0078_original
+SAVED smoke_original_en.json 2
