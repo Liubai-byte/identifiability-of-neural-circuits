@@ -1,0 +1,3748 @@
+{
+  "seed": 29,
+  "template": "original",
+  "language": "en",
+  "direction": "corrupted MLP out into clean final token",
+  "rows": [
+    {
+      "id": "ioi_0357__s29__original",
+      "clean_margin": 4.625,
+      "corrupted_margin": -3.75,
+      "clean_greedy_id": 5485,
+      "corrupted_greedy_id": 27161,
+      "answer_id": 5485,
+      "wrong_id": 27161,
+      "control_position": 12,
+      "layers": [
+        {
+          "layer": 0,
+          "patched_margin": 4.625,
+          "control_margin": 4.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": -0.125
+        },
+        {
+          "layer": 1,
+          "patched_margin": 4.75,
+          "control_margin": 4.75,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": -0.125
+        },
+        {
+          "layer": 2,
+          "patched_margin": 4.75,
+          "control_margin": 4.75,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": -0.125
+        },
+        {
+          "layer": 3,
+          "patched_margin": 4.75,
+          "control_margin": 4.75,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": -0.125
+        },
+        {
+          "layer": 4,
+          "patched_margin": 4.875,
+          "control_margin": 4.75,
+          "signed_effect": -0.25,
+          "signed_displacement": 0.25,
+          "control_signed_effect": -0.125
+        },
+        {
+          "layer": 5,
+          "patched_margin": 4.75,
+          "control_margin": 4.75,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": -0.125
+        },
+        {
+          "layer": 6,
+          "patched_margin": 4.875,
+          "control_margin": 4.75,
+          "signed_effect": -0.25,
+          "signed_displacement": 0.25,
+          "control_signed_effect": -0.125
+        },
+        {
+          "layer": 7,
+          "patched_margin": 4.875,
+          "control_margin": 4.75,
+          "signed_effect": -0.25,
+          "signed_displacement": 0.25,
+          "control_signed_effect": -0.125
+        },
+        {
+          "layer": 8,
+          "patched_margin": 4.75,
+          "control_margin": 4.625,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 9,
+          "patched_margin": 4.75,
+          "control_margin": 4.75,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": -0.125
+        },
+        {
+          "layer": 10,
+          "patched_margin": 4.75,
+          "control_margin": 4.75,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": -0.125
+        },
+        {
+          "layer": 11,
+          "patched_margin": 4.75,
+          "control_margin": 4.75,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": -0.125
+        },
+        {
+          "layer": 12,
+          "patched_margin": 4.75,
+          "control_margin": 4.75,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": -0.125
+        },
+        {
+          "layer": 13,
+          "patched_margin": 4.75,
+          "control_margin": 4.75,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": -0.125
+        },
+        {
+          "layer": 14,
+          "patched_margin": 5.0,
+          "control_margin": 4.875,
+          "signed_effect": -0.375,
+          "signed_displacement": 0.375,
+          "control_signed_effect": -0.25
+        },
+        {
+          "layer": 15,
+          "patched_margin": 4.75,
+          "control_margin": 4.75,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": -0.125
+        },
+        {
+          "layer": 16,
+          "patched_margin": 4.625,
+          "control_margin": 4.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": -0.125
+        },
+        {
+          "layer": 17,
+          "patched_margin": 4.25,
+          "control_margin": 4.625,
+          "signed_effect": 0.375,
+          "signed_displacement": -0.375,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 18,
+          "patched_margin": 5.625,
+          "control_margin": 4.75,
+          "signed_effect": -1.0,
+          "signed_displacement": 1.0,
+          "control_signed_effect": -0.125
+        },
+        {
+          "layer": 19,
+          "patched_margin": 4.875,
+          "control_margin": 4.75,
+          "signed_effect": -0.25,
+          "signed_displacement": 0.25,
+          "control_signed_effect": -0.125
+        },
+        {
+          "layer": 20,
+          "patched_margin": 4.25,
+          "control_margin": 4.75,
+          "signed_effect": 0.375,
+          "signed_displacement": -0.375,
+          "control_signed_effect": -0.125
+        },
+        {
+          "layer": 21,
+          "patched_margin": 5.125,
+          "control_margin": 4.625,
+          "signed_effect": -0.5,
+          "signed_displacement": 0.5,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 22,
+          "patched_margin": 4.875,
+          "control_margin": 4.625,
+          "signed_effect": -0.25,
+          "signed_displacement": 0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 23,
+          "patched_margin": 4.75,
+          "control_margin": 4.75,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": -0.125
+        },
+        {
+          "layer": 24,
+          "patched_margin": 4.375,
+          "control_margin": 4.625,
+          "signed_effect": 0.25,
+          "signed_displacement": -0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 25,
+          "patched_margin": 5.125,
+          "control_margin": 4.625,
+          "signed_effect": -0.5,
+          "signed_displacement": 0.5,
+          "control_signed_effect": 0.0
+        }
+      ]
+    },
+    {
+      "id": "ioi_0406__s29__original",
+      "clean_margin": 4.25,
+      "corrupted_margin": -3.75,
+      "clean_greedy_id": 48839,
+      "corrupted_greedy_id": 29047,
+      "answer_id": 48839,
+      "wrong_id": 29047,
+      "control_position": 1,
+      "layers": [
+        {
+          "layer": 0,
+          "patched_margin": 4.125,
+          "control_margin": 4.25,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 1,
+          "patched_margin": 4.125,
+          "control_margin": 4.25,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 2,
+          "patched_margin": 4.125,
+          "control_margin": 4.25,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 3,
+          "patched_margin": 4.25,
+          "control_margin": 4.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 4,
+          "patched_margin": 4.25,
+          "control_margin": 4.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 5,
+          "patched_margin": 4.125,
+          "control_margin": 4.25,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 6,
+          "patched_margin": 4.125,
+          "control_margin": 4.25,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 7,
+          "patched_margin": 4.375,
+          "control_margin": 4.25,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 8,
+          "patched_margin": 4.25,
+          "control_margin": 4.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 9,
+          "patched_margin": 4.125,
+          "control_margin": 4.25,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 10,
+          "patched_margin": 4.0,
+          "control_margin": 4.25,
+          "signed_effect": 0.25,
+          "signed_displacement": -0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 11,
+          "patched_margin": 4.25,
+          "control_margin": 4.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 12,
+          "patched_margin": 4.125,
+          "control_margin": 4.25,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 13,
+          "patched_margin": 4.25,
+          "control_margin": 4.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 14,
+          "patched_margin": 4.25,
+          "control_margin": 4.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 15,
+          "patched_margin": 4.0,
+          "control_margin": 4.25,
+          "signed_effect": 0.25,
+          "signed_displacement": -0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 16,
+          "patched_margin": 4.0,
+          "control_margin": 4.25,
+          "signed_effect": 0.25,
+          "signed_displacement": -0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 17,
+          "patched_margin": 3.875,
+          "control_margin": 4.25,
+          "signed_effect": 0.375,
+          "signed_displacement": -0.375,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 18,
+          "patched_margin": 4.75,
+          "control_margin": 4.25,
+          "signed_effect": -0.5,
+          "signed_displacement": 0.5,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 19,
+          "patched_margin": 4.125,
+          "control_margin": 4.25,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 20,
+          "patched_margin": 4.375,
+          "control_margin": 4.25,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 21,
+          "patched_margin": 4.0,
+          "control_margin": 4.25,
+          "signed_effect": 0.25,
+          "signed_displacement": -0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 22,
+          "patched_margin": 4.25,
+          "control_margin": 4.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 23,
+          "patched_margin": 4.5,
+          "control_margin": 4.25,
+          "signed_effect": -0.25,
+          "signed_displacement": 0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 24,
+          "patched_margin": 4.125,
+          "control_margin": 4.25,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 25,
+          "patched_margin": 4.5,
+          "control_margin": 4.25,
+          "signed_effect": -0.25,
+          "signed_displacement": 0.25,
+          "control_signed_effect": 0.0
+        }
+      ]
+    },
+    {
+      "id": "ioi_0242__s29__original",
+      "clean_margin": 3.75,
+      "corrupted_margin": -2.625,
+      "clean_greedy_id": 7473,
+      "corrupted_greedy_id": 32758,
+      "answer_id": 7473,
+      "wrong_id": 32758,
+      "control_position": 7,
+      "layers": [
+        {
+          "layer": 0,
+          "patched_margin": 3.75,
+          "control_margin": 3.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 1,
+          "patched_margin": 3.75,
+          "control_margin": 3.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 2,
+          "patched_margin": 3.875,
+          "control_margin": 3.75,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 3,
+          "patched_margin": 3.75,
+          "control_margin": 3.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 4,
+          "patched_margin": 3.75,
+          "control_margin": 3.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 5,
+          "patched_margin": 3.75,
+          "control_margin": 3.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 6,
+          "patched_margin": 3.75,
+          "control_margin": 3.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 7,
+          "patched_margin": 3.75,
+          "control_margin": 3.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 8,
+          "patched_margin": 3.75,
+          "control_margin": 3.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 9,
+          "patched_margin": 3.75,
+          "control_margin": 3.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 10,
+          "patched_margin": 3.875,
+          "control_margin": 3.75,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 11,
+          "patched_margin": 3.75,
+          "control_margin": 3.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 12,
+          "patched_margin": 3.75,
+          "control_margin": 3.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 13,
+          "patched_margin": 3.75,
+          "control_margin": 3.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 14,
+          "patched_margin": 3.75,
+          "control_margin": 3.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 15,
+          "patched_margin": 3.625,
+          "control_margin": 3.75,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 16,
+          "patched_margin": 3.75,
+          "control_margin": 3.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 17,
+          "patched_margin": 3.625,
+          "control_margin": 3.75,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 18,
+          "patched_margin": 4.25,
+          "control_margin": 3.75,
+          "signed_effect": -0.5,
+          "signed_displacement": 0.5,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 19,
+          "patched_margin": 3.875,
+          "control_margin": 3.75,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 20,
+          "patched_margin": 3.75,
+          "control_margin": 3.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 21,
+          "patched_margin": 4.0,
+          "control_margin": 3.75,
+          "signed_effect": -0.25,
+          "signed_displacement": 0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 22,
+          "patched_margin": 3.875,
+          "control_margin": 3.75,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 23,
+          "patched_margin": 3.75,
+          "control_margin": 3.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 24,
+          "patched_margin": 3.625,
+          "control_margin": 3.75,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 25,
+          "patched_margin": 4.25,
+          "control_margin": 3.75,
+          "signed_effect": -0.5,
+          "signed_displacement": 0.5,
+          "control_signed_effect": 0.0
+        }
+      ]
+    },
+    {
+      "id": "ioi_0271__s29__original",
+      "clean_margin": 4.0,
+      "corrupted_margin": -4.5,
+      "clean_greedy_id": 10137,
+      "corrupted_greedy_id": 29231,
+      "answer_id": 10137,
+      "wrong_id": 29231,
+      "control_position": 8,
+      "layers": [
+        {
+          "layer": 0,
+          "patched_margin": 4.125,
+          "control_margin": 4.0,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 1,
+          "patched_margin": 4.0,
+          "control_margin": 4.0,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 2,
+          "patched_margin": 4.125,
+          "control_margin": 4.0,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 3,
+          "patched_margin": 4.0,
+          "control_margin": 4.0,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 4,
+          "patched_margin": 4.0,
+          "control_margin": 4.0,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 5,
+          "patched_margin": 4.0,
+          "control_margin": 4.0,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 6,
+          "patched_margin": 4.125,
+          "control_margin": 4.0,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 7,
+          "patched_margin": 4.0,
+          "control_margin": 4.0,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 8,
+          "patched_margin": 4.0,
+          "control_margin": 4.0,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 9,
+          "patched_margin": 4.0,
+          "control_margin": 4.0,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 10,
+          "patched_margin": 4.125,
+          "control_margin": 4.0,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 11,
+          "patched_margin": 4.25,
+          "control_margin": 4.0,
+          "signed_effect": -0.25,
+          "signed_displacement": 0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 12,
+          "patched_margin": 4.0,
+          "control_margin": 4.0,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 13,
+          "patched_margin": 4.0,
+          "control_margin": 4.0,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 14,
+          "patched_margin": 4.0,
+          "control_margin": 4.0,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 15,
+          "patched_margin": 3.875,
+          "control_margin": 4.0,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 16,
+          "patched_margin": 4.125,
+          "control_margin": 4.0,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 17,
+          "patched_margin": 4.625,
+          "control_margin": 4.0,
+          "signed_effect": -0.625,
+          "signed_displacement": 0.625,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 18,
+          "patched_margin": 4.5,
+          "control_margin": 4.0,
+          "signed_effect": -0.5,
+          "signed_displacement": 0.5,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 19,
+          "patched_margin": 3.875,
+          "control_margin": 4.0,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 20,
+          "patched_margin": 3.625,
+          "control_margin": 4.0,
+          "signed_effect": 0.375,
+          "signed_displacement": -0.375,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 21,
+          "patched_margin": 4.125,
+          "control_margin": 4.0,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 22,
+          "patched_margin": 4.125,
+          "control_margin": 4.0,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 23,
+          "patched_margin": 4.0,
+          "control_margin": 4.0,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 24,
+          "patched_margin": 4.0,
+          "control_margin": 4.0,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 25,
+          "patched_margin": 4.5,
+          "control_margin": 4.0,
+          "signed_effect": -0.5,
+          "signed_displacement": 0.5,
+          "control_signed_effect": 0.0
+        }
+      ]
+    },
+    {
+      "id": "ioi_0175__s29__original",
+      "clean_margin": 5.125,
+      "corrupted_margin": -4.25,
+      "clean_greedy_id": 31918,
+      "corrupted_greedy_id": 6369,
+      "answer_id": 31918,
+      "wrong_id": 6369,
+      "control_position": 5,
+      "layers": [
+        {
+          "layer": 0,
+          "patched_margin": 5.125,
+          "control_margin": 5.125,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 1,
+          "patched_margin": 5.125,
+          "control_margin": 5.125,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 2,
+          "patched_margin": 5.125,
+          "control_margin": 5.125,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 3,
+          "patched_margin": 5.125,
+          "control_margin": 5.125,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 4,
+          "patched_margin": 5.125,
+          "control_margin": 5.125,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 5,
+          "patched_margin": 5.125,
+          "control_margin": 5.125,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 6,
+          "patched_margin": 5.0,
+          "control_margin": 5.125,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 7,
+          "patched_margin": 5.125,
+          "control_margin": 5.125,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 8,
+          "patched_margin": 5.125,
+          "control_margin": 5.125,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 9,
+          "patched_margin": 5.125,
+          "control_margin": 5.125,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 10,
+          "patched_margin": 5.0,
+          "control_margin": 5.125,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 11,
+          "patched_margin": 5.125,
+          "control_margin": 5.125,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 12,
+          "patched_margin": 5.125,
+          "control_margin": 5.125,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 13,
+          "patched_margin": 5.125,
+          "control_margin": 5.125,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 14,
+          "patched_margin": 5.125,
+          "control_margin": 5.125,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 15,
+          "patched_margin": 5.0,
+          "control_margin": 5.125,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 16,
+          "patched_margin": 5.0,
+          "control_margin": 5.125,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 17,
+          "patched_margin": 4.875,
+          "control_margin": 5.125,
+          "signed_effect": 0.25,
+          "signed_displacement": -0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 18,
+          "patched_margin": 5.125,
+          "control_margin": 5.125,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 19,
+          "patched_margin": 5.25,
+          "control_margin": 5.125,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 20,
+          "patched_margin": 4.625,
+          "control_margin": 5.125,
+          "signed_effect": 0.5,
+          "signed_displacement": -0.5,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 21,
+          "patched_margin": 5.125,
+          "control_margin": 5.125,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 22,
+          "patched_margin": 5.375,
+          "control_margin": 5.125,
+          "signed_effect": -0.25,
+          "signed_displacement": 0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 23,
+          "patched_margin": 5.375,
+          "control_margin": 5.125,
+          "signed_effect": -0.25,
+          "signed_displacement": 0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 24,
+          "patched_margin": 5.0,
+          "control_margin": 5.125,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 25,
+          "patched_margin": 5.375,
+          "control_margin": 5.125,
+          "signed_effect": -0.25,
+          "signed_displacement": 0.25,
+          "control_signed_effect": 0.0
+        }
+      ]
+    },
+    {
+      "id": "ioi_0233__s29__original",
+      "clean_margin": 4.75,
+      "corrupted_margin": -3.5,
+      "clean_greedy_id": 36201,
+      "corrupted_greedy_id": 29349,
+      "answer_id": 36201,
+      "wrong_id": 29349,
+      "control_position": 6,
+      "layers": [
+        {
+          "layer": 0,
+          "patched_margin": 4.625,
+          "control_margin": 4.75,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 1,
+          "patched_margin": 4.625,
+          "control_margin": 4.75,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 2,
+          "patched_margin": 4.75,
+          "control_margin": 4.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 3,
+          "patched_margin": 4.75,
+          "control_margin": 4.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 4,
+          "patched_margin": 4.625,
+          "control_margin": 4.75,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 5,
+          "patched_margin": 4.75,
+          "control_margin": 4.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 6,
+          "patched_margin": 4.625,
+          "control_margin": 4.75,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 7,
+          "patched_margin": 4.75,
+          "control_margin": 4.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 8,
+          "patched_margin": 4.75,
+          "control_margin": 4.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 9,
+          "patched_margin": 4.625,
+          "control_margin": 4.75,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 10,
+          "patched_margin": 4.75,
+          "control_margin": 4.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 11,
+          "patched_margin": 4.625,
+          "control_margin": 4.75,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 12,
+          "patched_margin": 4.5,
+          "control_margin": 4.75,
+          "signed_effect": 0.25,
+          "signed_displacement": -0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 13,
+          "patched_margin": 4.875,
+          "control_margin": 4.75,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 14,
+          "patched_margin": 4.625,
+          "control_margin": 4.75,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 15,
+          "patched_margin": 4.75,
+          "control_margin": 4.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 16,
+          "patched_margin": 4.625,
+          "control_margin": 4.75,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 17,
+          "patched_margin": 4.25,
+          "control_margin": 4.75,
+          "signed_effect": 0.5,
+          "signed_displacement": -0.5,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 18,
+          "patched_margin": 5.0,
+          "control_margin": 4.75,
+          "signed_effect": -0.25,
+          "signed_displacement": 0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 19,
+          "patched_margin": 4.75,
+          "control_margin": 4.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 20,
+          "patched_margin": 4.5,
+          "control_margin": 4.75,
+          "signed_effect": 0.25,
+          "signed_displacement": -0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 21,
+          "patched_margin": 4.875,
+          "control_margin": 4.75,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 22,
+          "patched_margin": 4.625,
+          "control_margin": 4.75,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 23,
+          "patched_margin": 4.75,
+          "control_margin": 4.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 24,
+          "patched_margin": 4.625,
+          "control_margin": 4.75,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 25,
+          "patched_margin": 4.625,
+          "control_margin": 4.75,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        }
+      ]
+    },
+    {
+      "id": "ioi_0379__s29__original",
+      "clean_margin": 4.625,
+      "corrupted_margin": -2.75,
+      "clean_greedy_id": 25686,
+      "corrupted_greedy_id": 24277,
+      "answer_id": 25686,
+      "wrong_id": 24277,
+      "control_position": 11,
+      "layers": [
+        {
+          "layer": 0,
+          "patched_margin": 4.75,
+          "control_margin": 4.75,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": -0.125
+        },
+        {
+          "layer": 1,
+          "patched_margin": 4.75,
+          "control_margin": 4.75,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": -0.125
+        },
+        {
+          "layer": 2,
+          "patched_margin": 4.75,
+          "control_margin": 4.625,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 3,
+          "patched_margin": 4.625,
+          "control_margin": 4.625,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 4,
+          "patched_margin": 4.75,
+          "control_margin": 4.5,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.125
+        },
+        {
+          "layer": 5,
+          "patched_margin": 4.625,
+          "control_margin": 4.625,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 6,
+          "patched_margin": 4.625,
+          "control_margin": 4.625,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 7,
+          "patched_margin": 4.75,
+          "control_margin": 4.625,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 8,
+          "patched_margin": 4.625,
+          "control_margin": 4.625,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 9,
+          "patched_margin": 4.625,
+          "control_margin": 4.625,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 10,
+          "patched_margin": 4.625,
+          "control_margin": 4.625,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 11,
+          "patched_margin": 4.625,
+          "control_margin": 4.5,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.125
+        },
+        {
+          "layer": 12,
+          "patched_margin": 4.625,
+          "control_margin": 4.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": -0.125
+        },
+        {
+          "layer": 13,
+          "patched_margin": 4.75,
+          "control_margin": 4.625,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 14,
+          "patched_margin": 4.625,
+          "control_margin": 4.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": -0.125
+        },
+        {
+          "layer": 15,
+          "patched_margin": 4.25,
+          "control_margin": 4.625,
+          "signed_effect": 0.375,
+          "signed_displacement": -0.375,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 16,
+          "patched_margin": 4.375,
+          "control_margin": 4.625,
+          "signed_effect": 0.25,
+          "signed_displacement": -0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 17,
+          "patched_margin": 4.125,
+          "control_margin": 4.75,
+          "signed_effect": 0.5,
+          "signed_displacement": -0.5,
+          "control_signed_effect": -0.125
+        },
+        {
+          "layer": 18,
+          "patched_margin": 5.375,
+          "control_margin": 4.5,
+          "signed_effect": -0.75,
+          "signed_displacement": 0.75,
+          "control_signed_effect": 0.125
+        },
+        {
+          "layer": 19,
+          "patched_margin": 4.375,
+          "control_margin": 4.625,
+          "signed_effect": 0.25,
+          "signed_displacement": -0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 20,
+          "patched_margin": 4.5,
+          "control_margin": 4.625,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 21,
+          "patched_margin": 4.5,
+          "control_margin": 4.625,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 22,
+          "patched_margin": 4.625,
+          "control_margin": 4.625,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 23,
+          "patched_margin": 4.625,
+          "control_margin": 4.625,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 24,
+          "patched_margin": 4.5,
+          "control_margin": 4.625,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 25,
+          "patched_margin": 4.25,
+          "control_margin": 4.625,
+          "signed_effect": 0.375,
+          "signed_displacement": -0.375,
+          "control_signed_effect": 0.0
+        }
+      ]
+    },
+    {
+      "id": "ioi_0033__s29__original",
+      "clean_margin": 3.25,
+      "corrupted_margin": -2.75,
+      "clean_greedy_id": 14876,
+      "corrupted_greedy_id": 12503,
+      "answer_id": 14876,
+      "wrong_id": 12503,
+      "control_position": 5,
+      "layers": [
+        {
+          "layer": 0,
+          "patched_margin": 3.25,
+          "control_margin": 3.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 1,
+          "patched_margin": 3.25,
+          "control_margin": 3.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 2,
+          "patched_margin": 3.25,
+          "control_margin": 3.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 3,
+          "patched_margin": 3.25,
+          "control_margin": 3.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 4,
+          "patched_margin": 3.25,
+          "control_margin": 3.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 5,
+          "patched_margin": 3.25,
+          "control_margin": 3.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 6,
+          "patched_margin": 3.25,
+          "control_margin": 3.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 7,
+          "patched_margin": 3.25,
+          "control_margin": 3.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 8,
+          "patched_margin": 3.125,
+          "control_margin": 3.25,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 9,
+          "patched_margin": 3.125,
+          "control_margin": 3.25,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 10,
+          "patched_margin": 3.25,
+          "control_margin": 3.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 11,
+          "patched_margin": 3.5,
+          "control_margin": 3.25,
+          "signed_effect": -0.25,
+          "signed_displacement": 0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 12,
+          "patched_margin": 3.25,
+          "control_margin": 3.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 13,
+          "patched_margin": 3.125,
+          "control_margin": 3.25,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 14,
+          "patched_margin": 3.25,
+          "control_margin": 3.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 15,
+          "patched_margin": 3.125,
+          "control_margin": 3.25,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 16,
+          "patched_margin": 3.0,
+          "control_margin": 3.25,
+          "signed_effect": 0.25,
+          "signed_displacement": -0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 17,
+          "patched_margin": 2.5,
+          "control_margin": 3.25,
+          "signed_effect": 0.75,
+          "signed_displacement": -0.75,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 18,
+          "patched_margin": 3.25,
+          "control_margin": 3.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 19,
+          "patched_margin": 3.0,
+          "control_margin": 3.25,
+          "signed_effect": 0.25,
+          "signed_displacement": -0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 20,
+          "patched_margin": 2.75,
+          "control_margin": 3.25,
+          "signed_effect": 0.5,
+          "signed_displacement": -0.5,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 21,
+          "patched_margin": 3.5,
+          "control_margin": 3.25,
+          "signed_effect": -0.25,
+          "signed_displacement": 0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 22,
+          "patched_margin": 3.375,
+          "control_margin": 3.25,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 23,
+          "patched_margin": 3.5,
+          "control_margin": 3.25,
+          "signed_effect": -0.25,
+          "signed_displacement": 0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 24,
+          "patched_margin": 3.25,
+          "control_margin": 3.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 25,
+          "patched_margin": 4.625,
+          "control_margin": 3.25,
+          "signed_effect": -1.375,
+          "signed_displacement": 1.375,
+          "control_signed_effect": 0.0
+        }
+      ]
+    },
+    {
+      "id": "ioi_0318__s29__original",
+      "clean_margin": 4.25,
+      "corrupted_margin": -3.375,
+      "clean_greedy_id": 28470,
+      "corrupted_greedy_id": 4082,
+      "answer_id": 28470,
+      "wrong_id": 4082,
+      "control_position": 14,
+      "layers": [
+        {
+          "layer": 0,
+          "patched_margin": 4.25,
+          "control_margin": 4.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 1,
+          "patched_margin": 4.25,
+          "control_margin": 4.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 2,
+          "patched_margin": 4.25,
+          "control_margin": 4.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 3,
+          "patched_margin": 4.25,
+          "control_margin": 4.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 4,
+          "patched_margin": 4.25,
+          "control_margin": 4.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 5,
+          "patched_margin": 4.25,
+          "control_margin": 4.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 6,
+          "patched_margin": 4.25,
+          "control_margin": 4.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 7,
+          "patched_margin": 4.25,
+          "control_margin": 4.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 8,
+          "patched_margin": 4.25,
+          "control_margin": 4.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 9,
+          "patched_margin": 4.25,
+          "control_margin": 4.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 10,
+          "patched_margin": 4.375,
+          "control_margin": 4.25,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 11,
+          "patched_margin": 4.375,
+          "control_margin": 4.25,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 12,
+          "patched_margin": 4.125,
+          "control_margin": 4.25,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 13,
+          "patched_margin": 4.375,
+          "control_margin": 4.25,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 14,
+          "patched_margin": 4.25,
+          "control_margin": 4.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 15,
+          "patched_margin": 4.125,
+          "control_margin": 4.25,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 16,
+          "patched_margin": 4.25,
+          "control_margin": 4.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 17,
+          "patched_margin": 4.0,
+          "control_margin": 4.25,
+          "signed_effect": 0.25,
+          "signed_displacement": -0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 18,
+          "patched_margin": 4.375,
+          "control_margin": 4.25,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 19,
+          "patched_margin": 4.375,
+          "control_margin": 4.25,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 20,
+          "patched_margin": 3.375,
+          "control_margin": 4.25,
+          "signed_effect": 0.875,
+          "signed_displacement": -0.875,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 21,
+          "patched_margin": 4.5,
+          "control_margin": 4.25,
+          "signed_effect": -0.25,
+          "signed_displacement": 0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 22,
+          "patched_margin": 6.5,
+          "control_margin": 4.25,
+          "signed_effect": -2.25,
+          "signed_displacement": 2.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 23,
+          "patched_margin": 4.5,
+          "control_margin": 4.25,
+          "signed_effect": -0.25,
+          "signed_displacement": 0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 24,
+          "patched_margin": 4.25,
+          "control_margin": 4.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 25,
+          "patched_margin": 4.625,
+          "control_margin": 4.25,
+          "signed_effect": -0.375,
+          "signed_displacement": 0.375,
+          "control_signed_effect": 0.0
+        }
+      ]
+    },
+    {
+      "id": "ioi_0049__s29__original",
+      "clean_margin": 6.375,
+      "corrupted_margin": -5.75,
+      "clean_greedy_id": 10137,
+      "corrupted_greedy_id": 42102,
+      "answer_id": 10137,
+      "wrong_id": 42102,
+      "control_position": 1,
+      "layers": [
+        {
+          "layer": 0,
+          "patched_margin": 6.375,
+          "control_margin": 6.375,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 1,
+          "patched_margin": 6.375,
+          "control_margin": 6.375,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 2,
+          "patched_margin": 6.25,
+          "control_margin": 6.375,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 3,
+          "patched_margin": 6.375,
+          "control_margin": 6.375,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 4,
+          "patched_margin": 6.375,
+          "control_margin": 6.375,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 5,
+          "patched_margin": 6.375,
+          "control_margin": 6.375,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 6,
+          "patched_margin": 6.375,
+          "control_margin": 6.375,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 7,
+          "patched_margin": 6.375,
+          "control_margin": 6.375,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 8,
+          "patched_margin": 6.25,
+          "control_margin": 6.375,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 9,
+          "patched_margin": 6.25,
+          "control_margin": 6.375,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 10,
+          "patched_margin": 6.375,
+          "control_margin": 6.375,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 11,
+          "patched_margin": 6.5,
+          "control_margin": 6.375,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 12,
+          "patched_margin": 6.5,
+          "control_margin": 6.375,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 13,
+          "patched_margin": 6.25,
+          "control_margin": 6.375,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 14,
+          "patched_margin": 6.125,
+          "control_margin": 6.375,
+          "signed_effect": 0.25,
+          "signed_displacement": -0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 15,
+          "patched_margin": 6.625,
+          "control_margin": 6.375,
+          "signed_effect": -0.25,
+          "signed_displacement": 0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 16,
+          "patched_margin": 6.125,
+          "control_margin": 6.375,
+          "signed_effect": 0.25,
+          "signed_displacement": -0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 17,
+          "patched_margin": 5.875,
+          "control_margin": 6.375,
+          "signed_effect": 0.5,
+          "signed_displacement": -0.5,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 18,
+          "patched_margin": 6.75,
+          "control_margin": 6.375,
+          "signed_effect": -0.375,
+          "signed_displacement": 0.375,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 19,
+          "patched_margin": 6.25,
+          "control_margin": 6.375,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 20,
+          "patched_margin": 6.125,
+          "control_margin": 6.375,
+          "signed_effect": 0.25,
+          "signed_displacement": -0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 21,
+          "patched_margin": 6.75,
+          "control_margin": 6.375,
+          "signed_effect": -0.375,
+          "signed_displacement": 0.375,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 22,
+          "patched_margin": 6.0,
+          "control_margin": 6.375,
+          "signed_effect": 0.375,
+          "signed_displacement": -0.375,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 23,
+          "patched_margin": 6.25,
+          "control_margin": 6.375,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 24,
+          "patched_margin": 6.25,
+          "control_margin": 6.375,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 25,
+          "patched_margin": 6.625,
+          "control_margin": 6.375,
+          "signed_effect": -0.25,
+          "signed_displacement": 0.25,
+          "control_signed_effect": 0.0
+        }
+      ]
+    },
+    {
+      "id": "ioi_0457__s29__original",
+      "clean_margin": 5.75,
+      "corrupted_margin": -4.875,
+      "clean_greedy_id": 18597,
+      "corrupted_greedy_id": 48839,
+      "answer_id": 18597,
+      "wrong_id": 48839,
+      "control_position": 4,
+      "layers": [
+        {
+          "layer": 0,
+          "patched_margin": 5.875,
+          "control_margin": 5.75,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 1,
+          "patched_margin": 5.75,
+          "control_margin": 5.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 2,
+          "patched_margin": 5.75,
+          "control_margin": 5.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 3,
+          "patched_margin": 5.875,
+          "control_margin": 5.75,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 4,
+          "patched_margin": 5.75,
+          "control_margin": 5.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 5,
+          "patched_margin": 5.875,
+          "control_margin": 5.75,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 6,
+          "patched_margin": 5.875,
+          "control_margin": 5.75,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 7,
+          "patched_margin": 5.875,
+          "control_margin": 5.75,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 8,
+          "patched_margin": 5.75,
+          "control_margin": 5.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 9,
+          "patched_margin": 5.75,
+          "control_margin": 5.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 10,
+          "patched_margin": 5.75,
+          "control_margin": 5.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 11,
+          "patched_margin": 5.875,
+          "control_margin": 5.75,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 12,
+          "patched_margin": 5.75,
+          "control_margin": 5.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 13,
+          "patched_margin": 6.0,
+          "control_margin": 5.75,
+          "signed_effect": -0.25,
+          "signed_displacement": 0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 14,
+          "patched_margin": 5.875,
+          "control_margin": 5.75,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 15,
+          "patched_margin": 5.625,
+          "control_margin": 5.75,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 16,
+          "patched_margin": 5.875,
+          "control_margin": 5.75,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 17,
+          "patched_margin": 5.5,
+          "control_margin": 5.75,
+          "signed_effect": 0.25,
+          "signed_displacement": -0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 18,
+          "patched_margin": 6.5,
+          "control_margin": 5.75,
+          "signed_effect": -0.75,
+          "signed_displacement": 0.75,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 19,
+          "patched_margin": 5.5,
+          "control_margin": 5.75,
+          "signed_effect": 0.25,
+          "signed_displacement": -0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 20,
+          "patched_margin": 5.375,
+          "control_margin": 5.75,
+          "signed_effect": 0.375,
+          "signed_displacement": -0.375,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 21,
+          "patched_margin": 5.75,
+          "control_margin": 5.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 22,
+          "patched_margin": 5.75,
+          "control_margin": 5.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 23,
+          "patched_margin": 6.0,
+          "control_margin": 5.75,
+          "signed_effect": -0.25,
+          "signed_displacement": 0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 24,
+          "patched_margin": 5.5,
+          "control_margin": 5.75,
+          "signed_effect": 0.25,
+          "signed_displacement": -0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 25,
+          "patched_margin": 6.125,
+          "control_margin": 5.75,
+          "signed_effect": -0.375,
+          "signed_displacement": 0.375,
+          "control_signed_effect": 0.0
+        }
+      ]
+    },
+    {
+      "id": "ioi_0371__s29__original",
+      "clean_margin": 6.75,
+      "corrupted_margin": -3.0,
+      "clean_greedy_id": 41808,
+      "corrupted_greedy_id": 38807,
+      "answer_id": 41808,
+      "wrong_id": 38807,
+      "control_position": 5,
+      "layers": [
+        {
+          "layer": 0,
+          "patched_margin": 6.75,
+          "control_margin": 6.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 1,
+          "patched_margin": 6.75,
+          "control_margin": 6.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 2,
+          "patched_margin": 6.625,
+          "control_margin": 6.75,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 3,
+          "patched_margin": 6.75,
+          "control_margin": 6.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 4,
+          "patched_margin": 6.75,
+          "control_margin": 6.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 5,
+          "patched_margin": 6.75,
+          "control_margin": 6.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 6,
+          "patched_margin": 6.75,
+          "control_margin": 6.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 7,
+          "patched_margin": 6.75,
+          "control_margin": 6.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 8,
+          "patched_margin": 6.75,
+          "control_margin": 6.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 9,
+          "patched_margin": 6.75,
+          "control_margin": 6.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 10,
+          "patched_margin": 6.75,
+          "control_margin": 6.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 11,
+          "patched_margin": 6.75,
+          "control_margin": 6.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 12,
+          "patched_margin": 6.75,
+          "control_margin": 6.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 13,
+          "patched_margin": 6.625,
+          "control_margin": 6.75,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 14,
+          "patched_margin": 6.75,
+          "control_margin": 6.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 15,
+          "patched_margin": 6.75,
+          "control_margin": 6.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 16,
+          "patched_margin": 6.75,
+          "control_margin": 6.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 17,
+          "patched_margin": 6.875,
+          "control_margin": 6.75,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 18,
+          "patched_margin": 7.125,
+          "control_margin": 6.75,
+          "signed_effect": -0.375,
+          "signed_displacement": 0.375,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 19,
+          "patched_margin": 6.75,
+          "control_margin": 6.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 20,
+          "patched_margin": 6.375,
+          "control_margin": 6.75,
+          "signed_effect": 0.375,
+          "signed_displacement": -0.375,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 21,
+          "patched_margin": 6.875,
+          "control_margin": 6.75,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 22,
+          "patched_margin": 6.375,
+          "control_margin": 6.75,
+          "signed_effect": 0.375,
+          "signed_displacement": -0.375,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 23,
+          "patched_margin": 6.625,
+          "control_margin": 6.75,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 24,
+          "patched_margin": 6.875,
+          "control_margin": 6.75,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 25,
+          "patched_margin": 7.0,
+          "control_margin": 6.75,
+          "signed_effect": -0.25,
+          "signed_displacement": 0.25,
+          "control_signed_effect": 0.0
+        }
+      ]
+    },
+    {
+      "id": "ioi_0089__s29__original",
+      "clean_margin": 5.25,
+      "corrupted_margin": -2.5,
+      "clean_greedy_id": 7278,
+      "corrupted_greedy_id": 6814,
+      "answer_id": 7278,
+      "wrong_id": 6814,
+      "control_position": 9,
+      "layers": [
+        {
+          "layer": 0,
+          "patched_margin": 5.25,
+          "control_margin": 5.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 1,
+          "patched_margin": 5.125,
+          "control_margin": 5.25,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 2,
+          "patched_margin": 5.125,
+          "control_margin": 5.25,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 3,
+          "patched_margin": 5.25,
+          "control_margin": 5.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 4,
+          "patched_margin": 5.125,
+          "control_margin": 5.25,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 5,
+          "patched_margin": 5.25,
+          "control_margin": 5.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 6,
+          "patched_margin": 5.25,
+          "control_margin": 5.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 7,
+          "patched_margin": 5.125,
+          "control_margin": 5.25,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 8,
+          "patched_margin": 5.125,
+          "control_margin": 5.25,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 9,
+          "patched_margin": 5.25,
+          "control_margin": 5.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 10,
+          "patched_margin": 5.25,
+          "control_margin": 5.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 11,
+          "patched_margin": 5.25,
+          "control_margin": 5.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 12,
+          "patched_margin": 5.25,
+          "control_margin": 5.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 13,
+          "patched_margin": 5.25,
+          "control_margin": 5.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 14,
+          "patched_margin": 5.25,
+          "control_margin": 5.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 15,
+          "patched_margin": 5.25,
+          "control_margin": 5.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 16,
+          "patched_margin": 5.125,
+          "control_margin": 5.25,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 17,
+          "patched_margin": 4.875,
+          "control_margin": 5.25,
+          "signed_effect": 0.375,
+          "signed_displacement": -0.375,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 18,
+          "patched_margin": 5.375,
+          "control_margin": 5.25,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 19,
+          "patched_margin": 5.125,
+          "control_margin": 5.25,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 20,
+          "patched_margin": 5.0,
+          "control_margin": 5.25,
+          "signed_effect": 0.25,
+          "signed_displacement": -0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 21,
+          "patched_margin": 5.625,
+          "control_margin": 5.25,
+          "signed_effect": -0.375,
+          "signed_displacement": 0.375,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 22,
+          "patched_margin": 5.75,
+          "control_margin": 5.25,
+          "signed_effect": -0.5,
+          "signed_displacement": 0.5,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 23,
+          "patched_margin": 6.0,
+          "control_margin": 5.25,
+          "signed_effect": -0.75,
+          "signed_displacement": 0.75,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 24,
+          "patched_margin": 5.75,
+          "control_margin": 5.25,
+          "signed_effect": -0.5,
+          "signed_displacement": 0.5,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 25,
+          "patched_margin": 5.75,
+          "control_margin": 5.25,
+          "signed_effect": -0.5,
+          "signed_displacement": 0.5,
+          "control_signed_effect": 0.0
+        }
+      ]
+    },
+    {
+      "id": "ioi_0483__s29__original",
+      "clean_margin": 4.875,
+      "corrupted_margin": -5.625,
+      "clean_greedy_id": 18597,
+      "corrupted_greedy_id": 29349,
+      "answer_id": 18597,
+      "wrong_id": 29349,
+      "control_position": 6,
+      "layers": [
+        {
+          "layer": 0,
+          "patched_margin": 4.875,
+          "control_margin": 4.875,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 1,
+          "patched_margin": 4.875,
+          "control_margin": 4.875,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 2,
+          "patched_margin": 4.875,
+          "control_margin": 4.875,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 3,
+          "patched_margin": 4.875,
+          "control_margin": 4.875,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 4,
+          "patched_margin": 4.875,
+          "control_margin": 4.875,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 5,
+          "patched_margin": 4.875,
+          "control_margin": 4.875,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 6,
+          "patched_margin": 4.75,
+          "control_margin": 4.875,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 7,
+          "patched_margin": 4.875,
+          "control_margin": 4.875,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 8,
+          "patched_margin": 4.75,
+          "control_margin": 4.875,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 9,
+          "patched_margin": 4.875,
+          "control_margin": 4.875,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 10,
+          "patched_margin": 4.75,
+          "control_margin": 4.875,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 11,
+          "patched_margin": 4.75,
+          "control_margin": 4.875,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 12,
+          "patched_margin": 4.75,
+          "control_margin": 4.875,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 13,
+          "patched_margin": 5.0,
+          "control_margin": 4.875,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 14,
+          "patched_margin": 4.625,
+          "control_margin": 4.875,
+          "signed_effect": 0.25,
+          "signed_displacement": -0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 15,
+          "patched_margin": 4.75,
+          "control_margin": 4.875,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 16,
+          "patched_margin": 5.125,
+          "control_margin": 4.875,
+          "signed_effect": -0.25,
+          "signed_displacement": 0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 17,
+          "patched_margin": 4.625,
+          "control_margin": 4.875,
+          "signed_effect": 0.25,
+          "signed_displacement": -0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 18,
+          "patched_margin": 5.375,
+          "control_margin": 4.875,
+          "signed_effect": -0.5,
+          "signed_displacement": 0.5,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 19,
+          "patched_margin": 4.875,
+          "control_margin": 4.875,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 20,
+          "patched_margin": 4.125,
+          "control_margin": 4.875,
+          "signed_effect": 0.75,
+          "signed_displacement": -0.75,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 21,
+          "patched_margin": 5.125,
+          "control_margin": 4.875,
+          "signed_effect": -0.25,
+          "signed_displacement": 0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 22,
+          "patched_margin": 5.125,
+          "control_margin": 4.875,
+          "signed_effect": -0.25,
+          "signed_displacement": 0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 23,
+          "patched_margin": 5.0,
+          "control_margin": 4.875,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 24,
+          "patched_margin": 4.75,
+          "control_margin": 4.875,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 25,
+          "patched_margin": 4.75,
+          "control_margin": 4.875,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        }
+      ]
+    },
+    {
+      "id": "ioi_0325__s29__original",
+      "clean_margin": 4.0,
+      "corrupted_margin": -3.0,
+      "clean_greedy_id": 7473,
+      "corrupted_greedy_id": 27161,
+      "answer_id": 7473,
+      "wrong_id": 27161,
+      "control_position": 13,
+      "layers": [
+        {
+          "layer": 0,
+          "patched_margin": 4.0,
+          "control_margin": 4.0,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 1,
+          "patched_margin": 4.0,
+          "control_margin": 4.0,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 2,
+          "patched_margin": 4.0,
+          "control_margin": 4.0,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 3,
+          "patched_margin": 4.0,
+          "control_margin": 4.0,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 4,
+          "patched_margin": 4.0,
+          "control_margin": 4.0,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 5,
+          "patched_margin": 4.0,
+          "control_margin": 4.0,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 6,
+          "patched_margin": 4.0,
+          "control_margin": 4.0,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 7,
+          "patched_margin": 4.0,
+          "control_margin": 4.0,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 8,
+          "patched_margin": 4.0,
+          "control_margin": 4.0,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 9,
+          "patched_margin": 4.0,
+          "control_margin": 4.0,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 10,
+          "patched_margin": 4.0,
+          "control_margin": 4.0,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 11,
+          "patched_margin": 4.125,
+          "control_margin": 4.0,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 12,
+          "patched_margin": 4.0,
+          "control_margin": 4.0,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 13,
+          "patched_margin": 4.125,
+          "control_margin": 4.0,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 14,
+          "patched_margin": 4.125,
+          "control_margin": 4.0,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 15,
+          "patched_margin": 4.0,
+          "control_margin": 4.0,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 16,
+          "patched_margin": 4.0,
+          "control_margin": 4.0,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 17,
+          "patched_margin": 4.125,
+          "control_margin": 4.0,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 18,
+          "patched_margin": 4.5,
+          "control_margin": 4.0,
+          "signed_effect": -0.5,
+          "signed_displacement": 0.5,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 19,
+          "patched_margin": 4.0,
+          "control_margin": 4.0,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 20,
+          "patched_margin": 3.875,
+          "control_margin": 4.0,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 21,
+          "patched_margin": 4.0,
+          "control_margin": 4.0,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 22,
+          "patched_margin": 4.125,
+          "control_margin": 4.0,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 23,
+          "patched_margin": 3.875,
+          "control_margin": 4.0,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 24,
+          "patched_margin": 3.75,
+          "control_margin": 4.0,
+          "signed_effect": 0.25,
+          "signed_displacement": -0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 25,
+          "patched_margin": 4.0,
+          "control_margin": 4.0,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        }
+      ]
+    },
+    {
+      "id": "ioi_0341__s29__original",
+      "clean_margin": 3.75,
+      "corrupted_margin": -4.0,
+      "clean_greedy_id": 25686,
+      "corrupted_greedy_id": 5485,
+      "answer_id": 25686,
+      "wrong_id": 5485,
+      "control_position": 7,
+      "layers": [
+        {
+          "layer": 0,
+          "patched_margin": 3.625,
+          "control_margin": 3.75,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 1,
+          "patched_margin": 3.75,
+          "control_margin": 3.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 2,
+          "patched_margin": 3.75,
+          "control_margin": 3.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 3,
+          "patched_margin": 3.75,
+          "control_margin": 3.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 4,
+          "patched_margin": 3.625,
+          "control_margin": 3.75,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 5,
+          "patched_margin": 3.625,
+          "control_margin": 3.75,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 6,
+          "patched_margin": 3.625,
+          "control_margin": 3.75,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 7,
+          "patched_margin": 3.75,
+          "control_margin": 3.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 8,
+          "patched_margin": 3.75,
+          "control_margin": 3.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 9,
+          "patched_margin": 3.625,
+          "control_margin": 3.75,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 10,
+          "patched_margin": 3.625,
+          "control_margin": 3.75,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 11,
+          "patched_margin": 3.75,
+          "control_margin": 3.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 12,
+          "patched_margin": 3.625,
+          "control_margin": 3.75,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 13,
+          "patched_margin": 3.625,
+          "control_margin": 3.75,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 14,
+          "patched_margin": 3.875,
+          "control_margin": 3.75,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 15,
+          "patched_margin": 3.5,
+          "control_margin": 3.75,
+          "signed_effect": 0.25,
+          "signed_displacement": -0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 16,
+          "patched_margin": 3.5,
+          "control_margin": 3.75,
+          "signed_effect": 0.25,
+          "signed_displacement": -0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 17,
+          "patched_margin": 3.5,
+          "control_margin": 3.75,
+          "signed_effect": 0.25,
+          "signed_displacement": -0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 18,
+          "patched_margin": 4.125,
+          "control_margin": 3.75,
+          "signed_effect": -0.375,
+          "signed_displacement": 0.375,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 19,
+          "patched_margin": 3.75,
+          "control_margin": 3.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 20,
+          "patched_margin": 3.5,
+          "control_margin": 3.75,
+          "signed_effect": 0.25,
+          "signed_displacement": -0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 21,
+          "patched_margin": 3.875,
+          "control_margin": 3.75,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 22,
+          "patched_margin": 3.875,
+          "control_margin": 3.75,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 23,
+          "patched_margin": 4.0,
+          "control_margin": 3.75,
+          "signed_effect": -0.25,
+          "signed_displacement": 0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 24,
+          "patched_margin": 3.75,
+          "control_margin": 3.75,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 25,
+          "patched_margin": 5.125,
+          "control_margin": 3.75,
+          "signed_effect": -1.375,
+          "signed_displacement": 1.375,
+          "control_signed_effect": 0.0
+        }
+      ]
+    },
+    {
+      "id": "ioi_0416__s29__original",
+      "clean_margin": 5.375,
+      "corrupted_margin": -2.75,
+      "clean_greedy_id": 7473,
+      "corrupted_greedy_id": 18597,
+      "answer_id": 7473,
+      "wrong_id": 18597,
+      "control_position": 12,
+      "layers": [
+        {
+          "layer": 0,
+          "patched_margin": 5.25,
+          "control_margin": 5.25,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.125
+        },
+        {
+          "layer": 1,
+          "patched_margin": 5.375,
+          "control_margin": 5.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.125
+        },
+        {
+          "layer": 2,
+          "patched_margin": 5.25,
+          "control_margin": 5.25,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.125
+        },
+        {
+          "layer": 3,
+          "patched_margin": 5.25,
+          "control_margin": 5.375,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 4,
+          "patched_margin": 5.375,
+          "control_margin": 5.375,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 5,
+          "patched_margin": 5.25,
+          "control_margin": 5.375,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 6,
+          "patched_margin": 5.25,
+          "control_margin": 5.25,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.125
+        },
+        {
+          "layer": 7,
+          "patched_margin": 5.25,
+          "control_margin": 5.375,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 8,
+          "patched_margin": 5.25,
+          "control_margin": 5.25,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.125
+        },
+        {
+          "layer": 9,
+          "patched_margin": 5.25,
+          "control_margin": 5.375,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 10,
+          "patched_margin": 5.375,
+          "control_margin": 5.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.125
+        },
+        {
+          "layer": 11,
+          "patched_margin": 5.25,
+          "control_margin": 5.375,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 12,
+          "patched_margin": 5.25,
+          "control_margin": 5.375,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 13,
+          "patched_margin": 5.125,
+          "control_margin": 5.375,
+          "signed_effect": 0.25,
+          "signed_displacement": -0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 14,
+          "patched_margin": 5.25,
+          "control_margin": 5.375,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 15,
+          "patched_margin": 5.25,
+          "control_margin": 5.25,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.125
+        },
+        {
+          "layer": 16,
+          "patched_margin": 4.875,
+          "control_margin": 5.375,
+          "signed_effect": 0.5,
+          "signed_displacement": -0.5,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 17,
+          "patched_margin": 5.375,
+          "control_margin": 5.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.125
+        },
+        {
+          "layer": 18,
+          "patched_margin": 5.375,
+          "control_margin": 5.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.125
+        },
+        {
+          "layer": 19,
+          "patched_margin": 5.375,
+          "control_margin": 5.25,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.125
+        },
+        {
+          "layer": 20,
+          "patched_margin": 5.125,
+          "control_margin": 5.375,
+          "signed_effect": 0.25,
+          "signed_displacement": -0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 21,
+          "patched_margin": 5.25,
+          "control_margin": 5.375,
+          "signed_effect": 0.125,
+          "signed_displacement": -0.125,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 22,
+          "patched_margin": 5.125,
+          "control_margin": 5.375,
+          "signed_effect": 0.25,
+          "signed_displacement": -0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 23,
+          "patched_margin": 5.375,
+          "control_margin": 5.375,
+          "signed_effect": 0.0,
+          "signed_displacement": 0.0,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 24,
+          "patched_margin": 5.125,
+          "control_margin": 5.375,
+          "signed_effect": 0.25,
+          "signed_displacement": -0.25,
+          "control_signed_effect": 0.0
+        },
+        {
+          "layer": 25,
+          "patched_margin": 5.5,
+          "control_margin": 5.375,
+          "signed_effect": -0.125,
+          "signed_displacement": 0.125,
+          "control_signed_effect": 0.0
+        }
+      ]
+    }
+  ]
+}
