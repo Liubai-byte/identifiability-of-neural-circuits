@@ -15,7 +15,7 @@ MODEL = glob('/ai/B/.cache/huggingface/hub/models--google--gemma-2-2b/snapshots/
 CONDITIONS = {
     'mlp25_last': ('blocks.25.hook_mlp_out', -1),
     'mlp24_last': ('blocks.24.hook_mlp_out', -1),
-    'mlp26_last': ('blocks.26.hook_mlp_out', -1),
+    'mlp23_last': ('blocks.23.hook_mlp_out', -1),
     'mlp25_minus2': ('blocks.25.hook_mlp_out', -2),
     'mlp25_minus4': ('blocks.25.hook_mlp_out', -4),
     'attn25_last': ('blocks.25.hook_attn_out', -1),
