@@ -54,7 +54,7 @@ def main():
                               'difference_en_minus_zh': difference[i]})
     (ROOT / 'confirmation_summary.json').write_text(json.dumps(summary, ensure_ascii=False, indent=2) + chr(10))
     with (ROOT / 'confirmation_per_pair.csv').open('w', newline='') as f:
-        writer = csv.DictWriter(f, fieldnames=list(pairs[0]))
+        writer = csv.DictWriter(f, fieldnames=list(pairs[0]), lineterminator=chr(10))
         writer.writeheader()
         writer.writerows(pairs)
     for template in ['original', 'framed']:
