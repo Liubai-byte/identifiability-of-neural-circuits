@@ -13,7 +13,7 @@
 5. [代码框架设计](#代码框架设计)
 6. [包管理器选择](#包管理器选择)
 
-> ⚠️ **四人协作必读**：三种方法的输入/输出格式约定见 **[`CONTRACT.md`](CONTRACT.md)**。方法实现者（A/B/C）只产出一份 `scores.json`，评估者（D）只消费它。
+> ⚠️ **四人协作必读**：三种方法的输入/输出格式约定见 **[`CONTRACT.md`](CONTRACT.md)**。A/B/C 对每份冻结的 `TaskSpec` 各交一份合规的 `scores.json`；D 只消费通过校验的结果。跨语言交接规范见下文。
 7. [虚拟环境初次启动（Step by Step）](#虚拟环境初次启动step-by-step)
 8. [依赖清单](#依赖清单)
 9. [快速上手：跑通一条 pipeline](#快速上手跑通一条-pipeline)
@@ -22,6 +22,7 @@
 12. [团队分工 → 代码模块映射](#团队分工--代码模块映射)
 13. [可交付物](#可交付物)
 14. [已知风险与坑](#已知风险与坑)
+15. [小组协作规范（跨语言扩展前必读）](#小组协作规范跨语言扩展前必读)
 
 ---
 
@@ -398,3 +399,57 @@ uv run python scripts/run_eval.py --config configs/ioi_gemma2b.yaml       # 读�
 ---
 
 *本 README 由 `1903_Proposal_回路一致性.md` 与 `AIE1903_Proposal .docx` 综合而成，代码框架按 `.docx` 定稿版的「Gemma 2 2B + IOI + 统一 MLP 层×token 位置」设计。*
+
+
+---
+## 小组协作规范（跨语言扩展前必读）
+
+本节约定后续跨语言实验的任务、文件交接与审查方式。现有英文 IOI 主实验保持可复现；跨语言实验作为独立批次，不覆盖原有 `task_discovery.json`、`scores_activation_patching_aligned.json` 或其分析图。字段定义以 [CONTRACT.md](CONTRACT.md) 和 `src/identifiability/contract.py` 为准；本节只规定如何使用这些字段。
+
+### 1. 任务边界与共同基线
+
+- 主问题：在同一个 `google/gemma-2-2b` 模型上，中英文**语义配对的 IOI** 是否依赖相同的 MLP 层与语义位置。fact recall 是另一任务；若开展，单独建立任务文件、结果与报告，不与 IOI 分数混算。
+- 当前 Method B 基线使用 [answer-aligned 复现说明](analysis/activation_patching_aligned/RUN.md)及 `scores_activation_patching_aligned.json`。旧文件 `scores_activation_patching.json` 采用绝对 token 位置，不进入最终比较。
+- 固定模型权重、tokenizer、hook (`blocks.{layer}.hook_mlp_out`)、dtype、评分目标和随机种子；任何一项改变都标为新实验，不沿用旧结果名称。
+- 先冻结中英文提示与 discovery / held-out 划分，再看回路分数。调试样本与最终报告样本的 ID 必须分开；不得根据最终一致性结果挑选提示或 top-k。
+
+### 2. 数据与位置对齐
+
+D 维护两份语言专用的 `TaskSpec` JSON；两份都使用 `task: "ioi"`、相同模型和组件范围。A/B/C 读取同一版本的任务文件，不各自生成或修改提示。每个语义配对样本在中英文文件中使用相同 `PromptPair.id`，clean/corrupted 的人物角色、事件、正确答案与干扰答案一一对应；翻译不得改变 IOI 关系。答案候选须符合当前 Method B 的单 token 约束，且每个语言内部的 clean/corrupted 编码长度相同。
+
+| 字段/记录 | 统一约定 |
+|---|---|
+| `id` | 同一语义实例的中英文 ID 相同；实验划分和模板版本另记元数据。 |
+| `answer_token` / `incorrect_answer_token` | 两语言使用相同的答案候选及正误方向；保存实际 token ID 供核验。 |
+| `answer_position` | 记录实际读取 logits 的位置；如现有 answer-relative 实现使用逻辑位置，须先统一 `TaskSpec`、实现和验证器的语义，再发布任务文件。 |
+| `token_positions` | 不把中英文相同的原始 token 下标视为同一语义位置。第一阶段仅比较答案预测前的最后一个提示位置；扩展位置需附语义片段到 token span 的映射表。 |
+
+任务文件发布前，D 与至少一位方法负责人共同审阅样本表，检查翻译、BOS/空格、分词、答案位置、padding 和 clean/corrupted 长度。另报告中英文各自及共同满足行为条件的样本数；共同子集只用于机制比较，原始全集的行为结果也须保留。
+
+### 3. 结果文件与评分口径
+
+- A/B/C 对**每种语言、每个划分**分别提交一份符合 `ComponentScores` 的非负汇总分数；文件名建议为 `scores_<method>_<language>_<split>.json`，例如 `scores_activation_patching_zh_discovery.json`。每份结果只对应一个任务文件，不把两种语言合成一个 `scores.json`。
+- `method_params` 至少记录任务文件路径、语言、划分、split seed、prompt 数量及有序 ID 的 SHA-256、模型标识与权重版本、dtype、hook、位置对齐方式、patch 方向、聚合公式和代码 commit SHA。方法 A 另记录 replacement-model error。
+- 当前 Method B 的正式分数是“clean 输入中换入 corrupted MLP 输出后，clean logit difference 变化的绝对值，再跨提示取均值”。跨语言分析需要的逐样本、**带符号** clean/corrupted/patched logit difference 另存明细文件；不得塞进只允许非负分数的 `ComponentScores`，也不得静默改变旧分数定义。
+- D 只比较相同模型、任务、样本 ID、划分、评分目标与对齐语义的结果。先报告最终提示位置的 26 层比较，再扩展到已审核的语义位置；报告 Top-k Jaccard、排名相关和语言内分半稳定性，并注明共同子集大小。因果干预使用留出样本及随机位置对照。
+- 每张图表保留生成脚本、输入文件清单、指标定义和样本数。报告中的“共享”默认指共享**MLP 层/语义位置**，不直接推断细粒度电路相同。
+
+### 4. 负责人、交接与审查
+
+| 角色 | 交付与交接 |
+|---|---|
+| D（数据与评估） | 冻结中英文配对数据、划分和语义位置表；发布任务文件与校验记录；消费 A/B/C 结果并完成一致性、分半稳定性和干预汇总。 |
+| A（归因图） | 在冻结任务上输出语言专用分数和替换模型误差；说明 feature 到统一 MLP 单位的映射。 |
+| B（激活修补） | 复用 answer-aligned 基线，输出语言专用正式分数和逐样本带符号明细；核验最终提示位置的语义。 |
+| C（内部 IG） | 使用与 A/B 相同的任务文件、目标 logit difference 和统一单位；说明 baseline、积分步数和聚合规则。 |
+
+每次交接附一份简短运行记录：输入文件与 hash、配置/命令、代码 commit、模型版本、通过的校验、输出路径、样本数和已知失败样本。共享契约、任务数据、位置映射或评分公式的修改先由受影响的负责人审阅，再更新对应文档与验证代码；不能只改 README 或只改 JSON。
+
+代码与结果在各自分支提交，分支名使用 `data/`、`method-a/`、`method-b/`、`method-c/`、`eval/` 前缀。合并请求写明研究问题、输入/输出、与基线的差异、复现命令和验证结果，并由至少一名非作者组员审阅后合并。不要提交模型权重、访问令牌、个人缓存或无法复现的临时结果。
+
+### 5. 交付前检查
+
+1. `TaskSpec` 校验通过，配对 ID、候选答案、划分和模型一致；中英翻译及语义 span 经过人工抽查。
+2. 每份正式分数运行 `uv run python scripts/validate_scores.py <scores.json> <task.json>`；338 个位置仅属于原英文 IOI 基线，新任务以其实际组件范围为准。
+3. 汇总分数、逐样本明细、图表及文字报告使用同一批输入，并记录缺失或被排除样本的原因。
+4. 复现命令与运行环境写入对应分析目录的 `RUN.md`；另一位组员按记录能够重跑至少一个小样本检查。
