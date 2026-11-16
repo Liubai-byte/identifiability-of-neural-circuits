@@ -1,0 +1,85 @@
+Validated 65728 rows, 79 paired samples, 26 layers x 8 heads
+
+en damage top 12:
+L22H4 mean=+2.3592 median=+2.3750 positive=1.00 argmax=13/79 margin_cross=0/79
+L25H4 mean=+2.2848 median=+2.2500 positive=1.00 argmax=16/79 margin_cross=0/79
+L16H2 mean=+2.1060 median=+2.0000 positive=1.00 argmax=25/79 margin_cross=2/79
+L18H6 mean=+0.6646 median=+0.6250 positive=1.00 argmax=0/79 margin_cross=0/79
+L20H6 mean=+0.6013 median=+0.6250 positive=1.00 argmax=1/79 margin_cross=0/79
+L17H7 mean=+0.5522 median=+0.5000 positive=1.00 argmax=2/79 margin_cross=0/79
+L22H5 mean=+0.4984 median=+0.3750 positive=0.90 argmax=2/79 margin_cross=0/79
+L20H2 mean=+0.3655 median=+0.3750 positive=0.94 argmax=1/79 margin_cross=0/79
+L24H3 mean=+0.3655 median=+0.3750 positive=0.99 argmax=1/79 margin_cross=0/79
+L14H3 mean=+0.3513 median=+0.3750 positive=0.90 argmax=6/79 margin_cross=0/79
+L21H1 mean=+0.3354 median=+0.3750 positive=0.94 argmax=2/79 margin_cross=0/79
+L22H3 mean=+0.2690 median=+0.2500 positive=0.76 argmax=1/79 margin_cross=0/79
+
+en recovery top 12:
+L16H2 mean=+2.6883 median=+2.5000 positive=1.00 argmax=47/79 margin_cross=6/79
+L22H4 mean=+2.2563 median=+2.1250 positive=1.00 argmax=22/79 margin_cross=1/79
+L25H4 mean=+2.0522 median=+2.0000 positive=1.00 argmax=20/79 margin_cross=0/79
+L18H6 mean=+0.8275 median=+0.7500 positive=1.00 argmax=7/79 margin_cross=0/79
+L14H3 mean=+0.7991 median=+0.7500 positive=1.00 argmax=11/79 margin_cross=0/79
+L20H6 mean=+0.7547 median=+0.7500 positive=1.00 argmax=4/79 margin_cross=0/79
+L17H3 mean=+0.6139 median=+0.6250 positive=0.99 argmax=5/79 margin_cross=0/79
+L17H7 mean=+0.6108 median=+0.6250 positive=1.00 argmax=5/79 margin_cross=0/79
+L22H5 mean=+0.3766 median=+0.2500 positive=0.78 argmax=5/79 margin_cross=0/79
+L13H7 mean=+0.3275 median=+0.3750 positive=0.91 argmax=10/79 margin_cross=0/79
+L24H3 mean=+0.3196 median=+0.3750 positive=0.94 argmax=2/79 margin_cross=0/79
+L20H2 mean=+0.3165 median=+0.2500 positive=0.95 argmax=2/79 margin_cross=0/79
+
+zh damage top 12:
+L22H4 mean=+1.9937 median=+2.1250 positive=0.99 argmax=5/79 margin_cross=2/79
+L16H2 mean=+1.6495 median=+1.6250 positive=1.00 argmax=5/79 margin_cross=1/79
+L25H4 mean=+1.4945 median=+1.5000 positive=1.00 argmax=3/79 margin_cross=0/79
+L17H7 mean=+1.0862 median=+1.1250 positive=1.00 argmax=0/79 margin_cross=0/79
+L18H6 mean=+0.8378 median=+0.8750 positive=1.00 argmax=0/79 margin_cross=0/79
+L20H2 mean=+0.7104 median=+0.7500 positive=1.00 argmax=0/79 margin_cross=0/79
+L14H3 mean=+0.5356 median=+0.5000 positive=0.94 argmax=1/79 margin_cross=0/79
+L20H6 mean=+0.4351 median=+0.3750 positive=0.99 argmax=0/79 margin_cross=0/79
+L18H7 mean=+0.4288 median=+0.3750 positive=0.95 argmax=0/79 margin_cross=0/79
+L24H3 mean=+0.4098 median=+0.3750 positive=0.97 argmax=0/79 margin_cross=0/79
+L19H1 mean=+0.2722 median=+0.2500 positive=0.87 argmax=0/79 margin_cross=0/79
+L22H7 mean=+0.2714 median=+0.0000 positive=0.43 argmax=0/79 margin_cross=0/79
+
+zh recovery top 12:
+L22H4 mean=+1.8805 median=+1.8750 positive=0.99 argmax=0/79 margin_cross=0/79
+L16H2 mean=+1.7223 median=+1.7500 positive=1.00 argmax=3/79 margin_cross=1/79
+L25H4 mean=+1.4280 median=+1.3750 positive=1.00 argmax=0/79 margin_cross=0/79
+L17H7 mean=+0.9905 median=+1.0000 positive=1.00 argmax=1/79 margin_cross=0/79
+L14H3 mean=+0.7342 median=+0.7500 positive=0.99 argmax=1/79 margin_cross=0/79
+L18H6 mean=+0.7215 median=+0.6250 positive=1.00 argmax=1/79 margin_cross=0/79
+L20H2 mean=+0.7009 median=+0.6250 positive=1.00 argmax=0/79 margin_cross=0/79
+L17H3 mean=+0.6511 median=+0.6250 positive=0.95 argmax=1/79 margin_cross=1/79
+L20H6 mean=+0.5348 median=+0.5000 positive=1.00 argmax=0/79 margin_cross=0/79
+L13H7 mean=+0.4375 median=+0.3750 positive=0.95 argmax=1/79 margin_cross=0/79
+L24H3 mean=+0.3964 median=+0.3750 positive=0.99 argmax=0/79 margin_cross=0/79
+L18H7 mean=+0.2729 median=+0.2500 positive=0.92 argmax=0/79 margin_cross=0/79
+
+Shared-ranking damage (min EN/ZH mean; exploratory):
+L22H4 min=+1.9937 EN=+2.3592 ZH=+1.9937 argmax EN/ZH=13/5
+L16H2 min=+1.6495 EN=+2.1060 ZH=+1.6495 argmax EN/ZH=25/5
+L25H4 min=+1.4945 EN=+2.2848 ZH=+1.4945 argmax EN/ZH=16/3
+L18H6 min=+0.6646 EN=+0.6646 ZH=+0.8378 argmax EN/ZH=0/0
+L17H7 min=+0.5522 EN=+0.5522 ZH=+1.0862 argmax EN/ZH=2/0
+L20H6 min=+0.4351 EN=+0.6013 ZH=+0.4351 argmax EN/ZH=1/0
+L24H3 min=+0.3655 EN=+0.3655 ZH=+0.4098 argmax EN/ZH=1/0
+L20H2 min=+0.3655 EN=+0.3655 ZH=+0.7104 argmax EN/ZH=1/0
+L14H3 min=+0.3513 EN=+0.3513 ZH=+0.5356 argmax EN/ZH=6/1
+L21H1 min=+0.2429 EN=+0.3354 ZH=+0.2429 argmax EN/ZH=2/0
+L22H5 min=+0.2065 EN=+0.4984 ZH=+0.2065 argmax EN/ZH=2/0
+L18H7 min=+0.1788 EN=+0.1788 ZH=+0.4288 argmax EN/ZH=2/0
+
+Shared-ranking recovery (min EN/ZH mean; exploratory):
+L22H4 min=+1.8805 EN=+2.2563 ZH=+1.8805 argmax EN/ZH=22/0
+L16H2 min=+1.7223 EN=+2.6883 ZH=+1.7223 argmax EN/ZH=47/3
+L25H4 min=+1.4280 EN=+2.0522 ZH=+1.4280 argmax EN/ZH=20/0
+L14H3 min=+0.7342 EN=+0.7991 ZH=+0.7342 argmax EN/ZH=11/1
+L18H6 min=+0.7215 EN=+0.8275 ZH=+0.7215 argmax EN/ZH=7/1
+L17H3 min=+0.6139 EN=+0.6139 ZH=+0.6511 argmax EN/ZH=5/1
+L17H7 min=+0.6108 EN=+0.6108 ZH=+0.9905 argmax EN/ZH=5/1
+L20H6 min=+0.5348 EN=+0.7547 ZH=+0.5348 argmax EN/ZH=4/0
+L13H7 min=+0.3275 EN=+0.3275 ZH=+0.4375 argmax EN/ZH=10/1
+L24H3 min=+0.3196 EN=+0.3196 ZH=+0.3964 argmax EN/ZH=2/0
+L20H2 min=+0.3165 EN=+0.3165 ZH=+0.7009 argmax EN/ZH=2/0
+L21H1 min=+0.2199 EN=+0.2722 ZH=+0.2199 argmax EN/ZH=4/0

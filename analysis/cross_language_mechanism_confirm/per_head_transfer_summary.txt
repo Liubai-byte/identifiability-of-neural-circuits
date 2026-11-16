@@ -1,0 +1,74 @@
+validated_rows 3792
+('en', 'damage', 16, 2)
+cross_matched N 79 mean_effect 1.4335 median_effect 1.25 patched_answer 67 patched_wrong 0 argmax_changed 12
+cross_shuffled N 79 mean_effect 1.4351 median_effect 1.375 patched_answer 64 patched_wrong 0 argmax_changed 15
+cross_same_state N 79 mean_effect 0.4478 median_effect 0.375 patched_answer 75 patched_wrong 0 argmax_changed 4
+identity N 79 mean_effect 0.0142 median_effect 0.0 patched_answer 79 patched_wrong 0 argmax_changed 0
+matched_minus_shuffled_mean -0.0016 median 0.0 positive 32
+('en', 'damage', 22, 4)
+cross_matched N 79 mean_effect -0.0047 median_effect 0.0 patched_answer 44 patched_wrong 0 argmax_changed 35
+cross_shuffled N 79 mean_effect 0.0617 median_effect 0.0 patched_answer 45 patched_wrong 0 argmax_changed 34
+cross_same_state N 79 mean_effect -0.0728 median_effect -0.25 patched_answer 47 patched_wrong 0 argmax_changed 32
+identity N 79 mean_effect 0.0047 median_effect 0.0 patched_answer 78 patched_wrong 0 argmax_changed 1
+matched_minus_shuffled_mean -0.0665 median 0.0 positive 30
+('en', 'damage', 25, 4)
+cross_matched N 79 mean_effect -0.3766 median_effect -0.25 patched_answer 35 patched_wrong 0 argmax_changed 44
+cross_shuffled N 79 mean_effect -0.2975 median_effect -0.375 patched_answer 36 patched_wrong 0 argmax_changed 43
+cross_same_state N 79 mean_effect -0.4051 median_effect -0.375 patched_answer 37 patched_wrong 0 argmax_changed 42
+identity N 79 mean_effect 0.0063 median_effect 0.0 patched_answer 79 patched_wrong 0 argmax_changed 0
+matched_minus_shuffled_mean -0.0791 median -0.125 positive 34
+('en', 'recovery', 16, 2)
+cross_matched N 79 mean_effect 1.682 median_effect 1.625 patched_answer 0 patched_wrong 60 argmax_changed 19
+cross_shuffled N 79 mean_effect 1.6566 median_effect 1.625 patched_answer 0 patched_wrong 53 argmax_changed 26
+cross_same_state N 79 mean_effect 0.4794 median_effect 0.5 patched_answer 0 patched_wrong 74 argmax_changed 5
+identity N 79 mean_effect 0.0063 median_effect 0.0 patched_answer 0 patched_wrong 79 argmax_changed 0
+matched_minus_shuffled_mean 0.0253 median 0.0 positive 36
+('en', 'recovery', 22, 4)
+cross_matched N 79 mean_effect -0.0649 median_effect -0.125 patched_answer 0 patched_wrong 31 argmax_changed 48
+cross_shuffled N 79 mean_effect -0.1028 median_effect -0.125 patched_answer 0 patched_wrong 32 argmax_changed 47
+cross_same_state N 79 mean_effect 0.0142 median_effect 0.0 patched_answer 0 patched_wrong 33 argmax_changed 46
+identity N 79 mean_effect -0.0111 median_effect 0.0 patched_answer 0 patched_wrong 78 argmax_changed 1
+matched_minus_shuffled_mean 0.038 median 0.0 positive 32
+('en', 'recovery', 25, 4)
+cross_matched N 79 mean_effect -0.9288 median_effect -0.875 patched_answer 0 patched_wrong 35 argmax_changed 44
+cross_shuffled N 79 mean_effect -0.9114 median_effect -0.875 patched_answer 0 patched_wrong 34 argmax_changed 45
+cross_same_state N 79 mean_effect -0.9146 median_effect -0.875 patched_answer 0 patched_wrong 35 argmax_changed 44
+identity N 79 mean_effect 0.0016 median_effect 0.0 patched_answer 0 patched_wrong 79 argmax_changed 0
+matched_minus_shuffled_mean -0.0174 median 0.0 positive 31
+('zh', 'damage', 16, 2)
+cross_matched N 79 mean_effect 1.8014 median_effect 1.75 patched_answer 73 patched_wrong 1 argmax_changed 6
+cross_shuffled N 79 mean_effect 1.8584 median_effect 1.875 patched_answer 74 patched_wrong 0 argmax_changed 5
+cross_same_state N 79 mean_effect 0.0111 median_effect 0.0 patched_answer 79 patched_wrong 0 argmax_changed 0
+identity N 79 mean_effect 0.0087 median_effect 0.0 patched_answer 79 patched_wrong 0 argmax_changed 0
+matched_minus_shuffled_mean -0.057 median 0.0 positive 33
+('zh', 'damage', 22, 4)
+cross_matched N 79 mean_effect 0.9264 median_effect 1.0 patched_answer 48 patched_wrong 0 argmax_changed 31
+cross_shuffled N 79 mean_effect 0.7025 median_effect 0.75 patched_answer 51 patched_wrong 0 argmax_changed 28
+cross_same_state N 79 mean_effect 0.8956 median_effect 1.125 patched_answer 46 patched_wrong 0 argmax_changed 33
+identity N 79 mean_effect 0.0 median_effect 0.0 patched_answer 79 patched_wrong 0 argmax_changed 0
+matched_minus_shuffled_mean 0.2239 median 0.1875 positive 44
+('zh', 'damage', 25, 4)
+cross_matched N 79 mean_effect 0.3283 median_effect 0.25 patched_answer 70 patched_wrong 0 argmax_changed 9
+cross_shuffled N 79 mean_effect 0.2421 median_effect 0.375 patched_answer 69 patched_wrong 0 argmax_changed 10
+cross_same_state N 79 mean_effect 0.3085 median_effect 0.375 patched_answer 69 patched_wrong 0 argmax_changed 10
+identity N 79 mean_effect 0.0119 median_effect 0.0 patched_answer 79 patched_wrong 0 argmax_changed 0
+matched_minus_shuffled_mean 0.0862 median 0.0625 positive 42
+('zh', 'recovery', 16, 2)
+cross_matched N 79 mean_effect 2.2366 median_effect 2.125 patched_answer 8 patched_wrong 70 argmax_changed 9
+cross_shuffled N 79 mean_effect 2.2856 median_effect 2.375 patched_answer 6 patched_wrong 70 argmax_changed 9
+cross_same_state N 79 mean_effect 0.0475 median_effect 0.0 patched_answer 0 patched_wrong 79 argmax_changed 0
+identity N 79 mean_effect 0.0127 median_effect 0.0 patched_answer 0 patched_wrong 79 argmax_changed 0
+matched_minus_shuffled_mean -0.0491 median 0.0 positive 32
+('zh', 'recovery', 22, 4)
+cross_matched N 79 mean_effect 0.5332 median_effect 0.625 patched_answer 1 patched_wrong 62 argmax_changed 17
+cross_shuffled N 79 mean_effect 0.5498 median_effect 0.5 patched_answer 1 patched_wrong 65 argmax_changed 14
+cross_same_state N 79 mean_effect 0.3916 median_effect 0.5 patched_answer 1 patched_wrong 67 argmax_changed 12
+identity N 79 mean_effect 0.0119 median_effect 0.0 patched_answer 0 patched_wrong 79 argmax_changed 0
+matched_minus_shuffled_mean -0.0166 median -0.0625 positive 32
+('zh', 'recovery', 25, 4)
+cross_matched N 79 mean_effect 0.1432 median_effect 0.125 patched_answer 1 patched_wrong 75 argmax_changed 4
+cross_shuffled N 79 mean_effect 0.1559 median_effect 0.25 patched_answer 1 patched_wrong 78 argmax_changed 1
+cross_same_state N 79 mean_effect 0.1131 median_effect 0.0 patched_answer 1 patched_wrong 76 argmax_changed 3
+identity N 79 mean_effect 0.0055 median_effect 0.0 patched_answer 0 patched_wrong 79 argmax_changed 0
+matched_minus_shuffled_mean -0.0127 median 0.0 positive 33
+identity_max_abs 0.25
