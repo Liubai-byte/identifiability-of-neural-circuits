@@ -367,7 +367,7 @@ uv run python scripts/run_eval.py --config configs/ioi_gemma2b.yaml       # 读�
 
 | 成员 | 职责 | 对应模块 |
 |---|---|---|
-| A | 实现归因图 | `methods/attribution_graph.py` |
+| A | 运行归因图 | `scripts/run_full.py` + `scripts/graph_io.py`（`methods/attribution_graph.py` 目前仍是接口占位） |
 | B | 实现激活修补 | `methods/activation_patching.py` |
 | C | 实现内部 IG | `methods/integrated_gradients.py` |
 | D | 构建 evaluator | `alignment/` + `eval/` + `pipeline.py` |
@@ -404,12 +404,12 @@ uv run python scripts/run_eval.py --config configs/ioi_gemma2b.yaml       # 读�
 ---
 ## 小组协作规范（跨语言扩展前必读）
 
-本节约定后续跨语言实验的任务、文件交接与审查方式。现有英文 IOI 主实验保持可复现；跨语言实验作为独立批次，不覆盖原有 `task_discovery.json`、`scores_activation_patching_aligned.json` 或其分析图。字段定义以 [CONTRACT.md](CONTRACT.md) 和 `src/identifiability/contract.py` 为准；本节只规定如何使用这些字段。
+本节约定后续跨语言实验的任务、文件交接与审查方式。现有英文 IOI 基线的本地副本归档在 `results/consistency_ioi_discovery/`（该目录由 `.gitignore` 忽略，不随仓库提交）；跨语言实验作为独立批次，不覆盖这些本地输入与分析结果。字段定义以 [CONTRACT.md](CONTRACT.md) 和 `src/identifiability/contract.py` 为准；本节只规定如何使用这些字段。
 
 ### 1. 任务边界与共同基线
 
 - 主问题：在同一个 `google/gemma-2-2b` 模型上，中英文**语义配对的 IOI** 是否依赖相同的 MLP 层与语义位置。fact recall 是另一任务；若开展，单独建立任务文件、结果与报告，不与 IOI 分数混算。
-- 当前 Method B 基线使用 [answer-aligned 复现说明](analysis/activation_patching_aligned/RUN.md)及 `scores_activation_patching_aligned.json`。旧文件 `scores_activation_patching.json` 采用绝对 token 位置，不进入最终比较。
+- 当前 Method B 基线使用 [answer-aligned 复现说明](docs/activation_patching.md)及本地归档中的 `02_ready/scores_activation_patching_aligned.json`。旧的绝对位置结果只保留在归档中，不进入最终比较。
 - 固定模型权重、tokenizer、hook (`blocks.{layer}.hook_mlp_out`)、dtype、评分目标和随机种子；任何一项改变都标为新实验，不沿用旧结果名称。
 - 先冻结中英文提示与 discovery / held-out 划分，再看回路分数。调试样本与最终报告样本的 ID 必须分开；不得根据最终一致性结果挑选提示或 top-k。
 
