@@ -385,6 +385,18 @@ uv run python scripts/run_eval.py --config configs/ioi_gemma2b.yaml       # 读�
 
 ---
 
+## YAML 驱动的一致性评估
+
+每种方法的分数文件单独配置在 `configs/methods/`，总配置 `configs/compare_discovery.yaml` 选择 task、top-k 和输出目录。路径均相对于仓库根目录。
+
+```bash
+uv run identifiability evaluate --config configs/compare_discovery.yaml
+```
+
+此命令消费已经生成的 `scores.json`，不会重新运行需要模型权重或 GPU 的方法。输出包括每个 k 的 Jaccard 矩阵、Spearman/Kendall 矩阵、pairwise disagreement、top-k consensus、边界并列摘要和 `run_manifest.json`。当前 discovery 配置引用本机 `results/consistency_ioi_discovery/` 中的归档输入；该目录被 Git 忽略。
+
+---
+
 ## 已知风险与坑
 
 | 风险 | 对策 |

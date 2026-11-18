@@ -1,0 +1,14 @@
+# Compare archived discovery scores. Paths in all YAML files are project-root-relative.
+task_file: results/consistency_ioi_discovery/01_original/task_discovery.json
+
+methods:
+  attribution_graph: configs/methods/attribution_graph.yaml
+  activation_patching: configs/methods/activation_patching.yaml
+  integrated_gradients: configs/methods/integrated_gradients.yaml
+
+evaluation:
+  top_k: [5, 10, 20, 50]
+  missing_score: zero
+
+strict_prompt_hash: true
+output_dir: results/consistency_ioi_discovery/03_metrics/yaml_runner

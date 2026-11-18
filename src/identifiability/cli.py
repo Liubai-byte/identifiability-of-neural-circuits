@@ -3,6 +3,7 @@
 用法（在项目根目录、已 uv sync 后）：
     uv run identifiability make-task --out task.json
     uv run identifiability validate scores.json task.json
+    uv run identifiability evaluate --config configs/compare_discovery.yaml
     uv run identifiability evaluate task.json \
         --attribution-graph ag.json \
         --activation-patching ap.json \
@@ -18,7 +19,7 @@ import typer
 from identifiability.contract import ComponentScores, TaskSpec
 from identifiability.data.ioi import make_task as build_task
 from identifiability.data.splits import split_prompts_by_count
-from identifiability.pipeline import run_evaluation
+from identifiability.pipeline import run_evaluation, run_evaluation_config
 
 app = typer.Typer(help="回路可辨识性项目 CLI", no_args_is_help=True)
 
@@ -112,25 +113,63 @@ def validate(
 
 @app.command()
 def evaluate(
-    task: str = typer.Argument(..., help="task.json 路径"),
-    attribution_graph: str = typer.Option(..., help="归因图 scores.json"),
-    activation_patching: str = typer.Option(..., help="激活修补 scores.json"),
-    integrated_gradients: str = typer.Option(..., help="内部积分梯度 scores.json"),
-    k: int = typer.Option(10, help="top-k"),
-    out: str = typer.Option("results", help="输出目录"),
+    task: Optional[str] = typer.Argument(None, help="task.json 路径（命令行模式）"),
+    config: Optional[str] = typer.Option(None, "--config", help="YAML 总配置路径"),
+    attribution_graph: Optional[str] = typer.Option(None, help="归因图 scores.json"),
+    activation_patching: Optional[str] = typer.Option(None, help="激活修补 scores.json"),
+    integrated_gradients: Optional[str] = typer.Option(None, help="内部积分梯度 scores.json"),
+    k: Optional[int] = typer.Option(None, help="top-k；覆盖 YAML 中的 top_k"),
+    out: Optional[str] = typer.Option(None, help="输出目录；覆盖 YAML 中的 output_dir"),
 ) -> None:
-    """读入三份 scores.json，输出一致性矩阵。"""
+    """从 YAML 或命令行读取 scores.json，输出一致性与分歧结果。"""
+    if config:
+        scores_overrides = {
+            name: path
+            for name, path in {
+                "attribution_graph": attribution_graph,
+                "activation_patching": activation_patching,
+                "integrated_gradients": integrated_gradients,
+            }.items()
+            if path is not None
+        }
+        result = run_evaluation_config(
+            config,
+            task_path=task,
+            scores_overrides=scores_overrides,
+            top_k_override=k,
+            out_dir_override=out,
+        )
+        for top_k, matrix in result["jaccard_topk"].items():
+            typer.echo(f"Jaccard 重叠（top-{top_k}）：")
+            typer.echo(matrix.to_string())
+        typer.echo("\nSpearman 秩相关：")
+        typer.echo(result["spearman"].to_string())
+        typer.echo("\nKendall 秩相关：")
+        typer.echo(result["kendall"].to_string())
+        typer.echo(f"\n结果已写入：{result['output_dir']}")
+        return
+
+    if not task:
+        raise typer.BadParameter("请提供 task 参数或使用 --config")
+    required_scores = {
+        "attribution_graph": attribution_graph,
+        "activation_patching": activation_patching,
+        "integrated_gradients": integrated_gradients,
+    }
+    missing = [name for name, path in required_scores.items() if path is None]
+    if missing:
+        raise typer.BadParameter(
+            "命令行模式缺少 scores 路径：" + ", ".join(missing)
+        )
     result = run_evaluation(
         task,
         {
-            "attribution_graph": attribution_graph,
-            "activation_patching": activation_patching,
-            "integrated_gradients": integrated_gradients,
+            name: path for name, path in required_scores.items() if path is not None
         },
-        k=k,
-        out_dir=out,
+        k=k or 10,
+        out_dir=out or "results",
     )
-    typer.echo(f"Jaccard 重叠（top-{k}）：")
+    typer.echo(f"Jaccard 重叠（top-{k or 10}）：")
     typer.echo(result["jaccard_topk"].to_string())
     typer.echo("\nSpearman 秩相关：")
     typer.echo(result["spearman"].to_string())
