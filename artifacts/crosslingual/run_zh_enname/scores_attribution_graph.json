@@ -1,0 +1,2712 @@
+{
+  "schema_version": "1.0",
+  "method": "attribution_graph",
+  "task": "ioi",
+  "model_name": "google/gemma-2-2b",
+  "unit": "mlp_layer_token",
+  "metric": "logit_diff",
+  "created_at": "2026-11-16T03:01:49+00:00",
+  "method_params": {
+    "transcoders": "mntss/clt-gemma-2-2b-426k",
+    "max_feature_nodes": 100,
+    "batch_size": 512,
+    "seed": 0,
+    "layer_mapping": "read_layer (CLT 一读多写，归到 encoder 读取层；方法学假设，见 A1.3)",
+    "score_agg": "mean over prompts of (sum of |direct edge| to logit_diff node) per (layer,position)",
+    "note": "error nodes included, not dropped"
+  },
+  "component_scores": [
+    {
+      "layer": 0,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 0,
+      "token_position": 1,
+      "score": 0.20182899942203444
+    },
+    {
+      "layer": 0,
+      "token_position": 2,
+      "score": 0.212287510575243
+    },
+    {
+      "layer": 0,
+      "token_position": 3,
+      "score": 0.13412723174461952
+    },
+    {
+      "layer": 0,
+      "token_position": 4,
+      "score": 0.18944326799307296
+    },
+    {
+      "layer": 0,
+      "token_position": 5,
+      "score": 0.27111278989779874
+    },
+    {
+      "layer": 0,
+      "token_position": 6,
+      "score": 0.1767223552315535
+    },
+    {
+      "layer": 0,
+      "token_position": 7,
+      "score": 0.15533524200695903
+    },
+    {
+      "layer": 0,
+      "token_position": 8,
+      "score": 0.1911444149106881
+    },
+    {
+      "layer": 0,
+      "token_position": 9,
+      "score": 0.15562404675430128
+    },
+    {
+      "layer": 0,
+      "token_position": 10,
+      "score": 0.05170239535245028
+    },
+    {
+      "layer": 0,
+      "token_position": 11,
+      "score": 0.16344901637027137
+    },
+    {
+      "layer": 0,
+      "token_position": 12,
+      "score": 0.26923604922001415
+    },
+    {
+      "layer": 1,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 1,
+      "token_position": 1,
+      "score": 0.12530249791429532
+    },
+    {
+      "layer": 1,
+      "token_position": 2,
+      "score": 0.273228358555507
+    },
+    {
+      "layer": 1,
+      "token_position": 3,
+      "score": 0.10087493416312691
+    },
+    {
+      "layer": 1,
+      "token_position": 4,
+      "score": 0.2504431889815764
+    },
+    {
+      "layer": 1,
+      "token_position": 5,
+      "score": 0.13324785092297722
+    },
+    {
+      "layer": 1,
+      "token_position": 6,
+      "score": 0.1325427538728061
+    },
+    {
+      "layer": 1,
+      "token_position": 7,
+      "score": 0.13375613408059067
+    },
+    {
+      "layer": 1,
+      "token_position": 8,
+      "score": 0.24472152833347371
+    },
+    {
+      "layer": 1,
+      "token_position": 9,
+      "score": 0.12458284439579133
+    },
+    {
+      "layer": 1,
+      "token_position": 10,
+      "score": 0.042851715087890624
+    },
+    {
+      "layer": 1,
+      "token_position": 11,
+      "score": 0.17620503843711516
+    },
+    {
+      "layer": 1,
+      "token_position": 12,
+      "score": 0.33348241151478897
+    },
+    {
+      "layer": 2,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 2,
+      "token_position": 1,
+      "score": 0.20264923095703125
+    },
+    {
+      "layer": 2,
+      "token_position": 2,
+      "score": 0.33916673206147696
+    },
+    {
+      "layer": 2,
+      "token_position": 3,
+      "score": 0.08902917049898959
+    },
+    {
+      "layer": 2,
+      "token_position": 4,
+      "score": 0.258018655979887
+    },
+    {
+      "layer": 2,
+      "token_position": 5,
+      "score": 0.22171319699754902
+    },
+    {
+      "layer": 2,
+      "token_position": 6,
+      "score": 0.12153838929675874
+    },
+    {
+      "layer": 2,
+      "token_position": 7,
+      "score": 0.11285263061523437
+    },
+    {
+      "layer": 2,
+      "token_position": 8,
+      "score": 0.17698906689155391
+    },
+    {
+      "layer": 2,
+      "token_position": 9,
+      "score": 0.113695068359375
+    },
+    {
+      "layer": 2,
+      "token_position": 10,
+      "score": 0.07038284301757812
+    },
+    {
+      "layer": 2,
+      "token_position": 11,
+      "score": 0.1531067261329064
+    },
+    {
+      "layer": 2,
+      "token_position": 12,
+      "score": 0.1830068068070845
+    },
+    {
+      "layer": 3,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 3,
+      "token_position": 1,
+      "score": 0.1418154099408318
+    },
+    {
+      "layer": 3,
+      "token_position": 2,
+      "score": 0.28769767348830766
+    },
+    {
+      "layer": 3,
+      "token_position": 3,
+      "score": 0.09367955697549356
+    },
+    {
+      "layer": 3,
+      "token_position": 4,
+      "score": 0.19014244379959708
+    },
+    {
+      "layer": 3,
+      "token_position": 5,
+      "score": 0.16254486083984376
+    },
+    {
+      "layer": 3,
+      "token_position": 6,
+      "score": 0.083367919921875
+    },
+    {
+      "layer": 3,
+      "token_position": 7,
+      "score": 0.08184761047363281
+    },
+    {
+      "layer": 3,
+      "token_position": 8,
+      "score": 0.11029985134418194
+    },
+    {
+      "layer": 3,
+      "token_position": 9,
+      "score": 0.12671907371449692
+    },
+    {
+      "layer": 3,
+      "token_position": 10,
+      "score": 0.061972732543945315
+    },
+    {
+      "layer": 3,
+      "token_position": 11,
+      "score": 0.127049560546875
+    },
+    {
+      "layer": 3,
+      "token_position": 12,
+      "score": 0.1717763532672012
+    },
+    {
+      "layer": 4,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 4,
+      "token_position": 1,
+      "score": 0.17264667579105922
+    },
+    {
+      "layer": 4,
+      "token_position": 2,
+      "score": 0.3322596549987793
+    },
+    {
+      "layer": 4,
+      "token_position": 3,
+      "score": 0.13412368774414063
+    },
+    {
+      "layer": 4,
+      "token_position": 4,
+      "score": 0.2867816490463064
+    },
+    {
+      "layer": 4,
+      "token_position": 5,
+      "score": 0.172203369140625
+    },
+    {
+      "layer": 4,
+      "token_position": 6,
+      "score": 0.12462779998779297
+    },
+    {
+      "layer": 4,
+      "token_position": 7,
+      "score": 0.15162277221679688
+    },
+    {
+      "layer": 4,
+      "token_position": 8,
+      "score": 0.16378728693181818
+    },
+    {
+      "layer": 4,
+      "token_position": 9,
+      "score": 0.15557571411132812
+    },
+    {
+      "layer": 4,
+      "token_position": 10,
+      "score": 0.0505499267578125
+    },
+    {
+      "layer": 4,
+      "token_position": 11,
+      "score": 0.15367051771470716
+    },
+    {
+      "layer": 4,
+      "token_position": 12,
+      "score": 0.23701985677083334
+    },
+    {
+      "layer": 5,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 5,
+      "token_position": 1,
+      "score": 0.1518511537645684
+    },
+    {
+      "layer": 5,
+      "token_position": 2,
+      "score": 0.14703346021247632
+    },
+    {
+      "layer": 5,
+      "token_position": 3,
+      "score": 0.12102676391601562
+    },
+    {
+      "layer": 5,
+      "token_position": 4,
+      "score": 0.10722347370629172
+    },
+    {
+      "layer": 5,
+      "token_position": 5,
+      "score": 0.11578471117680615
+    },
+    {
+      "layer": 5,
+      "token_position": 6,
+      "score": 0.10561607158289546
+    },
+    {
+      "layer": 5,
+      "token_position": 7,
+      "score": 0.10076200624681869
+    },
+    {
+      "layer": 5,
+      "token_position": 8,
+      "score": 0.12579089305439933
+    },
+    {
+      "layer": 5,
+      "token_position": 9,
+      "score": 0.06759376525878906
+    },
+    {
+      "layer": 5,
+      "token_position": 10,
+      "score": 0.051923370361328124
+    },
+    {
+      "layer": 5,
+      "token_position": 11,
+      "score": 0.16240509033203124
+    },
+    {
+      "layer": 5,
+      "token_position": 12,
+      "score": 0.18465337508764024
+    },
+    {
+      "layer": 6,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 6,
+      "token_position": 1,
+      "score": 0.16748309526287142
+    },
+    {
+      "layer": 6,
+      "token_position": 2,
+      "score": 0.16377559283100968
+    },
+    {
+      "layer": 6,
+      "token_position": 3,
+      "score": 0.08835393307255764
+    },
+    {
+      "layer": 6,
+      "token_position": 4,
+      "score": 0.13301679122546486
+    },
+    {
+      "layer": 6,
+      "token_position": 5,
+      "score": 0.1304146957397461
+    },
+    {
+      "layer": 6,
+      "token_position": 6,
+      "score": 0.15271504720052084
+    },
+    {
+      "layer": 6,
+      "token_position": 7,
+      "score": 0.1493678417020631
+    },
+    {
+      "layer": 6,
+      "token_position": 8,
+      "score": 0.10618203087190611
+    },
+    {
+      "layer": 6,
+      "token_position": 9,
+      "score": 0.0829041075706482
+    },
+    {
+      "layer": 6,
+      "token_position": 10,
+      "score": 0.041020717620849606
+    },
+    {
+      "layer": 6,
+      "token_position": 11,
+      "score": 0.13332635322503283
+    },
+    {
+      "layer": 6,
+      "token_position": 12,
+      "score": 0.21505494378692475
+    },
+    {
+      "layer": 7,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 7,
+      "token_position": 1,
+      "score": 0.11417210659134054
+    },
+    {
+      "layer": 7,
+      "token_position": 2,
+      "score": 0.13738417625427246
+    },
+    {
+      "layer": 7,
+      "token_position": 3,
+      "score": 0.06268955626577702
+    },
+    {
+      "layer": 7,
+      "token_position": 4,
+      "score": 0.11753434401292068
+    },
+    {
+      "layer": 7,
+      "token_position": 5,
+      "score": 0.07022075653076172
+    },
+    {
+      "layer": 7,
+      "token_position": 6,
+      "score": 0.08715667724609374
+    },
+    {
+      "layer": 7,
+      "token_position": 7,
+      "score": 0.12927371165791496
+    },
+    {
+      "layer": 7,
+      "token_position": 8,
+      "score": 0.07474168338397942
+    },
+    {
+      "layer": 7,
+      "token_position": 9,
+      "score": 0.0921668267250061
+    },
+    {
+      "layer": 7,
+      "token_position": 10,
+      "score": 0.025132770538330077
+    },
+    {
+      "layer": 7,
+      "token_position": 11,
+      "score": 0.13852020263671874
+    },
+    {
+      "layer": 7,
+      "token_position": 12,
+      "score": 0.22436963330518017
+    },
+    {
+      "layer": 8,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 8,
+      "token_position": 1,
+      "score": 0.12059532165527344
+    },
+    {
+      "layer": 8,
+      "token_position": 2,
+      "score": 0.14033643334312776
+    },
+    {
+      "layer": 8,
+      "token_position": 3,
+      "score": 0.053559494018554685
+    },
+    {
+      "layer": 8,
+      "token_position": 4,
+      "score": 0.09320182443779206
+    },
+    {
+      "layer": 8,
+      "token_position": 5,
+      "score": 0.05108126938343048
+    },
+    {
+      "layer": 8,
+      "token_position": 6,
+      "score": 0.06479239005308884
+    },
+    {
+      "layer": 8,
+      "token_position": 7,
+      "score": 0.12666549682617187
+    },
+    {
+      "layer": 8,
+      "token_position": 8,
+      "score": 0.09556820518092106
+    },
+    {
+      "layer": 8,
+      "token_position": 9,
+      "score": 0.08236090027459778
+    },
+    {
+      "layer": 8,
+      "token_position": 10,
+      "score": 0.027382354736328125
+    },
+    {
+      "layer": 8,
+      "token_position": 11,
+      "score": 0.12013320922851563
+    },
+    {
+      "layer": 8,
+      "token_position": 12,
+      "score": 0.2042148687900641
+    },
+    {
+      "layer": 9,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 9,
+      "token_position": 1,
+      "score": 0.06478122600073953
+    },
+    {
+      "layer": 9,
+      "token_position": 2,
+      "score": 0.09993937977573328
+    },
+    {
+      "layer": 9,
+      "token_position": 3,
+      "score": 0.06037487030029297
+    },
+    {
+      "layer": 9,
+      "token_position": 4,
+      "score": 0.08294307708740234
+    },
+    {
+      "layer": 9,
+      "token_position": 5,
+      "score": 0.03546119213104248
+    },
+    {
+      "layer": 9,
+      "token_position": 6,
+      "score": 0.04654228210449219
+    },
+    {
+      "layer": 9,
+      "token_position": 7,
+      "score": 0.14668922424316405
+    },
+    {
+      "layer": 9,
+      "token_position": 8,
+      "score": 0.07922496610474818
+    },
+    {
+      "layer": 9,
+      "token_position": 9,
+      "score": 0.0921649169921875
+    },
+    {
+      "layer": 9,
+      "token_position": 10,
+      "score": 0.023432788848876954
+    },
+    {
+      "layer": 9,
+      "token_position": 11,
+      "score": 0.10864501953125
+    },
+    {
+      "layer": 9,
+      "token_position": 12,
+      "score": 0.19121812673715444
+    },
+    {
+      "layer": 10,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 10,
+      "token_position": 1,
+      "score": 0.046291351318359375
+    },
+    {
+      "layer": 10,
+      "token_position": 2,
+      "score": 0.09364636109607054
+    },
+    {
+      "layer": 10,
+      "token_position": 3,
+      "score": 0.06859115600585937
+    },
+    {
+      "layer": 10,
+      "token_position": 4,
+      "score": 0.08510209999832452
+    },
+    {
+      "layer": 10,
+      "token_position": 5,
+      "score": 0.062356424331665036
+    },
+    {
+      "layer": 10,
+      "token_position": 6,
+      "score": 0.063631591796875
+    },
+    {
+      "layer": 10,
+      "token_position": 7,
+      "score": 0.0627511978149414
+    },
+    {
+      "layer": 10,
+      "token_position": 8,
+      "score": 0.095980224609375
+    },
+    {
+      "layer": 10,
+      "token_position": 9,
+      "score": 0.06428925514221191
+    },
+    {
+      "layer": 10,
+      "token_position": 10,
+      "score": 0.015946044921875
+    },
+    {
+      "layer": 10,
+      "token_position": 11,
+      "score": 0.100633544921875
+    },
+    {
+      "layer": 10,
+      "token_position": 12,
+      "score": 0.20109137580508277
+    },
+    {
+      "layer": 11,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 11,
+      "token_position": 1,
+      "score": 0.02592049103230238
+    },
+    {
+      "layer": 11,
+      "token_position": 2,
+      "score": 0.07649490356445313
+    },
+    {
+      "layer": 11,
+      "token_position": 3,
+      "score": 0.041284427642822266
+    },
+    {
+      "layer": 11,
+      "token_position": 4,
+      "score": 0.06461395263671875
+    },
+    {
+      "layer": 11,
+      "token_position": 5,
+      "score": 0.04617013931274414
+    },
+    {
+      "layer": 11,
+      "token_position": 6,
+      "score": 0.045423583984375
+    },
+    {
+      "layer": 11,
+      "token_position": 7,
+      "score": 0.0608232307434082
+    },
+    {
+      "layer": 11,
+      "token_position": 8,
+      "score": 0.07248825073242188
+    },
+    {
+      "layer": 11,
+      "token_position": 9,
+      "score": 0.05568531036376953
+    },
+    {
+      "layer": 11,
+      "token_position": 10,
+      "score": 0.013333740234375
+    },
+    {
+      "layer": 11,
+      "token_position": 11,
+      "score": 0.05966236114501953
+    },
+    {
+      "layer": 11,
+      "token_position": 12,
+      "score": 0.31682450641957366
+    },
+    {
+      "layer": 12,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 12,
+      "token_position": 1,
+      "score": 0.020724430084228515
+    },
+    {
+      "layer": 12,
+      "token_position": 2,
+      "score": 0.14418866084172174
+    },
+    {
+      "layer": 12,
+      "token_position": 3,
+      "score": 0.05369705200195313
+    },
+    {
+      "layer": 12,
+      "token_position": 4,
+      "score": 0.15567779541015625
+    },
+    {
+      "layer": 12,
+      "token_position": 5,
+      "score": 0.0373992919921875
+    },
+    {
+      "layer": 12,
+      "token_position": 6,
+      "score": 0.045133743286132816
+    },
+    {
+      "layer": 12,
+      "token_position": 7,
+      "score": 0.05801963806152344
+    },
+    {
+      "layer": 12,
+      "token_position": 8,
+      "score": 0.13973185221354167
+    },
+    {
+      "layer": 12,
+      "token_position": 9,
+      "score": 0.04228370666503906
+    },
+    {
+      "layer": 12,
+      "token_position": 10,
+      "score": 0.018330841064453124
+    },
+    {
+      "layer": 12,
+      "token_position": 11,
+      "score": 0.07741935729980469
+    },
+    {
+      "layer": 12,
+      "token_position": 12,
+      "score": 0.2530777805535368
+    },
+    {
+      "layer": 13,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 13,
+      "token_position": 1,
+      "score": 0.03632822424173355
+    },
+    {
+      "layer": 13,
+      "token_position": 2,
+      "score": 0.12673620077279898
+    },
+    {
+      "layer": 13,
+      "token_position": 3,
+      "score": 0.046319808959960934
+    },
+    {
+      "layer": 13,
+      "token_position": 4,
+      "score": 0.13467018127441407
+    },
+    {
+      "layer": 13,
+      "token_position": 5,
+      "score": 0.03223377227783203
+    },
+    {
+      "layer": 13,
+      "token_position": 6,
+      "score": 0.036765823364257814
+    },
+    {
+      "layer": 13,
+      "token_position": 7,
+      "score": 0.05696746826171875
+    },
+    {
+      "layer": 13,
+      "token_position": 8,
+      "score": 0.20591033935546876
+    },
+    {
+      "layer": 13,
+      "token_position": 9,
+      "score": 0.035721206665039064
+    },
+    {
+      "layer": 13,
+      "token_position": 10,
+      "score": 0.010039730072021484
+    },
+    {
+      "layer": 13,
+      "token_position": 11,
+      "score": 0.05374893188476562
+    },
+    {
+      "layer": 13,
+      "token_position": 12,
+      "score": 0.20444931939383534
+    },
+    {
+      "layer": 14,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 14,
+      "token_position": 1,
+      "score": 0.030858340263366698
+    },
+    {
+      "layer": 14,
+      "token_position": 2,
+      "score": 0.33393614442198427
+    },
+    {
+      "layer": 14,
+      "token_position": 3,
+      "score": 0.07129615783691406
+    },
+    {
+      "layer": 14,
+      "token_position": 4,
+      "score": 0.11302868071056547
+    },
+    {
+      "layer": 14,
+      "token_position": 5,
+      "score": 0.03140108704566955
+    },
+    {
+      "layer": 14,
+      "token_position": 6,
+      "score": 0.049757347106933594
+    },
+    {
+      "layer": 14,
+      "token_position": 7,
+      "score": 0.0938201904296875
+    },
+    {
+      "layer": 14,
+      "token_position": 8,
+      "score": 0.376400260925293
+    },
+    {
+      "layer": 14,
+      "token_position": 9,
+      "score": 0.04647822380065918
+    },
+    {
+      "layer": 14,
+      "token_position": 10,
+      "score": 0.020141181945800782
+    },
+    {
+      "layer": 14,
+      "token_position": 11,
+      "score": 0.04347347259521484
+    },
+    {
+      "layer": 14,
+      "token_position": 12,
+      "score": 0.1883251908896626
+    },
+    {
+      "layer": 15,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 15,
+      "token_position": 1,
+      "score": 0.04683651924133301
+    },
+    {
+      "layer": 15,
+      "token_position": 2,
+      "score": 0.40833472049597536
+    },
+    {
+      "layer": 15,
+      "token_position": 3,
+      "score": 0.06143341064453125
+    },
+    {
+      "layer": 15,
+      "token_position": 4,
+      "score": 0.22935972301238175
+    },
+    {
+      "layer": 15,
+      "token_position": 5,
+      "score": 0.026345539093017577
+    },
+    {
+      "layer": 15,
+      "token_position": 6,
+      "score": 0.06859561113210824
+    },
+    {
+      "layer": 15,
+      "token_position": 7,
+      "score": 0.06310452699661255
+    },
+    {
+      "layer": 15,
+      "token_position": 8,
+      "score": 0.1671554277528007
+    },
+    {
+      "layer": 15,
+      "token_position": 9,
+      "score": 0.04473377227783203
+    },
+    {
+      "layer": 15,
+      "token_position": 10,
+      "score": 0.012468724250793458
+    },
+    {
+      "layer": 15,
+      "token_position": 11,
+      "score": 0.029630126953125
+    },
+    {
+      "layer": 15,
+      "token_position": 12,
+      "score": 0.26200323936923237
+    },
+    {
+      "layer": 16,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 16,
+      "token_position": 1,
+      "score": 0.05219078063964844
+    },
+    {
+      "layer": 16,
+      "token_position": 2,
+      "score": 1.0089040902944713
+    },
+    {
+      "layer": 16,
+      "token_position": 3,
+      "score": 0.058761970669615506
+    },
+    {
+      "layer": 16,
+      "token_position": 4,
+      "score": 0.4911240346332979
+    },
+    {
+      "layer": 16,
+      "token_position": 5,
+      "score": 0.019890308380126953
+    },
+    {
+      "layer": 16,
+      "token_position": 6,
+      "score": 0.03618819236755371
+    },
+    {
+      "layer": 16,
+      "token_position": 7,
+      "score": 0.05820605439959832
+    },
+    {
+      "layer": 16,
+      "token_position": 8,
+      "score": 0.1419326309609202
+    },
+    {
+      "layer": 16,
+      "token_position": 9,
+      "score": 0.03273027420043945
+    },
+    {
+      "layer": 16,
+      "token_position": 10,
+      "score": 0.003459577560424805
+    },
+    {
+      "layer": 16,
+      "token_position": 11,
+      "score": 0.03143852651119232
+    },
+    {
+      "layer": 16,
+      "token_position": 12,
+      "score": 0.3656087735804116
+    },
+    {
+      "layer": 17,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 17,
+      "token_position": 1,
+      "score": 0.05698735237121582
+    },
+    {
+      "layer": 17,
+      "token_position": 2,
+      "score": 0.7034737471211163
+    },
+    {
+      "layer": 17,
+      "token_position": 3,
+      "score": 0.04685530804171421
+    },
+    {
+      "layer": 17,
+      "token_position": 4,
+      "score": 0.38377641709469956
+    },
+    {
+      "layer": 17,
+      "token_position": 5,
+      "score": 0.016133804321289063
+    },
+    {
+      "layer": 17,
+      "token_position": 6,
+      "score": 0.02454019546508789
+    },
+    {
+      "layer": 17,
+      "token_position": 7,
+      "score": 0.046052865386009216
+    },
+    {
+      "layer": 17,
+      "token_position": 8,
+      "score": 0.15956266576593572
+    },
+    {
+      "layer": 17,
+      "token_position": 9,
+      "score": 0.03835792541503906
+    },
+    {
+      "layer": 17,
+      "token_position": 10,
+      "score": 0.005827646255493164
+    },
+    {
+      "layer": 17,
+      "token_position": 11,
+      "score": 0.030628662109375
+    },
+    {
+      "layer": 17,
+      "token_position": 12,
+      "score": 0.3069010212193781
+    },
+    {
+      "layer": 18,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 18,
+      "token_position": 1,
+      "score": 0.03777862548828125
+    },
+    {
+      "layer": 18,
+      "token_position": 2,
+      "score": 0.5954512475242077
+    },
+    {
+      "layer": 18,
+      "token_position": 3,
+      "score": 0.11984884327855604
+    },
+    {
+      "layer": 18,
+      "token_position": 4,
+      "score": 0.3120184945059823
+    },
+    {
+      "layer": 18,
+      "token_position": 5,
+      "score": 0.013516731262207031
+    },
+    {
+      "layer": 18,
+      "token_position": 6,
+      "score": 0.03695825872750118
+    },
+    {
+      "layer": 18,
+      "token_position": 7,
+      "score": 0.04884803771972656
+    },
+    {
+      "layer": 18,
+      "token_position": 8,
+      "score": 0.09592117309570312
+    },
+    {
+      "layer": 18,
+      "token_position": 9,
+      "score": 0.03829730987548828
+    },
+    {
+      "layer": 18,
+      "token_position": 10,
+      "score": 0.004554117918014526
+    },
+    {
+      "layer": 18,
+      "token_position": 11,
+      "score": 0.04143960952758789
+    },
+    {
+      "layer": 18,
+      "token_position": 12,
+      "score": 0.37414892578125
+    },
+    {
+      "layer": 19,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 19,
+      "token_position": 1,
+      "score": 0.017980709075927734
+    },
+    {
+      "layer": 19,
+      "token_position": 2,
+      "score": 0.26792626407559356
+    },
+    {
+      "layer": 19,
+      "token_position": 3,
+      "score": 0.08316821318406326
+    },
+    {
+      "layer": 19,
+      "token_position": 4,
+      "score": 0.12660577562120226
+    },
+    {
+      "layer": 19,
+      "token_position": 5,
+      "score": 0.011064577102661132
+    },
+    {
+      "layer": 19,
+      "token_position": 6,
+      "score": 0.02605053424835205
+    },
+    {
+      "layer": 19,
+      "token_position": 7,
+      "score": 0.04551776092831451
+    },
+    {
+      "layer": 19,
+      "token_position": 8,
+      "score": 0.08509261519820602
+    },
+    {
+      "layer": 19,
+      "token_position": 9,
+      "score": 0.026721162796020506
+    },
+    {
+      "layer": 19,
+      "token_position": 10,
+      "score": 0.006058712005615235
+    },
+    {
+      "layer": 19,
+      "token_position": 11,
+      "score": 0.026465415954589844
+    },
+    {
+      "layer": 19,
+      "token_position": 12,
+      "score": 0.5437274169921875
+    },
+    {
+      "layer": 20,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 20,
+      "token_position": 1,
+      "score": 0.01749614715576172
+    },
+    {
+      "layer": 20,
+      "token_position": 2,
+      "score": 0.1613619388678135
+    },
+    {
+      "layer": 20,
+      "token_position": 3,
+      "score": 0.05143989706939121
+    },
+    {
+      "layer": 20,
+      "token_position": 4,
+      "score": 0.1355968410685911
+    },
+    {
+      "layer": 20,
+      "token_position": 5,
+      "score": 0.011090877056121827
+    },
+    {
+      "layer": 20,
+      "token_position": 6,
+      "score": 0.012768945693969726
+    },
+    {
+      "layer": 20,
+      "token_position": 7,
+      "score": 0.05558251897129444
+    },
+    {
+      "layer": 20,
+      "token_position": 8,
+      "score": 0.02428314208984375
+    },
+    {
+      "layer": 20,
+      "token_position": 9,
+      "score": 0.02202592372894287
+    },
+    {
+      "layer": 20,
+      "token_position": 10,
+      "score": 0.004705276489257813
+    },
+    {
+      "layer": 20,
+      "token_position": 11,
+      "score": 0.021124792098999024
+    },
+    {
+      "layer": 20,
+      "token_position": 12,
+      "score": 0.42068552190607245
+    },
+    {
+      "layer": 21,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 21,
+      "token_position": 1,
+      "score": 0.011998176574707031
+    },
+    {
+      "layer": 21,
+      "token_position": 2,
+      "score": 0.1557305908203125
+    },
+    {
+      "layer": 21,
+      "token_position": 3,
+      "score": 0.05347920355395736
+    },
+    {
+      "layer": 21,
+      "token_position": 4,
+      "score": 0.13102645874023439
+    },
+    {
+      "layer": 21,
+      "token_position": 5,
+      "score": 0.005978641510009766
+    },
+    {
+      "layer": 21,
+      "token_position": 6,
+      "score": 0.007104730606079102
+    },
+    {
+      "layer": 21,
+      "token_position": 7,
+      "score": 0.032240352630615234
+    },
+    {
+      "layer": 21,
+      "token_position": 8,
+      "score": 0.019303808212280272
+    },
+    {
+      "layer": 21,
+      "token_position": 9,
+      "score": 0.017829742431640625
+    },
+    {
+      "layer": 21,
+      "token_position": 10,
+      "score": 0.004098581373691559
+    },
+    {
+      "layer": 21,
+      "token_position": 11,
+      "score": 0.0062911856174468995
+    },
+    {
+      "layer": 21,
+      "token_position": 12,
+      "score": 0.34331385294596356
+    },
+    {
+      "layer": 22,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 22,
+      "token_position": 1,
+      "score": 0.009833011627197265
+    },
+    {
+      "layer": 22,
+      "token_position": 2,
+      "score": 0.03463180541992188
+    },
+    {
+      "layer": 22,
+      "token_position": 3,
+      "score": 0.06810985746837797
+    },
+    {
+      "layer": 22,
+      "token_position": 4,
+      "score": 0.025708932876586914
+    },
+    {
+      "layer": 22,
+      "token_position": 5,
+      "score": 0.007198944091796875
+    },
+    {
+      "layer": 22,
+      "token_position": 6,
+      "score": 0.00471971869468689
+    },
+    {
+      "layer": 22,
+      "token_position": 7,
+      "score": 0.05552128383091518
+    },
+    {
+      "layer": 22,
+      "token_position": 8,
+      "score": 0.02322568655014038
+    },
+    {
+      "layer": 22,
+      "token_position": 9,
+      "score": 0.02154771476984024
+    },
+    {
+      "layer": 22,
+      "token_position": 10,
+      "score": 0.002719740867614746
+    },
+    {
+      "layer": 22,
+      "token_position": 11,
+      "score": 0.009844470024108886
+    },
+    {
+      "layer": 22,
+      "token_position": 12,
+      "score": 0.7764253616333008
+    },
+    {
+      "layer": 23,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 23,
+      "token_position": 1,
+      "score": 0.006013747453689575
+    },
+    {
+      "layer": 23,
+      "token_position": 2,
+      "score": 0.02588939666748047
+    },
+    {
+      "layer": 23,
+      "token_position": 3,
+      "score": 0.05432220458984375
+    },
+    {
+      "layer": 23,
+      "token_position": 4,
+      "score": 0.02348827362060547
+    },
+    {
+      "layer": 23,
+      "token_position": 5,
+      "score": 0.004629063606262207
+    },
+    {
+      "layer": 23,
+      "token_position": 6,
+      "score": 0.005840582847595215
+    },
+    {
+      "layer": 23,
+      "token_position": 7,
+      "score": 0.04867027759552002
+    },
+    {
+      "layer": 23,
+      "token_position": 8,
+      "score": 0.007551426887512207
+    },
+    {
+      "layer": 23,
+      "token_position": 9,
+      "score": 0.0245501908659935
+    },
+    {
+      "layer": 23,
+      "token_position": 10,
+      "score": 0.004031579494476318
+    },
+    {
+      "layer": 23,
+      "token_position": 11,
+      "score": 0.008195371627807617
+    },
+    {
+      "layer": 23,
+      "token_position": 12,
+      "score": 0.3859619287658299
+    },
+    {
+      "layer": 24,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 24,
+      "token_position": 1,
+      "score": 0.004287686347961426
+    },
+    {
+      "layer": 24,
+      "token_position": 2,
+      "score": 0.012758048921823502
+    },
+    {
+      "layer": 24,
+      "token_position": 3,
+      "score": 0.058684649921598886
+    },
+    {
+      "layer": 24,
+      "token_position": 4,
+      "score": 0.005810210835188627
+    },
+    {
+      "layer": 24,
+      "token_position": 5,
+      "score": 0.0020960426330566407
+    },
+    {
+      "layer": 24,
+      "token_position": 6,
+      "score": 0.004502534866333008
+    },
+    {
+      "layer": 24,
+      "token_position": 7,
+      "score": 0.07053438239141342
+    },
+    {
+      "layer": 24,
+      "token_position": 8,
+      "score": 0.004421162605285645
+    },
+    {
+      "layer": 24,
+      "token_position": 9,
+      "score": 0.020245375633239745
+    },
+    {
+      "layer": 24,
+      "token_position": 10,
+      "score": 0.0022127389907836913
+    },
+    {
+      "layer": 24,
+      "token_position": 11,
+      "score": 0.00887044906616211
+    },
+    {
+      "layer": 24,
+      "token_position": 12,
+      "score": 0.4408125662860103
+    },
+    {
+      "layer": 25,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 25,
+      "token_position": 1,
+      "score": 0.0
+    },
+    {
+      "layer": 25,
+      "token_position": 2,
+      "score": 0.0
+    },
+    {
+      "layer": 25,
+      "token_position": 3,
+      "score": 0.0
+    },
+    {
+      "layer": 25,
+      "token_position": 4,
+      "score": 0.0
+    },
+    {
+      "layer": 25,
+      "token_position": 5,
+      "score": 0.0
+    },
+    {
+      "layer": 25,
+      "token_position": 6,
+      "score": 0.0
+    },
+    {
+      "layer": 25,
+      "token_position": 7,
+      "score": 0.0
+    },
+    {
+      "layer": 25,
+      "token_position": 8,
+      "score": 0.0
+    },
+    {
+      "layer": 25,
+      "token_position": 9,
+      "score": 0.0
+    },
+    {
+      "layer": 25,
+      "token_position": 10,
+      "score": 0.0
+    },
+    {
+      "layer": 25,
+      "token_position": 11,
+      "score": 0.0
+    },
+    {
+      "layer": 25,
+      "token_position": 12,
+      "score": 0.4287052699497768
+    }
+  ],
+  "summary_rows": [
+    {
+      "example_id": "zh_enname_0000",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 15148,
+      "replacement_score": 0.5282,
+      "completeness_score": 0.8071,
+      "wall_seconds": 3.9
+    },
+    {
+      "example_id": "zh_enname_0001",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 14728,
+      "replacement_score": 0.5532,
+      "completeness_score": 0.8189,
+      "wall_seconds": 2.1
+    },
+    {
+      "example_id": "zh_enname_0002",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 13823,
+      "replacement_score": 0.5115,
+      "completeness_score": 0.7976,
+      "wall_seconds": 1.9
+    },
+    {
+      "example_id": "zh_enname_0003",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 12518,
+      "replacement_score": 0.5529,
+      "completeness_score": 0.8108,
+      "wall_seconds": 1.7
+    },
+    {
+      "example_id": "zh_enname_0004",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 13408,
+      "replacement_score": 0.5265,
+      "completeness_score": 0.7976,
+      "wall_seconds": 1.6
+    },
+    {
+      "example_id": "zh_enname_0005",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 13752,
+      "replacement_score": 0.5164,
+      "completeness_score": 0.8117,
+      "wall_seconds": 1.6
+    },
+    {
+      "example_id": "zh_enname_0006",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 13857,
+      "replacement_score": 0.5463,
+      "completeness_score": 0.8169,
+      "wall_seconds": 1.5
+    },
+    {
+      "example_id": "zh_enname_0007",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 12960,
+      "replacement_score": 0.5362,
+      "completeness_score": 0.811,
+      "wall_seconds": 1.6
+    },
+    {
+      "example_id": "zh_enname_0008",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 13503,
+      "replacement_score": 0.5277,
+      "completeness_score": 0.8072,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0009",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 14445,
+      "replacement_score": 0.5239,
+      "completeness_score": 0.808,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0010",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 13530,
+      "replacement_score": 0.5182,
+      "completeness_score": 0.8084,
+      "wall_seconds": 1.3
+    },
+    {
+      "example_id": "zh_enname_0011",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 15253,
+      "replacement_score": 0.5616,
+      "completeness_score": 0.8138,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0012",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 13541,
+      "replacement_score": 0.5305,
+      "completeness_score": 0.8105,
+      "wall_seconds": 1.6
+    },
+    {
+      "example_id": "zh_enname_0013",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 13953,
+      "replacement_score": 0.5469,
+      "completeness_score": 0.8156,
+      "wall_seconds": 1.3
+    },
+    {
+      "example_id": "zh_enname_0014",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 13044,
+      "replacement_score": 0.5559,
+      "completeness_score": 0.818,
+      "wall_seconds": 1.7
+    },
+    {
+      "example_id": "zh_enname_0015",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 13829,
+      "replacement_score": 0.5067,
+      "completeness_score": 0.7948,
+      "wall_seconds": 1.5
+    },
+    {
+      "example_id": "zh_enname_0016",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 15867,
+      "replacement_score": 0.541,
+      "completeness_score": 0.8071,
+      "wall_seconds": 1.5
+    },
+    {
+      "example_id": "zh_enname_0017",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 13982,
+      "replacement_score": 0.5192,
+      "completeness_score": 0.8086,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0018",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 11977,
+      "replacement_score": 0.5148,
+      "completeness_score": 0.8091,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0019",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 12027,
+      "replacement_score": 0.5258,
+      "completeness_score": 0.807,
+      "wall_seconds": 1.5
+    },
+    {
+      "example_id": "zh_enname_0020",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 13372,
+      "replacement_score": 0.5122,
+      "completeness_score": 0.807,
+      "wall_seconds": 1.5
+    },
+    {
+      "example_id": "zh_enname_0021",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 13962,
+      "replacement_score": 0.5422,
+      "completeness_score": 0.8151,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0022",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 12793,
+      "replacement_score": 0.501,
+      "completeness_score": 0.798,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0023",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 14112,
+      "replacement_score": 0.5491,
+      "completeness_score": 0.8185,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0024",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 11977,
+      "replacement_score": 0.5147,
+      "completeness_score": 0.809,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0025",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 13074,
+      "replacement_score": 0.527,
+      "completeness_score": 0.8042,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0026",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 13232,
+      "replacement_score": 0.502,
+      "completeness_score": 0.7931,
+      "wall_seconds": 1.5
+    },
+    {
+      "example_id": "zh_enname_0027",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 13443,
+      "replacement_score": 0.5271,
+      "completeness_score": 0.8071,
+      "wall_seconds": 1.5
+    },
+    {
+      "example_id": "zh_enname_0028",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 14450,
+      "replacement_score": 0.5169,
+      "completeness_score": 0.7952,
+      "wall_seconds": 1.5
+    },
+    {
+      "example_id": "zh_enname_0029",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 14508,
+      "replacement_score": 0.5126,
+      "completeness_score": 0.7971,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0030",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 13829,
+      "replacement_score": 0.5065,
+      "completeness_score": 0.7947,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0031",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 15148,
+      "replacement_score": 0.5282,
+      "completeness_score": 0.8071,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0032",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 13668,
+      "replacement_score": 0.517,
+      "completeness_score": 0.8045,
+      "wall_seconds": 1.5
+    },
+    {
+      "example_id": "zh_enname_0033",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 14321,
+      "replacement_score": 0.5234,
+      "completeness_score": 0.814,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0034",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 11414,
+      "replacement_score": 0.5457,
+      "completeness_score": 0.8078,
+      "wall_seconds": 1.5
+    },
+    {
+      "example_id": "zh_enname_0035",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 13145,
+      "replacement_score": 0.5366,
+      "completeness_score": 0.8175,
+      "wall_seconds": 1.3
+    },
+    {
+      "example_id": "zh_enname_0036",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 12855,
+      "replacement_score": 0.5294,
+      "completeness_score": 0.8111,
+      "wall_seconds": 1.5
+    },
+    {
+      "example_id": "zh_enname_0037",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 15148,
+      "replacement_score": 0.5282,
+      "completeness_score": 0.8071,
+      "wall_seconds": 1.7
+    },
+    {
+      "example_id": "zh_enname_0038",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 14713,
+      "replacement_score": 0.5463,
+      "completeness_score": 0.815,
+      "wall_seconds": 1.5
+    },
+    {
+      "example_id": "zh_enname_0039",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 15282,
+      "replacement_score": 0.5303,
+      "completeness_score": 0.8085,
+      "wall_seconds": 1.5
+    },
+    {
+      "example_id": "zh_enname_0040",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 12433,
+      "replacement_score": 0.5437,
+      "completeness_score": 0.8081,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0041",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 13762,
+      "replacement_score": 0.5569,
+      "completeness_score": 0.8094,
+      "wall_seconds": 1.5
+    },
+    {
+      "example_id": "zh_enname_0042",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 14147,
+      "replacement_score": 0.5219,
+      "completeness_score": 0.8043,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0043",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 13505,
+      "replacement_score": 0.5366,
+      "completeness_score": 0.816,
+      "wall_seconds": 1.5
+    },
+    {
+      "example_id": "zh_enname_0044",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 13075,
+      "replacement_score": 0.5227,
+      "completeness_score": 0.8122,
+      "wall_seconds": 1.3
+    },
+    {
+      "example_id": "zh_enname_0045",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 14483,
+      "replacement_score": 0.5171,
+      "completeness_score": 0.8007,
+      "wall_seconds": 1.5
+    },
+    {
+      "example_id": "zh_enname_0046",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 12021,
+      "replacement_score": 0.531,
+      "completeness_score": 0.8142,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0047",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 14291,
+      "replacement_score": 0.4922,
+      "completeness_score": 0.7907,
+      "wall_seconds": 1.6
+    },
+    {
+      "example_id": "zh_enname_0048",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 14242,
+      "replacement_score": 0.5366,
+      "completeness_score": 0.8113,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0049",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 13878,
+      "replacement_score": 0.5359,
+      "completeness_score": 0.8073,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0050",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 13963,
+      "replacement_score": 0.548,
+      "completeness_score": 0.8154,
+      "wall_seconds": 1.3
+    },
+    {
+      "example_id": "zh_enname_0051",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 13844,
+      "replacement_score": 0.5143,
+      "completeness_score": 0.8004,
+      "wall_seconds": 1.5
+    },
+    {
+      "example_id": "zh_enname_0052",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 13102,
+      "replacement_score": 0.512,
+      "completeness_score": 0.8007,
+      "wall_seconds": 1.6
+    },
+    {
+      "example_id": "zh_enname_0053",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 14080,
+      "replacement_score": 0.5295,
+      "completeness_score": 0.8052,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0054",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 13284,
+      "replacement_score": 0.5235,
+      "completeness_score": 0.8086,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0055",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 13414,
+      "replacement_score": 0.5406,
+      "completeness_score": 0.818,
+      "wall_seconds": 1.5
+    },
+    {
+      "example_id": "zh_enname_0056",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 13018,
+      "replacement_score": 0.5404,
+      "completeness_score": 0.813,
+      "wall_seconds": 1.5
+    },
+    {
+      "example_id": "zh_enname_0057",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 12855,
+      "replacement_score": 0.5288,
+      "completeness_score": 0.8109,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0058",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 10608,
+      "replacement_score": 0.5963,
+      "completeness_score": 0.8269,
+      "wall_seconds": 1.6
+    },
+    {
+      "example_id": "zh_enname_0059",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 15010,
+      "replacement_score": 0.5363,
+      "completeness_score": 0.8053,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0060",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 12532,
+      "replacement_score": 0.5491,
+      "completeness_score": 0.8124,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0061",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 13857,
+      "replacement_score": 0.5464,
+      "completeness_score": 0.817,
+      "wall_seconds": 1.3
+    },
+    {
+      "example_id": "zh_enname_0062",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 14462,
+      "replacement_score": 0.509,
+      "completeness_score": 0.7929,
+      "wall_seconds": 1.5
+    },
+    {
+      "example_id": "zh_enname_0063",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 13844,
+      "replacement_score": 0.514,
+      "completeness_score": 0.8002,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0064",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 13383,
+      "replacement_score": 0.5352,
+      "completeness_score": 0.8126,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0065",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 12592,
+      "replacement_score": 0.5646,
+      "completeness_score": 0.8172,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0066",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 13836,
+      "replacement_score": 0.531,
+      "completeness_score": 0.8153,
+      "wall_seconds": 1.5
+    },
+    {
+      "example_id": "zh_enname_0067",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 12231,
+      "replacement_score": 0.573,
+      "completeness_score": 0.8186,
+      "wall_seconds": 1.5
+    },
+    {
+      "example_id": "zh_enname_0068",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 10834,
+      "replacement_score": 0.5524,
+      "completeness_score": 0.8117,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0069",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 14445,
+      "replacement_score": 0.5243,
+      "completeness_score": 0.8082,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0070",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 14843,
+      "replacement_score": 0.5642,
+      "completeness_score": 0.827,
+      "wall_seconds": 1.3
+    },
+    {
+      "example_id": "zh_enname_0071",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 12303,
+      "replacement_score": 0.5471,
+      "completeness_score": 0.8098,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0072",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 15240,
+      "replacement_score": 0.5257,
+      "completeness_score": 0.8074,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0073",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 14508,
+      "replacement_score": 0.5121,
+      "completeness_score": 0.7969,
+      "wall_seconds": 1.5
+    },
+    {
+      "example_id": "zh_enname_0074",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 11927,
+      "replacement_score": 0.5573,
+      "completeness_score": 0.8134,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0075",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 12681,
+      "replacement_score": 0.5589,
+      "completeness_score": 0.8204,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0076",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 14170,
+      "replacement_score": 0.5269,
+      "completeness_score": 0.8018,
+      "wall_seconds": 1.3
+    },
+    {
+      "example_id": "zh_enname_0077",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 12951,
+      "replacement_score": 0.5081,
+      "completeness_score": 0.8039,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0078",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 13337,
+      "replacement_score": 0.538,
+      "completeness_score": 0.8161,
+      "wall_seconds": 1.5
+    },
+    {
+      "example_id": "zh_enname_0079",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 16382,
+      "replacement_score": 0.4996,
+      "completeness_score": 0.7897,
+      "wall_seconds": 1.5
+    },
+    {
+      "example_id": "zh_enname_0080",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 12504,
+      "replacement_score": 0.5361,
+      "completeness_score": 0.8048,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0081",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 13724,
+      "replacement_score": 0.5383,
+      "completeness_score": 0.8099,
+      "wall_seconds": 1.3
+    },
+    {
+      "example_id": "zh_enname_0082",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 12176,
+      "replacement_score": 0.5666,
+      "completeness_score": 0.8183,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0083",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 14819,
+      "replacement_score": 0.5638,
+      "completeness_score": 0.8189,
+      "wall_seconds": 1.3
+    },
+    {
+      "example_id": "zh_enname_0084",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 12559,
+      "replacement_score": 0.5096,
+      "completeness_score": 0.7939,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0085",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 14026,
+      "replacement_score": 0.5462,
+      "completeness_score": 0.8103,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0086",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 15023,
+      "replacement_score": 0.5184,
+      "completeness_score": 0.7988,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0087",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 14084,
+      "replacement_score": 0.5063,
+      "completeness_score": 0.8017,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0088",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 14738,
+      "replacement_score": 0.5255,
+      "completeness_score": 0.8078,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0089",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 13618,
+      "replacement_score": 0.5122,
+      "completeness_score": 0.7957,
+      "wall_seconds": 1.5
+    },
+    {
+      "example_id": "zh_enname_0090",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 14738,
+      "replacement_score": 0.5253,
+      "completeness_score": 0.8077,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0091",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 13829,
+      "replacement_score": 0.5065,
+      "completeness_score": 0.7947,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0092",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 14179,
+      "replacement_score": 0.5012,
+      "completeness_score": 0.8016,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0093",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 13586,
+      "replacement_score": 0.5275,
+      "completeness_score": 0.8054,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0094",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 15187,
+      "replacement_score": 0.4954,
+      "completeness_score": 0.7892,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0095",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 13448,
+      "replacement_score": 0.5205,
+      "completeness_score": 0.8076,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0096",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 14026,
+      "replacement_score": 0.5465,
+      "completeness_score": 0.8104,
+      "wall_seconds": 1.3
+    },
+    {
+      "example_id": "zh_enname_0097",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 13692,
+      "replacement_score": 0.5544,
+      "completeness_score": 0.8204,
+      "wall_seconds": 1.3
+    },
+    {
+      "example_id": "zh_enname_0098",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 14112,
+      "replacement_score": 0.5494,
+      "completeness_score": 0.8186,
+      "wall_seconds": 1.4
+    },
+    {
+      "example_id": "zh_enname_0099",
+      "status": "ok",
+      "n_selected_features": 100,
+      "n_nodes": 452,
+      "n_edges": 14036,
+      "replacement_score": 0.5592,
+      "completeness_score": 0.8212,
+      "wall_seconds": 1.4
+    }
+  ]
+}

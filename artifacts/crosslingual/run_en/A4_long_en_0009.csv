@@ -201,754 +201,754 @@ attribution_graph,en_0009,22,14, to,7304,0.59375,signed_sum,False
 attribution_graph,en_0009,22,14, to,7304,0.59375,abs_sum,False
 attribution_graph,en_0009,0,0,<bos>,-1,0.0,signed_sum,True
 attribution_graph,en_0009,0,0,<bos>,-1,0.0,abs_sum,True
-attribution_graph,en_0009,0,1,When,-1,0.027587890625,signed_sum,True
-attribution_graph,en_0009,0,1,When,-1,0.027587890625,abs_sum,True
-attribution_graph,en_0009,0,2, Jane,-1,-0.0703125,signed_sum,True
-attribution_graph,en_0009,0,2, Jane,-1,0.0703125,abs_sum,True
-attribution_graph,en_0009,0,3, and,-1,-0.01043701171875,signed_sum,True
-attribution_graph,en_0009,0,3, and,-1,0.01043701171875,abs_sum,True
-attribution_graph,en_0009,0,4, Sarah,-1,-0.1357421875,signed_sum,True
-attribution_graph,en_0009,0,4, Sarah,-1,0.1357421875,abs_sum,True
-attribution_graph,en_0009,0,5, went,-1,-0.0125732421875,signed_sum,True
-attribution_graph,en_0009,0,5, went,-1,0.0125732421875,abs_sum,True
+attribution_graph,en_0009,0,1,When,-1,0.0284423828125,signed_sum,True
+attribution_graph,en_0009,0,1,When,-1,0.0284423828125,abs_sum,True
+attribution_graph,en_0009,0,2, Jane,-1,-0.064453125,signed_sum,True
+attribution_graph,en_0009,0,2, Jane,-1,0.064453125,abs_sum,True
+attribution_graph,en_0009,0,3, and,-1,-0.00946044921875,signed_sum,True
+attribution_graph,en_0009,0,3, and,-1,0.00946044921875,abs_sum,True
+attribution_graph,en_0009,0,4, Sarah,-1,-0.1298828125,signed_sum,True
+attribution_graph,en_0009,0,4, Sarah,-1,0.1298828125,abs_sum,True
+attribution_graph,en_0009,0,5, went,-1,-0.01220703125,signed_sum,True
+attribution_graph,en_0009,0,5, went,-1,0.01220703125,abs_sum,True
 attribution_graph,en_0009,0,6, to,-1,0.0279541015625,signed_sum,True
 attribution_graph,en_0009,0,6, to,-1,0.0279541015625,abs_sum,True
-attribution_graph,en_0009,0,7, the,-1,0.0272216796875,signed_sum,True
-attribution_graph,en_0009,0,7, the,-1,0.0272216796875,abs_sum,True
-attribution_graph,en_0009,0,8, museum,-1,0.1552734375,signed_sum,True
-attribution_graph,en_0009,0,8, museum,-1,0.1552734375,abs_sum,True
-attribution_graph,en_0009,0,9,",",-1,0.004364013671875,signed_sum,True
-attribution_graph,en_0009,0,9,",",-1,0.004364013671875,abs_sum,True
-attribution_graph,en_0009,0,10, Sarah,-1,0.06494140625,signed_sum,True
-attribution_graph,en_0009,0,10, Sarah,-1,0.06494140625,abs_sum,True
-attribution_graph,en_0009,0,11, gave,-1,-0.015380859375,signed_sum,True
-attribution_graph,en_0009,0,11, gave,-1,0.015380859375,abs_sum,True
-attribution_graph,en_0009,0,12, a,-1,0.023681640625,signed_sum,True
-attribution_graph,en_0009,0,12, a,-1,0.023681640625,abs_sum,True
-attribution_graph,en_0009,0,13, note,-1,0.2470703125,signed_sum,True
-attribution_graph,en_0009,0,13, note,-1,0.2470703125,abs_sum,True
-attribution_graph,en_0009,0,14, to,-1,0.000911712646484375,signed_sum,True
-attribution_graph,en_0009,0,14, to,-1,0.000911712646484375,abs_sum,True
+attribution_graph,en_0009,0,7, the,-1,0.0269775390625,signed_sum,True
+attribution_graph,en_0009,0,7, the,-1,0.0269775390625,abs_sum,True
+attribution_graph,en_0009,0,8, museum,-1,0.1533203125,signed_sum,True
+attribution_graph,en_0009,0,8, museum,-1,0.1533203125,abs_sum,True
+attribution_graph,en_0009,0,9,",",-1,0.003814697265625,signed_sum,True
+attribution_graph,en_0009,0,9,",",-1,0.003814697265625,abs_sum,True
+attribution_graph,en_0009,0,10, Sarah,-1,0.060302734375,signed_sum,True
+attribution_graph,en_0009,0,10, Sarah,-1,0.060302734375,abs_sum,True
+attribution_graph,en_0009,0,11, gave,-1,-0.0120849609375,signed_sum,True
+attribution_graph,en_0009,0,11, gave,-1,0.0120849609375,abs_sum,True
+attribution_graph,en_0009,0,12, a,-1,0.02294921875,signed_sum,True
+attribution_graph,en_0009,0,12, a,-1,0.02294921875,abs_sum,True
+attribution_graph,en_0009,0,13, note,-1,0.24609375,signed_sum,True
+attribution_graph,en_0009,0,13, note,-1,0.24609375,abs_sum,True
+attribution_graph,en_0009,0,14, to,-1,0.000797271728515625,signed_sum,True
+attribution_graph,en_0009,0,14, to,-1,0.000797271728515625,abs_sum,True
 attribution_graph,en_0009,1,0,<bos>,-1,0.0,signed_sum,True
 attribution_graph,en_0009,1,0,<bos>,-1,0.0,abs_sum,True
-attribution_graph,en_0009,1,1,When,-1,-0.01806640625,signed_sum,True
-attribution_graph,en_0009,1,1,When,-1,0.01806640625,abs_sum,True
+attribution_graph,en_0009,1,1,When,-1,-0.0177001953125,signed_sum,True
+attribution_graph,en_0009,1,1,When,-1,0.0177001953125,abs_sum,True
 attribution_graph,en_0009,1,2, Jane,-1,0.06884765625,signed_sum,True
 attribution_graph,en_0009,1,2, Jane,-1,0.06884765625,abs_sum,True
-attribution_graph,en_0009,1,3, and,-1,0.0023040771484375,signed_sum,True
-attribution_graph,en_0009,1,3, and,-1,0.0023040771484375,abs_sum,True
-attribution_graph,en_0009,1,4, Sarah,-1,0.059326171875,signed_sum,True
-attribution_graph,en_0009,1,4, Sarah,-1,0.059326171875,abs_sum,True
-attribution_graph,en_0009,1,5, went,-1,0.02783203125,signed_sum,True
-attribution_graph,en_0009,1,5, went,-1,0.02783203125,abs_sum,True
-attribution_graph,en_0009,1,6, to,-1,0.00933837890625,signed_sum,True
-attribution_graph,en_0009,1,6, to,-1,0.00933837890625,abs_sum,True
-attribution_graph,en_0009,1,7, the,-1,0.04638671875,signed_sum,True
-attribution_graph,en_0009,1,7, the,-1,0.04638671875,abs_sum,True
+attribution_graph,en_0009,1,3, and,-1,0.002716064453125,signed_sum,True
+attribution_graph,en_0009,1,3, and,-1,0.002716064453125,abs_sum,True
+attribution_graph,en_0009,1,4, Sarah,-1,0.057373046875,signed_sum,True
+attribution_graph,en_0009,1,4, Sarah,-1,0.057373046875,abs_sum,True
+attribution_graph,en_0009,1,5, went,-1,0.0289306640625,signed_sum,True
+attribution_graph,en_0009,1,5, went,-1,0.0289306640625,abs_sum,True
+attribution_graph,en_0009,1,6, to,-1,0.009033203125,signed_sum,True
+attribution_graph,en_0009,1,6, to,-1,0.009033203125,abs_sum,True
+attribution_graph,en_0009,1,7, the,-1,0.046142578125,signed_sum,True
+attribution_graph,en_0009,1,7, the,-1,0.046142578125,abs_sum,True
 attribution_graph,en_0009,1,8, museum,-1,-0.05859375,signed_sum,True
 attribution_graph,en_0009,1,8, museum,-1,0.05859375,abs_sum,True
 attribution_graph,en_0009,1,9,",",-1,0.0400390625,signed_sum,True
 attribution_graph,en_0009,1,9,",",-1,0.0400390625,abs_sum,True
-attribution_graph,en_0009,1,10, Sarah,-1,0.056396484375,signed_sum,True
-attribution_graph,en_0009,1,10, Sarah,-1,0.056396484375,abs_sum,True
-attribution_graph,en_0009,1,11, gave,-1,-0.00860595703125,signed_sum,True
-attribution_graph,en_0009,1,11, gave,-1,0.00860595703125,abs_sum,True
+attribution_graph,en_0009,1,10, Sarah,-1,0.055908203125,signed_sum,True
+attribution_graph,en_0009,1,10, Sarah,-1,0.055908203125,abs_sum,True
+attribution_graph,en_0009,1,11, gave,-1,-0.0089111328125,signed_sum,True
+attribution_graph,en_0009,1,11, gave,-1,0.0089111328125,abs_sum,True
 attribution_graph,en_0009,1,12, a,-1,-0.0225830078125,signed_sum,True
 attribution_graph,en_0009,1,12, a,-1,0.0225830078125,abs_sum,True
-attribution_graph,en_0009,1,13, note,-1,0.10498046875,signed_sum,True
-attribution_graph,en_0009,1,13, note,-1,0.10498046875,abs_sum,True
-attribution_graph,en_0009,1,14, to,-1,-0.007415771484375,signed_sum,True
-attribution_graph,en_0009,1,14, to,-1,0.007415771484375,abs_sum,True
+attribution_graph,en_0009,1,13, note,-1,0.1083984375,signed_sum,True
+attribution_graph,en_0009,1,13, note,-1,0.1083984375,abs_sum,True
+attribution_graph,en_0009,1,14, to,-1,-0.006591796875,signed_sum,True
+attribution_graph,en_0009,1,14, to,-1,0.006591796875,abs_sum,True
 attribution_graph,en_0009,2,0,<bos>,-1,0.0,signed_sum,True
 attribution_graph,en_0009,2,0,<bos>,-1,0.0,abs_sum,True
-attribution_graph,en_0009,2,1,When,-1,-0.029296875,signed_sum,True
-attribution_graph,en_0009,2,1,When,-1,0.029296875,abs_sum,True
-attribution_graph,en_0009,2,2, Jane,-1,0.2294921875,signed_sum,True
-attribution_graph,en_0009,2,2, Jane,-1,0.2294921875,abs_sum,True
-attribution_graph,en_0009,2,3, and,-1,-0.06103515625,signed_sum,True
-attribution_graph,en_0009,2,3, and,-1,0.06103515625,abs_sum,True
-attribution_graph,en_0009,2,4, Sarah,-1,-0.171875,signed_sum,True
-attribution_graph,en_0009,2,4, Sarah,-1,0.171875,abs_sum,True
-attribution_graph,en_0009,2,5, went,-1,-0.009033203125,signed_sum,True
-attribution_graph,en_0009,2,5, went,-1,0.009033203125,abs_sum,True
-attribution_graph,en_0009,2,6, to,-1,-0.033935546875,signed_sum,True
-attribution_graph,en_0009,2,6, to,-1,0.033935546875,abs_sum,True
-attribution_graph,en_0009,2,7, the,-1,-0.01300048828125,signed_sum,True
-attribution_graph,en_0009,2,7, the,-1,0.01300048828125,abs_sum,True
-attribution_graph,en_0009,2,8, museum,-1,-0.1865234375,signed_sum,True
-attribution_graph,en_0009,2,8, museum,-1,0.1865234375,abs_sum,True
-attribution_graph,en_0009,2,9,",",-1,-0.032958984375,signed_sum,True
-attribution_graph,en_0009,2,9,",",-1,0.032958984375,abs_sum,True
-attribution_graph,en_0009,2,10, Sarah,-1,-0.03271484375,signed_sum,True
-attribution_graph,en_0009,2,10, Sarah,-1,0.03271484375,abs_sum,True
-attribution_graph,en_0009,2,11, gave,-1,0.08349609375,signed_sum,True
-attribution_graph,en_0009,2,11, gave,-1,0.08349609375,abs_sum,True
-attribution_graph,en_0009,2,12, a,-1,0.0174560546875,signed_sum,True
-attribution_graph,en_0009,2,12, a,-1,0.0174560546875,abs_sum,True
-attribution_graph,en_0009,2,13, note,-1,-0.1767578125,signed_sum,True
-attribution_graph,en_0009,2,13, note,-1,0.1767578125,abs_sum,True
-attribution_graph,en_0009,2,14, to,-1,0.0137939453125,signed_sum,True
-attribution_graph,en_0009,2,14, to,-1,0.0137939453125,abs_sum,True
+attribution_graph,en_0009,2,1,When,-1,-0.0279541015625,signed_sum,True
+attribution_graph,en_0009,2,1,When,-1,0.0279541015625,abs_sum,True
+attribution_graph,en_0009,2,2, Jane,-1,0.2255859375,signed_sum,True
+attribution_graph,en_0009,2,2, Jane,-1,0.2255859375,abs_sum,True
+attribution_graph,en_0009,2,3, and,-1,-0.061279296875,signed_sum,True
+attribution_graph,en_0009,2,3, and,-1,0.061279296875,abs_sum,True
+attribution_graph,en_0009,2,4, Sarah,-1,-0.1689453125,signed_sum,True
+attribution_graph,en_0009,2,4, Sarah,-1,0.1689453125,abs_sum,True
+attribution_graph,en_0009,2,5, went,-1,-0.0093994140625,signed_sum,True
+attribution_graph,en_0009,2,5, went,-1,0.0093994140625,abs_sum,True
+attribution_graph,en_0009,2,6, to,-1,-0.0341796875,signed_sum,True
+attribution_graph,en_0009,2,6, to,-1,0.0341796875,abs_sum,True
+attribution_graph,en_0009,2,7, the,-1,-0.01287841796875,signed_sum,True
+attribution_graph,en_0009,2,7, the,-1,0.01287841796875,abs_sum,True
+attribution_graph,en_0009,2,8, museum,-1,-0.19140625,signed_sum,True
+attribution_graph,en_0009,2,8, museum,-1,0.19140625,abs_sum,True
+attribution_graph,en_0009,2,9,",",-1,-0.033203125,signed_sum,True
+attribution_graph,en_0009,2,9,",",-1,0.033203125,abs_sum,True
+attribution_graph,en_0009,2,10, Sarah,-1,-0.031982421875,signed_sum,True
+attribution_graph,en_0009,2,10, Sarah,-1,0.031982421875,abs_sum,True
+attribution_graph,en_0009,2,11, gave,-1,0.083984375,signed_sum,True
+attribution_graph,en_0009,2,11, gave,-1,0.083984375,abs_sum,True
+attribution_graph,en_0009,2,12, a,-1,0.0177001953125,signed_sum,True
+attribution_graph,en_0009,2,12, a,-1,0.0177001953125,abs_sum,True
+attribution_graph,en_0009,2,13, note,-1,-0.177734375,signed_sum,True
+attribution_graph,en_0009,2,13, note,-1,0.177734375,abs_sum,True
+attribution_graph,en_0009,2,14, to,-1,0.01434326171875,signed_sum,True
+attribution_graph,en_0009,2,14, to,-1,0.01434326171875,abs_sum,True
 attribution_graph,en_0009,3,0,<bos>,-1,0.0,signed_sum,True
 attribution_graph,en_0009,3,0,<bos>,-1,0.0,abs_sum,True
-attribution_graph,en_0009,3,1,When,-1,0.01202392578125,signed_sum,True
-attribution_graph,en_0009,3,1,When,-1,0.01202392578125,abs_sum,True
-attribution_graph,en_0009,3,2, Jane,-1,0.107421875,signed_sum,True
-attribution_graph,en_0009,3,2, Jane,-1,0.107421875,abs_sum,True
-attribution_graph,en_0009,3,3, and,-1,4.1961669921875e-05,signed_sum,True
-attribution_graph,en_0009,3,3, and,-1,4.1961669921875e-05,abs_sum,True
-attribution_graph,en_0009,3,4, Sarah,-1,-0.06689453125,signed_sum,True
-attribution_graph,en_0009,3,4, Sarah,-1,0.06689453125,abs_sum,True
+attribution_graph,en_0009,3,1,When,-1,0.0115966796875,signed_sum,True
+attribution_graph,en_0009,3,1,When,-1,0.0115966796875,abs_sum,True
+attribution_graph,en_0009,3,2, Jane,-1,0.10791015625,signed_sum,True
+attribution_graph,en_0009,3,2, Jane,-1,0.10791015625,abs_sum,True
+attribution_graph,en_0009,3,3, and,-1,-0.00018787384033203125,signed_sum,True
+attribution_graph,en_0009,3,3, and,-1,0.00018787384033203125,abs_sum,True
+attribution_graph,en_0009,3,4, Sarah,-1,-0.06884765625,signed_sum,True
+attribution_graph,en_0009,3,4, Sarah,-1,0.06884765625,abs_sum,True
 attribution_graph,en_0009,3,5, went,-1,-0.103515625,signed_sum,True
 attribution_graph,en_0009,3,5, went,-1,0.103515625,abs_sum,True
-attribution_graph,en_0009,3,6, to,-1,-0.07275390625,signed_sum,True
-attribution_graph,en_0009,3,6, to,-1,0.07275390625,abs_sum,True
-attribution_graph,en_0009,3,7, the,-1,-0.0216064453125,signed_sum,True
-attribution_graph,en_0009,3,7, the,-1,0.0216064453125,abs_sum,True
-attribution_graph,en_0009,3,8, museum,-1,-0.0615234375,signed_sum,True
-attribution_graph,en_0009,3,8, museum,-1,0.0615234375,abs_sum,True
-attribution_graph,en_0009,3,9,",",-1,-0.05712890625,signed_sum,True
-attribution_graph,en_0009,3,9,",",-1,0.05712890625,abs_sum,True
+attribution_graph,en_0009,3,6, to,-1,-0.0732421875,signed_sum,True
+attribution_graph,en_0009,3,6, to,-1,0.0732421875,abs_sum,True
+attribution_graph,en_0009,3,7, the,-1,-0.021728515625,signed_sum,True
+attribution_graph,en_0009,3,7, the,-1,0.021728515625,abs_sum,True
+attribution_graph,en_0009,3,8, museum,-1,-0.061279296875,signed_sum,True
+attribution_graph,en_0009,3,8, museum,-1,0.061279296875,abs_sum,True
+attribution_graph,en_0009,3,9,",",-1,-0.056640625,signed_sum,True
+attribution_graph,en_0009,3,9,",",-1,0.056640625,abs_sum,True
 attribution_graph,en_0009,3,10, Sarah,-1,-0.072265625,signed_sum,True
 attribution_graph,en_0009,3,10, Sarah,-1,0.072265625,abs_sum,True
-attribution_graph,en_0009,3,11, gave,-1,-0.039306640625,signed_sum,True
-attribution_graph,en_0009,3,11, gave,-1,0.039306640625,abs_sum,True
-attribution_graph,en_0009,3,12, a,-1,-0.020751953125,signed_sum,True
-attribution_graph,en_0009,3,12, a,-1,0.020751953125,abs_sum,True
-attribution_graph,en_0009,3,13, note,-1,0.0194091796875,signed_sum,True
-attribution_graph,en_0009,3,13, note,-1,0.0194091796875,abs_sum,True
-attribution_graph,en_0009,3,14, to,-1,0.140625,signed_sum,True
-attribution_graph,en_0009,3,14, to,-1,0.140625,abs_sum,True
+attribution_graph,en_0009,3,11, gave,-1,-0.0390625,signed_sum,True
+attribution_graph,en_0009,3,11, gave,-1,0.0390625,abs_sum,True
+attribution_graph,en_0009,3,12, a,-1,-0.0203857421875,signed_sum,True
+attribution_graph,en_0009,3,12, a,-1,0.0203857421875,abs_sum,True
+attribution_graph,en_0009,3,13, note,-1,0.0218505859375,signed_sum,True
+attribution_graph,en_0009,3,13, note,-1,0.0218505859375,abs_sum,True
+attribution_graph,en_0009,3,14, to,-1,0.1416015625,signed_sum,True
+attribution_graph,en_0009,3,14, to,-1,0.1416015625,abs_sum,True
 attribution_graph,en_0009,4,0,<bos>,-1,0.0,signed_sum,True
 attribution_graph,en_0009,4,0,<bos>,-1,0.0,abs_sum,True
-attribution_graph,en_0009,4,1,When,-1,0.037353515625,signed_sum,True
-attribution_graph,en_0009,4,1,When,-1,0.037353515625,abs_sum,True
-attribution_graph,en_0009,4,2, Jane,-1,0.361328125,signed_sum,True
-attribution_graph,en_0009,4,2, Jane,-1,0.361328125,abs_sum,True
-attribution_graph,en_0009,4,3, and,-1,-0.08837890625,signed_sum,True
-attribution_graph,en_0009,4,3, and,-1,0.08837890625,abs_sum,True
-attribution_graph,en_0009,4,4, Sarah,-1,0.0322265625,signed_sum,True
-attribution_graph,en_0009,4,4, Sarah,-1,0.0322265625,abs_sum,True
-attribution_graph,en_0009,4,5, went,-1,-0.061279296875,signed_sum,True
-attribution_graph,en_0009,4,5, went,-1,0.061279296875,abs_sum,True
-attribution_graph,en_0009,4,6, to,-1,-0.044189453125,signed_sum,True
-attribution_graph,en_0009,4,6, to,-1,0.044189453125,abs_sum,True
+attribution_graph,en_0009,4,1,When,-1,0.036376953125,signed_sum,True
+attribution_graph,en_0009,4,1,When,-1,0.036376953125,abs_sum,True
+attribution_graph,en_0009,4,2, Jane,-1,0.353515625,signed_sum,True
+attribution_graph,en_0009,4,2, Jane,-1,0.353515625,abs_sum,True
+attribution_graph,en_0009,4,3, and,-1,-0.087890625,signed_sum,True
+attribution_graph,en_0009,4,3, and,-1,0.087890625,abs_sum,True
+attribution_graph,en_0009,4,4, Sarah,-1,0.0284423828125,signed_sum,True
+attribution_graph,en_0009,4,4, Sarah,-1,0.0284423828125,abs_sum,True
+attribution_graph,en_0009,4,5, went,-1,-0.0625,signed_sum,True
+attribution_graph,en_0009,4,5, went,-1,0.0625,abs_sum,True
+attribution_graph,en_0009,4,6, to,-1,-0.043212890625,signed_sum,True
+attribution_graph,en_0009,4,6, to,-1,0.043212890625,abs_sum,True
 attribution_graph,en_0009,4,7, the,-1,-0.044189453125,signed_sum,True
 attribution_graph,en_0009,4,7, the,-1,0.044189453125,abs_sum,True
-attribution_graph,en_0009,4,8, museum,-1,0.01519775390625,signed_sum,True
-attribution_graph,en_0009,4,8, museum,-1,0.01519775390625,abs_sum,True
-attribution_graph,en_0009,4,9,",",-1,0.09375,signed_sum,True
-attribution_graph,en_0009,4,9,",",-1,0.09375,abs_sum,True
-attribution_graph,en_0009,4,10, Sarah,-1,-0.035888671875,signed_sum,True
-attribution_graph,en_0009,4,10, Sarah,-1,0.035888671875,abs_sum,True
-attribution_graph,en_0009,4,11, gave,-1,-0.05859375,signed_sum,True
-attribution_graph,en_0009,4,11, gave,-1,0.05859375,abs_sum,True
-attribution_graph,en_0009,4,12, a,-1,0.036865234375,signed_sum,True
-attribution_graph,en_0009,4,12, a,-1,0.036865234375,abs_sum,True
-attribution_graph,en_0009,4,13, note,-1,0.095703125,signed_sum,True
-attribution_graph,en_0009,4,13, note,-1,0.095703125,abs_sum,True
+attribution_graph,en_0009,4,8, museum,-1,0.0189208984375,signed_sum,True
+attribution_graph,en_0009,4,8, museum,-1,0.0189208984375,abs_sum,True
+attribution_graph,en_0009,4,9,",",-1,0.09521484375,signed_sum,True
+attribution_graph,en_0009,4,9,",",-1,0.09521484375,abs_sum,True
+attribution_graph,en_0009,4,10, Sarah,-1,-0.03515625,signed_sum,True
+attribution_graph,en_0009,4,10, Sarah,-1,0.03515625,abs_sum,True
+attribution_graph,en_0009,4,11, gave,-1,-0.05810546875,signed_sum,True
+attribution_graph,en_0009,4,11, gave,-1,0.05810546875,abs_sum,True
+attribution_graph,en_0009,4,12, a,-1,0.03662109375,signed_sum,True
+attribution_graph,en_0009,4,12, a,-1,0.03662109375,abs_sum,True
+attribution_graph,en_0009,4,13, note,-1,0.0947265625,signed_sum,True
+attribution_graph,en_0009,4,13, note,-1,0.0947265625,abs_sum,True
 attribution_graph,en_0009,4,14, to,-1,0.1572265625,signed_sum,True
 attribution_graph,en_0009,4,14, to,-1,0.1572265625,abs_sum,True
 attribution_graph,en_0009,5,0,<bos>,-1,0.0,signed_sum,True
 attribution_graph,en_0009,5,0,<bos>,-1,0.0,abs_sum,True
-attribution_graph,en_0009,5,1,When,-1,0.0021209716796875,signed_sum,True
-attribution_graph,en_0009,5,1,When,-1,0.0021209716796875,abs_sum,True
-attribution_graph,en_0009,5,2, Jane,-1,0.11181640625,signed_sum,True
-attribution_graph,en_0009,5,2, Jane,-1,0.11181640625,abs_sum,True
-attribution_graph,en_0009,5,3, and,-1,-0.030517578125,signed_sum,True
-attribution_graph,en_0009,5,3, and,-1,0.030517578125,abs_sum,True
-attribution_graph,en_0009,5,4, Sarah,-1,-0.07958984375,signed_sum,True
-attribution_graph,en_0009,5,4, Sarah,-1,0.07958984375,abs_sum,True
-attribution_graph,en_0009,5,5, went,-1,-0.0927734375,signed_sum,True
-attribution_graph,en_0009,5,5, went,-1,0.0927734375,abs_sum,True
+attribution_graph,en_0009,5,1,When,-1,-0.0002765655517578125,signed_sum,True
+attribution_graph,en_0009,5,1,When,-1,0.0002765655517578125,abs_sum,True
+attribution_graph,en_0009,5,2, Jane,-1,0.111328125,signed_sum,True
+attribution_graph,en_0009,5,2, Jane,-1,0.111328125,abs_sum,True
+attribution_graph,en_0009,5,3, and,-1,-0.03173828125,signed_sum,True
+attribution_graph,en_0009,5,3, and,-1,0.03173828125,abs_sum,True
+attribution_graph,en_0009,5,4, Sarah,-1,-0.076171875,signed_sum,True
+attribution_graph,en_0009,5,4, Sarah,-1,0.076171875,abs_sum,True
+attribution_graph,en_0009,5,5, went,-1,-0.0947265625,signed_sum,True
+attribution_graph,en_0009,5,5, went,-1,0.0947265625,abs_sum,True
 attribution_graph,en_0009,5,6, to,-1,0.052734375,signed_sum,True
 attribution_graph,en_0009,5,6, to,-1,0.052734375,abs_sum,True
-attribution_graph,en_0009,5,7, the,-1,-0.0238037109375,signed_sum,True
-attribution_graph,en_0009,5,7, the,-1,0.0238037109375,abs_sum,True
-attribution_graph,en_0009,5,8, museum,-1,-0.09033203125,signed_sum,True
-attribution_graph,en_0009,5,8, museum,-1,0.09033203125,abs_sum,True
-attribution_graph,en_0009,5,9,",",-1,-0.03125,signed_sum,True
-attribution_graph,en_0009,5,9,",",-1,0.03125,abs_sum,True
-attribution_graph,en_0009,5,10, Sarah,-1,-0.0419921875,signed_sum,True
-attribution_graph,en_0009,5,10, Sarah,-1,0.0419921875,abs_sum,True
+attribution_graph,en_0009,5,7, the,-1,-0.0244140625,signed_sum,True
+attribution_graph,en_0009,5,7, the,-1,0.0244140625,abs_sum,True
+attribution_graph,en_0009,5,8, museum,-1,-0.087890625,signed_sum,True
+attribution_graph,en_0009,5,8, museum,-1,0.087890625,abs_sum,True
+attribution_graph,en_0009,5,9,",",-1,-0.029541015625,signed_sum,True
+attribution_graph,en_0009,5,9,",",-1,0.029541015625,abs_sum,True
+attribution_graph,en_0009,5,10, Sarah,-1,-0.0400390625,signed_sum,True
+attribution_graph,en_0009,5,10, Sarah,-1,0.0400390625,abs_sum,True
 attribution_graph,en_0009,5,11, gave,-1,-0.1552734375,signed_sum,True
 attribution_graph,en_0009,5,11, gave,-1,0.1552734375,abs_sum,True
-attribution_graph,en_0009,5,12, a,-1,0.009521484375,signed_sum,True
-attribution_graph,en_0009,5,12, a,-1,0.009521484375,abs_sum,True
-attribution_graph,en_0009,5,13, note,-1,-0.025390625,signed_sum,True
-attribution_graph,en_0009,5,13, note,-1,0.025390625,abs_sum,True
-attribution_graph,en_0009,5,14, to,-1,0.2177734375,signed_sum,True
-attribution_graph,en_0009,5,14, to,-1,0.2177734375,abs_sum,True
+attribution_graph,en_0009,5,12, a,-1,0.00958251953125,signed_sum,True
+attribution_graph,en_0009,5,12, a,-1,0.00958251953125,abs_sum,True
+attribution_graph,en_0009,5,13, note,-1,-0.024658203125,signed_sum,True
+attribution_graph,en_0009,5,13, note,-1,0.024658203125,abs_sum,True
+attribution_graph,en_0009,5,14, to,-1,0.216796875,signed_sum,True
+attribution_graph,en_0009,5,14, to,-1,0.216796875,abs_sum,True
 attribution_graph,en_0009,6,0,<bos>,-1,0.0,signed_sum,True
 attribution_graph,en_0009,6,0,<bos>,-1,0.0,abs_sum,True
-attribution_graph,en_0009,6,1,When,-1,-0.00457763671875,signed_sum,True
-attribution_graph,en_0009,6,1,When,-1,0.00457763671875,abs_sum,True
-attribution_graph,en_0009,6,2, Jane,-1,0.2177734375,signed_sum,True
-attribution_graph,en_0009,6,2, Jane,-1,0.2177734375,abs_sum,True
-attribution_graph,en_0009,6,3, and,-1,-0.049560546875,signed_sum,True
-attribution_graph,en_0009,6,3, and,-1,0.049560546875,abs_sum,True
-attribution_graph,en_0009,6,4, Sarah,-1,-0.08056640625,signed_sum,True
-attribution_graph,en_0009,6,4, Sarah,-1,0.08056640625,abs_sum,True
+attribution_graph,en_0009,6,1,When,-1,-0.00347900390625,signed_sum,True
+attribution_graph,en_0009,6,1,When,-1,0.00347900390625,abs_sum,True
+attribution_graph,en_0009,6,2, Jane,-1,0.2216796875,signed_sum,True
+attribution_graph,en_0009,6,2, Jane,-1,0.2216796875,abs_sum,True
+attribution_graph,en_0009,6,3, and,-1,-0.04931640625,signed_sum,True
+attribution_graph,en_0009,6,3, and,-1,0.04931640625,abs_sum,True
+attribution_graph,en_0009,6,4, Sarah,-1,-0.080078125,signed_sum,True
+attribution_graph,en_0009,6,4, Sarah,-1,0.080078125,abs_sum,True
 attribution_graph,en_0009,6,5, went,-1,-0.2021484375,signed_sum,True
 attribution_graph,en_0009,6,5, went,-1,0.2021484375,abs_sum,True
-attribution_graph,en_0009,6,6, to,-1,-0.08203125,signed_sum,True
-attribution_graph,en_0009,6,6, to,-1,0.08203125,abs_sum,True
-attribution_graph,en_0009,6,7, the,-1,0.047119140625,signed_sum,True
-attribution_graph,en_0009,6,7, the,-1,0.047119140625,abs_sum,True
-attribution_graph,en_0009,6,8, museum,-1,-0.02978515625,signed_sum,True
-attribution_graph,en_0009,6,8, museum,-1,0.02978515625,abs_sum,True
+attribution_graph,en_0009,6,6, to,-1,-0.08251953125,signed_sum,True
+attribution_graph,en_0009,6,6, to,-1,0.08251953125,abs_sum,True
+attribution_graph,en_0009,6,7, the,-1,0.046875,signed_sum,True
+attribution_graph,en_0009,6,7, the,-1,0.046875,abs_sum,True
+attribution_graph,en_0009,6,8, museum,-1,-0.0303955078125,signed_sum,True
+attribution_graph,en_0009,6,8, museum,-1,0.0303955078125,abs_sum,True
 attribution_graph,en_0009,6,9,",",-1,0.1259765625,signed_sum,True
 attribution_graph,en_0009,6,9,",",-1,0.1259765625,abs_sum,True
-attribution_graph,en_0009,6,10, Sarah,-1,-0.0498046875,signed_sum,True
-attribution_graph,en_0009,6,10, Sarah,-1,0.0498046875,abs_sum,True
-attribution_graph,en_0009,6,11, gave,-1,0.053466796875,signed_sum,True
-attribution_graph,en_0009,6,11, gave,-1,0.053466796875,abs_sum,True
-attribution_graph,en_0009,6,12, a,-1,0.0034942626953125,signed_sum,True
-attribution_graph,en_0009,6,12, a,-1,0.0034942626953125,abs_sum,True
+attribution_graph,en_0009,6,10, Sarah,-1,-0.04931640625,signed_sum,True
+attribution_graph,en_0009,6,10, Sarah,-1,0.04931640625,abs_sum,True
+attribution_graph,en_0009,6,11, gave,-1,0.052734375,signed_sum,True
+attribution_graph,en_0009,6,11, gave,-1,0.052734375,abs_sum,True
+attribution_graph,en_0009,6,12, a,-1,0.0034637451171875,signed_sum,True
+attribution_graph,en_0009,6,12, a,-1,0.0034637451171875,abs_sum,True
 attribution_graph,en_0009,6,13, note,-1,-0.059814453125,signed_sum,True
 attribution_graph,en_0009,6,13, note,-1,0.059814453125,abs_sum,True
-attribution_graph,en_0009,6,14, to,-1,-0.181640625,signed_sum,True
-attribution_graph,en_0009,6,14, to,-1,0.181640625,abs_sum,True
+attribution_graph,en_0009,6,14, to,-1,-0.1796875,signed_sum,True
+attribution_graph,en_0009,6,14, to,-1,0.1796875,abs_sum,True
 attribution_graph,en_0009,7,0,<bos>,-1,0.0,signed_sum,True
 attribution_graph,en_0009,7,0,<bos>,-1,0.0,abs_sum,True
-attribution_graph,en_0009,7,1,When,-1,-0.006011962890625,signed_sum,True
-attribution_graph,en_0009,7,1,When,-1,0.006011962890625,abs_sum,True
+attribution_graph,en_0009,7,1,When,-1,-0.0057373046875,signed_sum,True
+attribution_graph,en_0009,7,1,When,-1,0.0057373046875,abs_sum,True
 attribution_graph,en_0009,7,2, Jane,-1,-0.09375,signed_sum,True
 attribution_graph,en_0009,7,2, Jane,-1,0.09375,abs_sum,True
-attribution_graph,en_0009,7,3, and,-1,-0.061279296875,signed_sum,True
-attribution_graph,en_0009,7,3, and,-1,0.061279296875,abs_sum,True
-attribution_graph,en_0009,7,4, Sarah,-1,0.06005859375,signed_sum,True
-attribution_graph,en_0009,7,4, Sarah,-1,0.06005859375,abs_sum,True
-attribution_graph,en_0009,7,5, went,-1,0.07470703125,signed_sum,True
-attribution_graph,en_0009,7,5, went,-1,0.07470703125,abs_sum,True
-attribution_graph,en_0009,7,6, to,-1,0.004913330078125,signed_sum,True
-attribution_graph,en_0009,7,6, to,-1,0.004913330078125,abs_sum,True
-attribution_graph,en_0009,7,7, the,-1,-0.0196533203125,signed_sum,True
-attribution_graph,en_0009,7,7, the,-1,0.0196533203125,abs_sum,True
-attribution_graph,en_0009,7,8, museum,-1,-0.2158203125,signed_sum,True
-attribution_graph,en_0009,7,8, museum,-1,0.2158203125,abs_sum,True
-attribution_graph,en_0009,7,9,",",-1,-0.019775390625,signed_sum,True
-attribution_graph,en_0009,7,9,",",-1,0.019775390625,abs_sum,True
+attribution_graph,en_0009,7,3, and,-1,-0.061767578125,signed_sum,True
+attribution_graph,en_0009,7,3, and,-1,0.061767578125,abs_sum,True
+attribution_graph,en_0009,7,4, Sarah,-1,0.0595703125,signed_sum,True
+attribution_graph,en_0009,7,4, Sarah,-1,0.0595703125,abs_sum,True
+attribution_graph,en_0009,7,5, went,-1,0.07568359375,signed_sum,True
+attribution_graph,en_0009,7,5, went,-1,0.07568359375,abs_sum,True
+attribution_graph,en_0009,7,6, to,-1,0.00439453125,signed_sum,True
+attribution_graph,en_0009,7,6, to,-1,0.00439453125,abs_sum,True
+attribution_graph,en_0009,7,7, the,-1,-0.0194091796875,signed_sum,True
+attribution_graph,en_0009,7,7, the,-1,0.0194091796875,abs_sum,True
+attribution_graph,en_0009,7,8, museum,-1,-0.21484375,signed_sum,True
+attribution_graph,en_0009,7,8, museum,-1,0.21484375,abs_sum,True
+attribution_graph,en_0009,7,9,",",-1,-0.019287109375,signed_sum,True
+attribution_graph,en_0009,7,9,",",-1,0.019287109375,abs_sum,True
 attribution_graph,en_0009,7,10, Sarah,-1,0.08203125,signed_sum,True
 attribution_graph,en_0009,7,10, Sarah,-1,0.08203125,abs_sum,True
-attribution_graph,en_0009,7,11, gave,-1,0.044921875,signed_sum,True
-attribution_graph,en_0009,7,11, gave,-1,0.044921875,abs_sum,True
-attribution_graph,en_0009,7,12, a,-1,0.03662109375,signed_sum,True
-attribution_graph,en_0009,7,12, a,-1,0.03662109375,abs_sum,True
-attribution_graph,en_0009,7,13, note,-1,-0.054931640625,signed_sum,True
-attribution_graph,en_0009,7,13, note,-1,0.054931640625,abs_sum,True
-attribution_graph,en_0009,7,14, to,-1,0.310546875,signed_sum,True
-attribution_graph,en_0009,7,14, to,-1,0.310546875,abs_sum,True
+attribution_graph,en_0009,7,11, gave,-1,0.046142578125,signed_sum,True
+attribution_graph,en_0009,7,11, gave,-1,0.046142578125,abs_sum,True
+attribution_graph,en_0009,7,12, a,-1,0.036865234375,signed_sum,True
+attribution_graph,en_0009,7,12, a,-1,0.036865234375,abs_sum,True
+attribution_graph,en_0009,7,13, note,-1,-0.055419921875,signed_sum,True
+attribution_graph,en_0009,7,13, note,-1,0.055419921875,abs_sum,True
+attribution_graph,en_0009,7,14, to,-1,0.3125,signed_sum,True
+attribution_graph,en_0009,7,14, to,-1,0.3125,abs_sum,True
 attribution_graph,en_0009,8,0,<bos>,-1,0.0,signed_sum,True
 attribution_graph,en_0009,8,0,<bos>,-1,0.0,abs_sum,True
-attribution_graph,en_0009,8,1,When,-1,0.00022125244140625,signed_sum,True
-attribution_graph,en_0009,8,1,When,-1,0.00022125244140625,abs_sum,True
-attribution_graph,en_0009,8,2, Jane,-1,0.0186767578125,signed_sum,True
-attribution_graph,en_0009,8,2, Jane,-1,0.0186767578125,abs_sum,True
+attribution_graph,en_0009,8,1,When,-1,0.0020751953125,signed_sum,True
+attribution_graph,en_0009,8,1,When,-1,0.0020751953125,abs_sum,True
+attribution_graph,en_0009,8,2, Jane,-1,0.0194091796875,signed_sum,True
+attribution_graph,en_0009,8,2, Jane,-1,0.0194091796875,abs_sum,True
 attribution_graph,en_0009,8,3, and,-1,0.01251220703125,signed_sum,True
 attribution_graph,en_0009,8,3, and,-1,0.01251220703125,abs_sum,True
-attribution_graph,en_0009,8,4, Sarah,-1,-0.16015625,signed_sum,True
-attribution_graph,en_0009,8,4, Sarah,-1,0.16015625,abs_sum,True
-attribution_graph,en_0009,8,5, went,-1,-0.0947265625,signed_sum,True
-attribution_graph,en_0009,8,5, went,-1,0.0947265625,abs_sum,True
-attribution_graph,en_0009,8,6, to,-1,0.017333984375,signed_sum,True
-attribution_graph,en_0009,8,6, to,-1,0.017333984375,abs_sum,True
-attribution_graph,en_0009,8,7, the,-1,0.0004329681396484375,signed_sum,True
-attribution_graph,en_0009,8,7, the,-1,0.0004329681396484375,abs_sum,True
-attribution_graph,en_0009,8,8, museum,-1,0.05908203125,signed_sum,True
-attribution_graph,en_0009,8,8, museum,-1,0.05908203125,abs_sum,True
-attribution_graph,en_0009,8,9,",",-1,0.1064453125,signed_sum,True
-attribution_graph,en_0009,8,9,",",-1,0.1064453125,abs_sum,True
-attribution_graph,en_0009,8,10, Sarah,-1,-0.02490234375,signed_sum,True
-attribution_graph,en_0009,8,10, Sarah,-1,0.02490234375,abs_sum,True
-attribution_graph,en_0009,8,11, gave,-1,-0.0439453125,signed_sum,True
-attribution_graph,en_0009,8,11, gave,-1,0.0439453125,abs_sum,True
-attribution_graph,en_0009,8,12, a,-1,0.037109375,signed_sum,True
-attribution_graph,en_0009,8,12, a,-1,0.037109375,abs_sum,True
-attribution_graph,en_0009,8,13, note,-1,0.024658203125,signed_sum,True
-attribution_graph,en_0009,8,13, note,-1,0.024658203125,abs_sum,True
-attribution_graph,en_0009,8,14, to,-1,-0.0079345703125,signed_sum,True
-attribution_graph,en_0009,8,14, to,-1,0.0079345703125,abs_sum,True
+attribution_graph,en_0009,8,4, Sarah,-1,-0.1640625,signed_sum,True
+attribution_graph,en_0009,8,4, Sarah,-1,0.1640625,abs_sum,True
+attribution_graph,en_0009,8,5, went,-1,-0.095703125,signed_sum,True
+attribution_graph,en_0009,8,5, went,-1,0.095703125,abs_sum,True
+attribution_graph,en_0009,8,6, to,-1,0.0181884765625,signed_sum,True
+attribution_graph,en_0009,8,6, to,-1,0.0181884765625,abs_sum,True
+attribution_graph,en_0009,8,7, the,-1,0.0008544921875,signed_sum,True
+attribution_graph,en_0009,8,7, the,-1,0.0008544921875,abs_sum,True
+attribution_graph,en_0009,8,8, museum,-1,0.060791015625,signed_sum,True
+attribution_graph,en_0009,8,8, museum,-1,0.060791015625,abs_sum,True
+attribution_graph,en_0009,8,9,",",-1,0.111328125,signed_sum,True
+attribution_graph,en_0009,8,9,",",-1,0.111328125,abs_sum,True
+attribution_graph,en_0009,8,10, Sarah,-1,-0.025146484375,signed_sum,True
+attribution_graph,en_0009,8,10, Sarah,-1,0.025146484375,abs_sum,True
+attribution_graph,en_0009,8,11, gave,-1,-0.04541015625,signed_sum,True
+attribution_graph,en_0009,8,11, gave,-1,0.04541015625,abs_sum,True
+attribution_graph,en_0009,8,12, a,-1,0.03662109375,signed_sum,True
+attribution_graph,en_0009,8,12, a,-1,0.03662109375,abs_sum,True
+attribution_graph,en_0009,8,13, note,-1,0.02490234375,signed_sum,True
+attribution_graph,en_0009,8,13, note,-1,0.02490234375,abs_sum,True
+attribution_graph,en_0009,8,14, to,-1,-0.01287841796875,signed_sum,True
+attribution_graph,en_0009,8,14, to,-1,0.01287841796875,abs_sum,True
 attribution_graph,en_0009,9,0,<bos>,-1,0.0,signed_sum,True
 attribution_graph,en_0009,9,0,<bos>,-1,0.0,abs_sum,True
-attribution_graph,en_0009,9,1,When,-1,0.00225830078125,signed_sum,True
-attribution_graph,en_0009,9,1,When,-1,0.00225830078125,abs_sum,True
-attribution_graph,en_0009,9,2, Jane,-1,0.0220947265625,signed_sum,True
-attribution_graph,en_0009,9,2, Jane,-1,0.0220947265625,abs_sum,True
-attribution_graph,en_0009,9,3, and,-1,-0.029052734375,signed_sum,True
-attribution_graph,en_0009,9,3, and,-1,0.029052734375,abs_sum,True
-attribution_graph,en_0009,9,4, Sarah,-1,-0.013671875,signed_sum,True
-attribution_graph,en_0009,9,4, Sarah,-1,0.013671875,abs_sum,True
-attribution_graph,en_0009,9,5, went,-1,0.0128173828125,signed_sum,True
-attribution_graph,en_0009,9,5, went,-1,0.0128173828125,abs_sum,True
-attribution_graph,en_0009,9,6, to,-1,0.0172119140625,signed_sum,True
-attribution_graph,en_0009,9,6, to,-1,0.0172119140625,abs_sum,True
-attribution_graph,en_0009,9,7, the,-1,0.002349853515625,signed_sum,True
-attribution_graph,en_0009,9,7, the,-1,0.002349853515625,abs_sum,True
-attribution_graph,en_0009,9,8, museum,-1,0.09912109375,signed_sum,True
-attribution_graph,en_0009,9,8, museum,-1,0.09912109375,abs_sum,True
-attribution_graph,en_0009,9,9,",",-1,-0.037109375,signed_sum,True
-attribution_graph,en_0009,9,9,",",-1,0.037109375,abs_sum,True
+attribution_graph,en_0009,9,1,When,-1,0.00191497802734375,signed_sum,True
+attribution_graph,en_0009,9,1,When,-1,0.00191497802734375,abs_sum,True
+attribution_graph,en_0009,9,2, Jane,-1,0.0211181640625,signed_sum,True
+attribution_graph,en_0009,9,2, Jane,-1,0.0211181640625,abs_sum,True
+attribution_graph,en_0009,9,3, and,-1,-0.0289306640625,signed_sum,True
+attribution_graph,en_0009,9,3, and,-1,0.0289306640625,abs_sum,True
+attribution_graph,en_0009,9,4, Sarah,-1,-0.01348876953125,signed_sum,True
+attribution_graph,en_0009,9,4, Sarah,-1,0.01348876953125,abs_sum,True
+attribution_graph,en_0009,9,5, went,-1,0.01190185546875,signed_sum,True
+attribution_graph,en_0009,9,5, went,-1,0.01190185546875,abs_sum,True
+attribution_graph,en_0009,9,6, to,-1,0.0169677734375,signed_sum,True
+attribution_graph,en_0009,9,6, to,-1,0.0169677734375,abs_sum,True
+attribution_graph,en_0009,9,7, the,-1,0.0022430419921875,signed_sum,True
+attribution_graph,en_0009,9,7, the,-1,0.0022430419921875,abs_sum,True
+attribution_graph,en_0009,9,8, museum,-1,0.0986328125,signed_sum,True
+attribution_graph,en_0009,9,8, museum,-1,0.0986328125,abs_sum,True
+attribution_graph,en_0009,9,9,",",-1,-0.037353515625,signed_sum,True
+attribution_graph,en_0009,9,9,",",-1,0.037353515625,abs_sum,True
 attribution_graph,en_0009,9,10, Sarah,-1,-0.09033203125,signed_sum,True
 attribution_graph,en_0009,9,10, Sarah,-1,0.09033203125,abs_sum,True
-attribution_graph,en_0009,9,11, gave,-1,0.115234375,signed_sum,True
-attribution_graph,en_0009,9,11, gave,-1,0.115234375,abs_sum,True
-attribution_graph,en_0009,9,12, a,-1,0.009765625,signed_sum,True
-attribution_graph,en_0009,9,12, a,-1,0.009765625,abs_sum,True
-attribution_graph,en_0009,9,13, note,-1,0.10205078125,signed_sum,True
-attribution_graph,en_0009,9,13, note,-1,0.10205078125,abs_sum,True
-attribution_graph,en_0009,9,14, to,-1,-0.12353515625,signed_sum,True
-attribution_graph,en_0009,9,14, to,-1,0.12353515625,abs_sum,True
+attribution_graph,en_0009,9,11, gave,-1,0.1162109375,signed_sum,True
+attribution_graph,en_0009,9,11, gave,-1,0.1162109375,abs_sum,True
+attribution_graph,en_0009,9,12, a,-1,0.010009765625,signed_sum,True
+attribution_graph,en_0009,9,12, a,-1,0.010009765625,abs_sum,True
+attribution_graph,en_0009,9,13, note,-1,0.1025390625,signed_sum,True
+attribution_graph,en_0009,9,13, note,-1,0.1025390625,abs_sum,True
+attribution_graph,en_0009,9,14, to,-1,-0.12060546875,signed_sum,True
+attribution_graph,en_0009,9,14, to,-1,0.12060546875,abs_sum,True
 attribution_graph,en_0009,10,0,<bos>,-1,0.0,signed_sum,True
 attribution_graph,en_0009,10,0,<bos>,-1,0.0,abs_sum,True
-attribution_graph,en_0009,10,1,When,-1,6.705522537231445e-06,signed_sum,True
-attribution_graph,en_0009,10,1,When,-1,6.705522537231445e-06,abs_sum,True
-attribution_graph,en_0009,10,2, Jane,-1,0.006011962890625,signed_sum,True
-attribution_graph,en_0009,10,2, Jane,-1,0.006011962890625,abs_sum,True
+attribution_graph,en_0009,10,1,When,-1,-0.0011444091796875,signed_sum,True
+attribution_graph,en_0009,10,1,When,-1,0.0011444091796875,abs_sum,True
+attribution_graph,en_0009,10,2, Jane,-1,0.00860595703125,signed_sum,True
+attribution_graph,en_0009,10,2, Jane,-1,0.00860595703125,abs_sum,True
 attribution_graph,en_0009,10,3, and,-1,-0.028564453125,signed_sum,True
 attribution_graph,en_0009,10,3, and,-1,0.028564453125,abs_sum,True
-attribution_graph,en_0009,10,4, Sarah,-1,-0.07861328125,signed_sum,True
-attribution_graph,en_0009,10,4, Sarah,-1,0.07861328125,abs_sum,True
-attribution_graph,en_0009,10,5, went,-1,-0.01239013671875,signed_sum,True
-attribution_graph,en_0009,10,5, went,-1,0.01239013671875,abs_sum,True
-attribution_graph,en_0009,10,6, to,-1,-0.029541015625,signed_sum,True
-attribution_graph,en_0009,10,6, to,-1,0.029541015625,abs_sum,True
-attribution_graph,en_0009,10,7, the,-1,-0.03173828125,signed_sum,True
-attribution_graph,en_0009,10,7, the,-1,0.03173828125,abs_sum,True
-attribution_graph,en_0009,10,8, museum,-1,-0.1083984375,signed_sum,True
-attribution_graph,en_0009,10,8, museum,-1,0.1083984375,abs_sum,True
-attribution_graph,en_0009,10,9,",",-1,-0.1669921875,signed_sum,True
-attribution_graph,en_0009,10,9,",",-1,0.1669921875,abs_sum,True
-attribution_graph,en_0009,10,10, Sarah,-1,-0.029296875,signed_sum,True
-attribution_graph,en_0009,10,10, Sarah,-1,0.029296875,abs_sum,True
-attribution_graph,en_0009,10,11, gave,-1,-0.1376953125,signed_sum,True
-attribution_graph,en_0009,10,11, gave,-1,0.1376953125,abs_sum,True
-attribution_graph,en_0009,10,12, a,-1,0.0211181640625,signed_sum,True
-attribution_graph,en_0009,10,12, a,-1,0.0211181640625,abs_sum,True
-attribution_graph,en_0009,10,13, note,-1,0.0634765625,signed_sum,True
-attribution_graph,en_0009,10,13, note,-1,0.0634765625,abs_sum,True
-attribution_graph,en_0009,10,14, to,-1,-0.42578125,signed_sum,True
-attribution_graph,en_0009,10,14, to,-1,0.42578125,abs_sum,True
+attribution_graph,en_0009,10,4, Sarah,-1,-0.08056640625,signed_sum,True
+attribution_graph,en_0009,10,4, Sarah,-1,0.08056640625,abs_sum,True
+attribution_graph,en_0009,10,5, went,-1,-0.01226806640625,signed_sum,True
+attribution_graph,en_0009,10,5, went,-1,0.01226806640625,abs_sum,True
+attribution_graph,en_0009,10,6, to,-1,-0.0301513671875,signed_sum,True
+attribution_graph,en_0009,10,6, to,-1,0.0301513671875,abs_sum,True
+attribution_graph,en_0009,10,7, the,-1,-0.031494140625,signed_sum,True
+attribution_graph,en_0009,10,7, the,-1,0.031494140625,abs_sum,True
+attribution_graph,en_0009,10,8, museum,-1,-0.11181640625,signed_sum,True
+attribution_graph,en_0009,10,8, museum,-1,0.11181640625,abs_sum,True
+attribution_graph,en_0009,10,9,",",-1,-0.166015625,signed_sum,True
+attribution_graph,en_0009,10,9,",",-1,0.166015625,abs_sum,True
+attribution_graph,en_0009,10,10, Sarah,-1,-0.031005859375,signed_sum,True
+attribution_graph,en_0009,10,10, Sarah,-1,0.031005859375,abs_sum,True
+attribution_graph,en_0009,10,11, gave,-1,-0.13671875,signed_sum,True
+attribution_graph,en_0009,10,11, gave,-1,0.13671875,abs_sum,True
+attribution_graph,en_0009,10,12, a,-1,0.0216064453125,signed_sum,True
+attribution_graph,en_0009,10,12, a,-1,0.0216064453125,abs_sum,True
+attribution_graph,en_0009,10,13, note,-1,0.06396484375,signed_sum,True
+attribution_graph,en_0009,10,13, note,-1,0.06396484375,abs_sum,True
+attribution_graph,en_0009,10,14, to,-1,-0.419921875,signed_sum,True
+attribution_graph,en_0009,10,14, to,-1,0.419921875,abs_sum,True
 attribution_graph,en_0009,11,0,<bos>,-1,0.0,signed_sum,True
 attribution_graph,en_0009,11,0,<bos>,-1,0.0,abs_sum,True
-attribution_graph,en_0009,11,1,When,-1,-0.0008087158203125,signed_sum,True
-attribution_graph,en_0009,11,1,When,-1,0.0008087158203125,abs_sum,True
-attribution_graph,en_0009,11,2, Jane,-1,0.057861328125,signed_sum,True
-attribution_graph,en_0009,11,2, Jane,-1,0.057861328125,abs_sum,True
-attribution_graph,en_0009,11,3, and,-1,0.0133056640625,signed_sum,True
-attribution_graph,en_0009,11,3, and,-1,0.0133056640625,abs_sum,True
-attribution_graph,en_0009,11,4, Sarah,-1,-0.119140625,signed_sum,True
-attribution_graph,en_0009,11,4, Sarah,-1,0.119140625,abs_sum,True
-attribution_graph,en_0009,11,5, went,-1,-1.6689300537109375e-05,signed_sum,True
-attribution_graph,en_0009,11,5, went,-1,1.6689300537109375e-05,abs_sum,True
-attribution_graph,en_0009,11,6, to,-1,0.01092529296875,signed_sum,True
-attribution_graph,en_0009,11,6, to,-1,0.01092529296875,abs_sum,True
-attribution_graph,en_0009,11,7, the,-1,-0.01007080078125,signed_sum,True
-attribution_graph,en_0009,11,7, the,-1,0.01007080078125,abs_sum,True
+attribution_graph,en_0009,11,1,When,-1,-0.0013275146484375,signed_sum,True
+attribution_graph,en_0009,11,1,When,-1,0.0013275146484375,abs_sum,True
+attribution_graph,en_0009,11,2, Jane,-1,0.0576171875,signed_sum,True
+attribution_graph,en_0009,11,2, Jane,-1,0.0576171875,abs_sum,True
+attribution_graph,en_0009,11,3, and,-1,0.0137939453125,signed_sum,True
+attribution_graph,en_0009,11,3, and,-1,0.0137939453125,abs_sum,True
+attribution_graph,en_0009,11,4, Sarah,-1,-0.11865234375,signed_sum,True
+attribution_graph,en_0009,11,4, Sarah,-1,0.11865234375,abs_sum,True
+attribution_graph,en_0009,11,5, went,-1,0.00011348724365234375,signed_sum,True
+attribution_graph,en_0009,11,5, went,-1,0.00011348724365234375,abs_sum,True
+attribution_graph,en_0009,11,6, to,-1,0.01104736328125,signed_sum,True
+attribution_graph,en_0009,11,6, to,-1,0.01104736328125,abs_sum,True
+attribution_graph,en_0009,11,7, the,-1,-0.0101318359375,signed_sum,True
+attribution_graph,en_0009,11,7, the,-1,0.0101318359375,abs_sum,True
 attribution_graph,en_0009,11,8, museum,-1,0.08984375,signed_sum,True
 attribution_graph,en_0009,11,8, museum,-1,0.08984375,abs_sum,True
-attribution_graph,en_0009,11,9,",",-1,-0.009521484375,signed_sum,True
-attribution_graph,en_0009,11,9,",",-1,0.009521484375,abs_sum,True
-attribution_graph,en_0009,11,10, Sarah,-1,0.0220947265625,signed_sum,True
-attribution_graph,en_0009,11,10, Sarah,-1,0.0220947265625,abs_sum,True
-attribution_graph,en_0009,11,11, gave,-1,0.09228515625,signed_sum,True
-attribution_graph,en_0009,11,11, gave,-1,0.09228515625,abs_sum,True
+attribution_graph,en_0009,11,9,",",-1,-0.01190185546875,signed_sum,True
+attribution_graph,en_0009,11,9,",",-1,0.01190185546875,abs_sum,True
+attribution_graph,en_0009,11,10, Sarah,-1,0.0203857421875,signed_sum,True
+attribution_graph,en_0009,11,10, Sarah,-1,0.0203857421875,abs_sum,True
+attribution_graph,en_0009,11,11, gave,-1,0.091796875,signed_sum,True
+attribution_graph,en_0009,11,11, gave,-1,0.091796875,abs_sum,True
 attribution_graph,en_0009,11,12, a,-1,0.0201416015625,signed_sum,True
 attribution_graph,en_0009,11,12, a,-1,0.0201416015625,abs_sum,True
-attribution_graph,en_0009,11,13, note,-1,0.0311279296875,signed_sum,True
-attribution_graph,en_0009,11,13, note,-1,0.0311279296875,abs_sum,True
-attribution_graph,en_0009,11,14, to,-1,0.310546875,signed_sum,True
-attribution_graph,en_0009,11,14, to,-1,0.310546875,abs_sum,True
+attribution_graph,en_0009,11,13, note,-1,0.0306396484375,signed_sum,True
+attribution_graph,en_0009,11,13, note,-1,0.0306396484375,abs_sum,True
+attribution_graph,en_0009,11,14, to,-1,0.3125,signed_sum,True
+attribution_graph,en_0009,11,14, to,-1,0.3125,abs_sum,True
 attribution_graph,en_0009,12,0,<bos>,-1,0.0,signed_sum,True
 attribution_graph,en_0009,12,0,<bos>,-1,0.0,abs_sum,True
-attribution_graph,en_0009,12,1,When,-1,-0.0011444091796875,signed_sum,True
-attribution_graph,en_0009,12,1,When,-1,0.0011444091796875,abs_sum,True
-attribution_graph,en_0009,12,2, Jane,-1,0.072265625,signed_sum,True
-attribution_graph,en_0009,12,2, Jane,-1,0.072265625,abs_sum,True
+attribution_graph,en_0009,12,1,When,-1,-0.0015869140625,signed_sum,True
+attribution_graph,en_0009,12,1,When,-1,0.0015869140625,abs_sum,True
+attribution_graph,en_0009,12,2, Jane,-1,0.07177734375,signed_sum,True
+attribution_graph,en_0009,12,2, Jane,-1,0.07177734375,abs_sum,True
 attribution_graph,en_0009,12,3, and,-1,0.03271484375,signed_sum,True
 attribution_graph,en_0009,12,3, and,-1,0.03271484375,abs_sum,True
 attribution_graph,en_0009,12,4, Sarah,-1,0.06494140625,signed_sum,True
 attribution_graph,en_0009,12,4, Sarah,-1,0.06494140625,abs_sum,True
-attribution_graph,en_0009,12,5, went,-1,0.0019989013671875,signed_sum,True
-attribution_graph,en_0009,12,5, went,-1,0.0019989013671875,abs_sum,True
-attribution_graph,en_0009,12,6, to,-1,-0.027099609375,signed_sum,True
-attribution_graph,en_0009,12,6, to,-1,0.027099609375,abs_sum,True
+attribution_graph,en_0009,12,5, went,-1,0.0023651123046875,signed_sum,True
+attribution_graph,en_0009,12,5, went,-1,0.0023651123046875,abs_sum,True
+attribution_graph,en_0009,12,6, to,-1,-0.02685546875,signed_sum,True
+attribution_graph,en_0009,12,6, to,-1,0.02685546875,abs_sum,True
 attribution_graph,en_0009,12,7, the,-1,-0.027587890625,signed_sum,True
 attribution_graph,en_0009,12,7, the,-1,0.027587890625,abs_sum,True
-attribution_graph,en_0009,12,8, museum,-1,-0.0810546875,signed_sum,True
-attribution_graph,en_0009,12,8, museum,-1,0.0810546875,abs_sum,True
-attribution_graph,en_0009,12,9,",",-1,-0.0947265625,signed_sum,True
-attribution_graph,en_0009,12,9,",",-1,0.0947265625,abs_sum,True
+attribution_graph,en_0009,12,8, museum,-1,-0.080078125,signed_sum,True
+attribution_graph,en_0009,12,8, museum,-1,0.080078125,abs_sum,True
+attribution_graph,en_0009,12,9,",",-1,-0.095703125,signed_sum,True
+attribution_graph,en_0009,12,9,",",-1,0.095703125,abs_sum,True
 attribution_graph,en_0009,12,10, Sarah,-1,0.03564453125,signed_sum,True
 attribution_graph,en_0009,12,10, Sarah,-1,0.03564453125,abs_sum,True
-attribution_graph,en_0009,12,11, gave,-1,-0.0074462890625,signed_sum,True
-attribution_graph,en_0009,12,11, gave,-1,0.0074462890625,abs_sum,True
-attribution_graph,en_0009,12,12, a,-1,0.0244140625,signed_sum,True
-attribution_graph,en_0009,12,12, a,-1,0.0244140625,abs_sum,True
-attribution_graph,en_0009,12,13, note,-1,0.032470703125,signed_sum,True
-attribution_graph,en_0009,12,13, note,-1,0.032470703125,abs_sum,True
-attribution_graph,en_0009,12,14, to,-1,-0.0113525390625,signed_sum,True
-attribution_graph,en_0009,12,14, to,-1,0.0113525390625,abs_sum,True
+attribution_graph,en_0009,12,11, gave,-1,-0.00823974609375,signed_sum,True
+attribution_graph,en_0009,12,11, gave,-1,0.00823974609375,abs_sum,True
+attribution_graph,en_0009,12,12, a,-1,0.0238037109375,signed_sum,True
+attribution_graph,en_0009,12,12, a,-1,0.0238037109375,abs_sum,True
+attribution_graph,en_0009,12,13, note,-1,0.033203125,signed_sum,True
+attribution_graph,en_0009,12,13, note,-1,0.033203125,abs_sum,True
+attribution_graph,en_0009,12,14, to,-1,-0.01190185546875,signed_sum,True
+attribution_graph,en_0009,12,14, to,-1,0.01190185546875,abs_sum,True
 attribution_graph,en_0009,13,0,<bos>,-1,0.0,signed_sum,True
 attribution_graph,en_0009,13,0,<bos>,-1,0.0,abs_sum,True
-attribution_graph,en_0009,13,1,When,-1,0.000446319580078125,signed_sum,True
-attribution_graph,en_0009,13,1,When,-1,0.000446319580078125,abs_sum,True
-attribution_graph,en_0009,13,2, Jane,-1,0.4296875,signed_sum,True
-attribution_graph,en_0009,13,2, Jane,-1,0.4296875,abs_sum,True
-attribution_graph,en_0009,13,3, and,-1,0.047607421875,signed_sum,True
-attribution_graph,en_0009,13,3, and,-1,0.047607421875,abs_sum,True
-attribution_graph,en_0009,13,4, Sarah,-1,-0.016357421875,signed_sum,True
-attribution_graph,en_0009,13,4, Sarah,-1,0.016357421875,abs_sum,True
-attribution_graph,en_0009,13,5, went,-1,0.0284423828125,signed_sum,True
-attribution_graph,en_0009,13,5, went,-1,0.0284423828125,abs_sum,True
-attribution_graph,en_0009,13,6, to,-1,0.005462646484375,signed_sum,True
-attribution_graph,en_0009,13,6, to,-1,0.005462646484375,abs_sum,True
-attribution_graph,en_0009,13,7, the,-1,-0.00775146484375,signed_sum,True
-attribution_graph,en_0009,13,7, the,-1,0.00775146484375,abs_sum,True
-attribution_graph,en_0009,13,8, museum,-1,0.058837890625,signed_sum,True
-attribution_graph,en_0009,13,8, museum,-1,0.058837890625,abs_sum,True
-attribution_graph,en_0009,13,9,",",-1,-0.1591796875,signed_sum,True
-attribution_graph,en_0009,13,9,",",-1,0.1591796875,abs_sum,True
-attribution_graph,en_0009,13,10, Sarah,-1,-0.298828125,signed_sum,True
-attribution_graph,en_0009,13,10, Sarah,-1,0.298828125,abs_sum,True
-attribution_graph,en_0009,13,11, gave,-1,-0.08447265625,signed_sum,True
-attribution_graph,en_0009,13,11, gave,-1,0.08447265625,abs_sum,True
-attribution_graph,en_0009,13,12, a,-1,0.0048828125,signed_sum,True
-attribution_graph,en_0009,13,12, a,-1,0.0048828125,abs_sum,True
-attribution_graph,en_0009,13,13, note,-1,0.01531982421875,signed_sum,True
-attribution_graph,en_0009,13,13, note,-1,0.01531982421875,abs_sum,True
-attribution_graph,en_0009,13,14, to,-1,-0.201171875,signed_sum,True
-attribution_graph,en_0009,13,14, to,-1,0.201171875,abs_sum,True
+attribution_graph,en_0009,13,1,When,-1,-0.0007781982421875,signed_sum,True
+attribution_graph,en_0009,13,1,When,-1,0.0007781982421875,abs_sum,True
+attribution_graph,en_0009,13,2, Jane,-1,0.423828125,signed_sum,True
+attribution_graph,en_0009,13,2, Jane,-1,0.423828125,abs_sum,True
+attribution_graph,en_0009,13,3, and,-1,0.04736328125,signed_sum,True
+attribution_graph,en_0009,13,3, and,-1,0.04736328125,abs_sum,True
+attribution_graph,en_0009,13,4, Sarah,-1,-0.0174560546875,signed_sum,True
+attribution_graph,en_0009,13,4, Sarah,-1,0.0174560546875,abs_sum,True
+attribution_graph,en_0009,13,5, went,-1,0.0286865234375,signed_sum,True
+attribution_graph,en_0009,13,5, went,-1,0.0286865234375,abs_sum,True
+attribution_graph,en_0009,13,6, to,-1,0.005615234375,signed_sum,True
+attribution_graph,en_0009,13,6, to,-1,0.005615234375,abs_sum,True
+attribution_graph,en_0009,13,7, the,-1,-0.007568359375,signed_sum,True
+attribution_graph,en_0009,13,7, the,-1,0.007568359375,abs_sum,True
+attribution_graph,en_0009,13,8, museum,-1,0.05859375,signed_sum,True
+attribution_graph,en_0009,13,8, museum,-1,0.05859375,abs_sum,True
+attribution_graph,en_0009,13,9,",",-1,-0.1611328125,signed_sum,True
+attribution_graph,en_0009,13,9,",",-1,0.1611328125,abs_sum,True
+attribution_graph,en_0009,13,10, Sarah,-1,-0.302734375,signed_sum,True
+attribution_graph,en_0009,13,10, Sarah,-1,0.302734375,abs_sum,True
+attribution_graph,en_0009,13,11, gave,-1,-0.083984375,signed_sum,True
+attribution_graph,en_0009,13,11, gave,-1,0.083984375,abs_sum,True
+attribution_graph,en_0009,13,12, a,-1,0.00506591796875,signed_sum,True
+attribution_graph,en_0009,13,12, a,-1,0.00506591796875,abs_sum,True
+attribution_graph,en_0009,13,13, note,-1,0.01611328125,signed_sum,True
+attribution_graph,en_0009,13,13, note,-1,0.01611328125,abs_sum,True
+attribution_graph,en_0009,13,14, to,-1,-0.2060546875,signed_sum,True
+attribution_graph,en_0009,13,14, to,-1,0.2060546875,abs_sum,True
 attribution_graph,en_0009,14,0,<bos>,-1,0.0,signed_sum,True
 attribution_graph,en_0009,14,0,<bos>,-1,0.0,abs_sum,True
-attribution_graph,en_0009,14,1,When,-1,-0.000469207763671875,signed_sum,True
-attribution_graph,en_0009,14,1,When,-1,0.000469207763671875,abs_sum,True
+attribution_graph,en_0009,14,1,When,-1,0.00011873245239257812,signed_sum,True
+attribution_graph,en_0009,14,1,When,-1,0.00011873245239257812,abs_sum,True
 attribution_graph,en_0009,14,2, Jane,-1,1.0546875,signed_sum,True
 attribution_graph,en_0009,14,2, Jane,-1,1.0546875,abs_sum,True
 attribution_graph,en_0009,14,3, and,-1,-0.0079345703125,signed_sum,True
 attribution_graph,en_0009,14,3, and,-1,0.0079345703125,abs_sum,True
-attribution_graph,en_0009,14,4, Sarah,-1,0.0208740234375,signed_sum,True
-attribution_graph,en_0009,14,4, Sarah,-1,0.0208740234375,abs_sum,True
-attribution_graph,en_0009,14,5, went,-1,-0.017333984375,signed_sum,True
-attribution_graph,en_0009,14,5, went,-1,0.017333984375,abs_sum,True
+attribution_graph,en_0009,14,4, Sarah,-1,0.01806640625,signed_sum,True
+attribution_graph,en_0009,14,4, Sarah,-1,0.01806640625,abs_sum,True
+attribution_graph,en_0009,14,5, went,-1,-0.0177001953125,signed_sum,True
+attribution_graph,en_0009,14,5, went,-1,0.0177001953125,abs_sum,True
 attribution_graph,en_0009,14,6, to,-1,-0.01214599609375,signed_sum,True
 attribution_graph,en_0009,14,6, to,-1,0.01214599609375,abs_sum,True
-attribution_graph,en_0009,14,7, the,-1,0.009033203125,signed_sum,True
-attribution_graph,en_0009,14,7, the,-1,0.009033203125,abs_sum,True
-attribution_graph,en_0009,14,8, museum,-1,-0.042724609375,signed_sum,True
-attribution_graph,en_0009,14,8, museum,-1,0.042724609375,abs_sum,True
-attribution_graph,en_0009,14,9,",",-1,-0.03125,signed_sum,True
-attribution_graph,en_0009,14,9,",",-1,0.03125,abs_sum,True
+attribution_graph,en_0009,14,7, the,-1,0.00909423828125,signed_sum,True
+attribution_graph,en_0009,14,7, the,-1,0.00909423828125,abs_sum,True
+attribution_graph,en_0009,14,8, museum,-1,-0.036865234375,signed_sum,True
+attribution_graph,en_0009,14,8, museum,-1,0.036865234375,abs_sum,True
+attribution_graph,en_0009,14,9,",",-1,-0.0296630859375,signed_sum,True
+attribution_graph,en_0009,14,9,",",-1,0.0296630859375,abs_sum,True
 attribution_graph,en_0009,14,10, Sarah,-1,-0.43359375,signed_sum,True
 attribution_graph,en_0009,14,10, Sarah,-1,0.43359375,abs_sum,True
-attribution_graph,en_0009,14,11, gave,-1,0.0693359375,signed_sum,True
-attribution_graph,en_0009,14,11, gave,-1,0.0693359375,abs_sum,True
-attribution_graph,en_0009,14,12, a,-1,-0.027587890625,signed_sum,True
-attribution_graph,en_0009,14,12, a,-1,0.027587890625,abs_sum,True
-attribution_graph,en_0009,14,13, note,-1,0.0012054443359375,signed_sum,True
-attribution_graph,en_0009,14,13, note,-1,0.0012054443359375,abs_sum,True
-attribution_graph,en_0009,14,14, to,-1,-0.203125,signed_sum,True
-attribution_graph,en_0009,14,14, to,-1,0.203125,abs_sum,True
+attribution_graph,en_0009,14,11, gave,-1,0.06982421875,signed_sum,True
+attribution_graph,en_0009,14,11, gave,-1,0.06982421875,abs_sum,True
+attribution_graph,en_0009,14,12, a,-1,-0.0279541015625,signed_sum,True
+attribution_graph,en_0009,14,12, a,-1,0.0279541015625,abs_sum,True
+attribution_graph,en_0009,14,13, note,-1,0.0025634765625,signed_sum,True
+attribution_graph,en_0009,14,13, note,-1,0.0025634765625,abs_sum,True
+attribution_graph,en_0009,14,14, to,-1,-0.197265625,signed_sum,True
+attribution_graph,en_0009,14,14, to,-1,0.197265625,abs_sum,True
 attribution_graph,en_0009,15,0,<bos>,-1,0.0,signed_sum,True
 attribution_graph,en_0009,15,0,<bos>,-1,0.0,abs_sum,True
-attribution_graph,en_0009,15,1,When,-1,0.00067901611328125,signed_sum,True
-attribution_graph,en_0009,15,1,When,-1,0.00067901611328125,abs_sum,True
-attribution_graph,en_0009,15,2, Jane,-1,0.4296875,signed_sum,True
-attribution_graph,en_0009,15,2, Jane,-1,0.4296875,abs_sum,True
-attribution_graph,en_0009,15,3, and,-1,-0.0235595703125,signed_sum,True
-attribution_graph,en_0009,15,3, and,-1,0.0235595703125,abs_sum,True
-attribution_graph,en_0009,15,4, Sarah,-1,0.044189453125,signed_sum,True
-attribution_graph,en_0009,15,4, Sarah,-1,0.044189453125,abs_sum,True
-attribution_graph,en_0009,15,5, went,-1,0.0057373046875,signed_sum,True
-attribution_graph,en_0009,15,5, went,-1,0.0057373046875,abs_sum,True
-attribution_graph,en_0009,15,6, to,-1,0.0029449462890625,signed_sum,True
-attribution_graph,en_0009,15,6, to,-1,0.0029449462890625,abs_sum,True
-attribution_graph,en_0009,15,7, the,-1,-0.01275634765625,signed_sum,True
-attribution_graph,en_0009,15,7, the,-1,0.01275634765625,abs_sum,True
-attribution_graph,en_0009,15,8, museum,-1,-0.376953125,signed_sum,True
-attribution_graph,en_0009,15,8, museum,-1,0.376953125,abs_sum,True
+attribution_graph,en_0009,15,1,When,-1,0.000629425048828125,signed_sum,True
+attribution_graph,en_0009,15,1,When,-1,0.000629425048828125,abs_sum,True
+attribution_graph,en_0009,15,2, Jane,-1,0.435546875,signed_sum,True
+attribution_graph,en_0009,15,2, Jane,-1,0.435546875,abs_sum,True
+attribution_graph,en_0009,15,3, and,-1,-0.0228271484375,signed_sum,True
+attribution_graph,en_0009,15,3, and,-1,0.0228271484375,abs_sum,True
+attribution_graph,en_0009,15,4, Sarah,-1,0.045166015625,signed_sum,True
+attribution_graph,en_0009,15,4, Sarah,-1,0.045166015625,abs_sum,True
+attribution_graph,en_0009,15,5, went,-1,0.00628662109375,signed_sum,True
+attribution_graph,en_0009,15,5, went,-1,0.00628662109375,abs_sum,True
+attribution_graph,en_0009,15,6, to,-1,0.0030975341796875,signed_sum,True
+attribution_graph,en_0009,15,6, to,-1,0.0030975341796875,abs_sum,True
+attribution_graph,en_0009,15,7, the,-1,-0.0128173828125,signed_sum,True
+attribution_graph,en_0009,15,7, the,-1,0.0128173828125,abs_sum,True
+attribution_graph,en_0009,15,8, museum,-1,-0.3828125,signed_sum,True
+attribution_graph,en_0009,15,8, museum,-1,0.3828125,abs_sum,True
 attribution_graph,en_0009,15,9,",",-1,0.11376953125,signed_sum,True
 attribution_graph,en_0009,15,9,",",-1,0.11376953125,abs_sum,True
-attribution_graph,en_0009,15,10, Sarah,-1,-0.2255859375,signed_sum,True
-attribution_graph,en_0009,15,10, Sarah,-1,0.2255859375,abs_sum,True
-attribution_graph,en_0009,15,11, gave,-1,0.0242919921875,signed_sum,True
-attribution_graph,en_0009,15,11, gave,-1,0.0242919921875,abs_sum,True
-attribution_graph,en_0009,15,12, a,-1,-0.01806640625,signed_sum,True
-attribution_graph,en_0009,15,12, a,-1,0.01806640625,abs_sum,True
-attribution_graph,en_0009,15,13, note,-1,-0.028564453125,signed_sum,True
-attribution_graph,en_0009,15,13, note,-1,0.028564453125,abs_sum,True
-attribution_graph,en_0009,15,14, to,-1,0.232421875,signed_sum,True
-attribution_graph,en_0009,15,14, to,-1,0.232421875,abs_sum,True
+attribution_graph,en_0009,15,10, Sarah,-1,-0.2275390625,signed_sum,True
+attribution_graph,en_0009,15,10, Sarah,-1,0.2275390625,abs_sum,True
+attribution_graph,en_0009,15,11, gave,-1,0.024658203125,signed_sum,True
+attribution_graph,en_0009,15,11, gave,-1,0.024658203125,abs_sum,True
+attribution_graph,en_0009,15,12, a,-1,-0.0186767578125,signed_sum,True
+attribution_graph,en_0009,15,12, a,-1,0.0186767578125,abs_sum,True
+attribution_graph,en_0009,15,13, note,-1,-0.0279541015625,signed_sum,True
+attribution_graph,en_0009,15,13, note,-1,0.0279541015625,abs_sum,True
+attribution_graph,en_0009,15,14, to,-1,0.23046875,signed_sum,True
+attribution_graph,en_0009,15,14, to,-1,0.23046875,abs_sum,True
 attribution_graph,en_0009,16,0,<bos>,-1,0.0,signed_sum,True
 attribution_graph,en_0009,16,0,<bos>,-1,0.0,abs_sum,True
-attribution_graph,en_0009,16,1,When,-1,0.00020313262939453125,signed_sum,True
-attribution_graph,en_0009,16,1,When,-1,0.00020313262939453125,abs_sum,True
+attribution_graph,en_0009,16,1,When,-1,0.00104522705078125,signed_sum,True
+attribution_graph,en_0009,16,1,When,-1,0.00104522705078125,abs_sum,True
 attribution_graph,en_0009,16,2, Jane,-1,0.515625,signed_sum,True
 attribution_graph,en_0009,16,2, Jane,-1,0.515625,abs_sum,True
-attribution_graph,en_0009,16,3, and,-1,-0.01318359375,signed_sum,True
-attribution_graph,en_0009,16,3, and,-1,0.01318359375,abs_sum,True
-attribution_graph,en_0009,16,4, Sarah,-1,-0.12158203125,signed_sum,True
-attribution_graph,en_0009,16,4, Sarah,-1,0.12158203125,abs_sum,True
-attribution_graph,en_0009,16,5, went,-1,0.0169677734375,signed_sum,True
-attribution_graph,en_0009,16,5, went,-1,0.0169677734375,abs_sum,True
+attribution_graph,en_0009,16,3, and,-1,-0.01324462890625,signed_sum,True
+attribution_graph,en_0009,16,3, and,-1,0.01324462890625,abs_sum,True
+attribution_graph,en_0009,16,4, Sarah,-1,-0.12353515625,signed_sum,True
+attribution_graph,en_0009,16,4, Sarah,-1,0.12353515625,abs_sum,True
+attribution_graph,en_0009,16,5, went,-1,0.0172119140625,signed_sum,True
+attribution_graph,en_0009,16,5, went,-1,0.0172119140625,abs_sum,True
 attribution_graph,en_0009,16,6, to,-1,0.004852294921875,signed_sum,True
 attribution_graph,en_0009,16,6, to,-1,0.004852294921875,abs_sum,True
-attribution_graph,en_0009,16,7, the,-1,0.01141357421875,signed_sum,True
-attribution_graph,en_0009,16,7, the,-1,0.01141357421875,abs_sum,True
-attribution_graph,en_0009,16,8, museum,-1,-0.07421875,signed_sum,True
-attribution_graph,en_0009,16,8, museum,-1,0.07421875,abs_sum,True
-attribution_graph,en_0009,16,9,",",-1,0.04736328125,signed_sum,True
-attribution_graph,en_0009,16,9,",",-1,0.04736328125,abs_sum,True
-attribution_graph,en_0009,16,10, Sarah,-1,-0.203125,signed_sum,True
-attribution_graph,en_0009,16,10, Sarah,-1,0.203125,abs_sum,True
+attribution_graph,en_0009,16,7, the,-1,0.011474609375,signed_sum,True
+attribution_graph,en_0009,16,7, the,-1,0.011474609375,abs_sum,True
+attribution_graph,en_0009,16,8, museum,-1,-0.07470703125,signed_sum,True
+attribution_graph,en_0009,16,8, museum,-1,0.07470703125,abs_sum,True
+attribution_graph,en_0009,16,9,",",-1,0.046630859375,signed_sum,True
+attribution_graph,en_0009,16,9,",",-1,0.046630859375,abs_sum,True
+attribution_graph,en_0009,16,10, Sarah,-1,-0.2001953125,signed_sum,True
+attribution_graph,en_0009,16,10, Sarah,-1,0.2001953125,abs_sum,True
 attribution_graph,en_0009,16,11, gave,-1,0.04150390625,signed_sum,True
 attribution_graph,en_0009,16,11, gave,-1,0.04150390625,abs_sum,True
-attribution_graph,en_0009,16,12, a,-1,0.01007080078125,signed_sum,True
-attribution_graph,en_0009,16,12, a,-1,0.01007080078125,abs_sum,True
-attribution_graph,en_0009,16,13, note,-1,0.00018310546875,signed_sum,True
-attribution_graph,en_0009,16,13, note,-1,0.00018310546875,abs_sum,True
-attribution_graph,en_0009,16,14, to,-1,-0.154296875,signed_sum,True
-attribution_graph,en_0009,16,14, to,-1,0.154296875,abs_sum,True
+attribution_graph,en_0009,16,12, a,-1,0.009765625,signed_sum,True
+attribution_graph,en_0009,16,12, a,-1,0.009765625,abs_sum,True
+attribution_graph,en_0009,16,13, note,-1,-0.00188446044921875,signed_sum,True
+attribution_graph,en_0009,16,13, note,-1,0.00188446044921875,abs_sum,True
+attribution_graph,en_0009,16,14, to,-1,-0.169921875,signed_sum,True
+attribution_graph,en_0009,16,14, to,-1,0.169921875,abs_sum,True
 attribution_graph,en_0009,17,0,<bos>,-1,0.0,signed_sum,True
 attribution_graph,en_0009,17,0,<bos>,-1,0.0,abs_sum,True
-attribution_graph,en_0009,17,1,When,-1,0.00077056884765625,signed_sum,True
-attribution_graph,en_0009,17,1,When,-1,0.00077056884765625,abs_sum,True
-attribution_graph,en_0009,17,2, Jane,-1,0.10400390625,signed_sum,True
-attribution_graph,en_0009,17,2, Jane,-1,0.10400390625,abs_sum,True
-attribution_graph,en_0009,17,3, and,-1,-0.0106201171875,signed_sum,True
-attribution_graph,en_0009,17,3, and,-1,0.0106201171875,abs_sum,True
-attribution_graph,en_0009,17,4, Sarah,-1,-0.0135498046875,signed_sum,True
-attribution_graph,en_0009,17,4, Sarah,-1,0.0135498046875,abs_sum,True
-attribution_graph,en_0009,17,5, went,-1,-0.00128936767578125,signed_sum,True
-attribution_graph,en_0009,17,5, went,-1,0.00128936767578125,abs_sum,True
-attribution_graph,en_0009,17,6, to,-1,0.01312255859375,signed_sum,True
-attribution_graph,en_0009,17,6, to,-1,0.01312255859375,abs_sum,True
-attribution_graph,en_0009,17,7, the,-1,-0.0037841796875,signed_sum,True
-attribution_graph,en_0009,17,7, the,-1,0.0037841796875,abs_sum,True
-attribution_graph,en_0009,17,8, museum,-1,-0.2021484375,signed_sum,True
-attribution_graph,en_0009,17,8, museum,-1,0.2021484375,abs_sum,True
+attribution_graph,en_0009,17,1,When,-1,-0.0003604888916015625,signed_sum,True
+attribution_graph,en_0009,17,1,When,-1,0.0003604888916015625,abs_sum,True
+attribution_graph,en_0009,17,2, Jane,-1,0.10205078125,signed_sum,True
+attribution_graph,en_0009,17,2, Jane,-1,0.10205078125,abs_sum,True
+attribution_graph,en_0009,17,3, and,-1,-0.01123046875,signed_sum,True
+attribution_graph,en_0009,17,3, and,-1,0.01123046875,abs_sum,True
+attribution_graph,en_0009,17,4, Sarah,-1,-0.01458740234375,signed_sum,True
+attribution_graph,en_0009,17,4, Sarah,-1,0.01458740234375,abs_sum,True
+attribution_graph,en_0009,17,5, went,-1,-0.00138092041015625,signed_sum,True
+attribution_graph,en_0009,17,5, went,-1,0.00138092041015625,abs_sum,True
+attribution_graph,en_0009,17,6, to,-1,0.0130615234375,signed_sum,True
+attribution_graph,en_0009,17,6, to,-1,0.0130615234375,abs_sum,True
+attribution_graph,en_0009,17,7, the,-1,-0.003875732421875,signed_sum,True
+attribution_graph,en_0009,17,7, the,-1,0.003875732421875,abs_sum,True
+attribution_graph,en_0009,17,8, museum,-1,-0.2060546875,signed_sum,True
+attribution_graph,en_0009,17,8, museum,-1,0.2060546875,abs_sum,True
 attribution_graph,en_0009,17,9,",",-1,-0.302734375,signed_sum,True
 attribution_graph,en_0009,17,9,",",-1,0.302734375,abs_sum,True
-attribution_graph,en_0009,17,10, Sarah,-1,0.0537109375,signed_sum,True
-attribution_graph,en_0009,17,10, Sarah,-1,0.0537109375,abs_sum,True
-attribution_graph,en_0009,17,11, gave,-1,0.00927734375,signed_sum,True
-attribution_graph,en_0009,17,11, gave,-1,0.00927734375,abs_sum,True
-attribution_graph,en_0009,17,12, a,-1,0.01220703125,signed_sum,True
-attribution_graph,en_0009,17,12, a,-1,0.01220703125,abs_sum,True
-attribution_graph,en_0009,17,13, note,-1,0.07958984375,signed_sum,True
-attribution_graph,en_0009,17,13, note,-1,0.07958984375,abs_sum,True
-attribution_graph,en_0009,17,14, to,-1,0.37890625,signed_sum,True
-attribution_graph,en_0009,17,14, to,-1,0.37890625,abs_sum,True
+attribution_graph,en_0009,17,10, Sarah,-1,0.05224609375,signed_sum,True
+attribution_graph,en_0009,17,10, Sarah,-1,0.05224609375,abs_sum,True
+attribution_graph,en_0009,17,11, gave,-1,0.00823974609375,signed_sum,True
+attribution_graph,en_0009,17,11, gave,-1,0.00823974609375,abs_sum,True
+attribution_graph,en_0009,17,12, a,-1,0.0120849609375,signed_sum,True
+attribution_graph,en_0009,17,12, a,-1,0.0120849609375,abs_sum,True
+attribution_graph,en_0009,17,13, note,-1,0.08056640625,signed_sum,True
+attribution_graph,en_0009,17,13, note,-1,0.08056640625,abs_sum,True
+attribution_graph,en_0009,17,14, to,-1,0.369140625,signed_sum,True
+attribution_graph,en_0009,17,14, to,-1,0.369140625,abs_sum,True
 attribution_graph,en_0009,18,0,<bos>,-1,0.0,signed_sum,True
 attribution_graph,en_0009,18,0,<bos>,-1,0.0,abs_sum,True
-attribution_graph,en_0009,18,1,When,-1,0.0002155303955078125,signed_sum,True
-attribution_graph,en_0009,18,1,When,-1,0.0002155303955078125,abs_sum,True
-attribution_graph,en_0009,18,2, Jane,-1,0.353515625,signed_sum,True
-attribution_graph,en_0009,18,2, Jane,-1,0.353515625,abs_sum,True
-attribution_graph,en_0009,18,3, and,-1,-0.06689453125,signed_sum,True
-attribution_graph,en_0009,18,3, and,-1,0.06689453125,abs_sum,True
-attribution_graph,en_0009,18,4, Sarah,-1,0.234375,signed_sum,True
-attribution_graph,en_0009,18,4, Sarah,-1,0.234375,abs_sum,True
-attribution_graph,en_0009,18,5, went,-1,0.002044677734375,signed_sum,True
-attribution_graph,en_0009,18,5, went,-1,0.002044677734375,abs_sum,True
-attribution_graph,en_0009,18,6, to,-1,-0.00081634521484375,signed_sum,True
-attribution_graph,en_0009,18,6, to,-1,0.00081634521484375,abs_sum,True
-attribution_graph,en_0009,18,7, the,-1,0.000705718994140625,signed_sum,True
-attribution_graph,en_0009,18,7, the,-1,0.000705718994140625,abs_sum,True
-attribution_graph,en_0009,18,8, museum,-1,0.01611328125,signed_sum,True
-attribution_graph,en_0009,18,8, museum,-1,0.01611328125,abs_sum,True
-attribution_graph,en_0009,18,9,",",-1,0.1748046875,signed_sum,True
-attribution_graph,en_0009,18,9,",",-1,0.1748046875,abs_sum,True
-attribution_graph,en_0009,18,10, Sarah,-1,-0.0390625,signed_sum,True
-attribution_graph,en_0009,18,10, Sarah,-1,0.0390625,abs_sum,True
-attribution_graph,en_0009,18,11, gave,-1,0.034423828125,signed_sum,True
-attribution_graph,en_0009,18,11, gave,-1,0.034423828125,abs_sum,True
-attribution_graph,en_0009,18,12, a,-1,-0.018310546875,signed_sum,True
-attribution_graph,en_0009,18,12, a,-1,0.018310546875,abs_sum,True
-attribution_graph,en_0009,18,13, note,-1,-0.004425048828125,signed_sum,True
-attribution_graph,en_0009,18,13, note,-1,0.004425048828125,abs_sum,True
-attribution_graph,en_0009,18,14, to,-1,0.1103515625,signed_sum,True
-attribution_graph,en_0009,18,14, to,-1,0.1103515625,abs_sum,True
+attribution_graph,en_0009,18,1,When,-1,0.0013885498046875,signed_sum,True
+attribution_graph,en_0009,18,1,When,-1,0.0013885498046875,abs_sum,True
+attribution_graph,en_0009,18,2, Jane,-1,0.3515625,signed_sum,True
+attribution_graph,en_0009,18,2, Jane,-1,0.3515625,abs_sum,True
+attribution_graph,en_0009,18,3, and,-1,-0.06640625,signed_sum,True
+attribution_graph,en_0009,18,3, and,-1,0.06640625,abs_sum,True
+attribution_graph,en_0009,18,4, Sarah,-1,0.2353515625,signed_sum,True
+attribution_graph,en_0009,18,4, Sarah,-1,0.2353515625,abs_sum,True
+attribution_graph,en_0009,18,5, went,-1,0.0021209716796875,signed_sum,True
+attribution_graph,en_0009,18,5, went,-1,0.0021209716796875,abs_sum,True
+attribution_graph,en_0009,18,6, to,-1,-0.000827789306640625,signed_sum,True
+attribution_graph,en_0009,18,6, to,-1,0.000827789306640625,abs_sum,True
+attribution_graph,en_0009,18,7, the,-1,0.00078582763671875,signed_sum,True
+attribution_graph,en_0009,18,7, the,-1,0.00078582763671875,abs_sum,True
+attribution_graph,en_0009,18,8, museum,-1,0.0166015625,signed_sum,True
+attribution_graph,en_0009,18,8, museum,-1,0.0166015625,abs_sum,True
+attribution_graph,en_0009,18,9,",",-1,0.171875,signed_sum,True
+attribution_graph,en_0009,18,9,",",-1,0.171875,abs_sum,True
+attribution_graph,en_0009,18,10, Sarah,-1,-0.037841796875,signed_sum,True
+attribution_graph,en_0009,18,10, Sarah,-1,0.037841796875,abs_sum,True
+attribution_graph,en_0009,18,11, gave,-1,0.0341796875,signed_sum,True
+attribution_graph,en_0009,18,11, gave,-1,0.0341796875,abs_sum,True
+attribution_graph,en_0009,18,12, a,-1,-0.0184326171875,signed_sum,True
+attribution_graph,en_0009,18,12, a,-1,0.0184326171875,abs_sum,True
+attribution_graph,en_0009,18,13, note,-1,-0.0025482177734375,signed_sum,True
+attribution_graph,en_0009,18,13, note,-1,0.0025482177734375,abs_sum,True
+attribution_graph,en_0009,18,14, to,-1,0.10009765625,signed_sum,True
+attribution_graph,en_0009,18,14, to,-1,0.10009765625,abs_sum,True
 attribution_graph,en_0009,19,0,<bos>,-1,0.0,signed_sum,True
 attribution_graph,en_0009,19,0,<bos>,-1,0.0,abs_sum,True
-attribution_graph,en_0009,19,1,When,-1,0.000598907470703125,signed_sum,True
-attribution_graph,en_0009,19,1,When,-1,0.000598907470703125,abs_sum,True
-attribution_graph,en_0009,19,2, Jane,-1,0.150390625,signed_sum,True
-attribution_graph,en_0009,19,2, Jane,-1,0.150390625,abs_sum,True
-attribution_graph,en_0009,19,3, and,-1,-0.047119140625,signed_sum,True
-attribution_graph,en_0009,19,3, and,-1,0.047119140625,abs_sum,True
-attribution_graph,en_0009,19,4, Sarah,-1,0.02978515625,signed_sum,True
-attribution_graph,en_0009,19,4, Sarah,-1,0.02978515625,abs_sum,True
+attribution_graph,en_0009,19,1,When,-1,0.0003490447998046875,signed_sum,True
+attribution_graph,en_0009,19,1,When,-1,0.0003490447998046875,abs_sum,True
+attribution_graph,en_0009,19,2, Jane,-1,0.15234375,signed_sum,True
+attribution_graph,en_0009,19,2, Jane,-1,0.15234375,abs_sum,True
+attribution_graph,en_0009,19,3, and,-1,-0.046875,signed_sum,True
+attribution_graph,en_0009,19,3, and,-1,0.046875,abs_sum,True
+attribution_graph,en_0009,19,4, Sarah,-1,0.0303955078125,signed_sum,True
+attribution_graph,en_0009,19,4, Sarah,-1,0.0303955078125,abs_sum,True
 attribution_graph,en_0009,19,5, went,-1,-0.01190185546875,signed_sum,True
 attribution_graph,en_0009,19,5, went,-1,0.01190185546875,abs_sum,True
 attribution_graph,en_0009,19,6, to,-1,-0.0064697265625,signed_sum,True
 attribution_graph,en_0009,19,6, to,-1,0.0064697265625,abs_sum,True
-attribution_graph,en_0009,19,7, the,-1,0.00164031982421875,signed_sum,True
-attribution_graph,en_0009,19,7, the,-1,0.00164031982421875,abs_sum,True
-attribution_graph,en_0009,19,8, museum,-1,-0.0390625,signed_sum,True
-attribution_graph,en_0009,19,8, museum,-1,0.0390625,abs_sum,True
-attribution_graph,en_0009,19,9,",",-1,-0.013671875,signed_sum,True
-attribution_graph,en_0009,19,9,",",-1,0.013671875,abs_sum,True
-attribution_graph,en_0009,19,10, Sarah,-1,-0.0849609375,signed_sum,True
-attribution_graph,en_0009,19,10, Sarah,-1,0.0849609375,abs_sum,True
-attribution_graph,en_0009,19,11, gave,-1,-0.07568359375,signed_sum,True
-attribution_graph,en_0009,19,11, gave,-1,0.07568359375,abs_sum,True
+attribution_graph,en_0009,19,7, the,-1,0.0015716552734375,signed_sum,True
+attribution_graph,en_0009,19,7, the,-1,0.0015716552734375,abs_sum,True
+attribution_graph,en_0009,19,8, museum,-1,-0.03955078125,signed_sum,True
+attribution_graph,en_0009,19,8, museum,-1,0.03955078125,abs_sum,True
+attribution_graph,en_0009,19,9,",",-1,-0.015625,signed_sum,True
+attribution_graph,en_0009,19,9,",",-1,0.015625,abs_sum,True
+attribution_graph,en_0009,19,10, Sarah,-1,-0.08740234375,signed_sum,True
+attribution_graph,en_0009,19,10, Sarah,-1,0.08740234375,abs_sum,True
+attribution_graph,en_0009,19,11, gave,-1,-0.0751953125,signed_sum,True
+attribution_graph,en_0009,19,11, gave,-1,0.0751953125,abs_sum,True
 attribution_graph,en_0009,19,12, a,-1,0.00665283203125,signed_sum,True
 attribution_graph,en_0009,19,12, a,-1,0.00665283203125,abs_sum,True
-attribution_graph,en_0009,19,13, note,-1,-0.0201416015625,signed_sum,True
-attribution_graph,en_0009,19,13, note,-1,0.0201416015625,abs_sum,True
-attribution_graph,en_0009,19,14, to,-1,0.40625,signed_sum,True
-attribution_graph,en_0009,19,14, to,-1,0.40625,abs_sum,True
+attribution_graph,en_0009,19,13, note,-1,-0.017822265625,signed_sum,True
+attribution_graph,en_0009,19,13, note,-1,0.017822265625,abs_sum,True
+attribution_graph,en_0009,19,14, to,-1,0.3984375,signed_sum,True
+attribution_graph,en_0009,19,14, to,-1,0.3984375,abs_sum,True
 attribution_graph,en_0009,20,0,<bos>,-1,0.0,signed_sum,True
 attribution_graph,en_0009,20,0,<bos>,-1,0.0,abs_sum,True
-attribution_graph,en_0009,20,1,When,-1,5.793571472167969e-05,signed_sum,True
-attribution_graph,en_0009,20,1,When,-1,5.793571472167969e-05,abs_sum,True
-attribution_graph,en_0009,20,2, Jane,-1,0.31640625,signed_sum,True
-attribution_graph,en_0009,20,2, Jane,-1,0.31640625,abs_sum,True
-attribution_graph,en_0009,20,3, and,-1,-0.06689453125,signed_sum,True
-attribution_graph,en_0009,20,3, and,-1,0.06689453125,abs_sum,True
-attribution_graph,en_0009,20,4, Sarah,-1,0.04052734375,signed_sum,True
-attribution_graph,en_0009,20,4, Sarah,-1,0.04052734375,abs_sum,True
-attribution_graph,en_0009,20,5, went,-1,-0.00909423828125,signed_sum,True
-attribution_graph,en_0009,20,5, went,-1,0.00909423828125,abs_sum,True
-attribution_graph,en_0009,20,6, to,-1,-0.00482177734375,signed_sum,True
-attribution_graph,en_0009,20,6, to,-1,0.00482177734375,abs_sum,True
-attribution_graph,en_0009,20,7, the,-1,0.0023651123046875,signed_sum,True
-attribution_graph,en_0009,20,7, the,-1,0.0023651123046875,abs_sum,True
-attribution_graph,en_0009,20,8, museum,-1,0.0054931640625,signed_sum,True
-attribution_graph,en_0009,20,8, museum,-1,0.0054931640625,abs_sum,True
-attribution_graph,en_0009,20,9,",",-1,-0.030029296875,signed_sum,True
-attribution_graph,en_0009,20,9,",",-1,0.030029296875,abs_sum,True
-attribution_graph,en_0009,20,10, Sarah,-1,0.013671875,signed_sum,True
-attribution_graph,en_0009,20,10, Sarah,-1,0.013671875,abs_sum,True
-attribution_graph,en_0009,20,11, gave,-1,0.00191497802734375,signed_sum,True
-attribution_graph,en_0009,20,11, gave,-1,0.00191497802734375,abs_sum,True
-attribution_graph,en_0009,20,12, a,-1,0.01141357421875,signed_sum,True
-attribution_graph,en_0009,20,12, a,-1,0.01141357421875,abs_sum,True
-attribution_graph,en_0009,20,13, note,-1,0.022216796875,signed_sum,True
-attribution_graph,en_0009,20,13, note,-1,0.022216796875,abs_sum,True
-attribution_graph,en_0009,20,14, to,-1,-0.4453125,signed_sum,True
-attribution_graph,en_0009,20,14, to,-1,0.4453125,abs_sum,True
+attribution_graph,en_0009,20,1,When,-1,-0.000408172607421875,signed_sum,True
+attribution_graph,en_0009,20,1,When,-1,0.000408172607421875,abs_sum,True
+attribution_graph,en_0009,20,2, Jane,-1,0.3125,signed_sum,True
+attribution_graph,en_0009,20,2, Jane,-1,0.3125,abs_sum,True
+attribution_graph,en_0009,20,3, and,-1,-0.06591796875,signed_sum,True
+attribution_graph,en_0009,20,3, and,-1,0.06591796875,abs_sum,True
+attribution_graph,en_0009,20,4, Sarah,-1,0.0390625,signed_sum,True
+attribution_graph,en_0009,20,4, Sarah,-1,0.0390625,abs_sum,True
+attribution_graph,en_0009,20,5, went,-1,-0.0087890625,signed_sum,True
+attribution_graph,en_0009,20,5, went,-1,0.0087890625,abs_sum,True
+attribution_graph,en_0009,20,6, to,-1,-0.004852294921875,signed_sum,True
+attribution_graph,en_0009,20,6, to,-1,0.004852294921875,abs_sum,True
+attribution_graph,en_0009,20,7, the,-1,0.00250244140625,signed_sum,True
+attribution_graph,en_0009,20,7, the,-1,0.00250244140625,abs_sum,True
+attribution_graph,en_0009,20,8, museum,-1,0.005096435546875,signed_sum,True
+attribution_graph,en_0009,20,8, museum,-1,0.005096435546875,abs_sum,True
+attribution_graph,en_0009,20,9,",",-1,-0.0322265625,signed_sum,True
+attribution_graph,en_0009,20,9,",",-1,0.0322265625,abs_sum,True
+attribution_graph,en_0009,20,10, Sarah,-1,0.01385498046875,signed_sum,True
+attribution_graph,en_0009,20,10, Sarah,-1,0.01385498046875,abs_sum,True
+attribution_graph,en_0009,20,11, gave,-1,0.000888824462890625,signed_sum,True
+attribution_graph,en_0009,20,11, gave,-1,0.000888824462890625,abs_sum,True
+attribution_graph,en_0009,20,12, a,-1,0.01129150390625,signed_sum,True
+attribution_graph,en_0009,20,12, a,-1,0.01129150390625,abs_sum,True
+attribution_graph,en_0009,20,13, note,-1,0.021484375,signed_sum,True
+attribution_graph,en_0009,20,13, note,-1,0.021484375,abs_sum,True
+attribution_graph,en_0009,20,14, to,-1,-0.453125,signed_sum,True
+attribution_graph,en_0009,20,14, to,-1,0.453125,abs_sum,True
 attribution_graph,en_0009,21,0,<bos>,-1,0.0,signed_sum,True
 attribution_graph,en_0009,21,0,<bos>,-1,0.0,abs_sum,True
-attribution_graph,en_0009,21,1,When,-1,0.00041961669921875,signed_sum,True
-attribution_graph,en_0009,21,1,When,-1,0.00041961669921875,abs_sum,True
-attribution_graph,en_0009,21,2, Jane,-1,0.06787109375,signed_sum,True
-attribution_graph,en_0009,21,2, Jane,-1,0.06787109375,abs_sum,True
+attribution_graph,en_0009,21,1,When,-1,0.000537872314453125,signed_sum,True
+attribution_graph,en_0009,21,1,When,-1,0.000537872314453125,abs_sum,True
+attribution_graph,en_0009,21,2, Jane,-1,0.06494140625,signed_sum,True
+attribution_graph,en_0009,21,2, Jane,-1,0.06494140625,abs_sum,True
 attribution_graph,en_0009,21,3, and,-1,-0.07568359375,signed_sum,True
 attribution_graph,en_0009,21,3, and,-1,0.07568359375,abs_sum,True
-attribution_graph,en_0009,21,4, Sarah,-1,0.0380859375,signed_sum,True
-attribution_graph,en_0009,21,4, Sarah,-1,0.0380859375,abs_sum,True
-attribution_graph,en_0009,21,5, went,-1,0.0021820068359375,signed_sum,True
-attribution_graph,en_0009,21,5, went,-1,0.0021820068359375,abs_sum,True
-attribution_graph,en_0009,21,6, to,-1,0.000553131103515625,signed_sum,True
-attribution_graph,en_0009,21,6, to,-1,0.000553131103515625,abs_sum,True
-attribution_graph,en_0009,21,7, the,-1,-0.0079345703125,signed_sum,True
-attribution_graph,en_0009,21,7, the,-1,0.0079345703125,abs_sum,True
-attribution_graph,en_0009,21,8, museum,-1,0.01177978515625,signed_sum,True
-attribution_graph,en_0009,21,8, museum,-1,0.01177978515625,abs_sum,True
-attribution_graph,en_0009,21,9,",",-1,-0.017333984375,signed_sum,True
-attribution_graph,en_0009,21,9,",",-1,0.017333984375,abs_sum,True
-attribution_graph,en_0009,21,10, Sarah,-1,0.0257568359375,signed_sum,True
-attribution_graph,en_0009,21,10, Sarah,-1,0.0257568359375,abs_sum,True
-attribution_graph,en_0009,21,11, gave,-1,-0.0233154296875,signed_sum,True
-attribution_graph,en_0009,21,11, gave,-1,0.0233154296875,abs_sum,True
-attribution_graph,en_0009,21,12, a,-1,0.006744384765625,signed_sum,True
-attribution_graph,en_0009,21,12, a,-1,0.006744384765625,abs_sum,True
-attribution_graph,en_0009,21,13, note,-1,0.023681640625,signed_sum,True
-attribution_graph,en_0009,21,13, note,-1,0.023681640625,abs_sum,True
-attribution_graph,en_0009,21,14, to,-1,-0.0908203125,signed_sum,True
-attribution_graph,en_0009,21,14, to,-1,0.0908203125,abs_sum,True
+attribution_graph,en_0009,21,4, Sarah,-1,0.04052734375,signed_sum,True
+attribution_graph,en_0009,21,4, Sarah,-1,0.04052734375,abs_sum,True
+attribution_graph,en_0009,21,5, went,-1,0.0021514892578125,signed_sum,True
+attribution_graph,en_0009,21,5, went,-1,0.0021514892578125,abs_sum,True
+attribution_graph,en_0009,21,6, to,-1,0.000545501708984375,signed_sum,True
+attribution_graph,en_0009,21,6, to,-1,0.000545501708984375,abs_sum,True
+attribution_graph,en_0009,21,7, the,-1,-0.00775146484375,signed_sum,True
+attribution_graph,en_0009,21,7, the,-1,0.00775146484375,abs_sum,True
+attribution_graph,en_0009,21,8, museum,-1,0.01092529296875,signed_sum,True
+attribution_graph,en_0009,21,8, museum,-1,0.01092529296875,abs_sum,True
+attribution_graph,en_0009,21,9,",",-1,-0.01385498046875,signed_sum,True
+attribution_graph,en_0009,21,9,",",-1,0.01385498046875,abs_sum,True
+attribution_graph,en_0009,21,10, Sarah,-1,0.02490234375,signed_sum,True
+attribution_graph,en_0009,21,10, Sarah,-1,0.02490234375,abs_sum,True
+attribution_graph,en_0009,21,11, gave,-1,-0.0218505859375,signed_sum,True
+attribution_graph,en_0009,21,11, gave,-1,0.0218505859375,abs_sum,True
+attribution_graph,en_0009,21,12, a,-1,0.0064697265625,signed_sum,True
+attribution_graph,en_0009,21,12, a,-1,0.0064697265625,abs_sum,True
+attribution_graph,en_0009,21,13, note,-1,0.0240478515625,signed_sum,True
+attribution_graph,en_0009,21,13, note,-1,0.0240478515625,abs_sum,True
+attribution_graph,en_0009,21,14, to,-1,-0.08837890625,signed_sum,True
+attribution_graph,en_0009,21,14, to,-1,0.08837890625,abs_sum,True
 attribution_graph,en_0009,22,0,<bos>,-1,0.0,signed_sum,True
 attribution_graph,en_0009,22,0,<bos>,-1,0.0,abs_sum,True
 attribution_graph,en_0009,22,1,When,-1,0.00030517578125,signed_sum,True
 attribution_graph,en_0009,22,1,When,-1,0.00030517578125,abs_sum,True
 attribution_graph,en_0009,22,2, Jane,-1,-0.06591796875,signed_sum,True
 attribution_graph,en_0009,22,2, Jane,-1,0.06591796875,abs_sum,True
-attribution_graph,en_0009,22,3, and,-1,-0.011962890625,signed_sum,True
-attribution_graph,en_0009,22,3, and,-1,0.011962890625,abs_sum,True
-attribution_graph,en_0009,22,4, Sarah,-1,-0.0037689208984375,signed_sum,True
-attribution_graph,en_0009,22,4, Sarah,-1,0.0037689208984375,abs_sum,True
-attribution_graph,en_0009,22,5, went,-1,-0.001953125,signed_sum,True
-attribution_graph,en_0009,22,5, went,-1,0.001953125,abs_sum,True
-attribution_graph,en_0009,22,6, to,-1,-0.003692626953125,signed_sum,True
-attribution_graph,en_0009,22,6, to,-1,0.003692626953125,abs_sum,True
-attribution_graph,en_0009,22,7, the,-1,0.00445556640625,signed_sum,True
-attribution_graph,en_0009,22,7, the,-1,0.00445556640625,abs_sum,True
-attribution_graph,en_0009,22,8, museum,-1,-0.0250244140625,signed_sum,True
-attribution_graph,en_0009,22,8, museum,-1,0.0250244140625,abs_sum,True
-attribution_graph,en_0009,22,9,",",-1,-0.06005859375,signed_sum,True
-attribution_graph,en_0009,22,9,",",-1,0.06005859375,abs_sum,True
-attribution_graph,en_0009,22,10, Sarah,-1,0.0986328125,signed_sum,True
-attribution_graph,en_0009,22,10, Sarah,-1,0.0986328125,abs_sum,True
-attribution_graph,en_0009,22,11, gave,-1,-0.05517578125,signed_sum,True
-attribution_graph,en_0009,22,11, gave,-1,0.05517578125,abs_sum,True
+attribution_graph,en_0009,22,3, and,-1,-0.01153564453125,signed_sum,True
+attribution_graph,en_0009,22,3, and,-1,0.01153564453125,abs_sum,True
+attribution_graph,en_0009,22,4, Sarah,-1,-0.004669189453125,signed_sum,True
+attribution_graph,en_0009,22,4, Sarah,-1,0.004669189453125,abs_sum,True
+attribution_graph,en_0009,22,5, went,-1,-0.00194549560546875,signed_sum,True
+attribution_graph,en_0009,22,5, went,-1,0.00194549560546875,abs_sum,True
+attribution_graph,en_0009,22,6, to,-1,-0.003662109375,signed_sum,True
+attribution_graph,en_0009,22,6, to,-1,0.003662109375,abs_sum,True
+attribution_graph,en_0009,22,7, the,-1,0.004425048828125,signed_sum,True
+attribution_graph,en_0009,22,7, the,-1,0.004425048828125,abs_sum,True
+attribution_graph,en_0009,22,8, museum,-1,-0.0240478515625,signed_sum,True
+attribution_graph,en_0009,22,8, museum,-1,0.0240478515625,abs_sum,True
+attribution_graph,en_0009,22,9,",",-1,-0.058837890625,signed_sum,True
+attribution_graph,en_0009,22,9,",",-1,0.058837890625,abs_sum,True
+attribution_graph,en_0009,22,10, Sarah,-1,0.09765625,signed_sum,True
+attribution_graph,en_0009,22,10, Sarah,-1,0.09765625,abs_sum,True
+attribution_graph,en_0009,22,11, gave,-1,-0.053955078125,signed_sum,True
+attribution_graph,en_0009,22,11, gave,-1,0.053955078125,abs_sum,True
 attribution_graph,en_0009,22,12, a,-1,0.01177978515625,signed_sum,True
 attribution_graph,en_0009,22,12, a,-1,0.01177978515625,abs_sum,True
 attribution_graph,en_0009,22,13, note,-1,-0.037841796875,signed_sum,True
 attribution_graph,en_0009,22,13, note,-1,0.037841796875,abs_sum,True
-attribution_graph,en_0009,22,14, to,-1,-0.1953125,signed_sum,True
-attribution_graph,en_0009,22,14, to,-1,0.1953125,abs_sum,True
+attribution_graph,en_0009,22,14, to,-1,-0.19140625,signed_sum,True
+attribution_graph,en_0009,22,14, to,-1,0.19140625,abs_sum,True
 attribution_graph,en_0009,23,0,<bos>,-1,0.0,signed_sum,True
 attribution_graph,en_0009,23,0,<bos>,-1,0.0,abs_sum,True
-attribution_graph,en_0009,23,1,When,-1,0.000514984130859375,signed_sum,True
-attribution_graph,en_0009,23,1,When,-1,0.000514984130859375,abs_sum,True
-attribution_graph,en_0009,23,2, Jane,-1,0.00909423828125,signed_sum,True
-attribution_graph,en_0009,23,2, Jane,-1,0.00909423828125,abs_sum,True
-attribution_graph,en_0009,23,3, and,-1,0.00994873046875,signed_sum,True
-attribution_graph,en_0009,23,3, and,-1,0.00994873046875,abs_sum,True
+attribution_graph,en_0009,23,1,When,-1,0.000301361083984375,signed_sum,True
+attribution_graph,en_0009,23,1,When,-1,0.000301361083984375,abs_sum,True
+attribution_graph,en_0009,23,2, Jane,-1,0.00897216796875,signed_sum,True
+attribution_graph,en_0009,23,2, Jane,-1,0.00897216796875,abs_sum,True
+attribution_graph,en_0009,23,3, and,-1,0.0101318359375,signed_sum,True
+attribution_graph,en_0009,23,3, and,-1,0.0101318359375,abs_sum,True
 attribution_graph,en_0009,23,4, Sarah,-1,0.0084228515625,signed_sum,True
 attribution_graph,en_0009,23,4, Sarah,-1,0.0084228515625,abs_sum,True
-attribution_graph,en_0009,23,5, went,-1,-0.00118255615234375,signed_sum,True
-attribution_graph,en_0009,23,5, went,-1,0.00118255615234375,abs_sum,True
-attribution_graph,en_0009,23,6, to,-1,0.0023040771484375,signed_sum,True
-attribution_graph,en_0009,23,6, to,-1,0.0023040771484375,abs_sum,True
-attribution_graph,en_0009,23,7, the,-1,-0.00274658203125,signed_sum,True
-attribution_graph,en_0009,23,7, the,-1,0.00274658203125,abs_sum,True
-attribution_graph,en_0009,23,8, museum,-1,-0.0537109375,signed_sum,True
-attribution_graph,en_0009,23,8, museum,-1,0.0537109375,abs_sum,True
-attribution_graph,en_0009,23,9,",",-1,0.06103515625,signed_sum,True
-attribution_graph,en_0009,23,9,",",-1,0.06103515625,abs_sum,True
-attribution_graph,en_0009,23,10, Sarah,-1,-0.0234375,signed_sum,True
-attribution_graph,en_0009,23,10, Sarah,-1,0.0234375,abs_sum,True
-attribution_graph,en_0009,23,11, gave,-1,0.02783203125,signed_sum,True
-attribution_graph,en_0009,23,11, gave,-1,0.02783203125,abs_sum,True
-attribution_graph,en_0009,23,12, a,-1,0.001953125,signed_sum,True
-attribution_graph,en_0009,23,12, a,-1,0.001953125,abs_sum,True
-attribution_graph,en_0009,23,13, note,-1,-0.007080078125,signed_sum,True
-attribution_graph,en_0009,23,13, note,-1,0.007080078125,abs_sum,True
-attribution_graph,en_0009,23,14, to,-1,-0.05517578125,signed_sum,True
-attribution_graph,en_0009,23,14, to,-1,0.05517578125,abs_sum,True
+attribution_graph,en_0009,23,5, went,-1,-0.0011749267578125,signed_sum,True
+attribution_graph,en_0009,23,5, went,-1,0.0011749267578125,abs_sum,True
+attribution_graph,en_0009,23,6, to,-1,0.0023651123046875,signed_sum,True
+attribution_graph,en_0009,23,6, to,-1,0.0023651123046875,abs_sum,True
+attribution_graph,en_0009,23,7, the,-1,-0.0028228759765625,signed_sum,True
+attribution_graph,en_0009,23,7, the,-1,0.0028228759765625,abs_sum,True
+attribution_graph,en_0009,23,8, museum,-1,-0.053955078125,signed_sum,True
+attribution_graph,en_0009,23,8, museum,-1,0.053955078125,abs_sum,True
+attribution_graph,en_0009,23,9,",",-1,0.0625,signed_sum,True
+attribution_graph,en_0009,23,9,",",-1,0.0625,abs_sum,True
+attribution_graph,en_0009,23,10, Sarah,-1,-0.0233154296875,signed_sum,True
+attribution_graph,en_0009,23,10, Sarah,-1,0.0233154296875,abs_sum,True
+attribution_graph,en_0009,23,11, gave,-1,0.02734375,signed_sum,True
+attribution_graph,en_0009,23,11, gave,-1,0.02734375,abs_sum,True
+attribution_graph,en_0009,23,12, a,-1,0.0020294189453125,signed_sum,True
+attribution_graph,en_0009,23,12, a,-1,0.0020294189453125,abs_sum,True
+attribution_graph,en_0009,23,13, note,-1,-0.006866455078125,signed_sum,True
+attribution_graph,en_0009,23,13, note,-1,0.006866455078125,abs_sum,True
+attribution_graph,en_0009,23,14, to,-1,-0.03955078125,signed_sum,True
+attribution_graph,en_0009,23,14, to,-1,0.03955078125,abs_sum,True
 attribution_graph,en_0009,24,0,<bos>,-1,0.0,signed_sum,True
 attribution_graph,en_0009,24,0,<bos>,-1,0.0,abs_sum,True
-attribution_graph,en_0009,24,1,When,-1,-0.0001010894775390625,signed_sum,True
-attribution_graph,en_0009,24,1,When,-1,0.0001010894775390625,abs_sum,True
-attribution_graph,en_0009,24,2, Jane,-1,0.006805419921875,signed_sum,True
-attribution_graph,en_0009,24,2, Jane,-1,0.006805419921875,abs_sum,True
+attribution_graph,en_0009,24,1,When,-1,-0.00014781951904296875,signed_sum,True
+attribution_graph,en_0009,24,1,When,-1,0.00014781951904296875,abs_sum,True
+attribution_graph,en_0009,24,2, Jane,-1,0.0068359375,signed_sum,True
+attribution_graph,en_0009,24,2, Jane,-1,0.0068359375,abs_sum,True
 attribution_graph,en_0009,24,3, and,-1,-0.0162353515625,signed_sum,True
 attribution_graph,en_0009,24,3, and,-1,0.0162353515625,abs_sum,True
-attribution_graph,en_0009,24,4, Sarah,-1,-0.0057373046875,signed_sum,True
-attribution_graph,en_0009,24,4, Sarah,-1,0.0057373046875,abs_sum,True
-attribution_graph,en_0009,24,5, went,-1,0.0004749298095703125,signed_sum,True
-attribution_graph,en_0009,24,5, went,-1,0.0004749298095703125,abs_sum,True
-attribution_graph,en_0009,24,6, to,-1,0.000835418701171875,signed_sum,True
-attribution_graph,en_0009,24,6, to,-1,0.000835418701171875,abs_sum,True
-attribution_graph,en_0009,24,7, the,-1,-0.0038604736328125,signed_sum,True
-attribution_graph,en_0009,24,7, the,-1,0.0038604736328125,abs_sum,True
-attribution_graph,en_0009,24,8, museum,-1,0.005096435546875,signed_sum,True
-attribution_graph,en_0009,24,8, museum,-1,0.005096435546875,abs_sum,True
-attribution_graph,en_0009,24,9,",",-1,0.1103515625,signed_sum,True
-attribution_graph,en_0009,24,9,",",-1,0.1103515625,abs_sum,True
-attribution_graph,en_0009,24,10, Sarah,-1,-0.008544921875,signed_sum,True
-attribution_graph,en_0009,24,10, Sarah,-1,0.008544921875,abs_sum,True
-attribution_graph,en_0009,24,11, gave,-1,0.059326171875,signed_sum,True
-attribution_graph,en_0009,24,11, gave,-1,0.059326171875,abs_sum,True
-attribution_graph,en_0009,24,12, a,-1,0.013916015625,signed_sum,True
-attribution_graph,en_0009,24,12, a,-1,0.013916015625,abs_sum,True
-attribution_graph,en_0009,24,13, note,-1,0.00433349609375,signed_sum,True
-attribution_graph,en_0009,24,13, note,-1,0.00433349609375,abs_sum,True
-attribution_graph,en_0009,24,14, to,-1,-0.1572265625,signed_sum,True
-attribution_graph,en_0009,24,14, to,-1,0.1572265625,abs_sum,True
+attribution_graph,en_0009,24,4, Sarah,-1,-0.005859375,signed_sum,True
+attribution_graph,en_0009,24,4, Sarah,-1,0.005859375,abs_sum,True
+attribution_graph,en_0009,24,5, went,-1,0.00040435791015625,signed_sum,True
+attribution_graph,en_0009,24,5, went,-1,0.00040435791015625,abs_sum,True
+attribution_graph,en_0009,24,6, to,-1,0.000873565673828125,signed_sum,True
+attribution_graph,en_0009,24,6, to,-1,0.000873565673828125,abs_sum,True
+attribution_graph,en_0009,24,7, the,-1,-0.004119873046875,signed_sum,True
+attribution_graph,en_0009,24,7, the,-1,0.004119873046875,abs_sum,True
+attribution_graph,en_0009,24,8, museum,-1,0.0054931640625,signed_sum,True
+attribution_graph,en_0009,24,8, museum,-1,0.0054931640625,abs_sum,True
+attribution_graph,en_0009,24,9,",",-1,0.1142578125,signed_sum,True
+attribution_graph,en_0009,24,9,",",-1,0.1142578125,abs_sum,True
+attribution_graph,en_0009,24,10, Sarah,-1,-0.00836181640625,signed_sum,True
+attribution_graph,en_0009,24,10, Sarah,-1,0.00836181640625,abs_sum,True
+attribution_graph,en_0009,24,11, gave,-1,0.0595703125,signed_sum,True
+attribution_graph,en_0009,24,11, gave,-1,0.0595703125,abs_sum,True
+attribution_graph,en_0009,24,12, a,-1,0.01409912109375,signed_sum,True
+attribution_graph,en_0009,24,12, a,-1,0.01409912109375,abs_sum,True
+attribution_graph,en_0009,24,13, note,-1,0.00469970703125,signed_sum,True
+attribution_graph,en_0009,24,13, note,-1,0.00469970703125,abs_sum,True
+attribution_graph,en_0009,24,14, to,-1,-0.1904296875,signed_sum,True
+attribution_graph,en_0009,24,14, to,-1,0.1904296875,abs_sum,True
 attribution_graph,en_0009,25,0,<bos>,-1,0.0,signed_sum,True
 attribution_graph,en_0009,25,0,<bos>,-1,0.0,abs_sum,True
 attribution_graph,en_0009,25,1,When,-1,0.0,signed_sum,True
@@ -977,5 +977,5 @@ attribution_graph,en_0009,25,12, a,-1,0.0,signed_sum,True
 attribution_graph,en_0009,25,12, a,-1,0.0,abs_sum,True
 attribution_graph,en_0009,25,13, note,-1,0.0,signed_sum,True
 attribution_graph,en_0009,25,13, note,-1,0.0,abs_sum,True
-attribution_graph,en_0009,25,14, to,-1,0.5859375,signed_sum,True
-attribution_graph,en_0009,25,14, to,-1,0.5859375,abs_sum,True
+attribution_graph,en_0009,25,14, to,-1,0.58203125,signed_sum,True
+attribution_graph,en_0009,25,14, to,-1,0.58203125,abs_sum,True

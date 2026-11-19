@@ -39,7 +39,7 @@ def main():
     roles_zh = json.loads((BASE / "roles_zh.json").read_text(encoding="utf-8"))
 
     # 英文 top-k 单元（用单模板英文归因图的结果）
-    scores = json.loads(next((BASE / "run_en").glob("*.json")).read_text(encoding="utf-8"))
+    scores = json.loads(((BASE / "run_en") / "scores_attribution_graph.json").read_text(encoding="utf-8"))
     per_pos = {(r["layer"], r["token_position"]): r["score"]
                for r in scores["component_scores"]}
     first_en = next(iter(roles_en.values()))

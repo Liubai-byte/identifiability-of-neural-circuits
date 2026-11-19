@@ -10,7 +10,9 @@ from __future__ import annotations
 import random
 from pathlib import Path
 
+import os
 import torch
+_DTYPE = getattr(torch, os.environ.get("EXP_DTYPE", "bfloat16"))
 
 MODEL_NAME = "google/gemma-2-2b"
 MODEL_PATH = Path(__file__).resolve().parents[2] / "models" / "gemma-2-2b"
@@ -54,11 +56,11 @@ def load_model(device: str | None = None):
     tok = AutoTokenizer.from_pretrained(str(MODEL_PATH), local_files_only=True)
     hf = AutoModelForCausalLM.from_pretrained(
         str(MODEL_PATH), local_files_only=True,
-        torch_dtype=torch.bfloat16, low_cpu_mem_usage=True,
+        torch_dtype=_DTYPE, low_cpu_mem_usage=True,
     )
     model = HookedTransformer.from_pretrained_no_processing(
         MODEL_NAME, hf_model=hf, tokenizer=tok, device=device,
-        dtype=torch.bfloat16, default_prepend_bos=True,
+        dtype=_DTYPE, default_prepend_bos=True,
     )
     model.eval()
     del hf
@@ -165,3 +167,19 @@ def spans_to_positions(tok, prompt: str, spans: dict) -> dict[str, list[int]]:
 def logit_diff(logits, pos: int, good_id: int, bad_id: int) -> float:
     v = logits[0, pos, good_id] - logits[0, pos, bad_id]
     return float(v.detach().float().cpu().item())
+
+"""中英文 IOI 跨语言实验公共工具。
+
+三条硬约束（决定了下面的检查）：
+1. 语言内只用一条模板 —— 同一语言里 prompt 结构一致，(layer, position) 才能稳定映射到角色；
+2. 名字/地点/物品必须单 token —— 替换名字不改变 token 数，clean/corrupted 等长；
+3. 答案 token 必须单 token —— 沿用 ActivationPatching._single_token_id 的假设。
+"""
+# 在 common.py 的 LANG 字典定义之后，追加这一段
+LANG["zh_enname"] = dict(
+    template=ZH_TEMPLATE,
+    names=EN_NAMES,          # 英文单 token 名，复用已有列表
+    places=ZH_PLACES,        # 地点/物品保持中文
+    objects=ZH_OBJECTS,
+    answer_prefix=" ",       # 英文名字作答案，先按带空格试
+)

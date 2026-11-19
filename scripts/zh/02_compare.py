@@ -15,7 +15,7 @@ BASE = Path("artifacts/crosslingual")
 
 def load_scores(run_dir: Path, roles_path: Path):
     """→ {(layer, role): score}，role 分数取该角色所有 token 位置的均值。"""
-    data = json.loads(next(run_dir.glob("*.json")).read_text(encoding="utf-8"))
+    data = json.loads((run_dir / "scores_attribution_graph.json").read_text(encoding="utf-8"))
     roles = json.loads(roles_path.read_text(encoding="utf-8"))
     per_pos = {(r["layer"], r["token_position"]): r["score"]
                for r in data["component_scores"]}
