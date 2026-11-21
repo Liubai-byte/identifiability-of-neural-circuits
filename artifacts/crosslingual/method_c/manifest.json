@@ -1,0 +1,665 @@
+{
+  "schema_version": "1.0",
+  "config": "/Users/mac8915/Desktop/学习资料/AIE1903/1903_project/configs/crosslingual_ig.yaml",
+  "model_name": "google/gemma-2-2b",
+  "semantic_roles": [
+    "io",
+    "s1",
+    "s2",
+    "place",
+    "object",
+    "end"
+  ],
+  "conditions": {
+    "en": {
+      "task_file": "/Users/mac8915/Desktop/学习资料/AIE1903/1903_project/artifacts/crosslingual/method_c/tasks/task_en_paired.json",
+      "roles_file": "/Users/mac8915/Desktop/学习资料/AIE1903/1903_project/artifacts/crosslingual/method_c/tasks/roles_en_paired.json",
+      "task_sha256": "50beee9d840272f53c6cf3f623da47c18cd7352e714ac0108367017ccb211fd0",
+      "roles_sha256": "31cb91fb78a69569c1138f7e9cad687c0b9eb722301a24e7808e206d55c63456",
+      "prompt_ids_sha256": "9c23e8c9c0f7aea9bb56e6224ae0ac93267156624f28ae47154ef5a9f74ee388",
+      "n_prompts": 100,
+      "n_layers": 26,
+      "n_token_positions": 15,
+      "token_position_range": [
+        0,
+        14
+      ],
+      "errors": []
+    },
+    "zh": {
+      "task_file": "/Users/mac8915/Desktop/学习资料/AIE1903/1903_project/artifacts/crosslingual/method_c/tasks/task_zh_paired.json",
+      "roles_file": "/Users/mac8915/Desktop/学习资料/AIE1903/1903_project/artifacts/crosslingual/method_c/tasks/roles_zh_paired.json",
+      "task_sha256": "1c8d5cb05413dd92473cc53e210c546c1a00c0472c5ff203adc85fbb8375de05",
+      "roles_sha256": "5086be9fac48b5302e71d4a8bd0d0ea3ddca572e3c7ced9e1162b04c82d8a4b1",
+      "prompt_ids_sha256": "a6171f3a54b00cf6e14a06d78fa2d594c03aea3e6d1f186d80a1ca04f953b06a",
+      "n_prompts": 100,
+      "n_layers": 26,
+      "n_token_positions": 13,
+      "token_position_range": [
+        0,
+        12
+      ],
+      "errors": []
+    },
+    "zh_enname": {
+      "task_file": "/Users/mac8915/Desktop/学习资料/AIE1903/1903_project/artifacts/crosslingual/method_c/tasks/task_zh_enname_paired.json",
+      "roles_file": "/Users/mac8915/Desktop/学习资料/AIE1903/1903_project/artifacts/crosslingual/method_c/tasks/roles_zh_enname_paired.json",
+      "task_sha256": "6fb30dc54ceef9493df2b0c6fd2327fe87fa7144f2b6c7bdc39104162fb33549",
+      "roles_sha256": "67dce6a67ab109fb9461a7118020a51d56c0363ec343a894c802fb3a9fff3b1f",
+      "prompt_ids_sha256": "0c9849db6c445a1ba1ecf1753edb44e9740184b11d8358a3bedad1327a05c1be",
+      "n_prompts": 100,
+      "n_layers": 26,
+      "n_token_positions": 13,
+      "token_position_range": [
+        0,
+        12
+      ],
+      "errors": []
+    }
+  },
+  "n_pairs": 100,
+  "pairs": [
+    {
+      "pair_id": "pair_0000",
+      "en": "en_0000",
+      "zh": "zh_0000",
+      "zh_enname": "zh_enname_0000"
+    },
+    {
+      "pair_id": "pair_0001",
+      "en": "en_0001",
+      "zh": "zh_0001",
+      "zh_enname": "zh_enname_0001"
+    },
+    {
+      "pair_id": "pair_0002",
+      "en": "en_0002",
+      "zh": "zh_0002",
+      "zh_enname": "zh_enname_0002"
+    },
+    {
+      "pair_id": "pair_0003",
+      "en": "en_0003",
+      "zh": "zh_0003",
+      "zh_enname": "zh_enname_0003"
+    },
+    {
+      "pair_id": "pair_0004",
+      "en": "en_0004",
+      "zh": "zh_0004",
+      "zh_enname": "zh_enname_0004"
+    },
+    {
+      "pair_id": "pair_0005",
+      "en": "en_0005",
+      "zh": "zh_0005",
+      "zh_enname": "zh_enname_0005"
+    },
+    {
+      "pair_id": "pair_0006",
+      "en": "en_0006",
+      "zh": "zh_0006",
+      "zh_enname": "zh_enname_0006"
+    },
+    {
+      "pair_id": "pair_0007",
+      "en": "en_0007",
+      "zh": "zh_0007",
+      "zh_enname": "zh_enname_0007"
+    },
+    {
+      "pair_id": "pair_0008",
+      "en": "en_0008",
+      "zh": "zh_0008",
+      "zh_enname": "zh_enname_0008"
+    },
+    {
+      "pair_id": "pair_0009",
+      "en": "en_0009",
+      "zh": "zh_0009",
+      "zh_enname": "zh_enname_0009"
+    },
+    {
+      "pair_id": "pair_0010",
+      "en": "en_0010",
+      "zh": "zh_0010",
+      "zh_enname": "zh_enname_0010"
+    },
+    {
+      "pair_id": "pair_0011",
+      "en": "en_0011",
+      "zh": "zh_0011",
+      "zh_enname": "zh_enname_0011"
+    },
+    {
+      "pair_id": "pair_0012",
+      "en": "en_0012",
+      "zh": "zh_0012",
+      "zh_enname": "zh_enname_0012"
+    },
+    {
+      "pair_id": "pair_0013",
+      "en": "en_0013",
+      "zh": "zh_0013",
+      "zh_enname": "zh_enname_0013"
+    },
+    {
+      "pair_id": "pair_0014",
+      "en": "en_0014",
+      "zh": "zh_0014",
+      "zh_enname": "zh_enname_0014"
+    },
+    {
+      "pair_id": "pair_0015",
+      "en": "en_0015",
+      "zh": "zh_0015",
+      "zh_enname": "zh_enname_0015"
+    },
+    {
+      "pair_id": "pair_0016",
+      "en": "en_0016",
+      "zh": "zh_0016",
+      "zh_enname": "zh_enname_0016"
+    },
+    {
+      "pair_id": "pair_0017",
+      "en": "en_0017",
+      "zh": "zh_0017",
+      "zh_enname": "zh_enname_0017"
+    },
+    {
+      "pair_id": "pair_0018",
+      "en": "en_0018",
+      "zh": "zh_0018",
+      "zh_enname": "zh_enname_0018"
+    },
+    {
+      "pair_id": "pair_0019",
+      "en": "en_0019",
+      "zh": "zh_0019",
+      "zh_enname": "zh_enname_0019"
+    },
+    {
+      "pair_id": "pair_0020",
+      "en": "en_0020",
+      "zh": "zh_0020",
+      "zh_enname": "zh_enname_0020"
+    },
+    {
+      "pair_id": "pair_0021",
+      "en": "en_0021",
+      "zh": "zh_0021",
+      "zh_enname": "zh_enname_0021"
+    },
+    {
+      "pair_id": "pair_0022",
+      "en": "en_0022",
+      "zh": "zh_0022",
+      "zh_enname": "zh_enname_0022"
+    },
+    {
+      "pair_id": "pair_0023",
+      "en": "en_0023",
+      "zh": "zh_0023",
+      "zh_enname": "zh_enname_0023"
+    },
+    {
+      "pair_id": "pair_0024",
+      "en": "en_0024",
+      "zh": "zh_0024",
+      "zh_enname": "zh_enname_0024"
+    },
+    {
+      "pair_id": "pair_0025",
+      "en": "en_0025",
+      "zh": "zh_0025",
+      "zh_enname": "zh_enname_0025"
+    },
+    {
+      "pair_id": "pair_0026",
+      "en": "en_0026",
+      "zh": "zh_0026",
+      "zh_enname": "zh_enname_0026"
+    },
+    {
+      "pair_id": "pair_0027",
+      "en": "en_0027",
+      "zh": "zh_0027",
+      "zh_enname": "zh_enname_0027"
+    },
+    {
+      "pair_id": "pair_0028",
+      "en": "en_0028",
+      "zh": "zh_0028",
+      "zh_enname": "zh_enname_0028"
+    },
+    {
+      "pair_id": "pair_0029",
+      "en": "en_0029",
+      "zh": "zh_0029",
+      "zh_enname": "zh_enname_0029"
+    },
+    {
+      "pair_id": "pair_0030",
+      "en": "en_0030",
+      "zh": "zh_0030",
+      "zh_enname": "zh_enname_0030"
+    },
+    {
+      "pair_id": "pair_0031",
+      "en": "en_0031",
+      "zh": "zh_0031",
+      "zh_enname": "zh_enname_0031"
+    },
+    {
+      "pair_id": "pair_0032",
+      "en": "en_0032",
+      "zh": "zh_0032",
+      "zh_enname": "zh_enname_0032"
+    },
+    {
+      "pair_id": "pair_0033",
+      "en": "en_0033",
+      "zh": "zh_0033",
+      "zh_enname": "zh_enname_0033"
+    },
+    {
+      "pair_id": "pair_0034",
+      "en": "en_0034",
+      "zh": "zh_0034",
+      "zh_enname": "zh_enname_0034"
+    },
+    {
+      "pair_id": "pair_0035",
+      "en": "en_0035",
+      "zh": "zh_0035",
+      "zh_enname": "zh_enname_0035"
+    },
+    {
+      "pair_id": "pair_0036",
+      "en": "en_0036",
+      "zh": "zh_0036",
+      "zh_enname": "zh_enname_0036"
+    },
+    {
+      "pair_id": "pair_0037",
+      "en": "en_0037",
+      "zh": "zh_0037",
+      "zh_enname": "zh_enname_0037"
+    },
+    {
+      "pair_id": "pair_0038",
+      "en": "en_0038",
+      "zh": "zh_0038",
+      "zh_enname": "zh_enname_0038"
+    },
+    {
+      "pair_id": "pair_0039",
+      "en": "en_0039",
+      "zh": "zh_0039",
+      "zh_enname": "zh_enname_0039"
+    },
+    {
+      "pair_id": "pair_0040",
+      "en": "en_0040",
+      "zh": "zh_0040",
+      "zh_enname": "zh_enname_0040"
+    },
+    {
+      "pair_id": "pair_0041",
+      "en": "en_0041",
+      "zh": "zh_0041",
+      "zh_enname": "zh_enname_0041"
+    },
+    {
+      "pair_id": "pair_0042",
+      "en": "en_0042",
+      "zh": "zh_0042",
+      "zh_enname": "zh_enname_0042"
+    },
+    {
+      "pair_id": "pair_0043",
+      "en": "en_0043",
+      "zh": "zh_0043",
+      "zh_enname": "zh_enname_0043"
+    },
+    {
+      "pair_id": "pair_0044",
+      "en": "en_0044",
+      "zh": "zh_0044",
+      "zh_enname": "zh_enname_0044"
+    },
+    {
+      "pair_id": "pair_0045",
+      "en": "en_0045",
+      "zh": "zh_0045",
+      "zh_enname": "zh_enname_0045"
+    },
+    {
+      "pair_id": "pair_0046",
+      "en": "en_0046",
+      "zh": "zh_0046",
+      "zh_enname": "zh_enname_0046"
+    },
+    {
+      "pair_id": "pair_0047",
+      "en": "en_0047",
+      "zh": "zh_0047",
+      "zh_enname": "zh_enname_0047"
+    },
+    {
+      "pair_id": "pair_0048",
+      "en": "en_0048",
+      "zh": "zh_0048",
+      "zh_enname": "zh_enname_0048"
+    },
+    {
+      "pair_id": "pair_0049",
+      "en": "en_0049",
+      "zh": "zh_0049",
+      "zh_enname": "zh_enname_0049"
+    },
+    {
+      "pair_id": "pair_0050",
+      "en": "en_0050",
+      "zh": "zh_0050",
+      "zh_enname": "zh_enname_0050"
+    },
+    {
+      "pair_id": "pair_0051",
+      "en": "en_0051",
+      "zh": "zh_0051",
+      "zh_enname": "zh_enname_0051"
+    },
+    {
+      "pair_id": "pair_0052",
+      "en": "en_0052",
+      "zh": "zh_0052",
+      "zh_enname": "zh_enname_0052"
+    },
+    {
+      "pair_id": "pair_0053",
+      "en": "en_0053",
+      "zh": "zh_0053",
+      "zh_enname": "zh_enname_0053"
+    },
+    {
+      "pair_id": "pair_0054",
+      "en": "en_0054",
+      "zh": "zh_0054",
+      "zh_enname": "zh_enname_0054"
+    },
+    {
+      "pair_id": "pair_0055",
+      "en": "en_0055",
+      "zh": "zh_0055",
+      "zh_enname": "zh_enname_0055"
+    },
+    {
+      "pair_id": "pair_0056",
+      "en": "en_0056",
+      "zh": "zh_0056",
+      "zh_enname": "zh_enname_0056"
+    },
+    {
+      "pair_id": "pair_0057",
+      "en": "en_0057",
+      "zh": "zh_0057",
+      "zh_enname": "zh_enname_0057"
+    },
+    {
+      "pair_id": "pair_0058",
+      "en": "en_0058",
+      "zh": "zh_0058",
+      "zh_enname": "zh_enname_0058"
+    },
+    {
+      "pair_id": "pair_0059",
+      "en": "en_0059",
+      "zh": "zh_0059",
+      "zh_enname": "zh_enname_0059"
+    },
+    {
+      "pair_id": "pair_0060",
+      "en": "en_0060",
+      "zh": "zh_0060",
+      "zh_enname": "zh_enname_0060"
+    },
+    {
+      "pair_id": "pair_0061",
+      "en": "en_0061",
+      "zh": "zh_0061",
+      "zh_enname": "zh_enname_0061"
+    },
+    {
+      "pair_id": "pair_0062",
+      "en": "en_0062",
+      "zh": "zh_0062",
+      "zh_enname": "zh_enname_0062"
+    },
+    {
+      "pair_id": "pair_0063",
+      "en": "en_0063",
+      "zh": "zh_0063",
+      "zh_enname": "zh_enname_0063"
+    },
+    {
+      "pair_id": "pair_0064",
+      "en": "en_0064",
+      "zh": "zh_0064",
+      "zh_enname": "zh_enname_0064"
+    },
+    {
+      "pair_id": "pair_0065",
+      "en": "en_0065",
+      "zh": "zh_0065",
+      "zh_enname": "zh_enname_0065"
+    },
+    {
+      "pair_id": "pair_0066",
+      "en": "en_0066",
+      "zh": "zh_0066",
+      "zh_enname": "zh_enname_0066"
+    },
+    {
+      "pair_id": "pair_0067",
+      "en": "en_0067",
+      "zh": "zh_0067",
+      "zh_enname": "zh_enname_0067"
+    },
+    {
+      "pair_id": "pair_0068",
+      "en": "en_0068",
+      "zh": "zh_0068",
+      "zh_enname": "zh_enname_0068"
+    },
+    {
+      "pair_id": "pair_0069",
+      "en": "en_0069",
+      "zh": "zh_0069",
+      "zh_enname": "zh_enname_0069"
+    },
+    {
+      "pair_id": "pair_0070",
+      "en": "en_0070",
+      "zh": "zh_0070",
+      "zh_enname": "zh_enname_0070"
+    },
+    {
+      "pair_id": "pair_0071",
+      "en": "en_0071",
+      "zh": "zh_0071",
+      "zh_enname": "zh_enname_0071"
+    },
+    {
+      "pair_id": "pair_0072",
+      "en": "en_0072",
+      "zh": "zh_0072",
+      "zh_enname": "zh_enname_0072"
+    },
+    {
+      "pair_id": "pair_0073",
+      "en": "en_0073",
+      "zh": "zh_0073",
+      "zh_enname": "zh_enname_0073"
+    },
+    {
+      "pair_id": "pair_0074",
+      "en": "en_0074",
+      "zh": "zh_0074",
+      "zh_enname": "zh_enname_0074"
+    },
+    {
+      "pair_id": "pair_0075",
+      "en": "en_0075",
+      "zh": "zh_0075",
+      "zh_enname": "zh_enname_0075"
+    },
+    {
+      "pair_id": "pair_0076",
+      "en": "en_0076",
+      "zh": "zh_0076",
+      "zh_enname": "zh_enname_0076"
+    },
+    {
+      "pair_id": "pair_0077",
+      "en": "en_0077",
+      "zh": "zh_0077",
+      "zh_enname": "zh_enname_0077"
+    },
+    {
+      "pair_id": "pair_0078",
+      "en": "en_0078",
+      "zh": "zh_0078",
+      "zh_enname": "zh_enname_0078"
+    },
+    {
+      "pair_id": "pair_0079",
+      "en": "en_0079",
+      "zh": "zh_0079",
+      "zh_enname": "zh_enname_0079"
+    },
+    {
+      "pair_id": "pair_0080",
+      "en": "en_0080",
+      "zh": "zh_0080",
+      "zh_enname": "zh_enname_0080"
+    },
+    {
+      "pair_id": "pair_0081",
+      "en": "en_0081",
+      "zh": "zh_0081",
+      "zh_enname": "zh_enname_0081"
+    },
+    {
+      "pair_id": "pair_0082",
+      "en": "en_0082",
+      "zh": "zh_0082",
+      "zh_enname": "zh_enname_0082"
+    },
+    {
+      "pair_id": "pair_0083",
+      "en": "en_0083",
+      "zh": "zh_0083",
+      "zh_enname": "zh_enname_0083"
+    },
+    {
+      "pair_id": "pair_0084",
+      "en": "en_0084",
+      "zh": "zh_0084",
+      "zh_enname": "zh_enname_0084"
+    },
+    {
+      "pair_id": "pair_0085",
+      "en": "en_0085",
+      "zh": "zh_0085",
+      "zh_enname": "zh_enname_0085"
+    },
+    {
+      "pair_id": "pair_0086",
+      "en": "en_0086",
+      "zh": "zh_0086",
+      "zh_enname": "zh_enname_0086"
+    },
+    {
+      "pair_id": "pair_0087",
+      "en": "en_0087",
+      "zh": "zh_0087",
+      "zh_enname": "zh_enname_0087"
+    },
+    {
+      "pair_id": "pair_0088",
+      "en": "en_0088",
+      "zh": "zh_0088",
+      "zh_enname": "zh_enname_0088"
+    },
+    {
+      "pair_id": "pair_0089",
+      "en": "en_0089",
+      "zh": "zh_0089",
+      "zh_enname": "zh_enname_0089"
+    },
+    {
+      "pair_id": "pair_0090",
+      "en": "en_0090",
+      "zh": "zh_0090",
+      "zh_enname": "zh_enname_0090"
+    },
+    {
+      "pair_id": "pair_0091",
+      "en": "en_0091",
+      "zh": "zh_0091",
+      "zh_enname": "zh_enname_0091"
+    },
+    {
+      "pair_id": "pair_0092",
+      "en": "en_0092",
+      "zh": "zh_0092",
+      "zh_enname": "zh_enname_0092"
+    },
+    {
+      "pair_id": "pair_0093",
+      "en": "en_0093",
+      "zh": "zh_0093",
+      "zh_enname": "zh_enname_0093"
+    },
+    {
+      "pair_id": "pair_0094",
+      "en": "en_0094",
+      "zh": "zh_0094",
+      "zh_enname": "zh_enname_0094"
+    },
+    {
+      "pair_id": "pair_0095",
+      "en": "en_0095",
+      "zh": "zh_0095",
+      "zh_enname": "zh_enname_0095"
+    },
+    {
+      "pair_id": "pair_0096",
+      "en": "en_0096",
+      "zh": "zh_0096",
+      "zh_enname": "zh_enname_0096"
+    },
+    {
+      "pair_id": "pair_0097",
+      "en": "en_0097",
+      "zh": "zh_0097",
+      "zh_enname": "zh_enname_0097"
+    },
+    {
+      "pair_id": "pair_0098",
+      "en": "en_0098",
+      "zh": "zh_0098",
+      "zh_enname": "zh_enname_0098"
+    },
+    {
+      "pair_id": "pair_0099",
+      "en": "en_0099",
+      "zh": "zh_0099",
+      "zh_enname": "zh_enname_0099"
+    }
+  ],
+  "status": "ok",
+  "errors": []
+}

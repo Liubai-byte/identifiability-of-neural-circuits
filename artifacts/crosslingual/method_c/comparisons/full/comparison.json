@@ -1,0 +1,625 @@
+{
+  "schema_version": "1.0",
+  "method": "integrated_gradients",
+  "unit": "mlp_layer_semantic_role",
+  "tag": "full",
+  "results": {
+    "en_vs_zh": {
+      "conditions": [
+        "en",
+        "zh"
+      ],
+      "n_units": 156,
+      "spearman": 0.8293129336641955,
+      "kendall": 0.6463576158940397,
+      "layer_controlled_spearman": 0.8104095212505333,
+      "sign_agreement": 0.6622516556291391,
+      "n_nonzero_signed_units": 151,
+      "permutation": {
+        "n": 2000,
+        "global_null_mean": -0.00016443439915282449,
+        "global_p": 0.0004997501249375312,
+        "layer_controlled_null_mean": 0.018029608497052263,
+        "layer_controlled_p": 0.0004997501249375312
+      },
+      "top_k": {
+        "10": {
+          "jaccard": 0.5384615384615384,
+          "permutation_null_mean": 0.03295313037495755,
+          "permutation_p": 0.0004997501249375312,
+          "shared": [
+            "L0/io",
+            "L0/s2",
+            "L16/io",
+            "L17/io",
+            "L17/s1",
+            "L18/io",
+            "L18/s1"
+          ],
+          "unique_en": [
+            "L16/s1",
+            "L19/io",
+            "L19/s1"
+          ],
+          "unique_zh": [
+            "L14/io",
+            "L15/io",
+            "L15/s1"
+          ]
+        },
+        "20": {
+          "jaccard": 0.3793103448275862,
+          "permutation_null_mean": 0.07012214060356535,
+          "permutation_p": 0.0004997501249375312,
+          "shared": [
+            "L0/io",
+            "L0/s2",
+            "L1/s2",
+            "L2/s2",
+            "L14/io",
+            "L16/io",
+            "L16/s1",
+            "L17/io",
+            "L17/s1",
+            "L18/io",
+            "L18/s1"
+          ],
+          "unique_en": [
+            "L16/s2",
+            "L19/io",
+            "L19/s1",
+            "L20/io",
+            "L20/s1",
+            "L20/s2",
+            "L21/io",
+            "L21/s1",
+            "L22/end"
+          ],
+          "unique_zh": [
+            "L1/s1",
+            "L2/io",
+            "L3/s1",
+            "L4/io",
+            "L4/s2",
+            "L14/s1",
+            "L15/io",
+            "L15/s1",
+            "L18/end"
+          ]
+        },
+        "50": {
+          "jaccard": 0.6129032258064516,
+          "permutation_null_mean": 0.19267315816276792,
+          "permutation_p": 0.0004997501249375312,
+          "shared": [
+            "L0/io",
+            "L0/s1",
+            "L0/s2",
+            "L1/s2",
+            "L2/io",
+            "L2/s2",
+            "L3/io",
+            "L3/s1",
+            "L4/s1",
+            "L4/s2",
+            "L5/s2",
+            "L6/s1",
+            "L6/s2",
+            "L13/io",
+            "L14/io",
+            "L14/s1",
+            "L15/io",
+            "L15/s1",
+            "L16/end",
+            "L16/io",
+            "L16/s1",
+            "L16/s2",
+            "L17/end",
+            "L17/io",
+            "L17/s1",
+            "L17/s2",
+            "L18/end",
+            "L18/io",
+            "L18/s1",
+            "L19/end",
+            "L19/io",
+            "L19/s1",
+            "L20/end",
+            "L20/io",
+            "L20/s1",
+            "L22/end",
+            "L23/end",
+            "L24/end"
+          ],
+          "unique_en": [
+            "L1/io",
+            "L2/s1",
+            "L12/s2",
+            "L13/s2",
+            "L15/end",
+            "L18/s2",
+            "L19/s2",
+            "L20/s2",
+            "L21/end",
+            "L21/io",
+            "L21/s1",
+            "L25/end"
+          ],
+          "unique_zh": [
+            "L1/s1",
+            "L3/s2",
+            "L4/io",
+            "L6/io",
+            "L7/s1",
+            "L7/s2",
+            "L8/s1",
+            "L8/s2",
+            "L9/io",
+            "L10/s2",
+            "L11/s1",
+            "L12/s1"
+          ]
+        }
+      },
+      "per_role": {
+        "io": {
+          "spearman": 0.8324786324786325,
+          "kendall": 0.6430769230769231
+        },
+        "s1": {
+          "spearman": 0.7066666666666667,
+          "kendall": 0.5446153846153846
+        },
+        "s2": {
+          "spearman": 0.5692307692307692,
+          "kendall": 0.4092307692307693
+        },
+        "place": {
+          "spearman": 0.6560683760683761,
+          "kendall": 0.4892307692307692
+        },
+        "object": {
+          "spearman": 0.5883760683760684,
+          "kendall": 0.4153846153846154
+        },
+        "end": {
+          "spearman": 0.7401709401709401,
+          "kendall": 0.5323076923076924
+        }
+      },
+      "per_layer_band": {
+        "early": {
+          "layers": [
+            0,
+            8
+          ],
+          "n_units": 54,
+          "spearman": 0.7497998856489422
+        },
+        "middle": {
+          "layers": [
+            9,
+            17
+          ],
+          "n_units": 54,
+          "spearman": 0.7981322660567942
+        },
+        "late": {
+          "layers": [
+            18,
+            25
+          ],
+          "n_units": 48,
+          "spearman": 0.8973049337100629
+        }
+      }
+    },
+    "en_vs_zh_enname": {
+      "conditions": [
+        "en",
+        "zh_enname"
+      ],
+      "n_units": 156,
+      "spearman": 0.8772732301759153,
+      "kendall": 0.7064569536423841,
+      "layer_controlled_spearman": 0.8055066462248494,
+      "sign_agreement": 0.8278145695364238,
+      "n_nonzero_signed_units": 151,
+      "permutation": {
+        "n": 2000,
+        "global_null_mean": 0.00030740172912484503,
+        "global_p": 0.0004997501249375312,
+        "layer_controlled_null_mean": 0.02020003793326907,
+        "layer_controlled_p": 0.0004997501249375312
+      },
+      "top_k": {
+        "10": {
+          "jaccard": 0.8181818181818182,
+          "permutation_null_mean": 0.03428379772961876,
+          "permutation_p": 0.0004997501249375312,
+          "shared": [
+            "L0/io",
+            "L0/s2",
+            "L16/io",
+            "L16/s1",
+            "L17/io",
+            "L17/s1",
+            "L18/io",
+            "L18/s1",
+            "L19/io"
+          ],
+          "unique_en": [
+            "L19/s1"
+          ],
+          "unique_zh_enname": [
+            "L2/s2"
+          ]
+        },
+        "20": {
+          "jaccard": 0.6,
+          "permutation_null_mean": 0.06990623147898753,
+          "permutation_p": 0.0004997501249375312,
+          "shared": [
+            "L0/io",
+            "L0/s2",
+            "L1/s2",
+            "L2/s2",
+            "L14/io",
+            "L16/io",
+            "L16/s1",
+            "L17/io",
+            "L17/s1",
+            "L18/io",
+            "L18/s1",
+            "L19/io",
+            "L19/s1",
+            "L20/io",
+            "L21/io"
+          ],
+          "unique_en": [
+            "L16/s2",
+            "L20/s1",
+            "L20/s2",
+            "L21/s1",
+            "L22/end"
+          ],
+          "unique_zh_enname": [
+            "L0/s1",
+            "L3/s1",
+            "L4/s2",
+            "L15/io",
+            "L15/s1"
+          ]
+        },
+        "50": {
+          "jaccard": 0.7241379310344828,
+          "permutation_null_mean": 0.19111325586266112,
+          "permutation_p": 0.0004997501249375312,
+          "shared": [
+            "L0/io",
+            "L0/s1",
+            "L0/s2",
+            "L1/io",
+            "L1/s2",
+            "L2/io",
+            "L2/s1",
+            "L2/s2",
+            "L3/s1",
+            "L4/s1",
+            "L4/s2",
+            "L5/s2",
+            "L6/s1",
+            "L13/io",
+            "L13/s2",
+            "L14/io",
+            "L14/s1",
+            "L15/end",
+            "L15/io",
+            "L15/s1",
+            "L16/io",
+            "L16/s1",
+            "L16/s2",
+            "L17/end",
+            "L17/io",
+            "L17/s1",
+            "L17/s2",
+            "L18/end",
+            "L18/io",
+            "L18/s1",
+            "L18/s2",
+            "L19/end",
+            "L19/io",
+            "L19/s1",
+            "L20/io",
+            "L20/s1",
+            "L20/s2",
+            "L21/io",
+            "L21/s1",
+            "L22/end",
+            "L24/end",
+            "L25/end"
+          ],
+          "unique_en": [
+            "L3/io",
+            "L6/s2",
+            "L12/s2",
+            "L16/end",
+            "L19/s2",
+            "L20/end",
+            "L21/end",
+            "L23/end"
+          ],
+          "unique_zh_enname": [
+            "L3/s2",
+            "L5/s1",
+            "L6/io",
+            "L7/io",
+            "L7/s1",
+            "L7/s2",
+            "L9/s1",
+            "L13/s1"
+          ]
+        }
+      },
+      "per_role": {
+        "io": {
+          "spearman": 0.9117948717948718,
+          "kendall": 0.7723076923076924
+        },
+        "s1": {
+          "spearman": 0.8297435897435896,
+          "kendall": 0.6369230769230769
+        },
+        "s2": {
+          "spearman": 0.8194871794871793,
+          "kendall": 0.6492307692307693
+        },
+        "place": {
+          "spearman": 0.6054700854700855,
+          "kendall": 0.4092307692307693
+        },
+        "object": {
+          "spearman": 0.5377777777777777,
+          "kendall": 0.36000000000000004
+        },
+        "end": {
+          "spearman": 0.8933333333333332,
+          "kendall": 0.7107692307692308
+        }
+      },
+      "per_layer_band": {
+        "early": {
+          "layers": [
+            0,
+            8
+          ],
+          "n_units": 54,
+          "spearman": 0.7757956927768247
+        },
+        "middle": {
+          "layers": [
+            9,
+            17
+          ],
+          "n_units": 54,
+          "spearman": 0.8613302839717933
+        },
+        "late": {
+          "layers": [
+            18,
+            25
+          ],
+          "n_units": 48,
+          "spearman": 0.8977396218213431
+        }
+      }
+    },
+    "zh_vs_zh_enname": {
+      "conditions": [
+        "zh",
+        "zh_enname"
+      ],
+      "n_units": 156,
+      "spearman": 0.8215144857671213,
+      "kendall": 0.6481788079470198,
+      "layer_controlled_spearman": 0.7140179234696296,
+      "sign_agreement": 0.6754966887417219,
+      "n_nonzero_signed_units": 151,
+      "permutation": {
+        "n": 2000,
+        "global_null_mean": -0.00024275395533357745,
+        "global_p": 0.0004997501249375312,
+        "layer_controlled_null_mean": 0.01348799412034333,
+        "layer_controlled_p": 0.0004997501249375312
+      },
+      "top_k": {
+        "10": {
+          "jaccard": 0.5384615384615384,
+          "permutation_null_mean": 0.03484649122807077,
+          "permutation_p": 0.0004997501249375312,
+          "shared": [
+            "L0/io",
+            "L0/s2",
+            "L16/io",
+            "L17/io",
+            "L17/s1",
+            "L18/io",
+            "L18/s1"
+          ],
+          "unique_zh": [
+            "L14/io",
+            "L15/io",
+            "L15/s1"
+          ],
+          "unique_zh_enname": [
+            "L2/s2",
+            "L16/s1",
+            "L19/io"
+          ]
+        },
+        "20": {
+          "jaccard": 0.6,
+          "permutation_null_mean": 0.06972674837229725,
+          "permutation_p": 0.0004997501249375312,
+          "shared": [
+            "L0/io",
+            "L0/s2",
+            "L1/s2",
+            "L2/s2",
+            "L3/s1",
+            "L4/s2",
+            "L14/io",
+            "L15/io",
+            "L15/s1",
+            "L16/io",
+            "L16/s1",
+            "L17/io",
+            "L17/s1",
+            "L18/io",
+            "L18/s1"
+          ],
+          "unique_zh": [
+            "L1/s1",
+            "L2/io",
+            "L4/io",
+            "L14/s1",
+            "L18/end"
+          ],
+          "unique_zh_enname": [
+            "L0/s1",
+            "L19/io",
+            "L19/s1",
+            "L20/io",
+            "L21/io"
+          ]
+        },
+        "50": {
+          "jaccard": 0.5873015873015873,
+          "permutation_null_mean": 0.19189931161238769,
+          "permutation_p": 0.0004997501249375312,
+          "shared": [
+            "L0/io",
+            "L0/s1",
+            "L0/s2",
+            "L1/s2",
+            "L2/io",
+            "L2/s2",
+            "L3/s1",
+            "L3/s2",
+            "L4/s1",
+            "L4/s2",
+            "L5/s2",
+            "L6/io",
+            "L6/s1",
+            "L7/s1",
+            "L7/s2",
+            "L13/io",
+            "L14/io",
+            "L14/s1",
+            "L15/io",
+            "L15/s1",
+            "L16/io",
+            "L16/s1",
+            "L16/s2",
+            "L17/end",
+            "L17/io",
+            "L17/s1",
+            "L17/s2",
+            "L18/end",
+            "L18/io",
+            "L18/s1",
+            "L19/end",
+            "L19/io",
+            "L19/s1",
+            "L20/io",
+            "L20/s1",
+            "L22/end",
+            "L24/end"
+          ],
+          "unique_zh": [
+            "L1/s1",
+            "L3/io",
+            "L4/io",
+            "L6/s2",
+            "L8/s1",
+            "L8/s2",
+            "L9/io",
+            "L10/s2",
+            "L11/s1",
+            "L12/s1",
+            "L16/end",
+            "L20/end",
+            "L23/end"
+          ],
+          "unique_zh_enname": [
+            "L1/io",
+            "L2/s1",
+            "L5/s1",
+            "L7/io",
+            "L9/s1",
+            "L13/s1",
+            "L13/s2",
+            "L15/end",
+            "L18/s2",
+            "L20/s2",
+            "L21/io",
+            "L21/s1",
+            "L25/end"
+          ]
+        }
+      },
+      "per_role": {
+        "io": {
+          "spearman": 0.7736752136752136,
+          "kendall": 0.5876923076923077
+        },
+        "s1": {
+          "spearman": 0.7497435897435897,
+          "kendall": 0.5876923076923077
+        },
+        "s2": {
+          "spearman": 0.7059829059829059,
+          "kendall": 0.5507692307692308
+        },
+        "place": {
+          "spearman": 0.7018803418803419,
+          "kendall": 0.5261538461538462
+        },
+        "object": {
+          "spearman": 0.8516239316239315,
+          "kendall": 0.6738461538461539
+        },
+        "end": {
+          "spearman": 0.7873504273504273,
+          "kendall": 0.563076923076923
+        }
+      },
+      "per_layer_band": {
+        "early": {
+          "layers": [
+            0,
+            8
+          ],
+          "n_units": 54,
+          "spearman": 0.7148846960167715
+        },
+        "middle": {
+          "layers": [
+            9,
+            17
+          ],
+          "n_units": 54,
+          "spearman": 0.7485801410329711
+        },
+        "late": {
+          "layers": [
+            18,
+            25
+          ],
+          "n_units": 48,
+          "spearman": 0.9114322973266681
+        }
+      }
+    }
+  }
+}

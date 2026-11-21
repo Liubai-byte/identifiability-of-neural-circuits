@@ -1,0 +1,17 @@
+{
+  "condition": "en",
+  "status": "complete",
+  "task": "/Users/mac8915/Desktop/学习资料/AIE1903/1903_project/artifacts/crosslingual/method_c/tasks/task_en_paired.json",
+  "task_sha256": "50beee9d840272f53c6cf3f623da47c18cd7352e714ac0108367017ccb211fd0",
+  "n_prompts": 3,
+  "n_steps": 5,
+  "baseline": "corrupted",
+  "dtype": "bfloat16",
+  "device": null,
+  "position_alignment": "absolute",
+  "hook": "mlp_output",
+  "code_commit": "6481b2b90def53d9da7b35ad44e11cb51fbce5b3",
+  "code_dirty": true,
+  "wall_seconds_this_invocation": 23.296,
+  "python": "3.11.16 (main, Aug 12 2026, 23:03:19) [Clang 17.0.0 (clang-1700.6.4.2)]"
+}
