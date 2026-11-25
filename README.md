@@ -395,6 +395,14 @@ uv run identifiability evaluate --config configs/compare_discovery.yaml
 
 此命令消费已经生成的 `scores.json`，不会重新运行需要模型权重或 GPU 的方法。输出包括每个 k 的 Jaccard 矩阵、Spearman/Kendall 矩阵、pairwise disagreement、top-k consensus、边界并列摘要和 `run_manifest.json`。当前 discovery 配置引用本机 `results/consistency_ioi_discovery/` 中的归档输入；该目录被 Git 忽略。
 
+单独运行一种方法使用 `configs/runs/` 下的配置，例如：
+
+```bash
+uv run identifiability run-method --config configs/runs/integrated_gradients_discovery.yaml
+```
+
+单方法 runner 当前支持激活修补和 IG。每次运行会在 `results/method_runs/` 下创建独立目录，目录名与分数文件名包含方法、run name 和 UTC 分钟时间戳；同一分钟重复运行时会追加序号，不覆盖已有结果。归因图的单方法 runner 暂未接入。
+
 ---
 
 ## 已知风险与坑

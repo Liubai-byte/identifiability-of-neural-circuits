@@ -1,0 +1,13 @@
+run_name: ioi_discovery
+method: integrated_gradients
+
+task_file: results/consistency_ioi_discovery/01_original/task_discovery.json
+output_root: results/method_runs
+
+params:
+  n_steps: 30
+  baseline: corrupted
+  device: null
+  dtype: bfloat16
+  position_alignment: answer_relative
+  model_path: models/gemma-2-2b

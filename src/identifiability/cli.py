@@ -3,6 +3,7 @@
 用法（在项目根目录、已 uv sync 后）：
     uv run identifiability make-task --out task.json
     uv run identifiability validate scores.json task.json
+    uv run identifiability run-method --config configs/runs/integrated_gradients_discovery.yaml
     uv run identifiability evaluate --config configs/compare_discovery.yaml
     uv run identifiability evaluate task.json \
         --attribution-graph ag.json \
@@ -109,6 +110,20 @@ def validate(
     cs = ComponentScores.from_json(scores)
     cs.ensure_valid(spec)
     typer.echo(f"OK：{scores}（method={cs.method}，{len(cs.component_scores)} 个组件）")
+
+
+@app.command("run-method")
+def run_method(
+    config: str = typer.Option(..., "--config", help="单方法运行 YAML 配置"),
+) -> None:
+    """运行一种发现方法，并保存带时间戳的 scores.json。"""
+    from identifiability.method_runner import run_method_config
+
+    result = run_method_config(config)
+    typer.echo(f"方法运行完成：{result['run_id']}")
+    typer.echo(f"scores.json：{result['scores_file']}")
+    typer.echo(f"运行清单：{result['manifest_file']}")
+    typer.echo(f"组件数：{result['component_count']}")
 
 
 @app.command()
