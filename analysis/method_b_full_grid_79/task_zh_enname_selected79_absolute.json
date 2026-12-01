@@ -48,7 +48,8 @@
       10,
       11,
       12,
-      13
+      13,
+      14
     ]
   },
   "prompts": [
@@ -58,7 +59,7 @@
       "corrupted": "后来，Rob和Sarah去了咖啡馆。Rob把书递给了",
       "answer_token": " Rob",
       "incorrect_answer_token": " Sarah",
-      "answer_position": 13
+      "answer_position": 14
     },
     {
       "id": "ioi_0319",
@@ -66,7 +67,7 @@
       "corrupted": "当Amy和Rob去了咖啡馆时，Amy把手机递给了",
       "answer_token": " Amy",
       "incorrect_answer_token": " Rob",
-      "answer_position": 13
+      "answer_position": 14
     },
     {
       "id": "ioi_0011",
@@ -90,7 +91,7 @@
       "corrupted": "后来，Oscar和Jane去了博物馆。Oscar把便条递给了",
       "answer_token": " Oscar",
       "incorrect_answer_token": " Jane",
-      "answer_position": 13
+      "answer_position": 14
     },
     {
       "id": "ioi_0399",
@@ -106,7 +107,7 @@
       "corrupted": "当Ruth和Mia去了咖啡馆时，Ruth把书递给了",
       "answer_token": " Ruth",
       "incorrect_answer_token": " Mia",
-      "answer_position": 13
+      "answer_position": 14
     },
     {
       "id": "ioi_0273",
@@ -122,7 +123,7 @@
       "corrupted": "后来，Rachel和Helen去了公园。Rachel把便条递给了",
       "answer_token": " Rachel",
       "incorrect_answer_token": " Helen",
-      "answer_position": 13
+      "answer_position": 14
     },
     {
       "id": "ioi_0023",
@@ -130,7 +131,7 @@
       "corrupted": "当John和David去了咖啡馆时，John把手机递给了",
       "answer_token": " John",
       "incorrect_answer_token": " David",
-      "answer_position": 13
+      "answer_position": 14
     },
     {
       "id": "ioi_0218",
@@ -242,7 +243,7 @@
       "corrupted": "随后，Ruth和Henry去了公园。Ruth把便条递给了",
       "answer_token": " Ruth",
       "incorrect_answer_token": " Henry",
-      "answer_position": 13
+      "answer_position": 14
     },
     {
       "id": "ioi_0140",
@@ -282,7 +283,7 @@
       "corrupted": "随后，Mike和Claire去了咖啡馆。Mike把书递给了",
       "answer_token": " Mike",
       "incorrect_answer_token": " Claire",
-      "answer_position": 13
+      "answer_position": 14
     },
     {
       "id": "ioi_0408",
@@ -290,7 +291,7 @@
       "corrupted": "后来，Mia和Fiona去了咖啡馆。Mia把包递给了",
       "answer_token": " Mia",
       "incorrect_answer_token": " Fiona",
-      "answer_position": 13
+      "answer_position": 14
     },
     {
       "id": "ioi_0076",
@@ -330,7 +331,7 @@
       "corrupted": "随后，Nick和George去了公园。Nick把便条递给了",
       "answer_token": " Nick",
       "incorrect_answer_token": " George",
-      "answer_position": 13
+      "answer_position": 14
     },
     {
       "id": "ioi_0294",
@@ -370,7 +371,7 @@
       "corrupted": "随后，Jack和Sarah去了咖啡馆。Jack把球递给了",
       "answer_token": " Jack",
       "incorrect_answer_token": " Sarah",
-      "answer_position": 13
+      "answer_position": 14
     },
     {
       "id": "ioi_0276",
@@ -418,7 +419,7 @@
       "corrupted": "当Kate和George去了博物馆时，Kate把便条递给了",
       "answer_token": " Kate",
       "incorrect_answer_token": " George",
-      "answer_position": 13
+      "answer_position": 14
     },
     {
       "id": "ioi_0278",
@@ -490,7 +491,7 @@
       "corrupted": "当Sarah和Jack去了咖啡馆时，Sarah把手机递给了",
       "answer_token": " Sarah",
       "incorrect_answer_token": " Jack",
-      "answer_position": 13
+      "answer_position": 14
     },
     {
       "id": "ioi_0007",
@@ -570,7 +571,7 @@
       "corrupted": "后来，Lena和Jake去了图书馆。Lena把便条递给了",
       "answer_token": " Lena",
       "incorrect_answer_token": " Jake",
-      "answer_position": 13
+      "answer_position": 14
     },
     {
       "id": "ioi_0361",
@@ -594,7 +595,7 @@
       "corrupted": "随后，Diana和George去了公园。Diana把便条递给了",
       "answer_token": " Diana",
       "incorrect_answer_token": " George",
-      "answer_position": 13
+      "answer_position": 14
     },
     {
       "id": "ioi_0128",
@@ -626,7 +627,7 @@
       "corrupted": "随后，Leo和Kate去了咖啡馆。Leo把饮料递给了",
       "answer_token": " Leo",
       "incorrect_answer_token": " Kate",
-      "answer_position": 13
+      "answer_position": 14
     },
     {
       "id": "ioi_0071",
@@ -634,7 +635,7 @@
       "corrupted": "随后，Anna和Ruth去了咖啡馆。Anna把包递给了",
       "answer_token": " Anna",
       "incorrect_answer_token": " Ruth",
-      "answer_position": 13
+      "answer_position": 14
     },
     {
       "id": "ioi_0258",

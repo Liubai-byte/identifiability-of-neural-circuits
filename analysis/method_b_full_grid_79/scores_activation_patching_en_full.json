@@ -5,7 +5,7 @@
   "model_name": "google/gemma-2-2b",
   "unit": "mlp_layer_token",
   "metric": "logit_diff",
-  "created_at": "2026-12-01T07:34:35.770501+00:00",
+  "created_at": "2026-12-01T07:58:15.329476+00:00",
   "method_params": {
     "patching_type": "paired_resample_ablation",
     "patch_direction": "clean_mlp_out<-paired_corrupted_mlp_out",
@@ -16,18 +16,34 @@
     "dtype": "bfloat16",
     "device": "cuda:0",
     "prepend_bos": true,
-    "position_alignment": "answer_relative_common_suffix",
-    "grid_width": 14,
-    "relative_offset_formula": "token_position-(grid_width-1)",
-    "invalid_position_rule": "none admitted; common all-condition suffix",
+    "position_alignment": "absolute_zero_based_prompt_index",
+    "absolute_token_positions": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "invalid_position_rule": "token_position >= prompt sequence_length contributes explicit zero with valid_position=false; denominator remains num_prompts",
     "num_prompts": 79,
     "language_condition": "en",
     "selected_id_sha256": "9af77931c134b689a728107354f521189a0186796c0c31a714f259024ed1e839",
-    "task_file": "analysis/method_b_full_grid_79/task_en_selected79_answer_relative.json",
-    "task_sha256": "6d62b647086db1470418da3824f4a5e906cb642df432d030e75b38f653225386",
+    "task_file": "analysis/method_b_full_grid_79/task_en_selected79_absolute.json",
+    "task_sha256": "5ef3ef7bce234ea4f72742a87500268ebe52eebce06d88935e96e15d93cc0725",
     "cohort_manifest": "analysis/cross_language_mechanism_confirm/content_language_manifest.json",
     "model_path": "/ai/B/project/1903_project/models/gemma-2-2b",
-    "code_commit": "4d7b4e719bcc28ff65fe22bf281ea6af250909c0",
+    "code_commit": "60a135f4c470fbc377c085bc71dcdadba32136a1",
     "run_tag": "full"
   },
   "component_scores": [
@@ -79,1357 +95,1557 @@
     {
       "layer": 0,
       "token_position": 9,
-      "score": 0.1518987341772152
+      "score": 0.0
     },
     {
       "layer": 0,
       "token_position": 10,
-      "score": 0.05221518987341772
+      "score": 0.11708860759493671
     },
     {
       "layer": 0,
       "token_position": 11,
-      "score": 0.04113924050632911
-    },
-    {
-      "layer": 0,
-      "token_position": 12,
-      "score": 0.055379746835443035
-    },
-    {
-      "layer": 0,
-      "token_position": 13,
-      "score": 0.04588607594936709
-    },
-    {
-      "layer": 1,
-      "token_position": 0,
-      "score": 0.0
-    },
-    {
-      "layer": 1,
-      "token_position": 1,
-      "score": 0.0
-    },
-    {
-      "layer": 1,
-      "token_position": 2,
-      "score": 0.0
-    },
-    {
-      "layer": 1,
-      "token_position": 3,
-      "score": 0.0
-    },
-    {
-      "layer": 1,
-      "token_position": 4,
-      "score": 0.0
-    },
-    {
-      "layer": 1,
-      "token_position": 5,
-      "score": 0.0
-    },
-    {
-      "layer": 1,
-      "token_position": 6,
-      "score": 0.0
-    },
-    {
-      "layer": 1,
-      "token_position": 7,
-      "score": 0.0
-    },
-    {
-      "layer": 1,
-      "token_position": 8,
-      "score": 0.0
-    },
-    {
-      "layer": 1,
-      "token_position": 9,
-      "score": 0.13924050632911392
-    },
-    {
-      "layer": 1,
-      "token_position": 10,
-      "score": 0.05379746835443038
-    },
-    {
-      "layer": 1,
-      "token_position": 11,
-      "score": 0.058544303797468354
-    },
-    {
-      "layer": 1,
-      "token_position": 12,
-      "score": 0.05221518987341772
-    },
-    {
-      "layer": 1,
-      "token_position": 13,
-      "score": 0.056962025316455694
-    },
-    {
-      "layer": 2,
-      "token_position": 0,
-      "score": 0.0
-    },
-    {
-      "layer": 2,
-      "token_position": 1,
-      "score": 0.0
-    },
-    {
-      "layer": 2,
-      "token_position": 2,
-      "score": 0.0
-    },
-    {
-      "layer": 2,
-      "token_position": 3,
-      "score": 0.0
-    },
-    {
-      "layer": 2,
-      "token_position": 4,
-      "score": 0.0
-    },
-    {
-      "layer": 2,
-      "token_position": 5,
-      "score": 0.0
-    },
-    {
-      "layer": 2,
-      "token_position": 6,
-      "score": 0.0
-    },
-    {
-      "layer": 2,
-      "token_position": 7,
-      "score": 0.0
-    },
-    {
-      "layer": 2,
-      "token_position": 8,
-      "score": 0.0
-    },
-    {
-      "layer": 2,
-      "token_position": 9,
-      "score": 0.14082278481012658
-    },
-    {
-      "layer": 2,
-      "token_position": 10,
-      "score": 0.05221518987341772
-    },
-    {
-      "layer": 2,
-      "token_position": 11,
-      "score": 0.04113924050632911
-    },
-    {
-      "layer": 2,
-      "token_position": 12,
-      "score": 0.0490506329113924
-    },
-    {
-      "layer": 2,
-      "token_position": 13,
-      "score": 0.04588607594936709
-    },
-    {
-      "layer": 3,
-      "token_position": 0,
-      "score": 0.0
-    },
-    {
-      "layer": 3,
-      "token_position": 1,
-      "score": 0.0
-    },
-    {
-      "layer": 3,
-      "token_position": 2,
-      "score": 0.0
-    },
-    {
-      "layer": 3,
-      "token_position": 3,
-      "score": 0.0
-    },
-    {
-      "layer": 3,
-      "token_position": 4,
-      "score": 0.0
-    },
-    {
-      "layer": 3,
-      "token_position": 5,
-      "score": 0.0
-    },
-    {
-      "layer": 3,
-      "token_position": 6,
-      "score": 0.0
-    },
-    {
-      "layer": 3,
-      "token_position": 7,
-      "score": 0.0
-    },
-    {
-      "layer": 3,
-      "token_position": 8,
-      "score": 0.0
-    },
-    {
-      "layer": 3,
-      "token_position": 9,
-      "score": 0.14715189873417722
-    },
-    {
-      "layer": 3,
-      "token_position": 10,
-      "score": 0.060126582278481014
-    },
-    {
-      "layer": 3,
-      "token_position": 11,
-      "score": 0.04588607594936709
-    },
-    {
-      "layer": 3,
-      "token_position": 12,
-      "score": 0.04588607594936709
-    },
-    {
-      "layer": 3,
-      "token_position": 13,
-      "score": 0.058544303797468354
-    },
-    {
-      "layer": 4,
-      "token_position": 0,
-      "score": 0.0
-    },
-    {
-      "layer": 4,
-      "token_position": 1,
-      "score": 0.0
-    },
-    {
-      "layer": 4,
-      "token_position": 2,
-      "score": 0.0
-    },
-    {
-      "layer": 4,
-      "token_position": 3,
-      "score": 0.0
-    },
-    {
-      "layer": 4,
-      "token_position": 4,
-      "score": 0.0
-    },
-    {
-      "layer": 4,
-      "token_position": 5,
-      "score": 0.0
-    },
-    {
-      "layer": 4,
-      "token_position": 6,
-      "score": 0.0
-    },
-    {
-      "layer": 4,
-      "token_position": 7,
-      "score": 0.0
-    },
-    {
-      "layer": 4,
-      "token_position": 8,
-      "score": 0.0
-    },
-    {
-      "layer": 4,
-      "token_position": 9,
-      "score": 0.13291139240506328
-    },
-    {
-      "layer": 4,
-      "token_position": 10,
-      "score": 0.05221518987341772
-    },
-    {
-      "layer": 4,
-      "token_position": 11,
-      "score": 0.04746835443037975
-    },
-    {
-      "layer": 4,
-      "token_position": 12,
-      "score": 0.05063291139240506
-    },
-    {
-      "layer": 4,
-      "token_position": 13,
-      "score": 0.06487341772151899
-    },
-    {
-      "layer": 5,
-      "token_position": 0,
-      "score": 0.0
-    },
-    {
-      "layer": 5,
-      "token_position": 1,
-      "score": 0.0
-    },
-    {
-      "layer": 5,
-      "token_position": 2,
-      "score": 0.0
-    },
-    {
-      "layer": 5,
-      "token_position": 3,
-      "score": 0.0
-    },
-    {
-      "layer": 5,
-      "token_position": 4,
-      "score": 0.0
-    },
-    {
-      "layer": 5,
-      "token_position": 5,
-      "score": 0.0
-    },
-    {
-      "layer": 5,
-      "token_position": 6,
-      "score": 0.0
-    },
-    {
-      "layer": 5,
-      "token_position": 7,
-      "score": 0.0
-    },
-    {
-      "layer": 5,
-      "token_position": 8,
-      "score": 0.0
-    },
-    {
-      "layer": 5,
-      "token_position": 9,
-      "score": 0.10917721518987342
-    },
-    {
-      "layer": 5,
-      "token_position": 10,
-      "score": 0.061708860759493674
-    },
-    {
-      "layer": 5,
-      "token_position": 11,
-      "score": 0.04746835443037975
-    },
-    {
-      "layer": 5,
-      "token_position": 12,
-      "score": 0.04588607594936709
-    },
-    {
-      "layer": 5,
-      "token_position": 13,
-      "score": 0.04588607594936709
-    },
-    {
-      "layer": 6,
-      "token_position": 0,
-      "score": 0.0
-    },
-    {
-      "layer": 6,
-      "token_position": 1,
-      "score": 0.0
-    },
-    {
-      "layer": 6,
-      "token_position": 2,
-      "score": 0.0
-    },
-    {
-      "layer": 6,
-      "token_position": 3,
-      "score": 0.0
-    },
-    {
-      "layer": 6,
-      "token_position": 4,
-      "score": 0.0
-    },
-    {
-      "layer": 6,
-      "token_position": 5,
-      "score": 0.0
-    },
-    {
-      "layer": 6,
-      "token_position": 6,
-      "score": 0.0
-    },
-    {
-      "layer": 6,
-      "token_position": 7,
-      "score": 0.0
-    },
-    {
-      "layer": 6,
-      "token_position": 8,
-      "score": 0.0
-    },
-    {
-      "layer": 6,
-      "token_position": 9,
-      "score": 0.13132911392405064
-    },
-    {
-      "layer": 6,
-      "token_position": 10,
-      "score": 0.0490506329113924
-    },
-    {
-      "layer": 6,
-      "token_position": 11,
-      "score": 0.055379746835443035
-    },
-    {
-      "layer": 6,
-      "token_position": 12,
-      "score": 0.05063291139240506
-    },
-    {
-      "layer": 6,
-      "token_position": 13,
-      "score": 0.06487341772151899
-    },
-    {
-      "layer": 7,
-      "token_position": 0,
-      "score": 0.0
-    },
-    {
-      "layer": 7,
-      "token_position": 1,
-      "score": 0.0
-    },
-    {
-      "layer": 7,
-      "token_position": 2,
-      "score": 0.0
-    },
-    {
-      "layer": 7,
-      "token_position": 3,
-      "score": 0.0
-    },
-    {
-      "layer": 7,
-      "token_position": 4,
-      "score": 0.0
-    },
-    {
-      "layer": 7,
-      "token_position": 5,
-      "score": 0.0
-    },
-    {
-      "layer": 7,
-      "token_position": 6,
-      "score": 0.0
-    },
-    {
-      "layer": 7,
-      "token_position": 7,
-      "score": 0.0
-    },
-    {
-      "layer": 7,
-      "token_position": 8,
-      "score": 0.0
-    },
-    {
-      "layer": 7,
-      "token_position": 9,
-      "score": 0.16139240506329114
-    },
-    {
-      "layer": 7,
-      "token_position": 10,
-      "score": 0.06329113924050633
-    },
-    {
-      "layer": 7,
-      "token_position": 11,
-      "score": 0.055379746835443035
-    },
-    {
-      "layer": 7,
-      "token_position": 12,
-      "score": 0.05221518987341772
-    },
-    {
-      "layer": 7,
-      "token_position": 13,
-      "score": 0.07278481012658228
-    },
-    {
-      "layer": 8,
-      "token_position": 0,
-      "score": 0.0
-    },
-    {
-      "layer": 8,
-      "token_position": 1,
-      "score": 0.0
-    },
-    {
-      "layer": 8,
-      "token_position": 2,
-      "score": 0.0
-    },
-    {
-      "layer": 8,
-      "token_position": 3,
-      "score": 0.0
-    },
-    {
-      "layer": 8,
-      "token_position": 4,
-      "score": 0.0
-    },
-    {
-      "layer": 8,
-      "token_position": 5,
-      "score": 0.0
-    },
-    {
-      "layer": 8,
-      "token_position": 6,
-      "score": 0.0
-    },
-    {
-      "layer": 8,
-      "token_position": 7,
-      "score": 0.0
-    },
-    {
-      "layer": 8,
-      "token_position": 8,
-      "score": 0.0
-    },
-    {
-      "layer": 8,
-      "token_position": 9,
-      "score": 0.17405063291139242
-    },
-    {
-      "layer": 8,
-      "token_position": 10,
-      "score": 0.061708860759493674
-    },
-    {
-      "layer": 8,
-      "token_position": 11,
-      "score": 0.060126582278481014
-    },
-    {
-      "layer": 8,
-      "token_position": 12,
-      "score": 0.060126582278481014
-    },
-    {
-      "layer": 8,
-      "token_position": 13,
-      "score": 0.07278481012658228
-    },
-    {
-      "layer": 9,
-      "token_position": 0,
-      "score": 0.0
-    },
-    {
-      "layer": 9,
-      "token_position": 1,
-      "score": 0.0
-    },
-    {
-      "layer": 9,
-      "token_position": 2,
-      "score": 0.0
-    },
-    {
-      "layer": 9,
-      "token_position": 3,
-      "score": 0.0
-    },
-    {
-      "layer": 9,
-      "token_position": 4,
-      "score": 0.0
-    },
-    {
-      "layer": 9,
-      "token_position": 5,
-      "score": 0.0
-    },
-    {
-      "layer": 9,
-      "token_position": 6,
-      "score": 0.0
-    },
-    {
-      "layer": 9,
-      "token_position": 7,
-      "score": 0.0
-    },
-    {
-      "layer": 9,
-      "token_position": 8,
-      "score": 0.0
-    },
-    {
-      "layer": 9,
-      "token_position": 9,
-      "score": 0.18670886075949367
-    },
-    {
-      "layer": 9,
-      "token_position": 10,
-      "score": 0.06329113924050633
-    },
-    {
-      "layer": 9,
-      "token_position": 11,
-      "score": 0.05221518987341772
-    },
-    {
-      "layer": 9,
-      "token_position": 12,
-      "score": 0.06329113924050633
-    },
-    {
-      "layer": 9,
-      "token_position": 13,
-      "score": 0.056962025316455694
-    },
-    {
-      "layer": 10,
-      "token_position": 0,
-      "score": 0.0
-    },
-    {
-      "layer": 10,
-      "token_position": 1,
-      "score": 0.0
-    },
-    {
-      "layer": 10,
-      "token_position": 2,
-      "score": 0.0
-    },
-    {
-      "layer": 10,
-      "token_position": 3,
-      "score": 0.0
-    },
-    {
-      "layer": 10,
-      "token_position": 4,
-      "score": 0.0
-    },
-    {
-      "layer": 10,
-      "token_position": 5,
-      "score": 0.0
-    },
-    {
-      "layer": 10,
-      "token_position": 6,
-      "score": 0.0
-    },
-    {
-      "layer": 10,
-      "token_position": 7,
-      "score": 0.0
-    },
-    {
-      "layer": 10,
-      "token_position": 8,
-      "score": 0.0
-    },
-    {
-      "layer": 10,
-      "token_position": 9,
-      "score": 0.24367088607594936
-    },
-    {
-      "layer": 10,
-      "token_position": 10,
-      "score": 0.061708860759493674
-    },
-    {
-      "layer": 10,
-      "token_position": 11,
-      "score": 0.04588607594936709
-    },
-    {
-      "layer": 10,
-      "token_position": 12,
-      "score": 0.05063291139240506
-    },
-    {
-      "layer": 10,
-      "token_position": 13,
-      "score": 0.07436708860759493
-    },
-    {
-      "layer": 11,
-      "token_position": 0,
-      "score": 0.0
-    },
-    {
-      "layer": 11,
-      "token_position": 1,
-      "score": 0.0
-    },
-    {
-      "layer": 11,
-      "token_position": 2,
-      "score": 0.0
-    },
-    {
-      "layer": 11,
-      "token_position": 3,
-      "score": 0.0
-    },
-    {
-      "layer": 11,
-      "token_position": 4,
-      "score": 0.0
-    },
-    {
-      "layer": 11,
-      "token_position": 5,
-      "score": 0.0
-    },
-    {
-      "layer": 11,
-      "token_position": 6,
-      "score": 0.0
-    },
-    {
-      "layer": 11,
-      "token_position": 7,
-      "score": 0.0
-    },
-    {
-      "layer": 11,
-      "token_position": 8,
-      "score": 0.0
-    },
-    {
-      "layer": 11,
-      "token_position": 9,
-      "score": 0.24208860759493672
-    },
-    {
-      "layer": 11,
-      "token_position": 10,
-      "score": 0.06487341772151899
-    },
-    {
-      "layer": 11,
-      "token_position": 11,
-      "score": 0.056962025316455694
-    },
-    {
-      "layer": 11,
-      "token_position": 12,
-      "score": 0.058544303797468354
-    },
-    {
-      "layer": 11,
-      "token_position": 13,
       "score": 0.06645569620253164
     },
     {
-      "layer": 12,
-      "token_position": 0,
-      "score": 0.0
-    },
-    {
-      "layer": 12,
-      "token_position": 1,
-      "score": 0.0
-    },
-    {
-      "layer": 12,
-      "token_position": 2,
-      "score": 0.0
-    },
-    {
-      "layer": 12,
-      "token_position": 3,
-      "score": 0.0
-    },
-    {
-      "layer": 12,
-      "token_position": 4,
-      "score": 0.0
-    },
-    {
-      "layer": 12,
-      "token_position": 5,
-      "score": 0.0
-    },
-    {
-      "layer": 12,
-      "token_position": 6,
-      "score": 0.0
-    },
-    {
-      "layer": 12,
-      "token_position": 7,
-      "score": 0.0
-    },
-    {
-      "layer": 12,
-      "token_position": 8,
-      "score": 0.0
-    },
-    {
-      "layer": 12,
-      "token_position": 9,
-      "score": 0.18037974683544303
-    },
-    {
-      "layer": 12,
-      "token_position": 10,
-      "score": 0.07278481012658228
-    },
-    {
-      "layer": 12,
-      "token_position": 11,
-      "score": 0.05379746835443038
-    },
-    {
-      "layer": 12,
-      "token_position": 12,
-      "score": 0.058544303797468354
-    },
-    {
-      "layer": 12,
-      "token_position": 13,
-      "score": 0.0680379746835443
-    },
-    {
-      "layer": 13,
-      "token_position": 0,
-      "score": 0.0
-    },
-    {
-      "layer": 13,
-      "token_position": 1,
-      "score": 0.0
-    },
-    {
-      "layer": 13,
-      "token_position": 2,
-      "score": 0.0
-    },
-    {
-      "layer": 13,
-      "token_position": 3,
-      "score": 0.0
-    },
-    {
-      "layer": 13,
-      "token_position": 4,
-      "score": 0.0
-    },
-    {
-      "layer": 13,
-      "token_position": 5,
-      "score": 0.0
-    },
-    {
-      "layer": 13,
-      "token_position": 6,
-      "score": 0.0
-    },
-    {
-      "layer": 13,
-      "token_position": 7,
-      "score": 0.0
-    },
-    {
-      "layer": 13,
-      "token_position": 8,
-      "score": 0.0
-    },
-    {
-      "layer": 13,
-      "token_position": 9,
-      "score": 0.31329113924050633
-    },
-    {
-      "layer": 13,
-      "token_position": 10,
-      "score": 0.055379746835443035
-    },
-    {
-      "layer": 13,
-      "token_position": 11,
-      "score": 0.06329113924050633
-    },
-    {
-      "layer": 13,
-      "token_position": 12,
-      "score": 0.0490506329113924
-    },
-    {
-      "layer": 13,
-      "token_position": 13,
-      "score": 0.1060126582278481
-    },
-    {
-      "layer": 14,
-      "token_position": 0,
-      "score": 0.0
-    },
-    {
-      "layer": 14,
-      "token_position": 1,
-      "score": 0.0
-    },
-    {
-      "layer": 14,
-      "token_position": 2,
-      "score": 0.0
-    },
-    {
-      "layer": 14,
-      "token_position": 3,
-      "score": 0.0
-    },
-    {
-      "layer": 14,
-      "token_position": 4,
-      "score": 0.0
-    },
-    {
-      "layer": 14,
-      "token_position": 5,
-      "score": 0.0
-    },
-    {
-      "layer": 14,
-      "token_position": 6,
-      "score": 0.0
-    },
-    {
-      "layer": 14,
-      "token_position": 7,
-      "score": 0.0
-    },
-    {
-      "layer": 14,
-      "token_position": 8,
-      "score": 0.0
-    },
-    {
-      "layer": 14,
-      "token_position": 9,
-      "score": 0.14873417721518986
-    },
-    {
-      "layer": 14,
-      "token_position": 10,
-      "score": 0.055379746835443035
-    },
-    {
-      "layer": 14,
-      "token_position": 11,
-      "score": 0.04588607594936709
-    },
-    {
-      "layer": 14,
-      "token_position": 12,
-      "score": 0.0490506329113924
-    },
-    {
-      "layer": 14,
-      "token_position": 13,
-      "score": 0.09968354430379747
-    },
-    {
-      "layer": 15,
-      "token_position": 0,
-      "score": 0.0
-    },
-    {
-      "layer": 15,
-      "token_position": 1,
-      "score": 0.0
-    },
-    {
-      "layer": 15,
-      "token_position": 2,
-      "score": 0.0
-    },
-    {
-      "layer": 15,
-      "token_position": 3,
-      "score": 0.0
-    },
-    {
-      "layer": 15,
-      "token_position": 4,
-      "score": 0.0
-    },
-    {
-      "layer": 15,
-      "token_position": 5,
-      "score": 0.0
-    },
-    {
-      "layer": 15,
-      "token_position": 6,
-      "score": 0.0
-    },
-    {
-      "layer": 15,
-      "token_position": 7,
-      "score": 0.0
-    },
-    {
-      "layer": 15,
-      "token_position": 8,
-      "score": 0.0
-    },
-    {
-      "layer": 15,
-      "token_position": 9,
-      "score": 0.2721518987341772
-    },
-    {
-      "layer": 15,
-      "token_position": 10,
-      "score": 0.06329113924050633
-    },
-    {
-      "layer": 15,
-      "token_position": 11,
-      "score": 0.04746835443037975
-    },
-    {
-      "layer": 15,
+      "layer": 0,
       "token_position": 12,
       "score": 0.04430379746835443
     },
     {
-      "layer": 15,
+      "layer": 0,
       "token_position": 13,
-      "score": 0.14240506329113925
+      "score": 0.05063291139240506
     },
     {
-      "layer": 16,
+      "layer": 0,
+      "token_position": 14,
+      "score": 0.055379746835443035
+    },
+    {
+      "layer": 0,
+      "token_position": 15,
+      "score": 0.012658227848101266
+    },
+    {
+      "layer": 1,
       "token_position": 0,
       "score": 0.0
     },
     {
-      "layer": 16,
+      "layer": 1,
       "token_position": 1,
       "score": 0.0
     },
     {
-      "layer": 16,
+      "layer": 1,
       "token_position": 2,
       "score": 0.0
     },
     {
-      "layer": 16,
+      "layer": 1,
       "token_position": 3,
       "score": 0.0
     },
     {
-      "layer": 16,
+      "layer": 1,
       "token_position": 4,
       "score": 0.0
     },
     {
-      "layer": 16,
+      "layer": 1,
       "token_position": 5,
       "score": 0.0
     },
     {
-      "layer": 16,
+      "layer": 1,
       "token_position": 6,
       "score": 0.0
     },
     {
-      "layer": 16,
+      "layer": 1,
       "token_position": 7,
       "score": 0.0
     },
     {
-      "layer": 16,
+      "layer": 1,
       "token_position": 8,
       "score": 0.0
     },
     {
-      "layer": 16,
+      "layer": 1,
       "token_position": 9,
-      "score": 0.15031645569620253
+      "score": 0.0
     },
     {
-      "layer": 16,
+      "layer": 1,
+      "token_position": 10,
+      "score": 0.09335443037974683
+    },
+    {
+      "layer": 1,
+      "token_position": 11,
+      "score": 0.07753164556962025
+    },
+    {
+      "layer": 1,
+      "token_position": 12,
+      "score": 0.055379746835443035
+    },
+    {
+      "layer": 1,
+      "token_position": 13,
+      "score": 0.061708860759493674
+    },
+    {
+      "layer": 1,
+      "token_position": 14,
+      "score": 0.0490506329113924
+    },
+    {
+      "layer": 1,
+      "token_position": 15,
+      "score": 0.023734177215189875
+    },
+    {
+      "layer": 2,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 2,
+      "token_position": 1,
+      "score": 0.0
+    },
+    {
+      "layer": 2,
+      "token_position": 2,
+      "score": 0.0
+    },
+    {
+      "layer": 2,
+      "token_position": 3,
+      "score": 0.0
+    },
+    {
+      "layer": 2,
+      "token_position": 4,
+      "score": 0.0
+    },
+    {
+      "layer": 2,
+      "token_position": 5,
+      "score": 0.0
+    },
+    {
+      "layer": 2,
+      "token_position": 6,
+      "score": 0.0
+    },
+    {
+      "layer": 2,
+      "token_position": 7,
+      "score": 0.0
+    },
+    {
+      "layer": 2,
+      "token_position": 8,
+      "score": 0.0
+    },
+    {
+      "layer": 2,
+      "token_position": 9,
+      "score": 0.0
+    },
+    {
+      "layer": 2,
+      "token_position": 10,
+      "score": 0.09651898734177215
+    },
+    {
+      "layer": 2,
+      "token_position": 11,
+      "score": 0.08227848101265822
+    },
+    {
+      "layer": 2,
+      "token_position": 12,
+      "score": 0.04272151898734177
+    },
+    {
+      "layer": 2,
+      "token_position": 13,
+      "score": 0.04588607594936709
+    },
+    {
+      "layer": 2,
+      "token_position": 14,
+      "score": 0.04746835443037975
+    },
+    {
+      "layer": 2,
+      "token_position": 15,
+      "score": 0.014240506329113924
+    },
+    {
+      "layer": 3,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 3,
+      "token_position": 1,
+      "score": 0.0
+    },
+    {
+      "layer": 3,
+      "token_position": 2,
+      "score": 0.0
+    },
+    {
+      "layer": 3,
+      "token_position": 3,
+      "score": 0.0
+    },
+    {
+      "layer": 3,
+      "token_position": 4,
+      "score": 0.0
+    },
+    {
+      "layer": 3,
+      "token_position": 5,
+      "score": 0.0
+    },
+    {
+      "layer": 3,
+      "token_position": 6,
+      "score": 0.0
+    },
+    {
+      "layer": 3,
+      "token_position": 7,
+      "score": 0.0
+    },
+    {
+      "layer": 3,
+      "token_position": 8,
+      "score": 0.0
+    },
+    {
+      "layer": 3,
+      "token_position": 9,
+      "score": 0.0
+    },
+    {
+      "layer": 3,
+      "token_position": 10,
+      "score": 0.10917721518987342
+    },
+    {
+      "layer": 3,
+      "token_position": 11,
+      "score": 0.08227848101265822
+    },
+    {
+      "layer": 3,
+      "token_position": 12,
+      "score": 0.04430379746835443
+    },
+    {
+      "layer": 3,
+      "token_position": 13,
+      "score": 0.05221518987341772
+    },
+    {
+      "layer": 3,
+      "token_position": 14,
+      "score": 0.04588607594936709
+    },
+    {
+      "layer": 3,
+      "token_position": 15,
+      "score": 0.023734177215189875
+    },
+    {
+      "layer": 4,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 4,
+      "token_position": 1,
+      "score": 0.0
+    },
+    {
+      "layer": 4,
+      "token_position": 2,
+      "score": 0.0
+    },
+    {
+      "layer": 4,
+      "token_position": 3,
+      "score": 0.0
+    },
+    {
+      "layer": 4,
+      "token_position": 4,
+      "score": 0.0
+    },
+    {
+      "layer": 4,
+      "token_position": 5,
+      "score": 0.0
+    },
+    {
+      "layer": 4,
+      "token_position": 6,
+      "score": 0.0
+    },
+    {
+      "layer": 4,
+      "token_position": 7,
+      "score": 0.0
+    },
+    {
+      "layer": 4,
+      "token_position": 8,
+      "score": 0.0
+    },
+    {
+      "layer": 4,
+      "token_position": 9,
+      "score": 0.0
+    },
+    {
+      "layer": 4,
+      "token_position": 10,
+      "score": 0.08544303797468354
+    },
+    {
+      "layer": 4,
+      "token_position": 11,
+      "score": 0.07911392405063292
+    },
+    {
+      "layer": 4,
+      "token_position": 12,
+      "score": 0.05379746835443038
+    },
+    {
+      "layer": 4,
+      "token_position": 13,
+      "score": 0.0490506329113924
+    },
+    {
+      "layer": 4,
+      "token_position": 14,
+      "score": 0.056962025316455694
+    },
+    {
+      "layer": 4,
+      "token_position": 15,
+      "score": 0.023734177215189875
+    },
+    {
+      "layer": 5,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 5,
+      "token_position": 1,
+      "score": 0.0
+    },
+    {
+      "layer": 5,
+      "token_position": 2,
+      "score": 0.0
+    },
+    {
+      "layer": 5,
+      "token_position": 3,
+      "score": 0.0
+    },
+    {
+      "layer": 5,
+      "token_position": 4,
+      "score": 0.0
+    },
+    {
+      "layer": 5,
+      "token_position": 5,
+      "score": 0.0
+    },
+    {
+      "layer": 5,
+      "token_position": 6,
+      "score": 0.0
+    },
+    {
+      "layer": 5,
+      "token_position": 7,
+      "score": 0.0
+    },
+    {
+      "layer": 5,
+      "token_position": 8,
+      "score": 0.0
+    },
+    {
+      "layer": 5,
+      "token_position": 9,
+      "score": 0.0
+    },
+    {
+      "layer": 5,
+      "token_position": 10,
+      "score": 0.06329113924050633
+    },
+    {
+      "layer": 5,
+      "token_position": 11,
+      "score": 0.07911392405063292
+    },
+    {
+      "layer": 5,
+      "token_position": 12,
+      "score": 0.060126582278481014
+    },
+    {
+      "layer": 5,
+      "token_position": 13,
+      "score": 0.05221518987341772
+    },
+    {
+      "layer": 5,
+      "token_position": 14,
+      "score": 0.04272151898734177
+    },
+    {
+      "layer": 5,
+      "token_position": 15,
+      "score": 0.012658227848101266
+    },
+    {
+      "layer": 6,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 6,
+      "token_position": 1,
+      "score": 0.0
+    },
+    {
+      "layer": 6,
+      "token_position": 2,
+      "score": 0.0
+    },
+    {
+      "layer": 6,
+      "token_position": 3,
+      "score": 0.0
+    },
+    {
+      "layer": 6,
+      "token_position": 4,
+      "score": 0.0
+    },
+    {
+      "layer": 6,
+      "token_position": 5,
+      "score": 0.0
+    },
+    {
+      "layer": 6,
+      "token_position": 6,
+      "score": 0.0
+    },
+    {
+      "layer": 6,
+      "token_position": 7,
+      "score": 0.0
+    },
+    {
+      "layer": 6,
+      "token_position": 8,
+      "score": 0.0
+    },
+    {
+      "layer": 6,
+      "token_position": 9,
+      "score": 0.0
+    },
+    {
+      "layer": 6,
       "token_position": 10,
       "score": 0.07911392405063292
     },
     {
-      "layer": 16,
+      "layer": 6,
       "token_position": 11,
-      "score": 0.05221518987341772
+      "score": 0.08544303797468354
     },
     {
-      "layer": 16,
+      "layer": 6,
       "token_position": 12,
-      "score": 0.04430379746835443
+      "score": 0.055379746835443035
     },
     {
-      "layer": 16,
+      "layer": 6,
       "token_position": 13,
-      "score": 0.19462025316455697
+      "score": 0.0490506329113924
     },
     {
-      "layer": 17,
+      "layer": 6,
+      "token_position": 14,
+      "score": 0.056962025316455694
+    },
+    {
+      "layer": 6,
+      "token_position": 15,
+      "score": 0.02531645569620253
+    },
+    {
+      "layer": 7,
       "token_position": 0,
       "score": 0.0
     },
     {
-      "layer": 17,
+      "layer": 7,
       "token_position": 1,
       "score": 0.0
     },
     {
-      "layer": 17,
+      "layer": 7,
       "token_position": 2,
       "score": 0.0
     },
     {
-      "layer": 17,
+      "layer": 7,
       "token_position": 3,
       "score": 0.0
     },
     {
-      "layer": 17,
+      "layer": 7,
       "token_position": 4,
       "score": 0.0
     },
     {
-      "layer": 17,
+      "layer": 7,
       "token_position": 5,
       "score": 0.0
     },
     {
-      "layer": 17,
+      "layer": 7,
       "token_position": 6,
       "score": 0.0
     },
     {
-      "layer": 17,
+      "layer": 7,
       "token_position": 7,
       "score": 0.0
     },
     {
-      "layer": 17,
+      "layer": 7,
       "token_position": 8,
       "score": 0.0
     },
     {
-      "layer": 17,
+      "layer": 7,
       "token_position": 9,
-      "score": 0.17246835443037975
+      "score": 0.0
     },
     {
-      "layer": 17,
+      "layer": 7,
       "token_position": 10,
+      "score": 0.11550632911392406
+    },
+    {
+      "layer": 7,
+      "token_position": 11,
+      "score": 0.08860759493670886
+    },
+    {
+      "layer": 7,
+      "token_position": 12,
+      "score": 0.055379746835443035
+    },
+    {
+      "layer": 7,
+      "token_position": 13,
+      "score": 0.055379746835443035
+    },
+    {
+      "layer": 7,
+      "token_position": 14,
+      "score": 0.07120253164556962
+    },
+    {
+      "layer": 7,
+      "token_position": 15,
+      "score": 0.0189873417721519
+    },
+    {
+      "layer": 8,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 8,
+      "token_position": 1,
+      "score": 0.0
+    },
+    {
+      "layer": 8,
+      "token_position": 2,
+      "score": 0.0
+    },
+    {
+      "layer": 8,
+      "token_position": 3,
+      "score": 0.0
+    },
+    {
+      "layer": 8,
+      "token_position": 4,
+      "score": 0.0
+    },
+    {
+      "layer": 8,
+      "token_position": 5,
+      "score": 0.0
+    },
+    {
+      "layer": 8,
+      "token_position": 6,
+      "score": 0.0
+    },
+    {
+      "layer": 8,
+      "token_position": 7,
+      "score": 0.0
+    },
+    {
+      "layer": 8,
+      "token_position": 8,
+      "score": 0.0
+    },
+    {
+      "layer": 8,
+      "token_position": 9,
+      "score": 0.0
+    },
+    {
+      "layer": 8,
+      "token_position": 10,
+      "score": 0.11867088607594936
+    },
+    {
+      "layer": 8,
+      "token_position": 11,
+      "score": 0.09651898734177215
+    },
+    {
+      "layer": 8,
+      "token_position": 12,
+      "score": 0.06329113924050633
+    },
+    {
+      "layer": 8,
+      "token_position": 13,
+      "score": 0.055379746835443035
+    },
+    {
+      "layer": 8,
+      "token_position": 14,
+      "score": 0.06329113924050633
+    },
+    {
+      "layer": 8,
+      "token_position": 15,
+      "score": 0.03164556962025317
+    },
+    {
+      "layer": 9,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 9,
+      "token_position": 1,
+      "score": 0.0
+    },
+    {
+      "layer": 9,
+      "token_position": 2,
+      "score": 0.0
+    },
+    {
+      "layer": 9,
+      "token_position": 3,
+      "score": 0.0
+    },
+    {
+      "layer": 9,
+      "token_position": 4,
+      "score": 0.0
+    },
+    {
+      "layer": 9,
+      "token_position": 5,
+      "score": 0.0
+    },
+    {
+      "layer": 9,
+      "token_position": 6,
+      "score": 0.0
+    },
+    {
+      "layer": 9,
+      "token_position": 7,
+      "score": 0.0
+    },
+    {
+      "layer": 9,
+      "token_position": 8,
+      "score": 0.0
+    },
+    {
+      "layer": 9,
+      "token_position": 9,
+      "score": 0.0
+    },
+    {
+      "layer": 9,
+      "token_position": 10,
+      "score": 0.13132911392405064
+    },
+    {
+      "layer": 9,
+      "token_position": 11,
+      "score": 0.09651898734177215
+    },
+    {
+      "layer": 9,
+      "token_position": 12,
+      "score": 0.05379746835443038
+    },
+    {
+      "layer": 9,
+      "token_position": 13,
       "score": 0.0680379746835443
     },
     {
-      "layer": 17,
-      "token_position": 11,
-      "score": 0.04430379746835443
+      "layer": 9,
+      "token_position": 14,
+      "score": 0.056962025316455694
     },
     {
-      "layer": 17,
-      "token_position": 12,
-      "score": 0.0379746835443038
+      "layer": 9,
+      "token_position": 15,
+      "score": 0.015822784810126583
     },
     {
-      "layer": 17,
-      "token_position": 13,
-      "score": 0.3338607594936709
-    },
-    {
-      "layer": 18,
+      "layer": 10,
       "token_position": 0,
       "score": 0.0
     },
     {
-      "layer": 18,
+      "layer": 10,
       "token_position": 1,
       "score": 0.0
     },
     {
-      "layer": 18,
+      "layer": 10,
       "token_position": 2,
       "score": 0.0
     },
     {
-      "layer": 18,
+      "layer": 10,
       "token_position": 3,
       "score": 0.0
     },
     {
-      "layer": 18,
+      "layer": 10,
       "token_position": 4,
       "score": 0.0
     },
     {
-      "layer": 18,
+      "layer": 10,
       "token_position": 5,
       "score": 0.0
     },
     {
-      "layer": 18,
+      "layer": 10,
       "token_position": 6,
       "score": 0.0
     },
     {
-      "layer": 18,
+      "layer": 10,
       "token_position": 7,
       "score": 0.0
     },
     {
-      "layer": 18,
+      "layer": 10,
       "token_position": 8,
       "score": 0.0
     },
     {
-      "layer": 18,
+      "layer": 10,
       "token_position": 9,
-      "score": 0.11234177215189874
+      "score": 0.0
     },
     {
-      "layer": 18,
+      "layer": 10,
       "token_position": 10,
-      "score": 0.04113924050632911
+      "score": 0.14715189873417722
     },
     {
-      "layer": 18,
+      "layer": 10,
       "token_position": 11,
-      "score": 0.03955696202531646
+      "score": 0.13449367088607594
     },
     {
-      "layer": 18,
+      "layer": 10,
       "token_position": 12,
-      "score": 0.05063291139240506
+      "score": 0.05221518987341772
     },
     {
-      "layer": 18,
+      "layer": 10,
       "token_position": 13,
-      "score": 0.35917721518987344
+      "score": 0.05379746835443038
     },
     {
-      "layer": 19,
+      "layer": 10,
+      "token_position": 14,
+      "score": 0.06487341772151899
+    },
+    {
+      "layer": 10,
+      "token_position": 15,
+      "score": 0.023734177215189875
+    },
+    {
+      "layer": 11,
       "token_position": 0,
       "score": 0.0
     },
     {
-      "layer": 19,
+      "layer": 11,
       "token_position": 1,
       "score": 0.0
     },
     {
-      "layer": 19,
+      "layer": 11,
       "token_position": 2,
       "score": 0.0
     },
     {
-      "layer": 19,
+      "layer": 11,
       "token_position": 3,
       "score": 0.0
     },
     {
-      "layer": 19,
+      "layer": 11,
       "token_position": 4,
       "score": 0.0
     },
     {
-      "layer": 19,
+      "layer": 11,
       "token_position": 5,
       "score": 0.0
     },
     {
-      "layer": 19,
+      "layer": 11,
       "token_position": 6,
       "score": 0.0
     },
     {
-      "layer": 19,
+      "layer": 11,
       "token_position": 7,
       "score": 0.0
     },
     {
-      "layer": 19,
+      "layer": 11,
       "token_position": 8,
       "score": 0.0
     },
     {
-      "layer": 19,
+      "layer": 11,
       "token_position": 9,
+      "score": 0.0
+    },
+    {
+      "layer": 11,
+      "token_position": 10,
+      "score": 0.15981012658227847
+    },
+    {
+      "layer": 11,
+      "token_position": 11,
       "score": 0.125
     },
     {
+      "layer": 11,
+      "token_position": 12,
+      "score": 0.058544303797468354
+    },
+    {
+      "layer": 11,
+      "token_position": 13,
+      "score": 0.058544303797468354
+    },
+    {
+      "layer": 11,
+      "token_position": 14,
+      "score": 0.07120253164556962
+    },
+    {
+      "layer": 11,
+      "token_position": 15,
+      "score": 0.015822784810126583
+    },
+    {
+      "layer": 12,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 12,
+      "token_position": 1,
+      "score": 0.0
+    },
+    {
+      "layer": 12,
+      "token_position": 2,
+      "score": 0.0
+    },
+    {
+      "layer": 12,
+      "token_position": 3,
+      "score": 0.0
+    },
+    {
+      "layer": 12,
+      "token_position": 4,
+      "score": 0.0
+    },
+    {
+      "layer": 12,
+      "token_position": 5,
+      "score": 0.0
+    },
+    {
+      "layer": 12,
+      "token_position": 6,
+      "score": 0.0
+    },
+    {
+      "layer": 12,
+      "token_position": 7,
+      "score": 0.0
+    },
+    {
+      "layer": 12,
+      "token_position": 8,
+      "score": 0.0
+    },
+    {
+      "layer": 12,
+      "token_position": 9,
+      "score": 0.0
+    },
+    {
+      "layer": 12,
+      "token_position": 10,
+      "score": 0.11234177215189874
+    },
+    {
+      "layer": 12,
+      "token_position": 11,
+      "score": 0.11550632911392406
+    },
+    {
+      "layer": 12,
+      "token_position": 12,
+      "score": 0.060126582278481014
+    },
+    {
+      "layer": 12,
+      "token_position": 13,
+      "score": 0.055379746835443035
+    },
+    {
+      "layer": 12,
+      "token_position": 14,
+      "score": 0.06962025316455696
+    },
+    {
+      "layer": 12,
+      "token_position": 15,
+      "score": 0.020569620253164556
+    },
+    {
+      "layer": 13,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 13,
+      "token_position": 1,
+      "score": 0.0
+    },
+    {
+      "layer": 13,
+      "token_position": 2,
+      "score": 0.0
+    },
+    {
+      "layer": 13,
+      "token_position": 3,
+      "score": 0.0
+    },
+    {
+      "layer": 13,
+      "token_position": 4,
+      "score": 0.0
+    },
+    {
+      "layer": 13,
+      "token_position": 5,
+      "score": 0.0
+    },
+    {
+      "layer": 13,
+      "token_position": 6,
+      "score": 0.0
+    },
+    {
+      "layer": 13,
+      "token_position": 7,
+      "score": 0.0
+    },
+    {
+      "layer": 13,
+      "token_position": 8,
+      "score": 0.0
+    },
+    {
+      "layer": 13,
+      "token_position": 9,
+      "score": 0.0
+    },
+    {
+      "layer": 13,
+      "token_position": 10,
+      "score": 0.22468354430379747
+    },
+    {
+      "layer": 13,
+      "token_position": 11,
+      "score": 0.125
+    },
+    {
+      "layer": 13,
+      "token_position": 12,
+      "score": 0.06329113924050633
+    },
+    {
+      "layer": 13,
+      "token_position": 13,
+      "score": 0.055379746835443035
+    },
+    {
+      "layer": 13,
+      "token_position": 14,
+      "score": 0.08860759493670886
+    },
+    {
+      "layer": 13,
+      "token_position": 15,
+      "score": 0.030063291139240507
+    },
+    {
+      "layer": 14,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 14,
+      "token_position": 1,
+      "score": 0.0
+    },
+    {
+      "layer": 14,
+      "token_position": 2,
+      "score": 0.0
+    },
+    {
+      "layer": 14,
+      "token_position": 3,
+      "score": 0.0
+    },
+    {
+      "layer": 14,
+      "token_position": 4,
+      "score": 0.0
+    },
+    {
+      "layer": 14,
+      "token_position": 5,
+      "score": 0.0
+    },
+    {
+      "layer": 14,
+      "token_position": 6,
+      "score": 0.0
+    },
+    {
+      "layer": 14,
+      "token_position": 7,
+      "score": 0.0
+    },
+    {
+      "layer": 14,
+      "token_position": 8,
+      "score": 0.0
+    },
+    {
+      "layer": 14,
+      "token_position": 9,
+      "score": 0.0
+    },
+    {
+      "layer": 14,
+      "token_position": 10,
+      "score": 0.10126582278481013
+    },
+    {
+      "layer": 14,
+      "token_position": 11,
+      "score": 0.08386075949367089
+    },
+    {
+      "layer": 14,
+      "token_position": 12,
+      "score": 0.0490506329113924
+    },
+    {
+      "layer": 14,
+      "token_position": 13,
+      "score": 0.05063291139240506
+    },
+    {
+      "layer": 14,
+      "token_position": 14,
+      "score": 0.0759493670886076
+    },
+    {
+      "layer": 14,
+      "token_position": 15,
+      "score": 0.0379746835443038
+    },
+    {
+      "layer": 15,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 15,
+      "token_position": 1,
+      "score": 0.0
+    },
+    {
+      "layer": 15,
+      "token_position": 2,
+      "score": 0.0
+    },
+    {
+      "layer": 15,
+      "token_position": 3,
+      "score": 0.0
+    },
+    {
+      "layer": 15,
+      "token_position": 4,
+      "score": 0.0
+    },
+    {
+      "layer": 15,
+      "token_position": 5,
+      "score": 0.0
+    },
+    {
+      "layer": 15,
+      "token_position": 6,
+      "score": 0.0
+    },
+    {
+      "layer": 15,
+      "token_position": 7,
+      "score": 0.0
+    },
+    {
+      "layer": 15,
+      "token_position": 8,
+      "score": 0.0
+    },
+    {
+      "layer": 15,
+      "token_position": 9,
+      "score": 0.0
+    },
+    {
+      "layer": 15,
+      "token_position": 10,
+      "score": 0.18354430379746836
+    },
+    {
+      "layer": 15,
+      "token_position": 11,
+      "score": 0.13132911392405064
+    },
+    {
+      "layer": 15,
+      "token_position": 12,
+      "score": 0.05379746835443038
+    },
+    {
+      "layer": 15,
+      "token_position": 13,
+      "score": 0.04430379746835443
+    },
+    {
+      "layer": 15,
+      "token_position": 14,
+      "score": 0.08227848101265822
+    },
+    {
+      "layer": 15,
+      "token_position": 15,
+      "score": 0.07436708860759493
+    },
+    {
+      "layer": 16,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 16,
+      "token_position": 1,
+      "score": 0.0
+    },
+    {
+      "layer": 16,
+      "token_position": 2,
+      "score": 0.0
+    },
+    {
+      "layer": 16,
+      "token_position": 3,
+      "score": 0.0
+    },
+    {
+      "layer": 16,
+      "token_position": 4,
+      "score": 0.0
+    },
+    {
+      "layer": 16,
+      "token_position": 5,
+      "score": 0.0
+    },
+    {
+      "layer": 16,
+      "token_position": 6,
+      "score": 0.0
+    },
+    {
+      "layer": 16,
+      "token_position": 7,
+      "score": 0.0
+    },
+    {
+      "layer": 16,
+      "token_position": 8,
+      "score": 0.0
+    },
+    {
+      "layer": 16,
+      "token_position": 9,
+      "score": 0.0
+    },
+    {
+      "layer": 16,
+      "token_position": 10,
+      "score": 0.08069620253164557
+    },
+    {
+      "layer": 16,
+      "token_position": 11,
+      "score": 0.12341772151898735
+    },
+    {
+      "layer": 16,
+      "token_position": 12,
+      "score": 0.061708860759493674
+    },
+    {
+      "layer": 16,
+      "token_position": 13,
+      "score": 0.04430379746835443
+    },
+    {
+      "layer": 16,
+      "token_position": 14,
+      "score": 0.15822784810126583
+    },
+    {
+      "layer": 16,
+      "token_position": 15,
+      "score": 0.05221518987341772
+    },
+    {
+      "layer": 17,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 17,
+      "token_position": 1,
+      "score": 0.0
+    },
+    {
+      "layer": 17,
+      "token_position": 2,
+      "score": 0.0
+    },
+    {
+      "layer": 17,
+      "token_position": 3,
+      "score": 0.0
+    },
+    {
+      "layer": 17,
+      "token_position": 4,
+      "score": 0.0
+    },
+    {
+      "layer": 17,
+      "token_position": 5,
+      "score": 0.0
+    },
+    {
+      "layer": 17,
+      "token_position": 6,
+      "score": 0.0
+    },
+    {
+      "layer": 17,
+      "token_position": 7,
+      "score": 0.0
+    },
+    {
+      "layer": 17,
+      "token_position": 8,
+      "score": 0.0
+    },
+    {
+      "layer": 17,
+      "token_position": 9,
+      "score": 0.0
+    },
+    {
+      "layer": 17,
+      "token_position": 10,
+      "score": 0.11708860759493671
+    },
+    {
+      "layer": 17,
+      "token_position": 11,
+      "score": 0.10443037974683544
+    },
+    {
+      "layer": 17,
+      "token_position": 12,
+      "score": 0.0490506329113924
+    },
+    {
+      "layer": 17,
+      "token_position": 13,
+      "score": 0.04113924050632911
+    },
+    {
+      "layer": 17,
+      "token_position": 14,
+      "score": 0.19145569620253164
+    },
+    {
+      "layer": 17,
+      "token_position": 15,
+      "score": 0.15348101265822786
+    },
+    {
+      "layer": 18,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 18,
+      "token_position": 1,
+      "score": 0.0
+    },
+    {
+      "layer": 18,
+      "token_position": 2,
+      "score": 0.0
+    },
+    {
+      "layer": 18,
+      "token_position": 3,
+      "score": 0.0
+    },
+    {
+      "layer": 18,
+      "token_position": 4,
+      "score": 0.0
+    },
+    {
+      "layer": 18,
+      "token_position": 5,
+      "score": 0.0
+    },
+    {
+      "layer": 18,
+      "token_position": 6,
+      "score": 0.0
+    },
+    {
+      "layer": 18,
+      "token_position": 7,
+      "score": 0.0
+    },
+    {
+      "layer": 18,
+      "token_position": 8,
+      "score": 0.0
+    },
+    {
+      "layer": 18,
+      "token_position": 9,
+      "score": 0.0
+    },
+    {
+      "layer": 18,
+      "token_position": 10,
+      "score": 0.07753164556962025
+    },
+    {
+      "layer": 18,
+      "token_position": 11,
+      "score": 0.058544303797468354
+    },
+    {
+      "layer": 18,
+      "token_position": 12,
+      "score": 0.04588607594936709
+    },
+    {
+      "layer": 18,
+      "token_position": 13,
+      "score": 0.04272151898734177
+    },
+    {
+      "layer": 18,
+      "token_position": 14,
+      "score": 0.24050632911392406
+    },
+    {
+      "layer": 18,
+      "token_position": 15,
+      "score": 0.13765822784810128
+    },
+    {
+      "layer": 19,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 19,
+      "token_position": 1,
+      "score": 0.0
+    },
+    {
+      "layer": 19,
+      "token_position": 2,
+      "score": 0.0
+    },
+    {
+      "layer": 19,
+      "token_position": 3,
+      "score": 0.0
+    },
+    {
+      "layer": 19,
+      "token_position": 4,
+      "score": 0.0
+    },
+    {
+      "layer": 19,
+      "token_position": 5,
+      "score": 0.0
+    },
+    {
+      "layer": 19,
+      "token_position": 6,
+      "score": 0.0
+    },
+    {
+      "layer": 19,
+      "token_position": 7,
+      "score": 0.0
+    },
+    {
+      "layer": 19,
+      "token_position": 8,
+      "score": 0.0
+    },
+    {
+      "layer": 19,
+      "token_position": 9,
+      "score": 0.0
+    },
+    {
       "layer": 19,
       "token_position": 10,
+      "score": 0.08702531645569621
+    },
+    {
+      "layer": 19,
+      "token_position": 11,
+      "score": 0.07120253164556962
+    },
+    {
+      "layer": 19,
+      "token_position": 12,
       "score": 0.04746835443037975
     },
     {
       "layer": 19,
-      "token_position": 11,
-      "score": 0.04272151898734177
-    },
-    {
-      "layer": 19,
-      "token_position": 12,
+      "token_position": 13,
       "score": 0.04113924050632911
     },
     {
       "layer": 19,
-      "token_position": 13,
-      "score": 0.14082278481012658
+      "token_position": 14,
+      "score": 0.08860759493670886
+    },
+    {
+      "layer": 19,
+      "token_position": 15,
+      "score": 0.061708860759493674
     },
     {
       "layer": 20,
@@ -1479,27 +1695,37 @@
     {
       "layer": 20,
       "token_position": 9,
-      "score": 0.15348101265822786
+      "score": 0.0
     },
     {
       "layer": 20,
       "token_position": 10,
-      "score": 0.04588607594936709
+      "score": 0.08860759493670886
     },
     {
       "layer": 20,
       "token_position": 11,
-      "score": 0.03639240506329114
+      "score": 0.09651898734177215
     },
     {
       "layer": 20,
       "token_position": 12,
-      "score": 0.04113924050632911
+      "score": 0.0379746835443038
     },
     {
       "layer": 20,
       "token_position": 13,
-      "score": 0.2721518987341772
+      "score": 0.0379746835443038
+    },
+    {
+      "layer": 20,
+      "token_position": 14,
+      "score": 0.19462025316455697
+    },
+    {
+      "layer": 20,
+      "token_position": 15,
+      "score": 0.09335443037974683
     },
     {
       "layer": 21,
@@ -1549,227 +1775,257 @@
     {
       "layer": 21,
       "token_position": 9,
-      "score": 0.1060126582278481
+      "score": 0.0
     },
     {
       "layer": 21,
       "token_position": 10,
-      "score": 0.04272151898734177
+      "score": 0.07278481012658228
     },
     {
       "layer": 21,
+      "token_position": 11,
+      "score": 0.06645569620253164
+    },
+    {
+      "layer": 21,
+      "token_position": 12,
+      "score": 0.02531645569620253
+    },
+    {
+      "layer": 21,
+      "token_position": 13,
+      "score": 0.0379746835443038
+    },
+    {
+      "layer": 21,
+      "token_position": 14,
+      "score": 0.10443037974683544
+    },
+    {
+      "layer": 21,
+      "token_position": 15,
+      "score": 0.0490506329113924
+    },
+    {
+      "layer": 22,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 22,
+      "token_position": 1,
+      "score": 0.0
+    },
+    {
+      "layer": 22,
+      "token_position": 2,
+      "score": 0.0
+    },
+    {
+      "layer": 22,
+      "token_position": 3,
+      "score": 0.0
+    },
+    {
+      "layer": 22,
+      "token_position": 4,
+      "score": 0.0
+    },
+    {
+      "layer": 22,
+      "token_position": 5,
+      "score": 0.0
+    },
+    {
+      "layer": 22,
+      "token_position": 6,
+      "score": 0.0
+    },
+    {
+      "layer": 22,
+      "token_position": 7,
+      "score": 0.0
+    },
+    {
+      "layer": 22,
+      "token_position": 8,
+      "score": 0.0
+    },
+    {
+      "layer": 22,
+      "token_position": 9,
+      "score": 0.0
+    },
+    {
+      "layer": 22,
+      "token_position": 10,
+      "score": 0.05221518987341772
+    },
+    {
+      "layer": 22,
+      "token_position": 11,
+      "score": 0.0680379746835443
+    },
+    {
+      "layer": 22,
+      "token_position": 12,
+      "score": 0.023734177215189875
+    },
+    {
+      "layer": 22,
+      "token_position": 13,
+      "score": 0.02531645569620253
+    },
+    {
+      "layer": 22,
+      "token_position": 14,
+      "score": 0.18037974683544303
+    },
+    {
+      "layer": 22,
+      "token_position": 15,
+      "score": 0.0949367088607595
+    },
+    {
+      "layer": 23,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 23,
+      "token_position": 1,
+      "score": 0.0
+    },
+    {
+      "layer": 23,
+      "token_position": 2,
+      "score": 0.0
+    },
+    {
+      "layer": 23,
+      "token_position": 3,
+      "score": 0.0
+    },
+    {
+      "layer": 23,
+      "token_position": 4,
+      "score": 0.0
+    },
+    {
+      "layer": 23,
+      "token_position": 5,
+      "score": 0.0
+    },
+    {
+      "layer": 23,
+      "token_position": 6,
+      "score": 0.0
+    },
+    {
+      "layer": 23,
+      "token_position": 7,
+      "score": 0.0
+    },
+    {
+      "layer": 23,
+      "token_position": 8,
+      "score": 0.0
+    },
+    {
+      "layer": 23,
+      "token_position": 9,
+      "score": 0.0
+    },
+    {
+      "layer": 23,
+      "token_position": 10,
+      "score": 0.020569620253164556
+    },
+    {
+      "layer": 23,
       "token_position": 11,
       "score": 0.03481012658227848
     },
     {
-      "layer": 21,
+      "layer": 23,
       "token_position": 12,
-      "score": 0.028481012658227847
+      "score": 0.02689873417721519
     },
     {
-      "layer": 21,
+      "layer": 23,
       "token_position": 13,
-      "score": 0.1439873417721519
+      "score": 0.022151898734177215
     },
     {
-      "layer": 22,
+      "layer": 23,
+      "token_position": 14,
+      "score": 0.16772151898734178
+    },
+    {
+      "layer": 23,
+      "token_position": 15,
+      "score": 0.058544303797468354
+    },
+    {
+      "layer": 24,
       "token_position": 0,
       "score": 0.0
     },
     {
-      "layer": 22,
+      "layer": 24,
       "token_position": 1,
       "score": 0.0
     },
     {
-      "layer": 22,
+      "layer": 24,
       "token_position": 2,
       "score": 0.0
     },
     {
-      "layer": 22,
+      "layer": 24,
       "token_position": 3,
       "score": 0.0
     },
     {
-      "layer": 22,
+      "layer": 24,
       "token_position": 4,
       "score": 0.0
     },
     {
-      "layer": 22,
+      "layer": 24,
       "token_position": 5,
       "score": 0.0
     },
     {
-      "layer": 22,
+      "layer": 24,
       "token_position": 6,
       "score": 0.0
     },
     {
-      "layer": 22,
+      "layer": 24,
       "token_position": 7,
       "score": 0.0
     },
     {
-      "layer": 22,
+      "layer": 24,
       "token_position": 8,
       "score": 0.0
     },
     {
-      "layer": 22,
+      "layer": 24,
       "token_position": 9,
-      "score": 0.0759493670886076
+      "score": 0.0
     },
     {
-      "layer": 22,
+      "layer": 24,
       "token_position": 10,
-      "score": 0.056962025316455694
+      "score": 0.015822784810126583
     },
     {
-      "layer": 22,
+      "layer": 24,
       "token_position": 11,
-      "score": 0.0189873417721519
-    },
-    {
-      "layer": 22,
-      "token_position": 12,
-      "score": 0.02531645569620253
-    },
-    {
-      "layer": 22,
-      "token_position": 13,
-      "score": 0.2674050632911392
-    },
-    {
-      "layer": 23,
-      "token_position": 0,
-      "score": 0.0
-    },
-    {
-      "layer": 23,
-      "token_position": 1,
-      "score": 0.0
-    },
-    {
-      "layer": 23,
-      "token_position": 2,
-      "score": 0.0
-    },
-    {
-      "layer": 23,
-      "token_position": 3,
-      "score": 0.0
-    },
-    {
-      "layer": 23,
-      "token_position": 4,
-      "score": 0.0
-    },
-    {
-      "layer": 23,
-      "token_position": 5,
-      "score": 0.0
-    },
-    {
-      "layer": 23,
-      "token_position": 6,
-      "score": 0.0
-    },
-    {
-      "layer": 23,
-      "token_position": 7,
-      "score": 0.0
-    },
-    {
-      "layer": 23,
-      "token_position": 8,
-      "score": 0.0
-    },
-    {
-      "layer": 23,
-      "token_position": 9,
       "score": 0.023734177215189875
-    },
-    {
-      "layer": 23,
-      "token_position": 10,
-      "score": 0.04113924050632911
-    },
-    {
-      "layer": 23,
-      "token_position": 11,
-      "score": 0.02531645569620253
-    },
-    {
-      "layer": 23,
-      "token_position": 12,
-      "score": 0.020569620253164556
-    },
-    {
-      "layer": 23,
-      "token_position": 13,
-      "score": 0.2199367088607595
-    },
-    {
-      "layer": 24,
-      "token_position": 0,
-      "score": 0.0
-    },
-    {
-      "layer": 24,
-      "token_position": 1,
-      "score": 0.0
-    },
-    {
-      "layer": 24,
-      "token_position": 2,
-      "score": 0.0
-    },
-    {
-      "layer": 24,
-      "token_position": 3,
-      "score": 0.0
-    },
-    {
-      "layer": 24,
-      "token_position": 4,
-      "score": 0.0
-    },
-    {
-      "layer": 24,
-      "token_position": 5,
-      "score": 0.0
-    },
-    {
-      "layer": 24,
-      "token_position": 6,
-      "score": 0.0
-    },
-    {
-      "layer": 24,
-      "token_position": 7,
-      "score": 0.0
-    },
-    {
-      "layer": 24,
-      "token_position": 8,
-      "score": 0.0
-    },
-    {
-      "layer": 24,
-      "token_position": 9,
-      "score": 0.020569620253164556
-    },
-    {
-      "layer": 24,
-      "token_position": 10,
-      "score": 0.023734177215189875
-    },
-    {
-      "layer": 24,
-      "token_position": 11,
-      "score": 0.014240506329113924
     },
     {
       "layer": 24,
@@ -1779,7 +2035,17 @@
     {
       "layer": 24,
       "token_position": 13,
-      "score": 0.2626582278481013
+      "score": 0.01740506329113924
+    },
+    {
+      "layer": 24,
+      "token_position": 14,
+      "score": 0.16930379746835442
+    },
+    {
+      "layer": 24,
+      "token_position": 15,
+      "score": 0.0949367088607595
     },
     {
       "layer": 25,
@@ -1849,7 +2115,17 @@
     {
       "layer": 25,
       "token_position": 13,
-      "score": 0.34810126582278483
+      "score": 0.0
+    },
+    {
+      "layer": 25,
+      "token_position": 14,
+      "score": 0.25949367088607594
+    },
+    {
+      "layer": 25,
+      "token_position": 15,
+      "score": 0.08860759493670886
     }
   ]
 }

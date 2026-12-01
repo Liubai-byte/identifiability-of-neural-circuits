@@ -48,7 +48,8 @@
       10,
       11,
       12,
-      13
+      13,
+      14
     ]
   },
   "prompts": [
@@ -58,7 +59,7 @@
       "corrupted": "后来，丁和沈去了咖啡馆。丁把书递给了",
       "answer_token": "丁",
       "incorrect_answer_token": "沈",
-      "answer_position": 13
+      "answer_position": 14
     },
     {
       "id": "ioi_0319",
@@ -66,7 +67,7 @@
       "corrupted": "当张和丁去了咖啡馆时，张把手机递给了",
       "answer_token": "张",
       "incorrect_answer_token": "丁",
-      "answer_position": 13
+      "answer_position": 14
     },
     {
       "id": "ioi_0011",
@@ -90,7 +91,7 @@
       "corrupted": "后来，程和唐去了博物馆。程把便条递给了",
       "answer_token": "程",
       "incorrect_answer_token": "唐",
-      "answer_position": 13
+      "answer_position": 14
     },
     {
       "id": "ioi_0399",
@@ -106,7 +107,7 @@
       "corrupted": "当卢和蔡去了咖啡馆时，卢把书递给了",
       "answer_token": "卢",
       "incorrect_answer_token": "蔡",
-      "answer_position": 13
+      "answer_position": 14
     },
     {
       "id": "ioi_0273",
@@ -122,7 +123,7 @@
       "corrupted": "后来，吕和罗去了公园。吕把便条递给了",
       "answer_token": "吕",
       "incorrect_answer_token": "罗",
-      "answer_position": 13
+      "answer_position": 14
     },
     {
       "id": "ioi_0023",
@@ -130,7 +131,7 @@
       "corrupted": "当韩和孙去了咖啡馆时，韩把手机递给了",
       "answer_token": "韩",
       "incorrect_answer_token": "孙",
-      "answer_position": 13
+      "answer_position": 14
     },
     {
       "id": "ioi_0218",
@@ -242,7 +243,7 @@
       "corrupted": "随后，卢和郑去了公园。卢把便条递给了",
       "answer_token": "卢",
       "incorrect_answer_token": "郑",
-      "answer_position": 13
+      "answer_position": 14
     },
     {
       "id": "ioi_0140",
@@ -282,7 +283,7 @@
       "corrupted": "随后，余和吴去了咖啡馆。余把书递给了",
       "answer_token": "余",
       "incorrect_answer_token": "吴",
-      "answer_position": 13
+      "answer_position": 14
     },
     {
       "id": "ioi_0408",
@@ -290,7 +291,7 @@
       "corrupted": "后来，蔡和郭去了咖啡馆。蔡把包递给了",
       "answer_token": "蔡",
       "incorrect_answer_token": "郭",
-      "answer_position": 13
+      "answer_position": 14
     },
     {
       "id": "ioi_0076",
@@ -330,7 +331,7 @@
       "corrupted": "随后，杜和何去了公园。杜把便条递给了",
       "answer_token": "杜",
       "incorrect_answer_token": "何",
-      "answer_position": 13
+      "answer_position": 14
     },
     {
       "id": "ioi_0294",
@@ -370,7 +371,7 @@
       "corrupted": "随后，谢和沈去了咖啡馆。谢把球递给了",
       "answer_token": "谢",
       "incorrect_answer_token": "沈",
-      "answer_position": 13
+      "answer_position": 14
     },
     {
       "id": "ioi_0276",
@@ -418,7 +419,7 @@
       "corrupted": "当邓和何去了博物馆时，邓把便条递给了",
       "answer_token": "邓",
       "incorrect_answer_token": "何",
-      "answer_position": 13
+      "answer_position": 14
     },
     {
       "id": "ioi_0278",
@@ -490,7 +491,7 @@
       "corrupted": "当沈和谢去了咖啡馆时，沈把手机递给了",
       "answer_token": "沈",
       "incorrect_answer_token": "谢",
-      "answer_position": 13
+      "answer_position": 14
     },
     {
       "id": "ioi_0007",
@@ -570,7 +571,7 @@
       "corrupted": "后来，曾和宋去了图书馆。曾把便条递给了",
       "answer_token": "曾",
       "incorrect_answer_token": "宋",
-      "answer_position": 13
+      "answer_position": 14
     },
     {
       "id": "ioi_0361",
@@ -594,7 +595,7 @@
       "corrupted": "随后，马和何去了公园。马把便条递给了",
       "answer_token": "马",
       "incorrect_answer_token": "何",
-      "answer_position": 13
+      "answer_position": 14
     },
     {
       "id": "ioi_0128",
@@ -626,7 +627,7 @@
       "corrupted": "随后，肖和邓去了咖啡馆。肖把饮料递给了",
       "answer_token": "肖",
       "incorrect_answer_token": "邓",
-      "answer_position": 13
+      "answer_position": 14
     },
     {
       "id": "ioi_0071",
@@ -634,7 +635,7 @@
       "corrupted": "随后，刘和卢去了咖啡馆。刘把包递给了",
       "answer_token": "刘",
       "incorrect_answer_token": "卢",
-      "answer_position": 13
+      "answer_position": 14
     },
     {
       "id": "ioi_0258",
