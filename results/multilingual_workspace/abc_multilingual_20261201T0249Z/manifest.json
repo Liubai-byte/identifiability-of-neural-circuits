@@ -1,0 +1,188 @@
+{
+  "mode": "evaluate_existing",
+  "config_sha256": "064608285ef4abb4d1ed455ac4209246fc459e498cb8d488810827a5fcc1631f",
+  "runner_sha256": "6956f332dfba04e3f37836fa4b148b94921918e5a248c0cdd9f8f5b79f93b483",
+  "evaluation_script_sha256": {
+    "evaluate_existing_multilingual.py": "1441ac2aa66de4c350c1b8090855058e8afdcbcb9516018d0c59bb7274d3769b",
+    "evaluate_method_b_mlp_end.py": "4229fde3988ca2688ea588545f8c55016fafd4de0c21459fb6795e7b21d2c7c7"
+  },
+  "input_dir": "/Users/super/Desktop/1903_project/artifacts/crosslingual",
+  "methods": [
+    "A",
+    "B",
+    "C"
+  ],
+  "conditions": [
+    "en",
+    "zh",
+    "zh_enname"
+  ],
+  "sources": {
+    "A/en": {
+      "scores": {
+        "path": "/Users/super/Desktop/1903_project/artifacts/crosslingual/run_en/scores_attribution_graph.json",
+        "sha256": "cc949a026901956590999d0ddad2a6a6a9386791440d836e896b607af7213729"
+      },
+      "task": {
+        "path": "/Users/super/Desktop/1903_project/src/identifiability/data/crosslingual/ab_v1/task_en.json",
+        "sha256": "a47926d3385511889cba2037a80e75e1c1a8f8ddcfe7e2c8ab052377863d1925"
+      },
+      "roles": {
+        "path": "/Users/super/Desktop/1903_project/src/identifiability/data/crosslingual/ab_v1/roles_en.json",
+        "sha256": "b4f3cc79de6313ed588f2888d7f706819abb2f6ad28ee621b48236b94b45bf90"
+      }
+    },
+    "A/zh": {
+      "scores": {
+        "path": "/Users/super/Desktop/1903_project/artifacts/crosslingual/run_zh/scores_attribution_graph.json",
+        "sha256": "3be5d913ecb30c50a0214a115f59c80464428e105b9676d6d56dc8ab43acd6c1"
+      },
+      "task": {
+        "path": "/Users/super/Desktop/1903_project/src/identifiability/data/crosslingual/ab_v1/task_zh.json",
+        "sha256": "ec882d16715f8e6a62bc6753b1c99e8eaefd6992ed3d41514fb3dbae7de7db2c"
+      },
+      "roles": {
+        "path": "/Users/super/Desktop/1903_project/src/identifiability/data/crosslingual/ab_v1/roles_zh.json",
+        "sha256": "e2752f058673093d60bb83769546d3f429319afac368f592cbd5a16903e44496"
+      }
+    },
+    "A/zh_enname": {
+      "scores": {
+        "path": "/Users/super/Desktop/1903_project/artifacts/crosslingual/run_zh_enname/scores_attribution_graph.json",
+        "sha256": "68803cb50383beb4707583afa31e79552de14ac1a45839e9384b9a57176175c3"
+      },
+      "task": {
+        "path": "/Users/super/Desktop/1903_project/src/identifiability/data/crosslingual/ab_v1/task_zh_enname.json",
+        "sha256": "3f01169ea79fceda07ff1b0a71bd7b36b47171a08b6a41fa93bf62b9a4112a76"
+      },
+      "roles": {
+        "path": "/Users/super/Desktop/1903_project/src/identifiability/data/crosslingual/ab_v1/roles_zh_enname.json",
+        "sha256": "da7df1e0a4bade61237d4228cdc4b88be97550ab2c4b6efe13f93e4aa05bbd11"
+      }
+    },
+    "B/head/en": {
+      "scores": {
+        "path": "/Users/super/Desktop/1903_project/artifacts/crosslingual/head_scores_en.json",
+        "sha256": "675af772fd32258e4ea959460b00073a7940af28fa146cbf3b74bf72790d715b"
+      }
+    },
+    "B/head/zh": {
+      "scores": {
+        "path": "/Users/super/Desktop/1903_project/artifacts/crosslingual/head_scores_zh.json",
+        "sha256": "52705bc343b7e97a3a0d521184daf6abb9645fc1183199a2a8046d1e9a60ad35"
+      }
+    },
+    "B/head/zh_enname": {
+      "scores": {
+        "path": "/Users/super/Desktop/1903_project/artifacts/crosslingual/head_scores_zh_enname.json",
+        "sha256": "4f591b96a4341e426bda16064e7455c45e7654cae187797c518b058a6dd74bc9"
+      }
+    },
+    "B/pilot/en": {
+      "scores": {
+        "path": "artifacts/crosslingual/method_b/pilot/scores_activation_patching_en_discovery.json",
+        "sha256": "ce36bb7d473cbd4ad190c0213b890cb077b95dea54f7ec6c0f985d6ac5c83f05"
+      },
+      "task": {
+        "path": "artifacts/crosslingual/method_b/pilot/task_en_discovery.json",
+        "sha256": "ca3cd208108f371fee9513465d8d5c7abfba4bc490584e7b1a0e848fc7142267"
+      }
+    },
+    "B/pilot/zh": {
+      "scores": {
+        "path": "artifacts/crosslingual/method_b/pilot/scores_activation_patching_zh_discovery.json",
+        "sha256": "2ff8d21bea2375b90a90f83f3a13a87622004329cc38ff7f62ccf436444ada7e"
+      },
+      "task": {
+        "path": "artifacts/crosslingual/method_b/pilot/task_zh_discovery.json",
+        "sha256": "5d520e2302845404fe0d15983b312836aae2105bca21e49141cba7bac1cb6f43"
+      }
+    },
+    "B/followup/en": {
+      "scores": {
+        "path": "artifacts/crosslingual/method_b/followup/scores_activation_patching_en_discovery.json",
+        "sha256": "276e5b33309d13f3db2e59c2a97f08c8f7c7819fb47d07986da666737a0e2201"
+      },
+      "task": {
+        "path": "artifacts/crosslingual/method_b/followup/task_en_discovery.json",
+        "sha256": "2df851ccc68c9f00d3e86cf838b0852e2a2071b510a3a0b509515fd7d90898ff"
+      }
+    },
+    "B/followup/zh": {
+      "scores": {
+        "path": "artifacts/crosslingual/method_b/followup/scores_activation_patching_zh_discovery.json",
+        "sha256": "cce9f26af447f8d58d971f73978f3012d438e8907a8b7d312d0ee71524017d31"
+      },
+      "task": {
+        "path": "artifacts/crosslingual/method_b/followup/task_zh_discovery.json",
+        "sha256": "2b35b84417d04233b3ea333b166631395b732b6feae62ac2c80c0ff79dfc535a"
+      }
+    },
+    "B/heldout/en": {
+      "scores": {
+        "path": "artifacts/crosslingual/method_b/heldout/scores_activation_patching_en_test.json",
+        "sha256": "c8815dba14dcb34e48bed3adf87902eb073884898d5c1011e01706261568864b"
+      },
+      "task": {
+        "path": "artifacts/crosslingual/method_b/heldout/task_en_test.json",
+        "sha256": "44a18f33007cc026f131e175e60b7870d1002acef652b891c6ae20de7688da8a"
+      }
+    },
+    "B/heldout/zh": {
+      "scores": {
+        "path": "artifacts/crosslingual/method_b/heldout/scores_activation_patching_zh_test.json",
+        "sha256": "fa82ac8f229419ce53102d8924aef8859e5c7ccd536b07916656f41ca09084bf"
+      },
+      "task": {
+        "path": "artifacts/crosslingual/method_b/heldout/task_zh_test.json",
+        "sha256": "2af083472c8dc0fa2ab13bb81c1c6759fb7ee3f5c30786314ebb86fbcdffd556"
+      }
+    },
+    "C/en": {
+      "scores": {
+        "path": "/Users/super/Desktop/1903_project/artifacts/crosslingual/method_c/runs/en/full/scores_integrated_gradients.json",
+        "sha256": "a59e81d56619721447912761862ca78fea47a6d084094e373695322e66c5b905"
+      },
+      "task": {
+        "path": "/Users/super/Desktop/1903_project/artifacts/crosslingual/method_c/tasks/task_en_paired.json",
+        "sha256": "50beee9d840272f53c6cf3f623da47c18cd7352e714ac0108367017ccb211fd0"
+      },
+      "roles": {
+        "path": "/Users/super/Desktop/1903_project/artifacts/crosslingual/method_c/tasks/roles_en_paired.json",
+        "sha256": "31cb91fb78a69569c1138f7e9cad687c0b9eb722301a24e7808e206d55c63456"
+      }
+    },
+    "C/zh": {
+      "scores": {
+        "path": "/Users/super/Desktop/1903_project/artifacts/crosslingual/method_c/runs/zh/full/scores_integrated_gradients.json",
+        "sha256": "35065e145c6cbde6c7b0ca6826684b8888797d959b44c3fc4a846bce04bf99c0"
+      },
+      "task": {
+        "path": "/Users/super/Desktop/1903_project/artifacts/crosslingual/method_c/tasks/task_zh_paired.json",
+        "sha256": "1c8d5cb05413dd92473cc53e210c546c1a00c0472c5ff203adc85fbb8375de05"
+      },
+      "roles": {
+        "path": "/Users/super/Desktop/1903_project/artifacts/crosslingual/method_c/tasks/roles_zh_paired.json",
+        "sha256": "5086be9fac48b5302e71d4a8bd0d0ea3ddca572e3c7ced9e1162b04c82d8a4b1"
+      }
+    },
+    "C/zh_enname": {
+      "scores": {
+        "path": "/Users/super/Desktop/1903_project/artifacts/crosslingual/method_c/runs/zh_enname/full/scores_integrated_gradients.json",
+        "sha256": "3022c282ce62a7d739d90505a3b59ce2f3a651539558a97c944b84ea6961e825"
+      },
+      "task": {
+        "path": "/Users/super/Desktop/1903_project/artifacts/crosslingual/method_c/tasks/task_zh_enname_paired.json",
+        "sha256": "6fb30dc54ceef9493df2b0c6fd2327fe87fa7144f2b6c7bdc39104162fb33549"
+      },
+      "roles": {
+        "path": "/Users/super/Desktop/1903_project/artifacts/crosslingual/method_c/tasks/roles_zh_enname_paired.json",
+        "sha256": "67dce6a67ab109fb9461a7118020a51d56c0363ec343a894c802fb3a9fff3b1f"
+      }
+    },
+    "B/targeted_zh_enname": {
+      "path": "/Users/super/Desktop/1903_project/artifacts/crosslingual/method_b/zh_enname/zh_enname_mlp_summary.json",
+      "sha256": "81fc444a999a3287fbc5cf25068178198bb06f01b424c05ae08975caf88b9f0e"
+    }
+  }
+}

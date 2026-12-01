@@ -1,0 +1,10 @@
+comparison,band,layers,n_units,spearman
+en_vs_zh,early,"[0, 8]",54,0.7497998856489422
+en_vs_zh,middle,"[9, 17]",54,0.7981322660567942
+en_vs_zh,late,"[18, 25]",48,0.8973049337100629
+en_vs_zh_enname,early,"[0, 8]",54,0.7757956927768247
+en_vs_zh_enname,middle,"[9, 17]",54,0.8613302839717933
+en_vs_zh_enname,late,"[18, 25]",48,0.8977396218213431
+zh_vs_zh_enname,early,"[0, 8]",54,0.7148846960167715
+zh_vs_zh_enname,middle,"[9, 17]",54,0.7485801410329711
+zh_vs_zh_enname,late,"[18, 25]",48,0.9114322973266681

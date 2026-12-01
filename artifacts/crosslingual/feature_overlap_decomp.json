@@ -1,0 +1,10 @@
+{
+  "j_all": 0.35135135135135137,
+  "j_no_name": 0.13636363636363635,
+  "j_only_name": 0.6129032258064516,
+  "shared_all": 26,
+  "shared_no_name": 12,
+  "identity_specific": 46,
+  "generic": 4,
+  "n_name_feats": 615
+}

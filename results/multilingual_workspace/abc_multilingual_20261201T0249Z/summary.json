@@ -1,0 +1,45 @@
+{
+  "fixed_language": {
+    "en": {
+      "A_vs_C_full_grid": 0.8158250786902302,
+      "A_vs_B_pilot_end": 0.7967802024603298,
+      "C_vs_B_pilot_end": 0.8084621890423268,
+      "A_vs_C_end": 0.7408547008547008,
+      "A_vs_B_followup_end": 0.8317135728269953,
+      "C_vs_B_followup_end": 0.8134908281557134,
+      "A_vs_B_heldout_end": 0.8301115098819817,
+      "C_vs_B_heldout_end": 0.9098378008145875
+    },
+    "zh": {
+      "A_vs_C_full_grid": 0.7520230027289939,
+      "A_vs_B_pilot_end": 0.5266596456835092,
+      "C_vs_B_pilot_end": 0.7170060219048695,
+      "A_vs_C_end": 0.5904273504273503,
+      "A_vs_B_followup_end": 0.6033936500099735,
+      "C_vs_B_followup_end": 0.7236612088705645,
+      "A_vs_B_heldout_end": 0.6112255103739341,
+      "C_vs_B_heldout_end": 0.8196445113916977
+    },
+    "zh_enname": {
+      "B_targeted_status": "signed intervention effects at layers 23-25; no compatible 26-layer importance ranking",
+      "A_vs_C_full_grid": 0.7120013009923193
+    }
+  },
+  "fixed_method": {
+    "A": {
+      "en_vs_zh": 0.8898575921857464,
+      "en_vs_zh_enname": 0.9328201804991384,
+      "zh_vs_zh_enname": 0.9291754255638622
+    },
+    "B": {
+      "en_vs_zh": -0.1712513268577342,
+      "en_vs_zh_enname": 0.5326366996847546,
+      "zh_vs_zh_enname": -0.17268886719687637
+    },
+    "C": {
+      "en_vs_zh": 0.8293129336641955,
+      "en_vs_zh_enname": 0.8772732301759153,
+      "zh_vs_zh_enname": 0.8215144857671213
+    }
+  }
+}

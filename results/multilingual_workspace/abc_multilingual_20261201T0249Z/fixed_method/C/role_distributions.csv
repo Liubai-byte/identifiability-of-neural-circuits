@@ -1,0 +1,19 @@
+method,condition,role,observed,magnitude,share,scope
+C,en,io,True,0.1320972271374642,0.3484120990278403,all_MLP_layers; mean over role tokens
+C,en,s1,True,0.12899539177234354,0.3402308752896929,all_MLP_layers; mean over role tokens
+C,en,s2,True,0.07749448941304132,0.2043950376898637,all_MLP_layers; mean over role tokens
+C,en,place,True,0.0026244876476434562,0.006922198671411484,all_MLP_layers; mean over role tokens
+C,en,object,True,0.002076842819268887,0.005477761961342114,all_MLP_layers; mean over role tokens
+C,en,end,True,0.03585231868120341,0.09456202735984942,all_MLP_layers; mean over role tokens
+C,zh,io,True,0.15568121071045213,0.39757627184249306,all_MLP_layers; mean over role tokens
+C,zh,s1,True,0.10865018569506131,0.27746916642354263,all_MLP_layers; mean over role tokens
+C,zh,s2,True,0.07739235745599636,0.1976434073581547,all_MLP_layers; mean over role tokens
+C,zh,place,True,0.004671024267490094,0.011928789643141195,all_MLP_layers; mean over role tokens
+C,zh,object,True,0.00562315927961698,0.014360337333993651,all_MLP_layers; mean over role tokens
+C,zh,end,True,0.03955777204953707,0.10102202739867457,all_MLP_layers; mean over role tokens
+C,zh_enname,io,True,0.2836045419252836,0.41253003461119747,all_MLP_layers; mean over role tokens
+C,zh_enname,s1,True,0.22156176640437197,0.32228286099661063,all_MLP_layers; mean over role tokens
+C,zh_enname,s2,True,0.1210429220016186,0.17606855117265155,all_MLP_layers; mean over role tokens
+C,zh_enname,place,True,0.003602657375427393,0.005240411037454023,all_MLP_layers; mean over role tokens
+C,zh_enname,object,True,0.004315310418605805,0.006277033309341396,all_MLP_layers; mean over role tokens
+C,zh_enname,end,True,0.05334890817220394,0.07760110887274492,all_MLP_layers; mean over role tokens

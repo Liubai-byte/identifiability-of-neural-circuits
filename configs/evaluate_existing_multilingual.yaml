@@ -1,0 +1,53 @@
+# Evaluate existing files only; no attribution/model execution.
+# B here is the 208-head dataset for three-condition role distributions.
+# The separately archived EN/ZH B MLP end-only batches are evaluated by
+# configs/evaluate_method_b_mlp_end.yaml and must not replace this head source.
+output_root: results/crosslingual_evaluation
+top_k: [10, 20, 50]
+roles: [io, s1, s2, place, object, end]
+conditions: [en, zh, zh_enname]
+methods:
+  A:
+    format: component_scores
+    expected_method: attribution_graph
+    position_alignment: absolute
+    sources:
+      en:
+        scores: artifacts/crosslingual/run_en/scores_attribution_graph.json
+        task: src/identifiability/data/crosslingual/ab_v1/task_en.json
+        roles: src/identifiability/data/crosslingual/ab_v1/roles_en.json
+      zh:
+        scores: artifacts/crosslingual/run_zh/scores_attribution_graph.json
+        task: src/identifiability/data/crosslingual/ab_v1/task_zh.json
+        roles: src/identifiability/data/crosslingual/ab_v1/roles_zh.json
+      zh_enname:
+        scores: artifacts/crosslingual/run_zh_enname/scores_attribution_graph.json
+        task: src/identifiability/data/crosslingual/ab_v1/task_zh_enname.json
+        roles: src/identifiability/data/crosslingual/ab_v1/roles_zh_enname.json
+  B:
+    format: head_scores
+    # Explicitly use the original EN result, not the separately named bf16 run.
+    sources:
+      en:
+        scores: artifacts/crosslingual/head_scores_en.json
+      zh:
+        scores: artifacts/crosslingual/head_scores_zh.json
+      zh_enname:
+        scores: artifacts/crosslingual/head_scores_zh_enname.json
+  C:
+    format: component_scores
+    expected_method: integrated_gradients
+    position_alignment: absolute
+    sources:
+      en:
+        scores: artifacts/crosslingual/method_c/runs/en/full/scores_integrated_gradients.json
+        task: artifacts/crosslingual/method_c/tasks/task_en_paired.json
+        roles: artifacts/crosslingual/method_c/tasks/roles_en_paired.json
+      zh:
+        scores: artifacts/crosslingual/method_c/runs/zh/full/scores_integrated_gradients.json
+        task: artifacts/crosslingual/method_c/tasks/task_zh_paired.json
+        roles: artifacts/crosslingual/method_c/tasks/roles_zh_paired.json
+      zh_enname:
+        scores: artifacts/crosslingual/method_c/runs/zh_enname/full/scores_integrated_gradients.json
+        task: artifacts/crosslingual/method_c/tasks/task_zh_enname_paired.json
+        roles: artifacts/crosslingual/method_c/tasks/roles_zh_enname_paired.json

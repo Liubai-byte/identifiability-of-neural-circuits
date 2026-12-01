@@ -1,0 +1,52 @@
+# Method C（Internal IG）跨语言实验的唯一配置入口。
+# 所有路径均相对项目根目录；现有 A/B 产物不会被覆盖。
+
+model_name: google/gemma-2-2b
+model_path: models/gemma-2-2b
+output_root: artifacts/crosslingual/method_c
+
+task_generation:
+  n_prompts: 100
+  seed: 0
+  english_place: park
+  english_object: book
+  chinese_place: 公园
+  chinese_object: 书
+
+conditions:
+  en:
+    task: artifacts/crosslingual/method_c/tasks/task_en_paired.json
+    roles: artifacts/crosslingual/method_c/tasks/roles_en_paired.json
+  zh:
+    task: artifacts/crosslingual/method_c/tasks/task_zh_paired.json
+    roles: artifacts/crosslingual/method_c/tasks/roles_zh_paired.json
+  zh_enname:
+    task: artifacts/crosslingual/method_c/tasks/task_zh_enname_paired.json
+    roles: artifacts/crosslingual/method_c/tasks/roles_zh_enname_paired.json
+
+ig:
+  baseline: corrupted
+  n_steps: 30
+  dtype: bfloat16
+  device: null
+  # 三个单模板任务的 token_positions 都是含 BOS 的绝对位置；跨语言比较
+  # 再通过 roles sidecar 映射到 IO/S1/S2/place/object/end。
+  position_alignment: absolute
+
+semantic:
+  roles: [io, s1, s2, place, object, end]
+  token_aggregation: mean
+
+comparison:
+  top_k: [10, 20, 50]
+  n_permutations: 2000
+  seed: 0
+  layer_bands:
+    early: [0, 8]
+    middle: [9, 17]
+    late: [18, 25]
+
+stability:
+  split_repeats: 200
+  bootstrap_repeats: 1000
+  seed: 0

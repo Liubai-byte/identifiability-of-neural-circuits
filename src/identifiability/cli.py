@@ -126,6 +126,14 @@ def run_method(
     typer.echo(f"组件数：{result['component_count']}")
 
 
+@app.command("workspace")
+def workspace(config: str = typer.Option("configs/workspace.yaml", "--config", help="统一工作区 YAML；默认为 configs/workspace.yaml")) -> None:
+    """用一份 YAML 顺序执行选定方法，或生成两类多语言评估结果。"""
+    from identifiability.workspace_runner import run_workspace
+
+    typer.echo(f"结果已写入：{run_workspace(config)}")
+
+
 @app.command()
 def evaluate(
     task: Optional[str] = typer.Argument(None, help="task.json 路径（命令行模式）"),

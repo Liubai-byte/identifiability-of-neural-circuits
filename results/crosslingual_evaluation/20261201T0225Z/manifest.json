@@ -1,0 +1,1080 @@
+{
+  "created_at": "2026-12-01T02:25:22.673144+00:00",
+  "config": {
+    "path": "configs/evaluate_method_b_mlp_end.yaml",
+    "sha256": "56946a300aade4bcfaa5ccb6ece578ab1070de4a5ffceff0f741bd33d74a23d9"
+  },
+  "script": {
+    "path": "scripts/evaluate_method_b_mlp_end.py",
+    "sha256": "4229fde3988ca2688ea588545f8c55016fafd4de0c21459fb6795e7b21d2c7c7"
+  },
+  "sources": {
+    "pilot/en": {
+      "A": {
+        "n_prompts": 100,
+        "model": "google/gemma-2-2b",
+        "metric": "logit_diff",
+        "position": 14,
+        "semantic_position": "absolute_end_position_14",
+        "layers": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "provenance": {
+          "scores": {
+            "path": "artifacts/crosslingual/run_en/scores_attribution_graph.json",
+            "sha256": "cc949a026901956590999d0ddad2a6a6a9386791440d836e896b607af7213729"
+          },
+          "task": {
+            "path": "src/identifiability/data/crosslingual/ab_v1/task_en.json",
+            "sha256": "a47926d3385511889cba2037a80e75e1c1a8f8ddcfe7e2c8ab052377863d1925"
+          }
+        },
+        "method_params": {
+          "transcoders": "mntss/clt-gemma-2-2b-426k",
+          "max_feature_nodes": 100,
+          "batch_size": 512,
+          "seed": 0,
+          "layer_mapping": "read_layer (CLT 一读多写，归到 encoder 读取层；方法学假设，见 A1.3)",
+          "score_agg": "mean over prompts of (sum of |direct edge| to logit_diff node) per (layer,position)",
+          "note": "error nodes included, not dropped"
+        }
+      },
+      "B": {
+        "n_prompts": 8,
+        "model": "google/gemma-2-2b",
+        "metric": "logit_diff",
+        "position": 12,
+        "semantic_position": "answer_relative_end",
+        "layers": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "provenance": {
+          "scores": {
+            "path": "artifacts/crosslingual/method_b/pilot/scores_activation_patching_en_discovery.json",
+            "sha256": "ce36bb7d473cbd4ad190c0213b890cb077b95dea54f7ec6c0f985d6ac5c83f05"
+          },
+          "task": {
+            "path": "artifacts/crosslingual/method_b/pilot/task_en_discovery.json",
+            "sha256": "ca3cd208108f371fee9513465d8d5c7abfba4bc490584e7b1a0e848fc7142267"
+          }
+        },
+        "method_params": {
+          "patching_type": "resample_ablation",
+          "patch_direction": "clean_mlp_out<-corrupted_mlp_out",
+          "hook": "blocks.{layer}.hook_mlp_out",
+          "aggregation": "mean_absolute_logit_diff_change",
+          "prepend_bos": true,
+          "position_alignment": "answer_relative",
+          "dtype": "bfloat16",
+          "model_path": "/ai/B/.cache/huggingface/hub/models--google--gemma-2-2b/snapshots/c5ebcd40d208330abc697524c919956e692655cf"
+        }
+      },
+      "C": {
+        "n_prompts": 100,
+        "model": "google/gemma-2-2b",
+        "metric": "logit_diff",
+        "position": 14,
+        "semantic_position": "absolute_end_position_14",
+        "layers": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "provenance": {
+          "scores": {
+            "path": "artifacts/crosslingual/method_c/runs/en/full/scores_integrated_gradients.json",
+            "sha256": "a59e81d56619721447912761862ca78fea47a6d084094e373695322e66c5b905"
+          },
+          "task": {
+            "path": "artifacts/crosslingual/method_c/tasks/task_en_paired.json",
+            "sha256": "50beee9d840272f53c6cf3f623da47c18cd7352e714ac0108367017ccb211fd0"
+          }
+        },
+        "method_params": {
+          "baseline": "corrupted",
+          "n_steps": 30,
+          "dtype": "bfloat16",
+          "device": "mps:0",
+          "position_alignment": "absolute",
+          "prepend_bos": true,
+          "aggregation": "abs(mean_signed_attribution_over_prompts)",
+          "num_prompts": 100,
+          "language_condition": "en",
+          "split": "full",
+          "split_seed": 0,
+          "task_file": "/Users/mac8915/Desktop/学习资料/AIE1903/1903_project/artifacts/crosslingual/method_c/tasks/task_en_paired.json",
+          "task_sha256": "50beee9d840272f53c6cf3f623da47c18cd7352e714ac0108367017ccb211fd0",
+          "prompt_ids_sha256": "9c23e8c9c0f7aea9bb56e6224ae0ac93267156624f28ae47154ef5a9f74ee388",
+          "model_path": "/Users/mac8915/Desktop/学习资料/AIE1903/1903_project/models/gemma-2-2b",
+          "hook": "mlp_output",
+          "run_tag": "full",
+          "code_commit": "6481b2b90def53d9da7b35ad44e11cb51fbce5b3",
+          "code_dirty": true
+        }
+      }
+    },
+    "pilot/zh": {
+      "A": {
+        "n_prompts": 100,
+        "model": "google/gemma-2-2b",
+        "metric": "logit_diff",
+        "position": 12,
+        "semantic_position": "absolute_end_position_12",
+        "layers": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "provenance": {
+          "scores": {
+            "path": "artifacts/crosslingual/run_zh/scores_attribution_graph.json",
+            "sha256": "3be5d913ecb30c50a0214a115f59c80464428e105b9676d6d56dc8ab43acd6c1"
+          },
+          "task": {
+            "path": "src/identifiability/data/crosslingual/ab_v1/task_zh.json",
+            "sha256": "ec882d16715f8e6a62bc6753b1c99e8eaefd6992ed3d41514fb3dbae7de7db2c"
+          }
+        },
+        "method_params": {
+          "transcoders": "mntss/clt-gemma-2-2b-426k",
+          "max_feature_nodes": 100,
+          "batch_size": 512,
+          "seed": 0,
+          "layer_mapping": "read_layer (CLT 一读多写，归到 encoder 读取层；方法学假设，见 A1.3)",
+          "score_agg": "mean over prompts of (sum of |direct edge| to logit_diff node) per (layer,position)",
+          "note": "error nodes included, not dropped"
+        }
+      },
+      "B": {
+        "n_prompts": 8,
+        "model": "google/gemma-2-2b",
+        "metric": "logit_diff",
+        "position": 13,
+        "semantic_position": "answer_relative_end",
+        "layers": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "provenance": {
+          "scores": {
+            "path": "artifacts/crosslingual/method_b/pilot/scores_activation_patching_zh_discovery.json",
+            "sha256": "2ff8d21bea2375b90a90f83f3a13a87622004329cc38ff7f62ccf436444ada7e"
+          },
+          "task": {
+            "path": "artifacts/crosslingual/method_b/pilot/task_zh_discovery.json",
+            "sha256": "5d520e2302845404fe0d15983b312836aae2105bca21e49141cba7bac1cb6f43"
+          }
+        },
+        "method_params": {
+          "patching_type": "resample_ablation",
+          "patch_direction": "clean_mlp_out<-corrupted_mlp_out",
+          "hook": "blocks.{layer}.hook_mlp_out",
+          "aggregation": "mean_absolute_logit_diff_change",
+          "prepend_bos": true,
+          "position_alignment": "answer_relative",
+          "dtype": "bfloat16",
+          "model_path": "/ai/B/.cache/huggingface/hub/models--google--gemma-2-2b/snapshots/c5ebcd40d208330abc697524c919956e692655cf"
+        }
+      },
+      "C": {
+        "n_prompts": 100,
+        "model": "google/gemma-2-2b",
+        "metric": "logit_diff",
+        "position": 12,
+        "semantic_position": "absolute_end_position_12",
+        "layers": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "provenance": {
+          "scores": {
+            "path": "artifacts/crosslingual/method_c/runs/zh/full/scores_integrated_gradients.json",
+            "sha256": "35065e145c6cbde6c7b0ca6826684b8888797d959b44c3fc4a846bce04bf99c0"
+          },
+          "task": {
+            "path": "artifacts/crosslingual/method_c/tasks/task_zh_paired.json",
+            "sha256": "1c8d5cb05413dd92473cc53e210c546c1a00c0472c5ff203adc85fbb8375de05"
+          }
+        },
+        "method_params": {
+          "baseline": "corrupted",
+          "n_steps": 30,
+          "dtype": "bfloat16",
+          "device": "mps:0",
+          "position_alignment": "absolute",
+          "prepend_bos": true,
+          "aggregation": "abs(mean_signed_attribution_over_prompts)",
+          "num_prompts": 100,
+          "language_condition": "zh",
+          "split": "full",
+          "split_seed": 0,
+          "task_file": "/Users/mac8915/Desktop/学习资料/AIE1903/1903_project/artifacts/crosslingual/method_c/tasks/task_zh_paired.json",
+          "task_sha256": "1c8d5cb05413dd92473cc53e210c546c1a00c0472c5ff203adc85fbb8375de05",
+          "prompt_ids_sha256": "a6171f3a54b00cf6e14a06d78fa2d594c03aea3e6d1f186d80a1ca04f953b06a",
+          "model_path": "/Users/mac8915/Desktop/学习资料/AIE1903/1903_project/models/gemma-2-2b",
+          "hook": "mlp_output",
+          "run_tag": "full",
+          "code_commit": "6481b2b90def53d9da7b35ad44e11cb51fbce5b3",
+          "code_dirty": true
+        }
+      }
+    },
+    "followup/en": {
+      "A": {
+        "n_prompts": 100,
+        "model": "google/gemma-2-2b",
+        "metric": "logit_diff",
+        "position": 14,
+        "semantic_position": "absolute_end_position_14",
+        "layers": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "provenance": {
+          "scores": {
+            "path": "artifacts/crosslingual/run_en/scores_attribution_graph.json",
+            "sha256": "cc949a026901956590999d0ddad2a6a6a9386791440d836e896b607af7213729"
+          },
+          "task": {
+            "path": "src/identifiability/data/crosslingual/ab_v1/task_en.json",
+            "sha256": "a47926d3385511889cba2037a80e75e1c1a8f8ddcfe7e2c8ab052377863d1925"
+          }
+        },
+        "method_params": {
+          "transcoders": "mntss/clt-gemma-2-2b-426k",
+          "max_feature_nodes": 100,
+          "batch_size": 512,
+          "seed": 0,
+          "layer_mapping": "read_layer (CLT 一读多写，归到 encoder 读取层；方法学假设，见 A1.3)",
+          "score_agg": "mean over prompts of (sum of |direct edge| to logit_diff node) per (layer,position)",
+          "note": "error nodes included, not dropped"
+        }
+      },
+      "B": {
+        "n_prompts": 16,
+        "model": "google/gemma-2-2b",
+        "metric": "logit_diff",
+        "position": 12,
+        "semantic_position": "answer_relative_end",
+        "layers": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "provenance": {
+          "scores": {
+            "path": "artifacts/crosslingual/method_b/followup/scores_activation_patching_en_discovery.json",
+            "sha256": "276e5b33309d13f3db2e59c2a97f08c8f7c7819fb47d07986da666737a0e2201"
+          },
+          "task": {
+            "path": "artifacts/crosslingual/method_b/followup/task_en_discovery.json",
+            "sha256": "2df851ccc68c9f00d3e86cf838b0852e2a2071b510a3a0b509515fd7d90898ff"
+          }
+        },
+        "method_params": {
+          "patching_type": "resample_ablation",
+          "patch_direction": "clean_mlp_out<-corrupted_mlp_out",
+          "hook": "blocks.{layer}.hook_mlp_out",
+          "aggregation": "mean_absolute_logit_diff_change",
+          "prepend_bos": true,
+          "position_alignment": "answer_relative",
+          "dtype": "bfloat16",
+          "model_path": "/ai/B/.cache/huggingface/hub/models--google--gemma-2-2b/snapshots/c5ebcd40d208330abc697524c919956e692655cf"
+        }
+      },
+      "C": {
+        "n_prompts": 100,
+        "model": "google/gemma-2-2b",
+        "metric": "logit_diff",
+        "position": 14,
+        "semantic_position": "absolute_end_position_14",
+        "layers": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "provenance": {
+          "scores": {
+            "path": "artifacts/crosslingual/method_c/runs/en/full/scores_integrated_gradients.json",
+            "sha256": "a59e81d56619721447912761862ca78fea47a6d084094e373695322e66c5b905"
+          },
+          "task": {
+            "path": "artifacts/crosslingual/method_c/tasks/task_en_paired.json",
+            "sha256": "50beee9d840272f53c6cf3f623da47c18cd7352e714ac0108367017ccb211fd0"
+          }
+        },
+        "method_params": {
+          "baseline": "corrupted",
+          "n_steps": 30,
+          "dtype": "bfloat16",
+          "device": "mps:0",
+          "position_alignment": "absolute",
+          "prepend_bos": true,
+          "aggregation": "abs(mean_signed_attribution_over_prompts)",
+          "num_prompts": 100,
+          "language_condition": "en",
+          "split": "full",
+          "split_seed": 0,
+          "task_file": "/Users/mac8915/Desktop/学习资料/AIE1903/1903_project/artifacts/crosslingual/method_c/tasks/task_en_paired.json",
+          "task_sha256": "50beee9d840272f53c6cf3f623da47c18cd7352e714ac0108367017ccb211fd0",
+          "prompt_ids_sha256": "9c23e8c9c0f7aea9bb56e6224ae0ac93267156624f28ae47154ef5a9f74ee388",
+          "model_path": "/Users/mac8915/Desktop/学习资料/AIE1903/1903_project/models/gemma-2-2b",
+          "hook": "mlp_output",
+          "run_tag": "full",
+          "code_commit": "6481b2b90def53d9da7b35ad44e11cb51fbce5b3",
+          "code_dirty": true
+        }
+      }
+    },
+    "followup/zh": {
+      "A": {
+        "n_prompts": 100,
+        "model": "google/gemma-2-2b",
+        "metric": "logit_diff",
+        "position": 12,
+        "semantic_position": "absolute_end_position_12",
+        "layers": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "provenance": {
+          "scores": {
+            "path": "artifacts/crosslingual/run_zh/scores_attribution_graph.json",
+            "sha256": "3be5d913ecb30c50a0214a115f59c80464428e105b9676d6d56dc8ab43acd6c1"
+          },
+          "task": {
+            "path": "src/identifiability/data/crosslingual/ab_v1/task_zh.json",
+            "sha256": "ec882d16715f8e6a62bc6753b1c99e8eaefd6992ed3d41514fb3dbae7de7db2c"
+          }
+        },
+        "method_params": {
+          "transcoders": "mntss/clt-gemma-2-2b-426k",
+          "max_feature_nodes": 100,
+          "batch_size": 512,
+          "seed": 0,
+          "layer_mapping": "read_layer (CLT 一读多写，归到 encoder 读取层；方法学假设，见 A1.3)",
+          "score_agg": "mean over prompts of (sum of |direct edge| to logit_diff node) per (layer,position)",
+          "note": "error nodes included, not dropped"
+        }
+      },
+      "B": {
+        "n_prompts": 16,
+        "model": "google/gemma-2-2b",
+        "metric": "logit_diff",
+        "position": 13,
+        "semantic_position": "answer_relative_end",
+        "layers": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "provenance": {
+          "scores": {
+            "path": "artifacts/crosslingual/method_b/followup/scores_activation_patching_zh_discovery.json",
+            "sha256": "cce9f26af447f8d58d971f73978f3012d438e8907a8b7d312d0ee71524017d31"
+          },
+          "task": {
+            "path": "artifacts/crosslingual/method_b/followup/task_zh_discovery.json",
+            "sha256": "2b35b84417d04233b3ea333b166631395b732b6feae62ac2c80c0ff79dfc535a"
+          }
+        },
+        "method_params": {
+          "patching_type": "resample_ablation",
+          "patch_direction": "clean_mlp_out<-corrupted_mlp_out",
+          "hook": "blocks.{layer}.hook_mlp_out",
+          "aggregation": "mean_absolute_logit_diff_change",
+          "prepend_bos": true,
+          "position_alignment": "answer_relative",
+          "dtype": "bfloat16",
+          "model_path": "/ai/B/.cache/huggingface/hub/models--google--gemma-2-2b/snapshots/c5ebcd40d208330abc697524c919956e692655cf"
+        }
+      },
+      "C": {
+        "n_prompts": 100,
+        "model": "google/gemma-2-2b",
+        "metric": "logit_diff",
+        "position": 12,
+        "semantic_position": "absolute_end_position_12",
+        "layers": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "provenance": {
+          "scores": {
+            "path": "artifacts/crosslingual/method_c/runs/zh/full/scores_integrated_gradients.json",
+            "sha256": "35065e145c6cbde6c7b0ca6826684b8888797d959b44c3fc4a846bce04bf99c0"
+          },
+          "task": {
+            "path": "artifacts/crosslingual/method_c/tasks/task_zh_paired.json",
+            "sha256": "1c8d5cb05413dd92473cc53e210c546c1a00c0472c5ff203adc85fbb8375de05"
+          }
+        },
+        "method_params": {
+          "baseline": "corrupted",
+          "n_steps": 30,
+          "dtype": "bfloat16",
+          "device": "mps:0",
+          "position_alignment": "absolute",
+          "prepend_bos": true,
+          "aggregation": "abs(mean_signed_attribution_over_prompts)",
+          "num_prompts": 100,
+          "language_condition": "zh",
+          "split": "full",
+          "split_seed": 0,
+          "task_file": "/Users/mac8915/Desktop/学习资料/AIE1903/1903_project/artifacts/crosslingual/method_c/tasks/task_zh_paired.json",
+          "task_sha256": "1c8d5cb05413dd92473cc53e210c546c1a00c0472c5ff203adc85fbb8375de05",
+          "prompt_ids_sha256": "a6171f3a54b00cf6e14a06d78fa2d594c03aea3e6d1f186d80a1ca04f953b06a",
+          "model_path": "/Users/mac8915/Desktop/学习资料/AIE1903/1903_project/models/gemma-2-2b",
+          "hook": "mlp_output",
+          "run_tag": "full",
+          "code_commit": "6481b2b90def53d9da7b35ad44e11cb51fbce5b3",
+          "code_dirty": true
+        }
+      }
+    },
+    "heldout/en": {
+      "A": {
+        "n_prompts": 100,
+        "model": "google/gemma-2-2b",
+        "metric": "logit_diff",
+        "position": 14,
+        "semantic_position": "absolute_end_position_14",
+        "layers": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "provenance": {
+          "scores": {
+            "path": "artifacts/crosslingual/run_en/scores_attribution_graph.json",
+            "sha256": "cc949a026901956590999d0ddad2a6a6a9386791440d836e896b607af7213729"
+          },
+          "task": {
+            "path": "src/identifiability/data/crosslingual/ab_v1/task_en.json",
+            "sha256": "a47926d3385511889cba2037a80e75e1c1a8f8ddcfe7e2c8ab052377863d1925"
+          }
+        },
+        "method_params": {
+          "transcoders": "mntss/clt-gemma-2-2b-426k",
+          "max_feature_nodes": 100,
+          "batch_size": 512,
+          "seed": 0,
+          "layer_mapping": "read_layer (CLT 一读多写，归到 encoder 读取层；方法学假设，见 A1.3)",
+          "score_agg": "mean over prompts of (sum of |direct edge| to logit_diff node) per (layer,position)",
+          "note": "error nodes included, not dropped"
+        }
+      },
+      "B": {
+        "n_prompts": 40,
+        "model": "google/gemma-2-2b",
+        "metric": "logit_diff",
+        "position": 12,
+        "semantic_position": "answer_relative_end",
+        "layers": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "provenance": {
+          "scores": {
+            "path": "artifacts/crosslingual/method_b/heldout/scores_activation_patching_en_test.json",
+            "sha256": "c8815dba14dcb34e48bed3adf87902eb073884898d5c1011e01706261568864b"
+          },
+          "task": {
+            "path": "artifacts/crosslingual/method_b/heldout/task_en_test.json",
+            "sha256": "44a18f33007cc026f131e175e60b7870d1002acef652b891c6ae20de7688da8a"
+          }
+        },
+        "method_params": {
+          "patching_type": "resample_ablation",
+          "patch_direction": "clean_mlp_out<-corrupted_mlp_out",
+          "hook": "blocks.{layer}.hook_mlp_out",
+          "aggregation": "mean_absolute_logit_diff_change",
+          "prepend_bos": true,
+          "position_alignment": "answer_relative",
+          "dtype": "bfloat16",
+          "model_path": "/ai/B/.cache/huggingface/hub/models--google--gemma-2-2b/snapshots/c5ebcd40d208330abc697524c919956e692655cf"
+        }
+      },
+      "C": {
+        "n_prompts": 100,
+        "model": "google/gemma-2-2b",
+        "metric": "logit_diff",
+        "position": 14,
+        "semantic_position": "absolute_end_position_14",
+        "layers": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "provenance": {
+          "scores": {
+            "path": "artifacts/crosslingual/method_c/runs/en/full/scores_integrated_gradients.json",
+            "sha256": "a59e81d56619721447912761862ca78fea47a6d084094e373695322e66c5b905"
+          },
+          "task": {
+            "path": "artifacts/crosslingual/method_c/tasks/task_en_paired.json",
+            "sha256": "50beee9d840272f53c6cf3f623da47c18cd7352e714ac0108367017ccb211fd0"
+          }
+        },
+        "method_params": {
+          "baseline": "corrupted",
+          "n_steps": 30,
+          "dtype": "bfloat16",
+          "device": "mps:0",
+          "position_alignment": "absolute",
+          "prepend_bos": true,
+          "aggregation": "abs(mean_signed_attribution_over_prompts)",
+          "num_prompts": 100,
+          "language_condition": "en",
+          "split": "full",
+          "split_seed": 0,
+          "task_file": "/Users/mac8915/Desktop/学习资料/AIE1903/1903_project/artifacts/crosslingual/method_c/tasks/task_en_paired.json",
+          "task_sha256": "50beee9d840272f53c6cf3f623da47c18cd7352e714ac0108367017ccb211fd0",
+          "prompt_ids_sha256": "9c23e8c9c0f7aea9bb56e6224ae0ac93267156624f28ae47154ef5a9f74ee388",
+          "model_path": "/Users/mac8915/Desktop/学习资料/AIE1903/1903_project/models/gemma-2-2b",
+          "hook": "mlp_output",
+          "run_tag": "full",
+          "code_commit": "6481b2b90def53d9da7b35ad44e11cb51fbce5b3",
+          "code_dirty": true
+        }
+      }
+    },
+    "heldout/zh": {
+      "A": {
+        "n_prompts": 100,
+        "model": "google/gemma-2-2b",
+        "metric": "logit_diff",
+        "position": 12,
+        "semantic_position": "absolute_end_position_12",
+        "layers": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "provenance": {
+          "scores": {
+            "path": "artifacts/crosslingual/run_zh/scores_attribution_graph.json",
+            "sha256": "3be5d913ecb30c50a0214a115f59c80464428e105b9676d6d56dc8ab43acd6c1"
+          },
+          "task": {
+            "path": "src/identifiability/data/crosslingual/ab_v1/task_zh.json",
+            "sha256": "ec882d16715f8e6a62bc6753b1c99e8eaefd6992ed3d41514fb3dbae7de7db2c"
+          }
+        },
+        "method_params": {
+          "transcoders": "mntss/clt-gemma-2-2b-426k",
+          "max_feature_nodes": 100,
+          "batch_size": 512,
+          "seed": 0,
+          "layer_mapping": "read_layer (CLT 一读多写，归到 encoder 读取层；方法学假设，见 A1.3)",
+          "score_agg": "mean over prompts of (sum of |direct edge| to logit_diff node) per (layer,position)",
+          "note": "error nodes included, not dropped"
+        }
+      },
+      "B": {
+        "n_prompts": 40,
+        "model": "google/gemma-2-2b",
+        "metric": "logit_diff",
+        "position": 13,
+        "semantic_position": "answer_relative_end",
+        "layers": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "provenance": {
+          "scores": {
+            "path": "artifacts/crosslingual/method_b/heldout/scores_activation_patching_zh_test.json",
+            "sha256": "fa82ac8f229419ce53102d8924aef8859e5c7ccd536b07916656f41ca09084bf"
+          },
+          "task": {
+            "path": "artifacts/crosslingual/method_b/heldout/task_zh_test.json",
+            "sha256": "2af083472c8dc0fa2ab13bb81c1c6759fb7ee3f5c30786314ebb86fbcdffd556"
+          }
+        },
+        "method_params": {
+          "patching_type": "resample_ablation",
+          "patch_direction": "clean_mlp_out<-corrupted_mlp_out",
+          "hook": "blocks.{layer}.hook_mlp_out",
+          "aggregation": "mean_absolute_logit_diff_change",
+          "prepend_bos": true,
+          "position_alignment": "answer_relative",
+          "dtype": "bfloat16",
+          "model_path": "/ai/B/.cache/huggingface/hub/models--google--gemma-2-2b/snapshots/c5ebcd40d208330abc697524c919956e692655cf"
+        }
+      },
+      "C": {
+        "n_prompts": 100,
+        "model": "google/gemma-2-2b",
+        "metric": "logit_diff",
+        "position": 12,
+        "semantic_position": "absolute_end_position_12",
+        "layers": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "provenance": {
+          "scores": {
+            "path": "artifacts/crosslingual/method_c/runs/zh/full/scores_integrated_gradients.json",
+            "sha256": "35065e145c6cbde6c7b0ca6826684b8888797d959b44c3fc4a846bce04bf99c0"
+          },
+          "task": {
+            "path": "artifacts/crosslingual/method_c/tasks/task_zh_paired.json",
+            "sha256": "1c8d5cb05413dd92473cc53e210c546c1a00c0472c5ff203adc85fbb8375de05"
+          }
+        },
+        "method_params": {
+          "baseline": "corrupted",
+          "n_steps": 30,
+          "dtype": "bfloat16",
+          "device": "mps:0",
+          "position_alignment": "absolute",
+          "prepend_bos": true,
+          "aggregation": "abs(mean_signed_attribution_over_prompts)",
+          "num_prompts": 100,
+          "language_condition": "zh",
+          "split": "full",
+          "split_seed": 0,
+          "task_file": "/Users/mac8915/Desktop/学习资料/AIE1903/1903_project/artifacts/crosslingual/method_c/tasks/task_zh_paired.json",
+          "task_sha256": "1c8d5cb05413dd92473cc53e210c546c1a00c0472c5ff203adc85fbb8375de05",
+          "prompt_ids_sha256": "a6171f3a54b00cf6e14a06d78fa2d594c03aea3e6d1f186d80a1ca04f953b06a",
+          "model_path": "/Users/mac8915/Desktop/学习资料/AIE1903/1903_project/models/gemma-2-2b",
+          "hook": "mlp_output",
+          "run_tag": "full",
+          "code_commit": "6481b2b90def53d9da7b35ad44e11cb51fbce5b3",
+          "code_dirty": true
+        }
+      }
+    },
+    "targeted_zh_enname": {
+      "path": "artifacts/crosslingual/method_b/zh_enname/zh_enname_mlp_summary.json",
+      "sha256": "81fc444a999a3287fbc5cf25068178198bb06f01b424c05ae08975caf88b9f0e"
+    }
+  },
+  "interpretation": "descriptive end-position ranking; samples differ across methods and batches are not pooled"
+}

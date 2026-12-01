@@ -1,0 +1,716 @@
+{
+  "seed": 0,
+  "n_prompts": 100,
+  "fixed_content": {
+    "en": {
+      "place": "park",
+      "object": "book"
+    },
+    "zh": {
+      "place": "公园",
+      "object": "书"
+    }
+  },
+  "pairs": [
+    {
+      "pair_id": "pair_0000",
+      "io_i": 12,
+      "s_i": 13,
+      "corrupt_io_i": 1,
+      "corrupt_s_i": 8
+    },
+    {
+      "pair_id": "pair_0001",
+      "io_i": 16,
+      "s_i": 15,
+      "corrupt_io_i": 12,
+      "corrupt_s_i": 9
+    },
+    {
+      "pair_id": "pair_0002",
+      "io_i": 15,
+      "s_i": 11,
+      "corrupt_io_i": 6,
+      "corrupt_s_i": 16
+    },
+    {
+      "pair_id": "pair_0003",
+      "io_i": 4,
+      "s_i": 9,
+      "corrupt_io_i": 19,
+      "corrupt_s_i": 3
+    },
+    {
+      "pair_id": "pair_0004",
+      "io_i": 19,
+      "s_i": 8,
+      "corrupt_io_i": 17,
+      "corrupt_s_i": 4
+    },
+    {
+      "pair_id": "pair_0005",
+      "io_i": 9,
+      "s_i": 3,
+      "corrupt_io_i": 2,
+      "corrupt_s_i": 10
+    },
+    {
+      "pair_id": "pair_0006",
+      "io_i": 15,
+      "s_i": 17,
+      "corrupt_io_i": 3,
+      "corrupt_s_i": 11
+    },
+    {
+      "pair_id": "pair_0007",
+      "io_i": 13,
+      "s_i": 10,
+      "corrupt_io_i": 6,
+      "corrupt_s_i": 15
+    },
+    {
+      "pair_id": "pair_0008",
+      "io_i": 14,
+      "s_i": 16,
+      "corrupt_io_i": 8,
+      "corrupt_s_i": 1
+    },
+    {
+      "pair_id": "pair_0009",
+      "io_i": 17,
+      "s_i": 0,
+      "corrupt_io_i": 2,
+      "corrupt_s_i": 12
+    },
+    {
+      "pair_id": "pair_0010",
+      "io_i": 0,
+      "s_i": 15,
+      "corrupt_io_i": 10,
+      "corrupt_s_i": 7
+    },
+    {
+      "pair_id": "pair_0011",
+      "io_i": 10,
+      "s_i": 2,
+      "corrupt_io_i": 6,
+      "corrupt_s_i": 7
+    },
+    {
+      "pair_id": "pair_0012",
+      "io_i": 7,
+      "s_i": 4,
+      "corrupt_io_i": 17,
+      "corrupt_s_i": 14
+    },
+    {
+      "pair_id": "pair_0013",
+      "io_i": 2,
+      "s_i": 19,
+      "corrupt_io_i": 10,
+      "corrupt_s_i": 16
+    },
+    {
+      "pair_id": "pair_0014",
+      "io_i": 15,
+      "s_i": 3,
+      "corrupt_io_i": 9,
+      "corrupt_s_i": 17
+    },
+    {
+      "pair_id": "pair_0015",
+      "io_i": 3,
+      "s_i": 17,
+      "corrupt_io_i": 10,
+      "corrupt_s_i": 6
+    },
+    {
+      "pair_id": "pair_0016",
+      "io_i": 19,
+      "s_i": 17,
+      "corrupt_io_i": 9,
+      "corrupt_s_i": 14
+    },
+    {
+      "pair_id": "pair_0017",
+      "io_i": 2,
+      "s_i": 12,
+      "corrupt_io_i": 10,
+      "corrupt_s_i": 7
+    },
+    {
+      "pair_id": "pair_0018",
+      "io_i": 9,
+      "s_i": 5,
+      "corrupt_io_i": 6,
+      "corrupt_s_i": 18
+    },
+    {
+      "pair_id": "pair_0019",
+      "io_i": 1,
+      "s_i": 8,
+      "corrupt_io_i": 15,
+      "corrupt_s_i": 2
+    },
+    {
+      "pair_id": "pair_0020",
+      "io_i": 2,
+      "s_i": 4,
+      "corrupt_io_i": 18,
+      "corrupt_s_i": 1
+    },
+    {
+      "pair_id": "pair_0021",
+      "io_i": 2,
+      "s_i": 17,
+      "corrupt_io_i": 12,
+      "corrupt_s_i": 16
+    },
+    {
+      "pair_id": "pair_0022",
+      "io_i": 8,
+      "s_i": 16,
+      "corrupt_io_i": 7,
+      "corrupt_s_i": 6
+    },
+    {
+      "pair_id": "pair_0023",
+      "io_i": 18,
+      "s_i": 13,
+      "corrupt_io_i": 8,
+      "corrupt_s_i": 14
+    },
+    {
+      "pair_id": "pair_0024",
+      "io_i": 15,
+      "s_i": 11,
+      "corrupt_io_i": 2,
+      "corrupt_s_i": 10
+    },
+    {
+      "pair_id": "pair_0025",
+      "io_i": 19,
+      "s_i": 3,
+      "corrupt_io_i": 15,
+      "corrupt_s_i": 10
+    },
+    {
+      "pair_id": "pair_0026",
+      "io_i": 6,
+      "s_i": 7,
+      "corrupt_io_i": 0,
+      "corrupt_s_i": 8
+    },
+    {
+      "pair_id": "pair_0027",
+      "io_i": 3,
+      "s_i": 7,
+      "corrupt_io_i": 11,
+      "corrupt_s_i": 5
+    },
+    {
+      "pair_id": "pair_0028",
+      "io_i": 10,
+      "s_i": 13,
+      "corrupt_io_i": 1,
+      "corrupt_s_i": 3
+    },
+    {
+      "pair_id": "pair_0029",
+      "io_i": 4,
+      "s_i": 7,
+      "corrupt_io_i": 1,
+      "corrupt_s_i": 2
+    },
+    {
+      "pair_id": "pair_0030",
+      "io_i": 0,
+      "s_i": 3,
+      "corrupt_io_i": 6,
+      "corrupt_s_i": 18
+    },
+    {
+      "pair_id": "pair_0031",
+      "io_i": 12,
+      "s_i": 2,
+      "corrupt_io_i": 11,
+      "corrupt_s_i": 3
+    },
+    {
+      "pair_id": "pair_0032",
+      "io_i": 1,
+      "s_i": 0,
+      "corrupt_io_i": 6,
+      "corrupt_s_i": 5
+    },
+    {
+      "pair_id": "pair_0033",
+      "io_i": 3,
+      "s_i": 15,
+      "corrupt_io_i": 6,
+      "corrupt_s_i": 1
+    },
+    {
+      "pair_id": "pair_0034",
+      "io_i": 0,
+      "s_i": 17,
+      "corrupt_io_i": 13,
+      "corrupt_s_i": 3
+    },
+    {
+      "pair_id": "pair_0035",
+      "io_i": 8,
+      "s_i": 2,
+      "corrupt_io_i": 7,
+      "corrupt_s_i": 18
+    },
+    {
+      "pair_id": "pair_0036",
+      "io_i": 9,
+      "s_i": 11,
+      "corrupt_io_i": 13,
+      "corrupt_s_i": 5
+    },
+    {
+      "pair_id": "pair_0037",
+      "io_i": 1,
+      "s_i": 16,
+      "corrupt_io_i": 14,
+      "corrupt_s_i": 19
+    },
+    {
+      "pair_id": "pair_0038",
+      "io_i": 19,
+      "s_i": 3,
+      "corrupt_io_i": 12,
+      "corrupt_s_i": 6
+    },
+    {
+      "pair_id": "pair_0039",
+      "io_i": 8,
+      "s_i": 11,
+      "corrupt_io_i": 15,
+      "corrupt_s_i": 5
+    },
+    {
+      "pair_id": "pair_0040",
+      "io_i": 6,
+      "s_i": 1,
+      "corrupt_io_i": 5,
+      "corrupt_s_i": 17
+    },
+    {
+      "pair_id": "pair_0041",
+      "io_i": 10,
+      "s_i": 16,
+      "corrupt_io_i": 8,
+      "corrupt_s_i": 3
+    },
+    {
+      "pair_id": "pair_0042",
+      "io_i": 19,
+      "s_i": 14,
+      "corrupt_io_i": 5,
+      "corrupt_s_i": 0
+    },
+    {
+      "pair_id": "pair_0043",
+      "io_i": 15,
+      "s_i": 13,
+      "corrupt_io_i": 16,
+      "corrupt_s_i": 9
+    },
+    {
+      "pair_id": "pair_0044",
+      "io_i": 11,
+      "s_i": 12,
+      "corrupt_io_i": 8,
+      "corrupt_s_i": 4
+    },
+    {
+      "pair_id": "pair_0045",
+      "io_i": 17,
+      "s_i": 0,
+      "corrupt_io_i": 14,
+      "corrupt_s_i": 2
+    },
+    {
+      "pair_id": "pair_0046",
+      "io_i": 10,
+      "s_i": 1,
+      "corrupt_io_i": 17,
+      "corrupt_s_i": 8
+    },
+    {
+      "pair_id": "pair_0047",
+      "io_i": 4,
+      "s_i": 7,
+      "corrupt_io_i": 15,
+      "corrupt_s_i": 11
+    },
+    {
+      "pair_id": "pair_0048",
+      "io_i": 19,
+      "s_i": 9,
+      "corrupt_io_i": 11,
+      "corrupt_s_i": 4
+    },
+    {
+      "pair_id": "pair_0049",
+      "io_i": 9,
+      "s_i": 12,
+      "corrupt_io_i": 13,
+      "corrupt_s_i": 2
+    },
+    {
+      "pair_id": "pair_0050",
+      "io_i": 0,
+      "s_i": 6,
+      "corrupt_io_i": 10,
+      "corrupt_s_i": 5
+    },
+    {
+      "pair_id": "pair_0051",
+      "io_i": 7,
+      "s_i": 19,
+      "corrupt_io_i": 14,
+      "corrupt_s_i": 12
+    },
+    {
+      "pair_id": "pair_0052",
+      "io_i": 18,
+      "s_i": 13,
+      "corrupt_io_i": 1,
+      "corrupt_s_i": 12
+    },
+    {
+      "pair_id": "pair_0053",
+      "io_i": 18,
+      "s_i": 13,
+      "corrupt_io_i": 1,
+      "corrupt_s_i": 5
+    },
+    {
+      "pair_id": "pair_0054",
+      "io_i": 14,
+      "s_i": 2,
+      "corrupt_io_i": 8,
+      "corrupt_s_i": 5
+    },
+    {
+      "pair_id": "pair_0055",
+      "io_i": 14,
+      "s_i": 16,
+      "corrupt_io_i": 15,
+      "corrupt_s_i": 0
+    },
+    {
+      "pair_id": "pair_0056",
+      "io_i": 1,
+      "s_i": 15,
+      "corrupt_io_i": 10,
+      "corrupt_s_i": 9
+    },
+    {
+      "pair_id": "pair_0057",
+      "io_i": 14,
+      "s_i": 1,
+      "corrupt_io_i": 13,
+      "corrupt_s_i": 6
+    },
+    {
+      "pair_id": "pair_0058",
+      "io_i": 17,
+      "s_i": 2,
+      "corrupt_io_i": 4,
+      "corrupt_s_i": 0
+    },
+    {
+      "pair_id": "pair_0059",
+      "io_i": 12,
+      "s_i": 13,
+      "corrupt_io_i": 10,
+      "corrupt_s_i": 0
+    },
+    {
+      "pair_id": "pair_0060",
+      "io_i": 6,
+      "s_i": 0,
+      "corrupt_io_i": 18,
+      "corrupt_s_i": 16
+    },
+    {
+      "pair_id": "pair_0061",
+      "io_i": 19,
+      "s_i": 3,
+      "corrupt_io_i": 6,
+      "corrupt_s_i": 18
+    },
+    {
+      "pair_id": "pair_0062",
+      "io_i": 19,
+      "s_i": 6,
+      "corrupt_io_i": 9,
+      "corrupt_s_i": 8
+    },
+    {
+      "pair_id": "pair_0063",
+      "io_i": 5,
+      "s_i": 3,
+      "corrupt_io_i": 15,
+      "corrupt_s_i": 12
+    },
+    {
+      "pair_id": "pair_0064",
+      "io_i": 2,
+      "s_i": 0,
+      "corrupt_io_i": 8,
+      "corrupt_s_i": 14
+    },
+    {
+      "pair_id": "pair_0065",
+      "io_i": 3,
+      "s_i": 8,
+      "corrupt_io_i": 4,
+      "corrupt_s_i": 16
+    },
+    {
+      "pair_id": "pair_0066",
+      "io_i": 11,
+      "s_i": 3,
+      "corrupt_io_i": 4,
+      "corrupt_s_i": 8
+    },
+    {
+      "pair_id": "pair_0067",
+      "io_i": 0,
+      "s_i": 1,
+      "corrupt_io_i": 18,
+      "corrupt_s_i": 6
+    },
+    {
+      "pair_id": "pair_0068",
+      "io_i": 8,
+      "s_i": 17,
+      "corrupt_io_i": 10,
+      "corrupt_s_i": 11
+    },
+    {
+      "pair_id": "pair_0069",
+      "io_i": 18,
+      "s_i": 1,
+      "corrupt_io_i": 15,
+      "corrupt_s_i": 14
+    },
+    {
+      "pair_id": "pair_0070",
+      "io_i": 13,
+      "s_i": 11,
+      "corrupt_io_i": 17,
+      "corrupt_s_i": 5
+    },
+    {
+      "pair_id": "pair_0071",
+      "io_i": 6,
+      "s_i": 12,
+      "corrupt_io_i": 9,
+      "corrupt_s_i": 0
+    },
+    {
+      "pair_id": "pair_0072",
+      "io_i": 4,
+      "s_i": 19,
+      "corrupt_io_i": 8,
+      "corrupt_s_i": 10
+    },
+    {
+      "pair_id": "pair_0073",
+      "io_i": 10,
+      "s_i": 11,
+      "corrupt_io_i": 2,
+      "corrupt_s_i": 19
+    },
+    {
+      "pair_id": "pair_0074",
+      "io_i": 19,
+      "s_i": 1,
+      "corrupt_io_i": 18,
+      "corrupt_s_i": 8
+    },
+    {
+      "pair_id": "pair_0075",
+      "io_i": 5,
+      "s_i": 4,
+      "corrupt_io_i": 9,
+      "corrupt_s_i": 11
+    },
+    {
+      "pair_id": "pair_0076",
+      "io_i": 12,
+      "s_i": 17,
+      "corrupt_io_i": 4,
+      "corrupt_s_i": 9
+    },
+    {
+      "pair_id": "pair_0077",
+      "io_i": 3,
+      "s_i": 15,
+      "corrupt_io_i": 7,
+      "corrupt_s_i": 1
+    },
+    {
+      "pair_id": "pair_0078",
+      "io_i": 9,
+      "s_i": 5,
+      "corrupt_io_i": 16,
+      "corrupt_s_i": 2
+    },
+    {
+      "pair_id": "pair_0079",
+      "io_i": 9,
+      "s_i": 12,
+      "corrupt_io_i": 10,
+      "corrupt_s_i": 19
+    },
+    {
+      "pair_id": "pair_0080",
+      "io_i": 13,
+      "s_i": 3,
+      "corrupt_io_i": 18,
+      "corrupt_s_i": 15
+    },
+    {
+      "pair_id": "pair_0081",
+      "io_i": 15,
+      "s_i": 10,
+      "corrupt_io_i": 18,
+      "corrupt_s_i": 3
+    },
+    {
+      "pair_id": "pair_0082",
+      "io_i": 15,
+      "s_i": 3,
+      "corrupt_io_i": 19,
+      "corrupt_s_i": 13
+    },
+    {
+      "pair_id": "pair_0083",
+      "io_i": 1,
+      "s_i": 9,
+      "corrupt_io_i": 10,
+      "corrupt_s_i": 4
+    },
+    {
+      "pair_id": "pair_0084",
+      "io_i": 5,
+      "s_i": 18,
+      "corrupt_io_i": 12,
+      "corrupt_s_i": 2
+    },
+    {
+      "pair_id": "pair_0085",
+      "io_i": 2,
+      "s_i": 19,
+      "corrupt_io_i": 6,
+      "corrupt_s_i": 7
+    },
+    {
+      "pair_id": "pair_0086",
+      "io_i": 1,
+      "s_i": 12,
+      "corrupt_io_i": 0,
+      "corrupt_s_i": 3
+    },
+    {
+      "pair_id": "pair_0087",
+      "io_i": 12,
+      "s_i": 17,
+      "corrupt_io_i": 16,
+      "corrupt_s_i": 9
+    },
+    {
+      "pair_id": "pair_0088",
+      "io_i": 14,
+      "s_i": 15,
+      "corrupt_io_i": 6,
+      "corrupt_s_i": 13
+    },
+    {
+      "pair_id": "pair_0089",
+      "io_i": 2,
+      "s_i": 11,
+      "corrupt_io_i": 7,
+      "corrupt_s_i": 8
+    },
+    {
+      "pair_id": "pair_0090",
+      "io_i": 18,
+      "s_i": 5,
+      "corrupt_io_i": 13,
+      "corrupt_s_i": 6
+    },
+    {
+      "pair_id": "pair_0091",
+      "io_i": 11,
+      "s_i": 3,
+      "corrupt_io_i": 2,
+      "corrupt_s_i": 0
+    },
+    {
+      "pair_id": "pair_0092",
+      "io_i": 16,
+      "s_i": 14,
+      "corrupt_io_i": 6,
+      "corrupt_s_i": 3
+    },
+    {
+      "pair_id": "pair_0093",
+      "io_i": 15,
+      "s_i": 12,
+      "corrupt_io_i": 8,
+      "corrupt_s_i": 6
+    },
+    {
+      "pair_id": "pair_0094",
+      "io_i": 1,
+      "s_i": 6,
+      "corrupt_io_i": 4,
+      "corrupt_s_i": 3
+    },
+    {
+      "pair_id": "pair_0095",
+      "io_i": 6,
+      "s_i": 14,
+      "corrupt_io_i": 12,
+      "corrupt_s_i": 11
+    },
+    {
+      "pair_id": "pair_0096",
+      "io_i": 17,
+      "s_i": 4,
+      "corrupt_io_i": 3,
+      "corrupt_s_i": 15
+    },
+    {
+      "pair_id": "pair_0097",
+      "io_i": 4,
+      "s_i": 18,
+      "corrupt_io_i": 12,
+      "corrupt_s_i": 13
+    },
+    {
+      "pair_id": "pair_0098",
+      "io_i": 16,
+      "s_i": 15,
+      "corrupt_io_i": 10,
+      "corrupt_s_i": 18
+    },
+    {
+      "pair_id": "pair_0099",
+      "io_i": 15,
+      "s_i": 6,
+      "corrupt_io_i": 17,
+      "corrupt_s_i": 7
+    }
+  ]
+}

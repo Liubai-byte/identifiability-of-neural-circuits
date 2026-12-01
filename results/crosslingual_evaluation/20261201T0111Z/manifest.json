@@ -1,0 +1,473 @@
+{
+  "created_at": "2026-12-01T01:11:53.727099+00:00",
+  "config": {
+    "path": "/Users/super/Desktop/1903_project/configs/evaluate_existing_multilingual.yaml",
+    "sha256": "168d7a037f508886b83d5bf643bb918926e2b62c1ca2458d2cee4d23ddcc8bf4"
+  },
+  "script": {
+    "path": "/Users/super/Desktop/1903_project/scripts/evaluate_existing_multilingual.py",
+    "sha256": "1441ac2aa66de4c350c1b8090855058e8afdcbcb9516018d0c59bb7274d3769b"
+  },
+  "sources": [
+    {
+      "method": "A",
+      "condition": "en",
+      "provenance": {
+        "scores": {
+          "path": "/Users/super/Desktop/1903_project/artifacts/crosslingual/run_en/scores_attribution_graph.json",
+          "sha256": "cc949a026901956590999d0ddad2a6a6a9386791440d836e896b607af7213729"
+        },
+        "task": {
+          "path": "/Users/super/Desktop/1903_project/src/identifiability/data/crosslingual/ab_v1/task_en.json",
+          "sha256": "a47926d3385511889cba2037a80e75e1c1a8f8ddcfe7e2c8ab052377863d1925"
+        },
+        "roles": {
+          "path": "/Users/super/Desktop/1903_project/src/identifiability/data/crosslingual/ab_v1/roles_en.json",
+          "sha256": "b4f3cc79de6313ed588f2888d7f706819abb2f6ad28ee621b48236b94b45bf90"
+        }
+      },
+      "unit": "mlp_layer_token",
+      "model": "google/gemma-2-2b",
+      "metric": "logit_diff",
+      "role_scope": "all_MLP_layers; mean over role tokens",
+      "role_magnitude": {
+        "io": 0.2882276109820645,
+        "s1": 0.1564113782710847,
+        "s2": 0.12835340745971735,
+        "place": 0.08585961235535054,
+        "object": 0.07897281638613171,
+        "end": 0.3033264643187549
+      },
+      "n_prompts": 100,
+      "method_params": {
+        "transcoders": "mntss/clt-gemma-2-2b-426k",
+        "max_feature_nodes": 100,
+        "batch_size": 512,
+        "seed": 0,
+        "layer_mapping": "read_layer (CLT 一读多写，归到 encoder 读取层；方法学假设，见 A1.3)",
+        "score_agg": "mean over prompts of (sum of |direct edge| to logit_diff node) per (layer,position)",
+        "note": "error nodes included, not dropped"
+      },
+      "role_share": {
+        "io": 0.2768354741652171,
+        "s1": 0.15022925083747546,
+        "s2": 0.12328026552960347,
+        "place": 0.08246602890350525,
+        "object": 0.07585143212312796,
+        "end": 0.29133754844107074
+      }
+    },
+    {
+      "method": "A",
+      "condition": "zh",
+      "provenance": {
+        "scores": {
+          "path": "/Users/super/Desktop/1903_project/artifacts/crosslingual/run_zh/scores_attribution_graph.json",
+          "sha256": "3be5d913ecb30c50a0214a115f59c80464428e105b9676d6d56dc8ab43acd6c1"
+        },
+        "task": {
+          "path": "/Users/super/Desktop/1903_project/src/identifiability/data/crosslingual/ab_v1/task_zh.json",
+          "sha256": "ec882d16715f8e6a62bc6753b1c99e8eaefd6992ed3d41514fb3dbae7de7db2c"
+        },
+        "roles": {
+          "path": "/Users/super/Desktop/1903_project/src/identifiability/data/crosslingual/ab_v1/roles_zh.json",
+          "sha256": "e2752f058673093d60bb83769546d3f429319afac368f592cbd5a16903e44496"
+        }
+      },
+      "unit": "mlp_layer_token",
+      "model": "google/gemma-2-2b",
+      "metric": "logit_diff",
+      "role_scope": "all_MLP_layers; mean over role tokens",
+      "role_magnitude": {
+        "io": 0.2654280544456833,
+        "s1": 0.18743141201796176,
+        "s2": 0.11588951609741391,
+        "place": 0.059841134516535846,
+        "object": 0.07730896634848293,
+        "end": 0.297033199334244
+      },
+      "n_prompts": 100,
+      "method_params": {
+        "transcoders": "mntss/clt-gemma-2-2b-426k",
+        "max_feature_nodes": 100,
+        "batch_size": 512,
+        "seed": 0,
+        "layer_mapping": "read_layer (CLT 一读多写，归到 encoder 读取层；方法学假设，见 A1.3)",
+        "score_agg": "mean over prompts of (sum of |direct edge| to logit_diff node) per (layer,position)",
+        "note": "error nodes included, not dropped"
+      },
+      "role_share": {
+        "io": 0.2646520198902747,
+        "s1": 0.18688341699611405,
+        "s2": 0.11555068880468862,
+        "place": 0.059666176416056725,
+        "object": 0.07708293738008834,
+        "end": 0.29616476051277757
+      }
+    },
+    {
+      "method": "A",
+      "condition": "zh_enname",
+      "provenance": {
+        "scores": {
+          "path": "/Users/super/Desktop/1903_project/artifacts/crosslingual/run_zh_enname/scores_attribution_graph.json",
+          "sha256": "68803cb50383beb4707583afa31e79552de14ac1a45839e9384b9a57176175c3"
+        },
+        "task": {
+          "path": "/Users/super/Desktop/1903_project/src/identifiability/data/crosslingual/ab_v1/task_zh_enname.json",
+          "sha256": "3f01169ea79fceda07ff1b0a71bd7b36b47171a08b6a41fa93bf62b9a4112a76"
+        },
+        "roles": {
+          "path": "/Users/super/Desktop/1903_project/src/identifiability/data/crosslingual/ab_v1/roles_zh_enname.json",
+          "sha256": "da7df1e0a4bade61237d4228cdc4b88be97550ab2c4b6efe13f93e4aa05bbd11"
+        }
+      },
+      "unit": "mlp_layer_token",
+      "model": "google/gemma-2-2b",
+      "metric": "logit_diff",
+      "role_scope": "all_MLP_layers; mean over role tokens",
+      "role_magnitude": {
+        "io": 0.2416374266539107,
+        "s1": 0.1587060226272793,
+        "s2": 0.11490040746009224,
+        "place": 0.060138580026373796,
+        "object": 0.076360654288173,
+        "end": 0.3086959414145381
+      },
+      "n_prompts": 100,
+      "method_params": {
+        "transcoders": "mntss/clt-gemma-2-2b-426k",
+        "max_feature_nodes": 100,
+        "batch_size": 512,
+        "seed": 0,
+        "layer_mapping": "read_layer (CLT 一读多写，归到 encoder 读取层；方法学假设，见 A1.3)",
+        "score_agg": "mean over prompts of (sum of |direct edge| to logit_diff node) per (layer,position)",
+        "note": "error nodes included, not dropped"
+      },
+      "role_share": {
+        "io": 0.2515905939728309,
+        "s1": 0.16524320364101397,
+        "s2": 0.1196332131197899,
+        "place": 0.0626157184300288,
+        "object": 0.07950598810188297,
+        "end": 0.32141128273445346
+      }
+    },
+    {
+      "method": "B",
+      "condition": "en",
+      "provenance": {
+        "scores": {
+          "path": "/Users/super/Desktop/1903_project/artifacts/crosslingual/head_scores_en.json",
+          "sha256": "675af772fd32258e4ea959460b00073a7940af28fa146cbf3b74bf72790d715b"
+        }
+      },
+      "unit": "attention_head",
+      "role_scope": "condition-specific selected top heads ONLY; missing roles unmeasured",
+      "role_magnitude": {
+        "io": 0.0706803776032757,
+        "s1": 0.03735115650924854,
+        "s2": 0.029599580611102284,
+        "end": 0.1963950137923348
+      },
+      "role_signed_mean": {
+        "io": 0.06756514115841128,
+        "s1": -0.031285460502840576,
+        "s2": 0.027497062901966275,
+        "end": 0.19639264314073443
+      },
+      "selected_heads": [
+        "L2H5",
+        "L25H4",
+        "L22H4",
+        "L20H6",
+        "L18H6",
+        "L18H5",
+        "L23H5",
+        "L16H2",
+        "L20H2",
+        "L22H5"
+      ],
+      "n_prompts": 100,
+      "model": null,
+      "metric": "normalized_denoising_recovery",
+      "role_share": {
+        "io": 0.21160134363530267,
+        "s1": 0.11182106224802031,
+        "s2": 0.088614566598756,
+        "end": 0.5879630275179211
+      }
+    },
+    {
+      "method": "B",
+      "condition": "zh",
+      "provenance": {
+        "scores": {
+          "path": "/Users/super/Desktop/1903_project/artifacts/crosslingual/head_scores_zh.json",
+          "sha256": "52705bc343b7e97a3a0d521184daf6abb9645fc1183199a2a8046d1e9a60ad35"
+        }
+      },
+      "unit": "attention_head",
+      "role_scope": "condition-specific selected top heads ONLY; missing roles unmeasured",
+      "role_magnitude": {
+        "io": 0.021705875027691945,
+        "s1": 0.015652478300035,
+        "s2": 0.011377604579320178,
+        "end": 1.5031299740076065
+      },
+      "role_signed_mean": {
+        "io": 0.02069628505851142,
+        "s1": 0.009745251387357712,
+        "s2": 0.010695872380165384,
+        "end": 1.5031299740076065
+      },
+      "selected_heads": [
+        "L23H5",
+        "L22H1",
+        "L20H7",
+        "L23H7",
+        "L25H2",
+        "L25H5",
+        "L22H5",
+        "L22H3",
+        "L18H4",
+        "L24H3"
+      ],
+      "n_prompts": 100,
+      "model": null,
+      "metric": "normalized_denoising_recovery",
+      "role_share": {
+        "io": 0.013986952468833294,
+        "s1": 0.010086231019146972,
+        "s2": 0.007331564116033381,
+        "end": 0.9685952523959863
+      }
+    },
+    {
+      "method": "B",
+      "condition": "zh_enname",
+      "provenance": {
+        "scores": {
+          "path": "/Users/super/Desktop/1903_project/artifacts/crosslingual/head_scores_zh_enname.json",
+          "sha256": "4f591b96a4341e426bda16064e7455c45e7654cae187797c518b058a6dd74bc9"
+        }
+      },
+      "unit": "attention_head",
+      "role_scope": "condition-specific selected top heads ONLY; missing roles unmeasured",
+      "role_magnitude": {
+        "io": 0.06364532283041627,
+        "s1": 0.029661584004497855,
+        "s2": 0.014335342402046081,
+        "end": 0.14212092865782325
+      },
+      "role_signed_mean": {
+        "io": 0.05994353631976992,
+        "s1": -0.0294973237447266,
+        "s2": 0.013555487709527369,
+        "end": 0.14212092865782325
+      },
+      "selected_heads": [
+        "L22H4",
+        "L2H5",
+        "L25H4",
+        "L18H6",
+        "L18H5",
+        "L20H6",
+        "L19H1",
+        "L20H3",
+        "L20H2",
+        "L16H2"
+      ],
+      "n_prompts": 100,
+      "model": null,
+      "metric": "normalized_denoising_recovery",
+      "role_share": {
+        "io": 0.25482268189760077,
+        "s1": 0.11875883488715558,
+        "s2": 0.05739573992802519,
+        "end": 0.5690227432872185
+      }
+    },
+    {
+      "method": "C",
+      "condition": "en",
+      "provenance": {
+        "scores": {
+          "path": "/Users/super/Desktop/1903_project/artifacts/crosslingual/method_c/runs/en/full/scores_integrated_gradients.json",
+          "sha256": "a59e81d56619721447912761862ca78fea47a6d084094e373695322e66c5b905"
+        },
+        "task": {
+          "path": "/Users/super/Desktop/1903_project/artifacts/crosslingual/method_c/tasks/task_en_paired.json",
+          "sha256": "50beee9d840272f53c6cf3f623da47c18cd7352e714ac0108367017ccb211fd0"
+        },
+        "roles": {
+          "path": "/Users/super/Desktop/1903_project/artifacts/crosslingual/method_c/tasks/roles_en_paired.json",
+          "sha256": "31cb91fb78a69569c1138f7e9cad687c0b9eb722301a24e7808e206d55c63456"
+        }
+      },
+      "unit": "mlp_layer_token",
+      "model": "google/gemma-2-2b",
+      "metric": "logit_diff",
+      "role_scope": "all_MLP_layers; mean over role tokens",
+      "role_magnitude": {
+        "io": 0.1320972271374642,
+        "s1": 0.12899539177234354,
+        "s2": 0.07749448941304132,
+        "place": 0.0026244876476434562,
+        "object": 0.002076842819268887,
+        "end": 0.03585231868120341
+      },
+      "n_prompts": 100,
+      "method_params": {
+        "baseline": "corrupted",
+        "n_steps": 30,
+        "dtype": "bfloat16",
+        "device": "mps:0",
+        "position_alignment": "absolute",
+        "prepend_bos": true,
+        "aggregation": "abs(mean_signed_attribution_over_prompts)",
+        "num_prompts": 100,
+        "language_condition": "en",
+        "split": "full",
+        "split_seed": 0,
+        "task_file": "/Users/mac8915/Desktop/学习资料/AIE1903/1903_project/artifacts/crosslingual/method_c/tasks/task_en_paired.json",
+        "task_sha256": "50beee9d840272f53c6cf3f623da47c18cd7352e714ac0108367017ccb211fd0",
+        "prompt_ids_sha256": "9c23e8c9c0f7aea9bb56e6224ae0ac93267156624f28ae47154ef5a9f74ee388",
+        "model_path": "/Users/mac8915/Desktop/学习资料/AIE1903/1903_project/models/gemma-2-2b",
+        "hook": "mlp_output",
+        "run_tag": "full",
+        "code_commit": "6481b2b90def53d9da7b35ad44e11cb51fbce5b3",
+        "code_dirty": true
+      },
+      "role_share": {
+        "io": 0.3484120990278403,
+        "s1": 0.3402308752896929,
+        "s2": 0.2043950376898637,
+        "place": 0.006922198671411484,
+        "object": 0.005477761961342114,
+        "end": 0.09456202735984942
+      }
+    },
+    {
+      "method": "C",
+      "condition": "zh",
+      "provenance": {
+        "scores": {
+          "path": "/Users/super/Desktop/1903_project/artifacts/crosslingual/method_c/runs/zh/full/scores_integrated_gradients.json",
+          "sha256": "35065e145c6cbde6c7b0ca6826684b8888797d959b44c3fc4a846bce04bf99c0"
+        },
+        "task": {
+          "path": "/Users/super/Desktop/1903_project/artifacts/crosslingual/method_c/tasks/task_zh_paired.json",
+          "sha256": "1c8d5cb05413dd92473cc53e210c546c1a00c0472c5ff203adc85fbb8375de05"
+        },
+        "roles": {
+          "path": "/Users/super/Desktop/1903_project/artifacts/crosslingual/method_c/tasks/roles_zh_paired.json",
+          "sha256": "5086be9fac48b5302e71d4a8bd0d0ea3ddca572e3c7ced9e1162b04c82d8a4b1"
+        }
+      },
+      "unit": "mlp_layer_token",
+      "model": "google/gemma-2-2b",
+      "metric": "logit_diff",
+      "role_scope": "all_MLP_layers; mean over role tokens",
+      "role_magnitude": {
+        "io": 0.15568121071045213,
+        "s1": 0.10865018569506131,
+        "s2": 0.07739235745599636,
+        "place": 0.004671024267490094,
+        "object": 0.00562315927961698,
+        "end": 0.03955777204953707
+      },
+      "n_prompts": 100,
+      "method_params": {
+        "baseline": "corrupted",
+        "n_steps": 30,
+        "dtype": "bfloat16",
+        "device": "mps:0",
+        "position_alignment": "absolute",
+        "prepend_bos": true,
+        "aggregation": "abs(mean_signed_attribution_over_prompts)",
+        "num_prompts": 100,
+        "language_condition": "zh",
+        "split": "full",
+        "split_seed": 0,
+        "task_file": "/Users/mac8915/Desktop/学习资料/AIE1903/1903_project/artifacts/crosslingual/method_c/tasks/task_zh_paired.json",
+        "task_sha256": "1c8d5cb05413dd92473cc53e210c546c1a00c0472c5ff203adc85fbb8375de05",
+        "prompt_ids_sha256": "a6171f3a54b00cf6e14a06d78fa2d594c03aea3e6d1f186d80a1ca04f953b06a",
+        "model_path": "/Users/mac8915/Desktop/学习资料/AIE1903/1903_project/models/gemma-2-2b",
+        "hook": "mlp_output",
+        "run_tag": "full",
+        "code_commit": "6481b2b90def53d9da7b35ad44e11cb51fbce5b3",
+        "code_dirty": true
+      },
+      "role_share": {
+        "io": 0.39757627184249306,
+        "s1": 0.27746916642354263,
+        "s2": 0.1976434073581547,
+        "place": 0.011928789643141195,
+        "object": 0.014360337333993651,
+        "end": 0.10102202739867457
+      }
+    },
+    {
+      "method": "C",
+      "condition": "zh_enname",
+      "provenance": {
+        "scores": {
+          "path": "/Users/super/Desktop/1903_project/artifacts/crosslingual/method_c/runs/zh_enname/full/scores_integrated_gradients.json",
+          "sha256": "3022c282ce62a7d739d90505a3b59ce2f3a651539558a97c944b84ea6961e825"
+        },
+        "task": {
+          "path": "/Users/super/Desktop/1903_project/artifacts/crosslingual/method_c/tasks/task_zh_enname_paired.json",
+          "sha256": "6fb30dc54ceef9493df2b0c6fd2327fe87fa7144f2b6c7bdc39104162fb33549"
+        },
+        "roles": {
+          "path": "/Users/super/Desktop/1903_project/artifacts/crosslingual/method_c/tasks/roles_zh_enname_paired.json",
+          "sha256": "67dce6a67ab109fb9461a7118020a51d56c0363ec343a894c802fb3a9fff3b1f"
+        }
+      },
+      "unit": "mlp_layer_token",
+      "model": "google/gemma-2-2b",
+      "metric": "logit_diff",
+      "role_scope": "all_MLP_layers; mean over role tokens",
+      "role_magnitude": {
+        "io": 0.2836045419252836,
+        "s1": 0.22156176640437197,
+        "s2": 0.1210429220016186,
+        "place": 0.003602657375427393,
+        "object": 0.004315310418605805,
+        "end": 0.05334890817220394
+      },
+      "n_prompts": 100,
+      "method_params": {
+        "baseline": "corrupted",
+        "n_steps": 30,
+        "dtype": "bfloat16",
+        "device": "mps:0",
+        "position_alignment": "absolute",
+        "prepend_bos": true,
+        "aggregation": "abs(mean_signed_attribution_over_prompts)",
+        "num_prompts": 100,
+        "language_condition": "zh_enname",
+        "split": "full",
+        "split_seed": 0,
+        "task_file": "/Users/mac8915/Desktop/学习资料/AIE1903/1903_project/artifacts/crosslingual/method_c/tasks/task_zh_enname_paired.json",
+        "task_sha256": "6fb30dc54ceef9493df2b0c6fd2327fe87fa7144f2b6c7bdc39104162fb33549",
+        "prompt_ids_sha256": "0c9849db6c445a1ba1ecf1753edb44e9740184b11d8358a3bedad1327a05c1be",
+        "model_path": "/Users/mac8915/Desktop/学习资料/AIE1903/1903_project/models/gemma-2-2b",
+        "hook": "mlp_output",
+        "run_tag": "full",
+        "code_commit": "6481b2b90def53d9da7b35ad44e11cb51fbce5b3",
+        "code_dirty": true
+      },
+      "role_share": {
+        "io": 0.41253003461119747,
+        "s1": 0.32228286099661063,
+        "s2": 0.17606855117265155,
+        "place": 0.005240411037454023,
+        "object": 0.006277033309341396,
+        "end": 0.07760110887274492
+      }
+    }
+  ],
+  "interpretation": "descriptive; input datasets differ; no paired inference"
+}

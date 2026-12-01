@@ -1,0 +1,265 @@
+{
+  "source_ref": "origin/experiment/cross-language-consistency",
+  "source_commit": "31244f20d01bd19107a7ac1f5a70746e4f82a212",
+  "imported_at": "2026-11-30T12:00:22.742319+00:00",
+  "import_mode": "read git objects; preserve source file bytes; no branch checkout or index changes",
+  "records": [
+    {
+      "stage": "pilot",
+      "language": "en",
+      "split": "discovery",
+      "n_prompts": 8,
+      "unit": "mlp_layer_token",
+      "n_components": 26,
+      "logical_token_positions": [
+        12
+      ],
+      "position_alignment": "answer_relative",
+      "semantic_position": "end (last input token predicting the answer)",
+      "scores_file": "pilot/scores_activation_patching_en_discovery.json",
+      "task_file": "pilot/task_en_discovery.json",
+      "baseline_file": "pilot/baseline_en_discovery.json",
+      "run_metadata_file": "pilot/run_metadata.json"
+    },
+    {
+      "stage": "pilot",
+      "language": "zh",
+      "split": "discovery",
+      "n_prompts": 8,
+      "unit": "mlp_layer_token",
+      "n_components": 26,
+      "logical_token_positions": [
+        13
+      ],
+      "position_alignment": "answer_relative",
+      "semantic_position": "end (last input token predicting the answer)",
+      "scores_file": "pilot/scores_activation_patching_zh_discovery.json",
+      "task_file": "pilot/task_zh_discovery.json",
+      "baseline_file": "pilot/baseline_zh_discovery.json",
+      "run_metadata_file": "pilot/run_metadata.json"
+    },
+    {
+      "stage": "followup",
+      "language": "en",
+      "split": "discovery",
+      "n_prompts": 16,
+      "unit": "mlp_layer_token",
+      "n_components": 26,
+      "logical_token_positions": [
+        12
+      ],
+      "position_alignment": "answer_relative",
+      "semantic_position": "end (last input token predicting the answer)",
+      "scores_file": "followup/scores_activation_patching_en_discovery.json",
+      "task_file": "followup/task_en_discovery.json",
+      "baseline_file": "followup/baseline_en_discovery.json",
+      "run_metadata_file": "followup/run_metadata.json"
+    },
+    {
+      "stage": "followup",
+      "language": "zh",
+      "split": "discovery",
+      "n_prompts": 16,
+      "unit": "mlp_layer_token",
+      "n_components": 26,
+      "logical_token_positions": [
+        13
+      ],
+      "position_alignment": "answer_relative",
+      "semantic_position": "end (last input token predicting the answer)",
+      "scores_file": "followup/scores_activation_patching_zh_discovery.json",
+      "task_file": "followup/task_zh_discovery.json",
+      "baseline_file": "followup/baseline_zh_discovery.json",
+      "run_metadata_file": "followup/run_metadata.json"
+    },
+    {
+      "stage": "heldout",
+      "language": "en",
+      "split": "test",
+      "n_prompts": 40,
+      "unit": "mlp_layer_token",
+      "n_components": 26,
+      "logical_token_positions": [
+        12
+      ],
+      "position_alignment": "answer_relative",
+      "semantic_position": "end (last input token predicting the answer)",
+      "scores_file": "heldout/scores_activation_patching_en_test.json",
+      "task_file": "heldout/task_en_test.json",
+      "baseline_file": "heldout/baseline_en_test.json",
+      "run_metadata_file": "heldout/run_metadata.json"
+    },
+    {
+      "stage": "heldout",
+      "language": "zh",
+      "split": "test",
+      "n_prompts": 40,
+      "unit": "mlp_layer_token",
+      "n_components": 26,
+      "logical_token_positions": [
+        13
+      ],
+      "position_alignment": "answer_relative",
+      "semantic_position": "end (last input token predicting the answer)",
+      "scores_file": "heldout/scores_activation_patching_zh_test.json",
+      "task_file": "heldout/task_zh_test.json",
+      "baseline_file": "heldout/baseline_zh_test.json",
+      "run_metadata_file": "heldout/run_metadata.json"
+    }
+  ],
+  "files": [
+    {
+      "local_path": "pilot/run_metadata.json",
+      "source_path": "analysis/cross_language_pilot/run_metadata.json",
+      "sha256": "273dd2c14a351770771545850266cb5542ccc29145acc6e128b99394a5cd94f3",
+      "bytes": 645
+    },
+    {
+      "local_path": "pilot/scores_activation_patching_en_discovery.json",
+      "source_path": "analysis/cross_language_pilot/scores_activation_patching_en_discovery.json",
+      "sha256": "ce36bb7d473cbd4ad190c0213b890cb077b95dea54f7ec6c0f985d6ac5c83f05",
+      "bytes": 2850
+    },
+    {
+      "local_path": "pilot/task_en_discovery.json",
+      "source_path": "analysis/cross_language_pilot/task_en_discovery.json",
+      "sha256": "ca3cd208108f371fee9513465d8d5c7abfba4bc490584e7b1a0e848fc7142267",
+      "bytes": 2955
+    },
+    {
+      "local_path": "pilot/baseline_en_discovery.json",
+      "source_path": "analysis/cross_language_pilot/baseline_en_discovery.json",
+      "sha256": "7dc782e8f703bb13d218b2f791fcfb5d0070bf0b57562a3a7ca107033b6c2b4a",
+      "bytes": 1457
+    },
+    {
+      "local_path": "pilot/scores_activation_patching_zh_discovery.json",
+      "source_path": "analysis/cross_language_pilot/scores_activation_patching_zh_discovery.json",
+      "sha256": "2ff8d21bea2375b90a90f83f3a13a87622004329cc38ff7f62ccf436444ada7e",
+      "bytes": 2865
+    },
+    {
+      "local_path": "pilot/task_zh_discovery.json",
+      "source_path": "analysis/cross_language_pilot/task_zh_discovery.json",
+      "sha256": "5d520e2302845404fe0d15983b312836aae2105bca21e49141cba7bac1cb6f43",
+      "bytes": 2813
+    },
+    {
+      "local_path": "pilot/baseline_zh_discovery.json",
+      "source_path": "analysis/cross_language_pilot/baseline_zh_discovery.json",
+      "sha256": "4a4a127a2ad77734fbbdd87b0b6cac72a61c173057b024049ff13c373476d12c",
+      "bytes": 1483
+    },
+    {
+      "local_path": "followup/run_metadata.json",
+      "source_path": "analysis/cross_language_followup/run_metadata.json",
+      "sha256": "f307b4c8749cfb74bd9372a23c280eb9b0fe39b3df2d991d1d908b76d4e9d273",
+      "bytes": 646
+    },
+    {
+      "local_path": "followup/scores_activation_patching_en_discovery.json",
+      "source_path": "analysis/cross_language_followup/scores_activation_patching_en_discovery.json",
+      "sha256": "276e5b33309d13f3db2e59c2a97f08c8f7c7819fb47d07986da666737a0e2201",
+      "bytes": 2863
+    },
+    {
+      "local_path": "followup/task_en_discovery.json",
+      "source_path": "analysis/cross_language_followup/task_en_discovery.json",
+      "sha256": "2df851ccc68c9f00d3e86cf838b0852e2a2071b510a3a0b509515fd7d90898ff",
+      "bytes": 5326
+    },
+    {
+      "local_path": "followup/baseline_en_discovery.json",
+      "source_path": "analysis/cross_language_followup/baseline_en_discovery.json",
+      "sha256": "96e734438911204c8d299161145071e8bf67364e6cc66500a98c413b876d37dd",
+      "bytes": 2912
+    },
+    {
+      "local_path": "followup/scores_activation_patching_zh_discovery.json",
+      "source_path": "analysis/cross_language_followup/scores_activation_patching_zh_discovery.json",
+      "sha256": "cce9f26af447f8d58d971f73978f3012d438e8907a8b7d312d0ee71524017d31",
+      "bytes": 2888
+    },
+    {
+      "local_path": "followup/task_zh_discovery.json",
+      "source_path": "analysis/cross_language_followup/task_zh_discovery.json",
+      "sha256": "2b35b84417d04233b3ea333b166631395b732b6feae62ac2c80c0ff79dfc535a",
+      "bytes": 5035
+    },
+    {
+      "local_path": "followup/baseline_zh_discovery.json",
+      "source_path": "analysis/cross_language_followup/baseline_zh_discovery.json",
+      "sha256": "2021a536a9d80a53e153beb8a2f0ebbfad2e7a46332a9472fe645783535f8acf",
+      "bytes": 2966
+    },
+    {
+      "local_path": "heldout/run_metadata.json",
+      "source_path": "analysis/cross_language_heldout/run_metadata.json",
+      "sha256": "294544b877dd027d57701200a075c620e850ffc5c4c4b1276504dee209cb0414",
+      "bytes": 641
+    },
+    {
+      "local_path": "heldout/scores_activation_patching_en_test.json",
+      "source_path": "analysis/cross_language_heldout/scores_activation_patching_en_test.json",
+      "sha256": "c8815dba14dcb34e48bed3adf87902eb073884898d5c1011e01706261568864b",
+      "bytes": 2853
+    },
+    {
+      "local_path": "heldout/task_en_test.json",
+      "source_path": "analysis/cross_language_heldout/task_en_test.json",
+      "sha256": "44a18f33007cc026f131e175e60b7870d1002acef652b891c6ae20de7688da8a",
+      "bytes": 12636
+    },
+    {
+      "local_path": "heldout/baseline_en_test.json",
+      "source_path": "analysis/cross_language_heldout/baseline_en_test.json",
+      "sha256": "a73ac36211c81f3371985feeaf48de57df5ebb7d66894038fe598a8296fd141e",
+      "bytes": 7265
+    },
+    {
+      "local_path": "heldout/scores_activation_patching_zh_test.json",
+      "source_path": "analysis/cross_language_heldout/scores_activation_patching_zh_test.json",
+      "sha256": "fa82ac8f229419ce53102d8924aef8859e5c7ccd536b07916656f41ca09084bf",
+      "bytes": 2868
+    },
+    {
+      "local_path": "heldout/task_zh_test.json",
+      "source_path": "analysis/cross_language_heldout/task_zh_test.json",
+      "sha256": "2af083472c8dc0fa2ab13bb81c1c6759fb7ee3f5c30786314ebb86fbcdffd556",
+      "bytes": 11809
+    },
+    {
+      "local_path": "heldout/baseline_zh_test.json",
+      "source_path": "analysis/cross_language_heldout/baseline_zh_test.json",
+      "sha256": "4be4e7a5c63f0d1444005c7b7192e723097ef13a1e2fd06ce9617104779c7887",
+      "bytes": 7402
+    }
+  ],
+  "zh_enname_search": {
+    "status": "not_found_in_locally_available_refs_and_workspace",
+    "network_fetch_performed": false,
+    "historical_non_A3_json_objects_scanned": 481,
+    "workspace_non_A3_json_files_scanned_before_import": 405,
+    "existing_head_result": "artifacts/crosslingual/head_scores_zh_enname.json",
+    "note": "Head scores and C IG scores are not B mlp_layer_token scores; unmeasured positions are not zeros."
+  },
+  "heldout_restored_from": "results/cleanup_backups/20261130T121758Z/workspace_before.tar.gz",
+  "targeted_zh_enname_experiment": {
+    "source_ref": "origin/experiment/cross-language-consistency",
+    "code_commit": "c056e9e79e2ab79891035a0d9b831086ff5d0ce0",
+    "result_commit": "bad5bd7643865d1835e7c0bf40e674228408bbcd",
+    "selected_pairs": 79,
+    "layers": [
+      23,
+      24,
+      25
+    ],
+    "semantic_position": "end (last prompt token)",
+    "measurement": "signed intervention effect on candidate-answer logit margin",
+    "summary_file": "zh_enname/zh_enname_mlp_summary.json",
+    "summary_sha256": "81fc444a999a3287fbc5cf25068178198bb06f01b424c05ae08975caf88b9f0e",
+    "report_file": "zh_enname/zh_enname_mlp_report.md",
+    "report_sha256": "9ddee4fb62b8b9769b73fab2f828ece156739d45f379570b45e922d19a2c5f22",
+    "note": "Branch commits contain execution and summarization scripts. Aggregated JSON cannot reproduce the original paired bootstrap without raw per-pair outputs."
+  }
+}

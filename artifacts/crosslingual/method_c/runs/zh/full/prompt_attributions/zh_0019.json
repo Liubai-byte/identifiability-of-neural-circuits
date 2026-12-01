@@ -1,0 +1,1704 @@
+{
+  "prompt_id": "zh_0019",
+  "pair_id": "pair_0019",
+  "component_scores": [
+    {
+      "layer": 0,
+      "token_position": 0,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 0,
+      "token_position": 1,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 0,
+      "token_position": 2,
+      "signed_attribution": 0.296875
+    },
+    {
+      "layer": 0,
+      "token_position": 3,
+      "signed_attribution": -0.107421875
+    },
+    {
+      "layer": 0,
+      "token_position": 4,
+      "signed_attribution": 0.10107421875
+    },
+    {
+      "layer": 0,
+      "token_position": 5,
+      "signed_attribution": -0.05078125
+    },
+    {
+      "layer": 0,
+      "token_position": 6,
+      "signed_attribution": 0.0155029296875
+    },
+    {
+      "layer": 0,
+      "token_position": 7,
+      "signed_attribution": 0.022705078125
+    },
+    {
+      "layer": 0,
+      "token_position": 8,
+      "signed_attribution": 0.3515625
+    },
+    {
+      "layer": 0,
+      "token_position": 9,
+      "signed_attribution": 0.035400390625
+    },
+    {
+      "layer": 0,
+      "token_position": 10,
+      "signed_attribution": 0.019287109375
+    },
+    {
+      "layer": 0,
+      "token_position": 11,
+      "signed_attribution": 0.000667572021484375
+    },
+    {
+      "layer": 0,
+      "token_position": 12,
+      "signed_attribution": -0.0079345703125
+    },
+    {
+      "layer": 1,
+      "token_position": 0,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 1,
+      "token_position": 1,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 1,
+      "token_position": 2,
+      "signed_attribution": 0.2236328125
+    },
+    {
+      "layer": 1,
+      "token_position": 3,
+      "signed_attribution": -0.0272216796875
+    },
+    {
+      "layer": 1,
+      "token_position": 4,
+      "signed_attribution": 0.0245361328125
+    },
+    {
+      "layer": 1,
+      "token_position": 5,
+      "signed_attribution": 0.09423828125
+    },
+    {
+      "layer": 1,
+      "token_position": 6,
+      "signed_attribution": -0.0458984375
+    },
+    {
+      "layer": 1,
+      "token_position": 7,
+      "signed_attribution": 0.01177978515625
+    },
+    {
+      "layer": 1,
+      "token_position": 8,
+      "signed_attribution": 0.291015625
+    },
+    {
+      "layer": 1,
+      "token_position": 9,
+      "signed_attribution": 0.0830078125
+    },
+    {
+      "layer": 1,
+      "token_position": 10,
+      "signed_attribution": -0.00360107421875
+    },
+    {
+      "layer": 1,
+      "token_position": 11,
+      "signed_attribution": 0.0283203125
+    },
+    {
+      "layer": 1,
+      "token_position": 12,
+      "signed_attribution": 0.0283203125
+    },
+    {
+      "layer": 2,
+      "token_position": 0,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 2,
+      "token_position": 1,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 2,
+      "token_position": 2,
+      "signed_attribution": -0.033203125
+    },
+    {
+      "layer": 2,
+      "token_position": 3,
+      "signed_attribution": 0.162109375
+    },
+    {
+      "layer": 2,
+      "token_position": 4,
+      "signed_attribution": -0.61328125
+    },
+    {
+      "layer": 2,
+      "token_position": 5,
+      "signed_attribution": 0.2392578125
+    },
+    {
+      "layer": 2,
+      "token_position": 6,
+      "signed_attribution": 0.0250244140625
+    },
+    {
+      "layer": 2,
+      "token_position": 7,
+      "signed_attribution": -0.049072265625
+    },
+    {
+      "layer": 2,
+      "token_position": 8,
+      "signed_attribution": 0.4921875
+    },
+    {
+      "layer": 2,
+      "token_position": 9,
+      "signed_attribution": 0.07177734375
+    },
+    {
+      "layer": 2,
+      "token_position": 10,
+      "signed_attribution": 0.01239013671875
+    },
+    {
+      "layer": 2,
+      "token_position": 11,
+      "signed_attribution": -0.02783203125
+    },
+    {
+      "layer": 2,
+      "token_position": 12,
+      "signed_attribution": -0.000110626220703125
+    },
+    {
+      "layer": 3,
+      "token_position": 0,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 3,
+      "token_position": 1,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 3,
+      "token_position": 2,
+      "signed_attribution": -0.025390625
+    },
+    {
+      "layer": 3,
+      "token_position": 3,
+      "signed_attribution": 0.011962890625
+    },
+    {
+      "layer": 3,
+      "token_position": 4,
+      "signed_attribution": 0.193359375
+    },
+    {
+      "layer": 3,
+      "token_position": 5,
+      "signed_attribution": -0.453125
+    },
+    {
+      "layer": 3,
+      "token_position": 6,
+      "signed_attribution": 0.00970458984375
+    },
+    {
+      "layer": 3,
+      "token_position": 7,
+      "signed_attribution": 0.048828125
+    },
+    {
+      "layer": 3,
+      "token_position": 8,
+      "signed_attribution": 0.0069580078125
+    },
+    {
+      "layer": 3,
+      "token_position": 9,
+      "signed_attribution": -0.24609375
+    },
+    {
+      "layer": 3,
+      "token_position": 10,
+      "signed_attribution": -0.056640625
+    },
+    {
+      "layer": 3,
+      "token_position": 11,
+      "signed_attribution": 0.0810546875
+    },
+    {
+      "layer": 3,
+      "token_position": 12,
+      "signed_attribution": 0.032470703125
+    },
+    {
+      "layer": 4,
+      "token_position": 0,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 4,
+      "token_position": 1,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 4,
+      "token_position": 2,
+      "signed_attribution": -0.0927734375
+    },
+    {
+      "layer": 4,
+      "token_position": 3,
+      "signed_attribution": 0.033203125
+    },
+    {
+      "layer": 4,
+      "token_position": 4,
+      "signed_attribution": -0.478515625
+    },
+    {
+      "layer": 4,
+      "token_position": 5,
+      "signed_attribution": -0.33203125
+    },
+    {
+      "layer": 4,
+      "token_position": 6,
+      "signed_attribution": 0.03369140625
+    },
+    {
+      "layer": 4,
+      "token_position": 7,
+      "signed_attribution": -0.039794921875
+    },
+    {
+      "layer": 4,
+      "token_position": 8,
+      "signed_attribution": -0.0478515625
+    },
+    {
+      "layer": 4,
+      "token_position": 9,
+      "signed_attribution": -0.060791015625
+    },
+    {
+      "layer": 4,
+      "token_position": 10,
+      "signed_attribution": 0.0108642578125
+    },
+    {
+      "layer": 4,
+      "token_position": 11,
+      "signed_attribution": 0.0458984375
+    },
+    {
+      "layer": 4,
+      "token_position": 12,
+      "signed_attribution": 0.07763671875
+    },
+    {
+      "layer": 5,
+      "token_position": 0,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 5,
+      "token_position": 1,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 5,
+      "token_position": 2,
+      "signed_attribution": -0.0166015625
+    },
+    {
+      "layer": 5,
+      "token_position": 3,
+      "signed_attribution": 0.11181640625
+    },
+    {
+      "layer": 5,
+      "token_position": 4,
+      "signed_attribution": -0.283203125
+    },
+    {
+      "layer": 5,
+      "token_position": 5,
+      "signed_attribution": 0.384765625
+    },
+    {
+      "layer": 5,
+      "token_position": 6,
+      "signed_attribution": 0.01611328125
+    },
+    {
+      "layer": 5,
+      "token_position": 7,
+      "signed_attribution": 0.076171875
+    },
+    {
+      "layer": 5,
+      "token_position": 8,
+      "signed_attribution": 0.1826171875
+    },
+    {
+      "layer": 5,
+      "token_position": 9,
+      "signed_attribution": -0.027099609375
+    },
+    {
+      "layer": 5,
+      "token_position": 10,
+      "signed_attribution": -0.056884765625
+    },
+    {
+      "layer": 5,
+      "token_position": 11,
+      "signed_attribution": 0.06689453125
+    },
+    {
+      "layer": 5,
+      "token_position": 12,
+      "signed_attribution": -0.05224609375
+    },
+    {
+      "layer": 6,
+      "token_position": 0,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 6,
+      "token_position": 1,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 6,
+      "token_position": 2,
+      "signed_attribution": 0.283203125
+    },
+    {
+      "layer": 6,
+      "token_position": 3,
+      "signed_attribution": -0.2890625
+    },
+    {
+      "layer": 6,
+      "token_position": 4,
+      "signed_attribution": -0.056884765625
+    },
+    {
+      "layer": 6,
+      "token_position": 5,
+      "signed_attribution": 0.306640625
+    },
+    {
+      "layer": 6,
+      "token_position": 6,
+      "signed_attribution": -0.06103515625
+    },
+    {
+      "layer": 6,
+      "token_position": 7,
+      "signed_attribution": 0.044921875
+    },
+    {
+      "layer": 6,
+      "token_position": 8,
+      "signed_attribution": 0.16796875
+    },
+    {
+      "layer": 6,
+      "token_position": 9,
+      "signed_attribution": -0.09619140625
+    },
+    {
+      "layer": 6,
+      "token_position": 10,
+      "signed_attribution": 0.054931640625
+    },
+    {
+      "layer": 6,
+      "token_position": 11,
+      "signed_attribution": -0.0106201171875
+    },
+    {
+      "layer": 6,
+      "token_position": 12,
+      "signed_attribution": 0.2021484375
+    },
+    {
+      "layer": 7,
+      "token_position": 0,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 7,
+      "token_position": 1,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 7,
+      "token_position": 2,
+      "signed_attribution": 0.0037841796875
+    },
+    {
+      "layer": 7,
+      "token_position": 3,
+      "signed_attribution": 0.11279296875
+    },
+    {
+      "layer": 7,
+      "token_position": 4,
+      "signed_attribution": -0.08984375
+    },
+    {
+      "layer": 7,
+      "token_position": 5,
+      "signed_attribution": -0.02685546875
+    },
+    {
+      "layer": 7,
+      "token_position": 6,
+      "signed_attribution": 0.02099609375
+    },
+    {
+      "layer": 7,
+      "token_position": 7,
+      "signed_attribution": 0.107421875
+    },
+    {
+      "layer": 7,
+      "token_position": 8,
+      "signed_attribution": 0.01263427734375
+    },
+    {
+      "layer": 7,
+      "token_position": 9,
+      "signed_attribution": 0.027587890625
+    },
+    {
+      "layer": 7,
+      "token_position": 10,
+      "signed_attribution": 0.01495361328125
+    },
+    {
+      "layer": 7,
+      "token_position": 11,
+      "signed_attribution": 0.03857421875
+    },
+    {
+      "layer": 7,
+      "token_position": 12,
+      "signed_attribution": -0.1943359375
+    },
+    {
+      "layer": 8,
+      "token_position": 0,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 8,
+      "token_position": 1,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 8,
+      "token_position": 2,
+      "signed_attribution": -0.043701171875
+    },
+    {
+      "layer": 8,
+      "token_position": 3,
+      "signed_attribution": 0.006805419921875
+    },
+    {
+      "layer": 8,
+      "token_position": 4,
+      "signed_attribution": 0.26171875
+    },
+    {
+      "layer": 8,
+      "token_position": 5,
+      "signed_attribution": 0.031494140625
+    },
+    {
+      "layer": 8,
+      "token_position": 6,
+      "signed_attribution": 0.0198974609375
+    },
+    {
+      "layer": 8,
+      "token_position": 7,
+      "signed_attribution": -0.00604248046875
+    },
+    {
+      "layer": 8,
+      "token_position": 8,
+      "signed_attribution": -0.0673828125
+    },
+    {
+      "layer": 8,
+      "token_position": 9,
+      "signed_attribution": -0.036865234375
+    },
+    {
+      "layer": 8,
+      "token_position": 10,
+      "signed_attribution": 0.0032806396484375
+    },
+    {
+      "layer": 8,
+      "token_position": 11,
+      "signed_attribution": -0.050048828125
+    },
+    {
+      "layer": 8,
+      "token_position": 12,
+      "signed_attribution": 0.01434326171875
+    },
+    {
+      "layer": 9,
+      "token_position": 0,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 9,
+      "token_position": 1,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 9,
+      "token_position": 2,
+      "signed_attribution": 0.11767578125
+    },
+    {
+      "layer": 9,
+      "token_position": 3,
+      "signed_attribution": 0.09375
+    },
+    {
+      "layer": 9,
+      "token_position": 4,
+      "signed_attribution": 0.1201171875
+    },
+    {
+      "layer": 9,
+      "token_position": 5,
+      "signed_attribution": 0.09423828125
+    },
+    {
+      "layer": 9,
+      "token_position": 6,
+      "signed_attribution": 0.05908203125
+    },
+    {
+      "layer": 9,
+      "token_position": 7,
+      "signed_attribution": 0.0498046875
+    },
+    {
+      "layer": 9,
+      "token_position": 8,
+      "signed_attribution": 0.142578125
+    },
+    {
+      "layer": 9,
+      "token_position": 9,
+      "signed_attribution": 0.029541015625
+    },
+    {
+      "layer": 9,
+      "token_position": 10,
+      "signed_attribution": 0.0032958984375
+    },
+    {
+      "layer": 9,
+      "token_position": 11,
+      "signed_attribution": 0.03564453125
+    },
+    {
+      "layer": 9,
+      "token_position": 12,
+      "signed_attribution": -0.083984375
+    },
+    {
+      "layer": 10,
+      "token_position": 0,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 10,
+      "token_position": 1,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 10,
+      "token_position": 2,
+      "signed_attribution": -0.05908203125
+    },
+    {
+      "layer": 10,
+      "token_position": 3,
+      "signed_attribution": 0.408203125
+    },
+    {
+      "layer": 10,
+      "token_position": 4,
+      "signed_attribution": -0.240234375
+    },
+    {
+      "layer": 10,
+      "token_position": 5,
+      "signed_attribution": 0.046142578125
+    },
+    {
+      "layer": 10,
+      "token_position": 6,
+      "signed_attribution": -0.05029296875
+    },
+    {
+      "layer": 10,
+      "token_position": 7,
+      "signed_attribution": -0.04638671875
+    },
+    {
+      "layer": 10,
+      "token_position": 8,
+      "signed_attribution": -0.12060546875
+    },
+    {
+      "layer": 10,
+      "token_position": 9,
+      "signed_attribution": -0.041748046875
+    },
+    {
+      "layer": 10,
+      "token_position": 10,
+      "signed_attribution": -0.0018157958984375
+    },
+    {
+      "layer": 10,
+      "token_position": 11,
+      "signed_attribution": 0.08203125
+    },
+    {
+      "layer": 10,
+      "token_position": 12,
+      "signed_attribution": 0.25390625
+    },
+    {
+      "layer": 11,
+      "token_position": 0,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 11,
+      "token_position": 1,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 11,
+      "token_position": 2,
+      "signed_attribution": 0.068359375
+    },
+    {
+      "layer": 11,
+      "token_position": 3,
+      "signed_attribution": -0.10498046875
+    },
+    {
+      "layer": 11,
+      "token_position": 4,
+      "signed_attribution": 0.09423828125
+    },
+    {
+      "layer": 11,
+      "token_position": 5,
+      "signed_attribution": 0.107421875
+    },
+    {
+      "layer": 11,
+      "token_position": 6,
+      "signed_attribution": 0.0238037109375
+    },
+    {
+      "layer": 11,
+      "token_position": 7,
+      "signed_attribution": -0.03759765625
+    },
+    {
+      "layer": 11,
+      "token_position": 8,
+      "signed_attribution": 0.0654296875
+    },
+    {
+      "layer": 11,
+      "token_position": 9,
+      "signed_attribution": -0.08154296875
+    },
+    {
+      "layer": 11,
+      "token_position": 10,
+      "signed_attribution": -0.0101318359375
+    },
+    {
+      "layer": 11,
+      "token_position": 11,
+      "signed_attribution": -0.036865234375
+    },
+    {
+      "layer": 11,
+      "token_position": 12,
+      "signed_attribution": -0.09033203125
+    },
+    {
+      "layer": 12,
+      "token_position": 0,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 12,
+      "token_position": 1,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 12,
+      "token_position": 2,
+      "signed_attribution": 0.0908203125
+    },
+    {
+      "layer": 12,
+      "token_position": 3,
+      "signed_attribution": -0.0322265625
+    },
+    {
+      "layer": 12,
+      "token_position": 4,
+      "signed_attribution": 0.328125
+    },
+    {
+      "layer": 12,
+      "token_position": 5,
+      "signed_attribution": 0.04443359375
+    },
+    {
+      "layer": 12,
+      "token_position": 6,
+      "signed_attribution": -0.051025390625
+    },
+    {
+      "layer": 12,
+      "token_position": 7,
+      "signed_attribution": 0.044677734375
+    },
+    {
+      "layer": 12,
+      "token_position": 8,
+      "signed_attribution": -0.06494140625
+    },
+    {
+      "layer": 12,
+      "token_position": 9,
+      "signed_attribution": 0.0225830078125
+    },
+    {
+      "layer": 12,
+      "token_position": 10,
+      "signed_attribution": -0.005828857421875
+    },
+    {
+      "layer": 12,
+      "token_position": 11,
+      "signed_attribution": 0.037841796875
+    },
+    {
+      "layer": 12,
+      "token_position": 12,
+      "signed_attribution": -0.054931640625
+    },
+    {
+      "layer": 13,
+      "token_position": 0,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 13,
+      "token_position": 1,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 13,
+      "token_position": 2,
+      "signed_attribution": 0.1669921875
+    },
+    {
+      "layer": 13,
+      "token_position": 3,
+      "signed_attribution": -0.15625
+    },
+    {
+      "layer": 13,
+      "token_position": 4,
+      "signed_attribution": 0.15234375
+    },
+    {
+      "layer": 13,
+      "token_position": 5,
+      "signed_attribution": 0.0033111572265625
+    },
+    {
+      "layer": 13,
+      "token_position": 6,
+      "signed_attribution": -0.006622314453125
+    },
+    {
+      "layer": 13,
+      "token_position": 7,
+      "signed_attribution": -0.0185546875
+    },
+    {
+      "layer": 13,
+      "token_position": 8,
+      "signed_attribution": 0.380859375
+    },
+    {
+      "layer": 13,
+      "token_position": 9,
+      "signed_attribution": -0.054931640625
+    },
+    {
+      "layer": 13,
+      "token_position": 10,
+      "signed_attribution": -0.0031890869140625
+    },
+    {
+      "layer": 13,
+      "token_position": 11,
+      "signed_attribution": 0.008544921875
+    },
+    {
+      "layer": 13,
+      "token_position": 12,
+      "signed_attribution": 0.1279296875
+    },
+    {
+      "layer": 14,
+      "token_position": 0,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 14,
+      "token_position": 1,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 14,
+      "token_position": 2,
+      "signed_attribution": 0.3203125
+    },
+    {
+      "layer": 14,
+      "token_position": 3,
+      "signed_attribution": 0.00799560546875
+    },
+    {
+      "layer": 14,
+      "token_position": 4,
+      "signed_attribution": -0.021728515625
+    },
+    {
+      "layer": 14,
+      "token_position": 5,
+      "signed_attribution": -0.0150146484375
+    },
+    {
+      "layer": 14,
+      "token_position": 6,
+      "signed_attribution": -0.0191650390625
+    },
+    {
+      "layer": 14,
+      "token_position": 7,
+      "signed_attribution": -0.0615234375
+    },
+    {
+      "layer": 14,
+      "token_position": 8,
+      "signed_attribution": -0.11767578125
+    },
+    {
+      "layer": 14,
+      "token_position": 9,
+      "signed_attribution": -0.0267333984375
+    },
+    {
+      "layer": 14,
+      "token_position": 10,
+      "signed_attribution": -0.00860595703125
+    },
+    {
+      "layer": 14,
+      "token_position": 11,
+      "signed_attribution": -0.0113525390625
+    },
+    {
+      "layer": 14,
+      "token_position": 12,
+      "signed_attribution": -0.1875
+    },
+    {
+      "layer": 15,
+      "token_position": 0,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 15,
+      "token_position": 1,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 15,
+      "token_position": 2,
+      "signed_attribution": 0.75390625
+    },
+    {
+      "layer": 15,
+      "token_position": 3,
+      "signed_attribution": -0.3125
+    },
+    {
+      "layer": 15,
+      "token_position": 4,
+      "signed_attribution": -1.0859375
+    },
+    {
+      "layer": 15,
+      "token_position": 5,
+      "signed_attribution": 0.0250244140625
+    },
+    {
+      "layer": 15,
+      "token_position": 6,
+      "signed_attribution": -0.004180908203125
+    },
+    {
+      "layer": 15,
+      "token_position": 7,
+      "signed_attribution": -0.0164794921875
+    },
+    {
+      "layer": 15,
+      "token_position": 8,
+      "signed_attribution": -0.298828125
+    },
+    {
+      "layer": 15,
+      "token_position": 9,
+      "signed_attribution": 0.0093994140625
+    },
+    {
+      "layer": 15,
+      "token_position": 10,
+      "signed_attribution": 0.002655029296875
+    },
+    {
+      "layer": 15,
+      "token_position": 11,
+      "signed_attribution": -0.01043701171875
+    },
+    {
+      "layer": 15,
+      "token_position": 12,
+      "signed_attribution": 0.064453125
+    },
+    {
+      "layer": 16,
+      "token_position": 0,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 16,
+      "token_position": 1,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 16,
+      "token_position": 2,
+      "signed_attribution": 0.81640625
+    },
+    {
+      "layer": 16,
+      "token_position": 3,
+      "signed_attribution": -0.2353515625
+    },
+    {
+      "layer": 16,
+      "token_position": 4,
+      "signed_attribution": 0.1279296875
+    },
+    {
+      "layer": 16,
+      "token_position": 5,
+      "signed_attribution": 0.011962890625
+    },
+    {
+      "layer": 16,
+      "token_position": 6,
+      "signed_attribution": -0.003509521484375
+    },
+    {
+      "layer": 16,
+      "token_position": 7,
+      "signed_attribution": 0.017822265625
+    },
+    {
+      "layer": 16,
+      "token_position": 8,
+      "signed_attribution": 0.06298828125
+    },
+    {
+      "layer": 16,
+      "token_position": 9,
+      "signed_attribution": -0.0238037109375
+    },
+    {
+      "layer": 16,
+      "token_position": 10,
+      "signed_attribution": -0.000324249267578125
+    },
+    {
+      "layer": 16,
+      "token_position": 11,
+      "signed_attribution": 0.00970458984375
+    },
+    {
+      "layer": 16,
+      "token_position": 12,
+      "signed_attribution": -0.006561279296875
+    },
+    {
+      "layer": 17,
+      "token_position": 0,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 17,
+      "token_position": 1,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 17,
+      "token_position": 2,
+      "signed_attribution": 0.5
+    },
+    {
+      "layer": 17,
+      "token_position": 3,
+      "signed_attribution": -0.036376953125
+    },
+    {
+      "layer": 17,
+      "token_position": 4,
+      "signed_attribution": -0.1318359375
+    },
+    {
+      "layer": 17,
+      "token_position": 5,
+      "signed_attribution": -0.0189208984375
+    },
+    {
+      "layer": 17,
+      "token_position": 6,
+      "signed_attribution": 0.002593994140625
+    },
+    {
+      "layer": 17,
+      "token_position": 7,
+      "signed_attribution": -0.0103759765625
+    },
+    {
+      "layer": 17,
+      "token_position": 8,
+      "signed_attribution": -0.011474609375
+    },
+    {
+      "layer": 17,
+      "token_position": 9,
+      "signed_attribution": 0.01513671875
+    },
+    {
+      "layer": 17,
+      "token_position": 10,
+      "signed_attribution": -0.00107574462890625
+    },
+    {
+      "layer": 17,
+      "token_position": 11,
+      "signed_attribution": -0.006866455078125
+    },
+    {
+      "layer": 17,
+      "token_position": 12,
+      "signed_attribution": 0.3984375
+    },
+    {
+      "layer": 18,
+      "token_position": 0,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 18,
+      "token_position": 1,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 18,
+      "token_position": 2,
+      "signed_attribution": 0.66796875
+    },
+    {
+      "layer": 18,
+      "token_position": 3,
+      "signed_attribution": 0.10546875
+    },
+    {
+      "layer": 18,
+      "token_position": 4,
+      "signed_attribution": -0.54296875
+    },
+    {
+      "layer": 18,
+      "token_position": 5,
+      "signed_attribution": 0.00494384765625
+    },
+    {
+      "layer": 18,
+      "token_position": 6,
+      "signed_attribution": 0.000843048095703125
+    },
+    {
+      "layer": 18,
+      "token_position": 7,
+      "signed_attribution": -0.016357421875
+    },
+    {
+      "layer": 18,
+      "token_position": 8,
+      "signed_attribution": -0.045166015625
+    },
+    {
+      "layer": 18,
+      "token_position": 9,
+      "signed_attribution": -0.005767822265625
+    },
+    {
+      "layer": 18,
+      "token_position": 10,
+      "signed_attribution": 8.440017700195312e-05
+    },
+    {
+      "layer": 18,
+      "token_position": 11,
+      "signed_attribution": 0.0045166015625
+    },
+    {
+      "layer": 18,
+      "token_position": 12,
+      "signed_attribution": -0.328125
+    },
+    {
+      "layer": 19,
+      "token_position": 0,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 19,
+      "token_position": 1,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 19,
+      "token_position": 2,
+      "signed_attribution": 0.462890625
+    },
+    {
+      "layer": 19,
+      "token_position": 3,
+      "signed_attribution": 0.00927734375
+    },
+    {
+      "layer": 19,
+      "token_position": 4,
+      "signed_attribution": -0.36328125
+    },
+    {
+      "layer": 19,
+      "token_position": 5,
+      "signed_attribution": -0.002899169921875
+    },
+    {
+      "layer": 19,
+      "token_position": 6,
+      "signed_attribution": 0.00128173828125
+    },
+    {
+      "layer": 19,
+      "token_position": 7,
+      "signed_attribution": -0.0576171875
+    },
+    {
+      "layer": 19,
+      "token_position": 8,
+      "signed_attribution": 0.0284423828125
+    },
+    {
+      "layer": 19,
+      "token_position": 9,
+      "signed_attribution": 0.003814697265625
+    },
+    {
+      "layer": 19,
+      "token_position": 10,
+      "signed_attribution": -0.000835418701171875
+    },
+    {
+      "layer": 19,
+      "token_position": 11,
+      "signed_attribution": 0.00860595703125
+    },
+    {
+      "layer": 19,
+      "token_position": 12,
+      "signed_attribution": -0.0228271484375
+    },
+    {
+      "layer": 20,
+      "token_position": 0,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 20,
+      "token_position": 1,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 20,
+      "token_position": 2,
+      "signed_attribution": -0.1328125
+    },
+    {
+      "layer": 20,
+      "token_position": 3,
+      "signed_attribution": -0.004241943359375
+    },
+    {
+      "layer": 20,
+      "token_position": 4,
+      "signed_attribution": -0.24609375
+    },
+    {
+      "layer": 20,
+      "token_position": 5,
+      "signed_attribution": -0.0052490234375
+    },
+    {
+      "layer": 20,
+      "token_position": 6,
+      "signed_attribution": 0.0009002685546875
+    },
+    {
+      "layer": 20,
+      "token_position": 7,
+      "signed_attribution": -0.01385498046875
+    },
+    {
+      "layer": 20,
+      "token_position": 8,
+      "signed_attribution": 0.171875
+    },
+    {
+      "layer": 20,
+      "token_position": 9,
+      "signed_attribution": -0.00634765625
+    },
+    {
+      "layer": 20,
+      "token_position": 10,
+      "signed_attribution": 2.0623207092285156e-05
+    },
+    {
+      "layer": 20,
+      "token_position": 11,
+      "signed_attribution": 0.00142669677734375
+    },
+    {
+      "layer": 20,
+      "token_position": 12,
+      "signed_attribution": 0.25390625
+    },
+    {
+      "layer": 21,
+      "token_position": 0,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 21,
+      "token_position": 1,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 21,
+      "token_position": 2,
+      "signed_attribution": -0.0027313232421875
+    },
+    {
+      "layer": 21,
+      "token_position": 3,
+      "signed_attribution": -0.039306640625
+    },
+    {
+      "layer": 21,
+      "token_position": 4,
+      "signed_attribution": 0.1923828125
+    },
+    {
+      "layer": 21,
+      "token_position": 5,
+      "signed_attribution": 0.0030975341796875
+    },
+    {
+      "layer": 21,
+      "token_position": 6,
+      "signed_attribution": -0.00162506103515625
+    },
+    {
+      "layer": 21,
+      "token_position": 7,
+      "signed_attribution": 0.011474609375
+    },
+    {
+      "layer": 21,
+      "token_position": 8,
+      "signed_attribution": 0.0810546875
+    },
+    {
+      "layer": 21,
+      "token_position": 9,
+      "signed_attribution": 0.00045013427734375
+    },
+    {
+      "layer": 21,
+      "token_position": 10,
+      "signed_attribution": 0.000461578369140625
+    },
+    {
+      "layer": 21,
+      "token_position": 11,
+      "signed_attribution": -0.002471923828125
+    },
+    {
+      "layer": 21,
+      "token_position": 12,
+      "signed_attribution": 0.054443359375
+    },
+    {
+      "layer": 22,
+      "token_position": 0,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 22,
+      "token_position": 1,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 22,
+      "token_position": 2,
+      "signed_attribution": 0.054443359375
+    },
+    {
+      "layer": 22,
+      "token_position": 3,
+      "signed_attribution": 0.0123291015625
+    },
+    {
+      "layer": 22,
+      "token_position": 4,
+      "signed_attribution": -0.1826171875
+    },
+    {
+      "layer": 22,
+      "token_position": 5,
+      "signed_attribution": -0.00250244140625
+    },
+    {
+      "layer": 22,
+      "token_position": 6,
+      "signed_attribution": -0.00127410888671875
+    },
+    {
+      "layer": 22,
+      "token_position": 7,
+      "signed_attribution": 0.00299072265625
+    },
+    {
+      "layer": 22,
+      "token_position": 8,
+      "signed_attribution": -0.07666015625
+    },
+    {
+      "layer": 22,
+      "token_position": 9,
+      "signed_attribution": 0.01312255859375
+    },
+    {
+      "layer": 22,
+      "token_position": 10,
+      "signed_attribution": 0.00045013427734375
+    },
+    {
+      "layer": 22,
+      "token_position": 11,
+      "signed_attribution": -0.001190185546875
+    },
+    {
+      "layer": 22,
+      "token_position": 12,
+      "signed_attribution": -0.189453125
+    },
+    {
+      "layer": 23,
+      "token_position": 0,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 23,
+      "token_position": 1,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 23,
+      "token_position": 2,
+      "signed_attribution": -0.039306640625
+    },
+    {
+      "layer": 23,
+      "token_position": 3,
+      "signed_attribution": -0.0036773681640625
+    },
+    {
+      "layer": 23,
+      "token_position": 4,
+      "signed_attribution": 0.00494384765625
+    },
+    {
+      "layer": 23,
+      "token_position": 5,
+      "signed_attribution": 0.00144195556640625
+    },
+    {
+      "layer": 23,
+      "token_position": 6,
+      "signed_attribution": -7.772445678710938e-05
+    },
+    {
+      "layer": 23,
+      "token_position": 7,
+      "signed_attribution": 0.030517578125
+    },
+    {
+      "layer": 23,
+      "token_position": 8,
+      "signed_attribution": -0.002044677734375
+    },
+    {
+      "layer": 23,
+      "token_position": 9,
+      "signed_attribution": 0.007293701171875
+    },
+    {
+      "layer": 23,
+      "token_position": 10,
+      "signed_attribution": -0.00091552734375
+    },
+    {
+      "layer": 23,
+      "token_position": 11,
+      "signed_attribution": -0.00138092041015625
+    },
+    {
+      "layer": 23,
+      "token_position": 12,
+      "signed_attribution": 0.201171875
+    },
+    {
+      "layer": 24,
+      "token_position": 0,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 24,
+      "token_position": 1,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 24,
+      "token_position": 2,
+      "signed_attribution": -0.021484375
+    },
+    {
+      "layer": 24,
+      "token_position": 3,
+      "signed_attribution": 0.0003604888916015625
+    },
+    {
+      "layer": 24,
+      "token_position": 4,
+      "signed_attribution": 0.0037384033203125
+    },
+    {
+      "layer": 24,
+      "token_position": 5,
+      "signed_attribution": -0.00160980224609375
+    },
+    {
+      "layer": 24,
+      "token_position": 6,
+      "signed_attribution": 0.00030517578125
+    },
+    {
+      "layer": 24,
+      "token_position": 7,
+      "signed_attribution": -0.01190185546875
+    },
+    {
+      "layer": 24,
+      "token_position": 8,
+      "signed_attribution": -0.0211181640625
+    },
+    {
+      "layer": 24,
+      "token_position": 9,
+      "signed_attribution": -0.000827789306640625
+    },
+    {
+      "layer": 24,
+      "token_position": 10,
+      "signed_attribution": -0.00010585784912109375
+    },
+    {
+      "layer": 24,
+      "token_position": 11,
+      "signed_attribution": -0.00160980224609375
+    },
+    {
+      "layer": 24,
+      "token_position": 12,
+      "signed_attribution": -0.3984375
+    },
+    {
+      "layer": 25,
+      "token_position": 0,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 25,
+      "token_position": 1,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 25,
+      "token_position": 2,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 25,
+      "token_position": 3,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 25,
+      "token_position": 4,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 25,
+      "token_position": 5,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 25,
+      "token_position": 6,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 25,
+      "token_position": 7,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 25,
+      "token_position": 8,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 25,
+      "token_position": 9,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 25,
+      "token_position": 10,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 25,
+      "token_position": 11,
+      "signed_attribution": 0.0
+    },
+    {
+      "layer": 25,
+      "token_position": 12,
+      "signed_attribution": 0.412109375
+    }
+  ],
+  "condition": "zh",
+  "task_sha256": "1c8d5cb05413dd92473cc53e210c546c1a00c0472c5ff203adc85fbb8375de05",
+  "prompt_sha256": "f381b1877626e20417dab2ac64942b39c2ed418fb5b21830227333685726c40e",
+  "n_steps": 30,
+  "baseline": "corrupted",
+  "dtype": "bfloat16",
+  "position_alignment": "absolute",
+  "wall_seconds": 5.238
+}

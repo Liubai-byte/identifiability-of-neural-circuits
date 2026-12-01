@@ -1,0 +1,857 @@
+{
+  "schema_version": "1.0",
+  "task": "ioi",
+  "model_name": "google/gemma-2-2b",
+  "transcoders": "mntss/clt-gemma-2-2b-426k",
+  "metric": "logit_diff",
+  "component_scope": {
+    "unit": "mlp_layer_token",
+    "layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "token_positions": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ]
+  },
+  "prompts": [
+    {
+      "id": "en_0000",
+      "clean": "When Kate and Paul went to the museum, Paul gave a note to",
+      "corrupted": "When John and Emma went to the museum, Emma gave a note to",
+      "answer_token": " Kate",
+      "incorrect_answer_token": " Paul",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0001",
+      "clean": "When Kate and Jack went to the cafe, Jack gave a book to",
+      "corrupted": "When Ben and Paul went to the cafe, Paul gave a book to",
+      "answer_token": " Kate",
+      "incorrect_answer_token": " Jack",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0002",
+      "clean": "When Lily and Alice went to the park, Alice gave a phone to",
+      "corrupted": "When Lucy and Bob went to the park, Bob gave a phone to",
+      "answer_token": " Lily",
+      "incorrect_answer_token": " Alice",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0003",
+      "clean": "When Emma and Ben went to the park, Ben gave a ball to",
+      "corrupted": "When Alice and Lucy went to the park, Lucy gave a ball to",
+      "answer_token": " Emma",
+      "incorrect_answer_token": " Ben",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0004",
+      "clean": "When Lucy and Mike went to the station, Mike gave a bag to",
+      "corrupted": "When Sam and Tom went to the station, Tom gave a bag to",
+      "answer_token": " Lucy",
+      "incorrect_answer_token": " Mike",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0005",
+      "clean": "When Lucy and Anna went to the library, Anna gave a key to",
+      "corrupted": "When Sam and Ben went to the library, Ben gave a key to",
+      "answer_token": " Lucy",
+      "incorrect_answer_token": " Anna",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0006",
+      "clean": "When Emma and John went to the park, John gave a bag to",
+      "corrupted": "When Sam and Mary went to the park, Mary gave a bag to",
+      "answer_token": " Emma",
+      "incorrect_answer_token": " John",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0007",
+      "clean": "When Mary and Mike went to the station, Mike gave a ball to",
+      "corrupted": "When Mark and Emma went to the station, Emma gave a ball to",
+      "answer_token": " Mary",
+      "incorrect_answer_token": " Mike",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0008",
+      "clean": "When Anna and Grace went to the office, Grace gave a key to",
+      "corrupted": "When Emma and Sam went to the office, Sam gave a key to",
+      "answer_token": " Anna",
+      "incorrect_answer_token": " Grace",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0009",
+      "clean": "When Jane and Sarah went to the museum, Sarah gave a note to",
+      "corrupted": "When Tom and Mark went to the museum, Mark gave a note to",
+      "answer_token": " Jane",
+      "incorrect_answer_token": " Sarah",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0010",
+      "clean": "When Tom and Jack went to the park, Jack gave a key to",
+      "corrupted": "When Sam and Mark went to the park, Mark gave a key to",
+      "answer_token": " Tom",
+      "incorrect_answer_token": " Jack",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0011",
+      "clean": "When Lucy and Ben went to the library, Ben gave a ball to",
+      "corrupted": "When Anna and Jack went to the library, Jack gave a ball to",
+      "answer_token": " Lucy",
+      "incorrect_answer_token": " Ben",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0012",
+      "clean": "When Sam and Kate went to the market, Kate gave a letter to",
+      "corrupted": "When Lucy and David went to the market, David gave a letter to",
+      "answer_token": " Sam",
+      "incorrect_answer_token": " Kate",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0013",
+      "clean": "When Anna and Bob went to the library, Bob gave a ball to",
+      "corrupted": "When John and Lucy went to the library, Lucy gave a ball to",
+      "answer_token": " Anna",
+      "incorrect_answer_token": " Bob",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0014",
+      "clean": "When Sarah and Alice went to the park, Alice gave a key to",
+      "corrupted": "When Anna and John went to the park, John gave a key to",
+      "answer_token": " Sarah",
+      "incorrect_answer_token": " Alice",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0015",
+      "clean": "When Kate and Lily went to the school, Lily gave a book to",
+      "corrupted": "When Emma and Grace went to the school, Grace gave a book to",
+      "answer_token": " Kate",
+      "incorrect_answer_token": " Lily",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0016",
+      "clean": "When Grace and Paul went to the library, Paul gave a ticket to",
+      "corrupted": "When Emma and Mike went to the library, Mike gave a ticket to",
+      "answer_token": " Grace",
+      "incorrect_answer_token": " Paul",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0017",
+      "clean": "When Sarah and Lucy went to the cafe, Lucy gave a ticket to",
+      "corrupted": "When Alice and Ben went to the cafe, Ben gave a ticket to",
+      "answer_token": " Sarah",
+      "incorrect_answer_token": " Lucy",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0018",
+      "clean": "When Anna and David went to the park, David gave a book to",
+      "corrupted": "When Mary and Lucy went to the park, Lucy gave a book to",
+      "answer_token": " Anna",
+      "incorrect_answer_token": " David",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0019",
+      "clean": "When Mark and Bob went to the store, Bob gave a ball to",
+      "corrupted": "When Kate and Mike went to the store, Mike gave a ball to",
+      "answer_token": " Mark",
+      "incorrect_answer_token": " Bob",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0020",
+      "clean": "When Alice and David went to the store, David gave a ball to",
+      "corrupted": "When John and Sarah went to the store, Sarah gave a ball to",
+      "answer_token": " Alice",
+      "incorrect_answer_token": " David",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0021",
+      "clean": "When Anna and Grace went to the park, Grace gave a ticket to",
+      "corrupted": "When Tom and Paul went to the park, Paul gave a ticket to",
+      "answer_token": " Anna",
+      "incorrect_answer_token": " Grace",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0022",
+      "clean": "When Tom and John went to the office, John gave a ball to",
+      "corrupted": "When Mary and Emma went to the office, Emma gave a ball to",
+      "answer_token": " Tom",
+      "incorrect_answer_token": " John",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0023",
+      "clean": "When Mike and Anna went to the museum, Anna gave a bag to",
+      "corrupted": "When John and Mary went to the museum, Mary gave a bag to",
+      "answer_token": " Mike",
+      "incorrect_answer_token": " Anna",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0024",
+      "clean": "When Sam and Tom went to the school, Tom gave a ball to",
+      "corrupted": "When Jack and Sarah went to the school, Sarah gave a ball to",
+      "answer_token": " Sam",
+      "incorrect_answer_token": " Tom",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0025",
+      "clean": "When Jack and Mark went to the store, Mark gave a key to",
+      "corrupted": "When Mike and Bob went to the store, Bob gave a key to",
+      "answer_token": " Jack",
+      "incorrect_answer_token": " Mark",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0026",
+      "clean": "When Jane and John went to the school, John gave a gift to",
+      "corrupted": "When Alice and Paul went to the school, Paul gave a gift to",
+      "answer_token": " Jane",
+      "incorrect_answer_token": " John",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0027",
+      "clean": "When Mark and Mike went to the store, Mike gave a letter to",
+      "corrupted": "When Bob and Anna went to the store, Anna gave a letter to",
+      "answer_token": " Mark",
+      "incorrect_answer_token": " Mike",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0028",
+      "clean": "When Bob and Lucy went to the park, Lucy gave a phone to",
+      "corrupted": "When Grace and Jack went to the park, Jack gave a phone to",
+      "answer_token": " Bob",
+      "incorrect_answer_token": " Lucy",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0029",
+      "clean": "When Jane and Bob went to the bank, Bob gave a phone to",
+      "corrupted": "When Mary and Ben went to the bank, Ben gave a phone to",
+      "answer_token": " Jane",
+      "incorrect_answer_token": " Bob",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0030",
+      "clean": "When Lily and Jack went to the market, Jack gave a letter to",
+      "corrupted": "When Kate and Paul went to the market, Paul gave a letter to",
+      "answer_token": " Lily",
+      "incorrect_answer_token": " Jack",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0031",
+      "clean": "When Ben and Mary went to the station, Mary gave a drink to",
+      "corrupted": "When Mike and Tom went to the station, Tom gave a drink to",
+      "answer_token": " Ben",
+      "incorrect_answer_token": " Mary",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0032",
+      "clean": "When Ben and Emma went to the library, Emma gave a ticket to",
+      "corrupted": "When Alice and David went to the library, David gave a ticket to",
+      "answer_token": " Ben",
+      "incorrect_answer_token": " Emma",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0033",
+      "clean": "When Sam and Jack went to the market, Jack gave a bag to",
+      "corrupted": "When Kate and Alice went to the market, Alice gave a bag to",
+      "answer_token": " Sam",
+      "incorrect_answer_token": " Jack",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0034",
+      "clean": "When Paul and Sarah went to the station, Sarah gave a letter to",
+      "corrupted": "When Mary and David went to the station, David gave a letter to",
+      "answer_token": " Paul",
+      "incorrect_answer_token": " Sarah",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0035",
+      "clean": "When David and Sam went to the cafe, Sam gave a bag to",
+      "corrupted": "When Mike and Paul went to the cafe, Paul gave a bag to",
+      "answer_token": " David",
+      "incorrect_answer_token": " Sam",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0036",
+      "clean": "When John and Kate went to the office, Kate gave a note to",
+      "corrupted": "When Mike and Sarah went to the office, Sarah gave a note to",
+      "answer_token": " John",
+      "incorrect_answer_token": " Kate",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0037",
+      "clean": "When Sarah and Emma went to the museum, Emma gave a note to",
+      "corrupted": "When Anna and Lily went to the museum, Lily gave a note to",
+      "answer_token": " Sarah",
+      "incorrect_answer_token": " Emma",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0038",
+      "clean": "When Ben and Mary went to the station, Mary gave a gift to",
+      "corrupted": "When Sarah and Lily went to the station, Lily gave a gift to",
+      "answer_token": " Ben",
+      "incorrect_answer_token": " Mary",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0039",
+      "clean": "When Jane and John went to the museum, John gave a ball to",
+      "corrupted": "When Mike and David went to the museum, David gave a ball to",
+      "answer_token": " Jane",
+      "incorrect_answer_token": " John",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0040",
+      "clean": "When Alice and Mary went to the station, Mary gave a drink to",
+      "corrupted": "When Jane and Mike went to the station, Mike gave a drink to",
+      "answer_token": " Alice",
+      "incorrect_answer_token": " Mary",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0041",
+      "clean": "When Anna and Mary went to the cafe, Mary gave a ball to",
+      "corrupted": "When John and Grace went to the cafe, Grace gave a ball to",
+      "answer_token": " Anna",
+      "incorrect_answer_token": " Mary",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0042",
+      "clean": "When Anna and Tom went to the market, Tom gave a letter to",
+      "corrupted": "When Emma and Mark went to the market, Mark gave a letter to",
+      "answer_token": " Anna",
+      "incorrect_answer_token": " Tom",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0043",
+      "clean": "When Tom and Mike went to the store, Mike gave a gift to",
+      "corrupted": "When Paul and Sarah went to the store, Sarah gave a gift to",
+      "answer_token": " Tom",
+      "incorrect_answer_token": " Mike",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0044",
+      "clean": "When Jane and Tom went to the museum, Tom gave a ticket to",
+      "corrupted": "When Jack and Bob went to the museum, Bob gave a ticket to",
+      "answer_token": " Jane",
+      "incorrect_answer_token": " Tom",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0045",
+      "clean": "When Tom and Alice went to the store, Alice gave a drink to",
+      "corrupted": "When Lucy and Mary went to the store, Mary gave a drink to",
+      "answer_token": " Tom",
+      "incorrect_answer_token": " Alice",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0046",
+      "clean": "When Anna and Emma went to the station, Emma gave a phone to",
+      "corrupted": "When Sam and Kate went to the station, Kate gave a phone to",
+      "answer_token": " Anna",
+      "incorrect_answer_token": " Emma",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0047",
+      "clean": "When John and Mike went to the station, Mike gave a key to",
+      "corrupted": "When Lily and Jane went to the station, Jane gave a key to",
+      "answer_token": " John",
+      "incorrect_answer_token": " Mike",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0048",
+      "clean": "When Bob and Anna went to the store, Anna gave a letter to",
+      "corrupted": "When Jane and Mark went to the store, Mark gave a letter to",
+      "answer_token": " Bob",
+      "incorrect_answer_token": " Anna",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0049",
+      "clean": "When Alice and Emma went to the station, Emma gave a ball to",
+      "corrupted": "When Kate and Sam went to the station, Sam gave a ball to",
+      "answer_token": " Alice",
+      "incorrect_answer_token": " Emma",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0050",
+      "clean": "When Lucy and John went to the office, John gave a letter to",
+      "corrupted": "When Sarah and Jack went to the office, Jack gave a letter to",
+      "answer_token": " Lucy",
+      "incorrect_answer_token": " John",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0051",
+      "clean": "When Grace and Jack went to the museum, Jack gave a letter to",
+      "corrupted": "When Kate and Paul went to the museum, Paul gave a letter to",
+      "answer_token": " Grace",
+      "incorrect_answer_token": " Jack",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0052",
+      "clean": "When Jack and Tom went to the store, Tom gave a gift to",
+      "corrupted": "When Ben and Emma went to the store, Emma gave a gift to",
+      "answer_token": " Jack",
+      "incorrect_answer_token": " Tom",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0053",
+      "clean": "When Bob and Lily went to the bank, Lily gave a ticket to",
+      "corrupted": "When Sarah and Lucy went to the bank, Lucy gave a ticket to",
+      "answer_token": " Bob",
+      "incorrect_answer_token": " Lily",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0054",
+      "clean": "When Jack and Paul went to the museum, Paul gave a note to",
+      "corrupted": "When Tom and Sam went to the museum, Sam gave a note to",
+      "answer_token": " Jack",
+      "incorrect_answer_token": " Paul",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0055",
+      "clean": "When Mike and Lucy went to the library, Lucy gave a ball to",
+      "corrupted": "When Mark and Tom went to the library, Tom gave a ball to",
+      "answer_token": " Mike",
+      "incorrect_answer_token": " Lucy",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0056",
+      "clean": "When Mike and Paul went to the station, Paul gave a letter to",
+      "corrupted": "When John and Jack went to the station, Jack gave a letter to",
+      "answer_token": " Mike",
+      "incorrect_answer_token": " Paul",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0057",
+      "clean": "When Bob and Grace went to the park, Grace gave a ball to",
+      "corrupted": "When Paul and Sarah went to the park, Sarah gave a ball to",
+      "answer_token": " Bob",
+      "incorrect_answer_token": " Grace",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0058",
+      "clean": "When Anna and David went to the store, David gave a ball to",
+      "corrupted": "When John and Jane went to the store, Jane gave a ball to",
+      "answer_token": " Anna",
+      "incorrect_answer_token": " David",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0059",
+      "clean": "When Kate and Ben went to the library, Ben gave a note to",
+      "corrupted": "When Grace and Jack went to the library, Jack gave a note to",
+      "answer_token": " Kate",
+      "incorrect_answer_token": " Ben",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0060",
+      "clean": "When Grace and Anna went to the station, Anna gave a book to",
+      "corrupted": "When Jane and Sarah went to the station, Sarah gave a book to",
+      "answer_token": " Grace",
+      "incorrect_answer_token": " Anna",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0061",
+      "clean": "When Emma and Grace went to the school, Grace gave a ticket to",
+      "corrupted": "When Bob and Jane went to the school, Jane gave a ticket to",
+      "answer_token": " Emma",
+      "incorrect_answer_token": " Grace",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0062",
+      "clean": "When Tom and Sarah went to the library, Sarah gave a book to",
+      "corrupted": "When Mary and Grace went to the library, Grace gave a book to",
+      "answer_token": " Tom",
+      "incorrect_answer_token": " Sarah",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0063",
+      "clean": "When Tom and Mike went to the school, Mike gave a drink to",
+      "corrupted": "When Paul and Jack went to the school, Jack gave a drink to",
+      "answer_token": " Tom",
+      "incorrect_answer_token": " Mike",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0064",
+      "clean": "When Anna and Alice went to the library, Alice gave a bag to",
+      "corrupted": "When Tom and Emma went to the library, Emma gave a bag to",
+      "answer_token": " Anna",
+      "incorrect_answer_token": " Alice",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0065",
+      "clean": "When Mark and Ben went to the cafe, Ben gave a note to",
+      "corrupted": "When Alice and Tom went to the cafe, Tom gave a note to",
+      "answer_token": " Mark",
+      "incorrect_answer_token": " Ben",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0066",
+      "clean": "When Alice and Grace went to the museum, Grace gave a note to",
+      "corrupted": "When Paul and Jane went to the museum, Jane gave a note to",
+      "answer_token": " Alice",
+      "incorrect_answer_token": " Grace",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0067",
+      "clean": "When Lucy and Mike went to the museum, Mike gave a phone to",
+      "corrupted": "When Ben and Anna went to the museum, Anna gave a phone to",
+      "answer_token": " Lucy",
+      "incorrect_answer_token": " Mike",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0068",
+      "clean": "When David and Mary went to the station, Mary gave a drink to",
+      "corrupted": "When Kate and Sam went to the station, Sam gave a drink to",
+      "answer_token": " David",
+      "incorrect_answer_token": " Mary",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0069",
+      "clean": "When Lily and Alice went to the bank, Alice gave a phone to",
+      "corrupted": "When Jack and Bob went to the bank, Bob gave a phone to",
+      "answer_token": " Lily",
+      "incorrect_answer_token": " Alice",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0070",
+      "clean": "When Jack and Mike went to the museum, Mike gave a drink to",
+      "corrupted": "When Sarah and Sam went to the museum, Sam gave a drink to",
+      "answer_token": " Jack",
+      "incorrect_answer_token": " Mike",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0071",
+      "clean": "When Sarah and David went to the market, David gave a drink to",
+      "corrupted": "When Bob and John went to the market, John gave a drink to",
+      "answer_token": " Sarah",
+      "incorrect_answer_token": " David",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0072",
+      "clean": "When Jane and Lucy went to the library, Lucy gave a ticket to",
+      "corrupted": "When Bob and Alice went to the library, Alice gave a ticket to",
+      "answer_token": " Jane",
+      "incorrect_answer_token": " Lucy",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0073",
+      "clean": "When Lily and Kate went to the store, Kate gave a phone to",
+      "corrupted": "When Grace and Sam went to the store, Sam gave a phone to",
+      "answer_token": " Lily",
+      "incorrect_answer_token": " Kate",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0074",
+      "clean": "When Sarah and Lily went to the school, Lily gave a gift to",
+      "corrupted": "When Tom and Jane went to the school, Jane gave a gift to",
+      "answer_token": " Sarah",
+      "incorrect_answer_token": " Lily",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0075",
+      "clean": "When Ben and Paul went to the cafe, Paul gave a phone to",
+      "corrupted": "When Lily and Kate went to the cafe, Kate gave a phone to",
+      "answer_token": " Ben",
+      "incorrect_answer_token": " Paul",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0076",
+      "clean": "When David and Mary went to the market, Mary gave a key to",
+      "corrupted": "When John and Anna went to the market, Anna gave a key to",
+      "answer_token": " David",
+      "incorrect_answer_token": " Mary",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0077",
+      "clean": "When Grace and Emma went to the library, Emma gave a gift to",
+      "corrupted": "When Mark and Sarah went to the library, Sarah gave a gift to",
+      "answer_token": " Grace",
+      "incorrect_answer_token": " Emma",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0078",
+      "clean": "When Jack and Paul went to the store, Paul gave a letter to",
+      "corrupted": "When Jane and Sam went to the store, Sam gave a letter to",
+      "answer_token": " Jack",
+      "incorrect_answer_token": " Paul",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0079",
+      "clean": "When Alice and David went to the store, David gave a drink to",
+      "corrupted": "When Mark and Kate went to the store, Kate gave a drink to",
+      "answer_token": " Alice",
+      "incorrect_answer_token": " David",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0080",
+      "clean": "When Mike and Paul went to the cafe, Paul gave a ball to",
+      "corrupted": "When Alice and Ben went to the cafe, Ben gave a ball to",
+      "answer_token": " Mike",
+      "incorrect_answer_token": " Paul",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0081",
+      "clean": "When Alice and Mark went to the cafe, Mark gave a note to",
+      "corrupted": "When Mike and John went to the cafe, John gave a note to",
+      "answer_token": " Alice",
+      "incorrect_answer_token": " Mark",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0082",
+      "clean": "When Kate and Jane went to the library, Jane gave a letter to",
+      "corrupted": "When John and Tom went to the library, Tom gave a letter to",
+      "answer_token": " Kate",
+      "incorrect_answer_token": " Jane",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0083",
+      "clean": "When Mary and John went to the park, John gave a key to",
+      "corrupted": "When Anna and Kate went to the park, Kate gave a key to",
+      "answer_token": " Mary",
+      "incorrect_answer_token": " John",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0084",
+      "clean": "When Mark and Anna went to the park, Anna gave a drink to",
+      "corrupted": "When Jane and Ben went to the park, Ben gave a drink to",
+      "answer_token": " Mark",
+      "incorrect_answer_token": " Anna",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0085",
+      "clean": "When Sam and Jane went to the cafe, Jane gave a gift to",
+      "corrupted": "When Lucy and Tom went to the cafe, Tom gave a gift to",
+      "answer_token": " Sam",
+      "incorrect_answer_token": " Jane",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0086",
+      "clean": "When Alice and Kate went to the museum, Kate gave a book to",
+      "corrupted": "When Lucy and Tom went to the museum, Tom gave a book to",
+      "answer_token": " Alice",
+      "incorrect_answer_token": " Kate",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0087",
+      "clean": "When John and Kate went to the school, Kate gave a note to",
+      "corrupted": "When Lily and Paul went to the school, Paul gave a note to",
+      "answer_token": " John",
+      "incorrect_answer_token": " Kate",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0088",
+      "clean": "When Mark and Sarah went to the library, Sarah gave a gift to",
+      "corrupted": "When John and Sam went to the library, Sam gave a gift to",
+      "answer_token": " Mark",
+      "incorrect_answer_token": " Sarah",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0089",
+      "clean": "When Mary and Lily went to the park, Lily gave a key to",
+      "corrupted": "When David and Emma went to the park, Emma gave a key to",
+      "answer_token": " Mary",
+      "incorrect_answer_token": " Lily",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0090",
+      "clean": "When Lily and Paul went to the park, Paul gave a letter to",
+      "corrupted": "When Grace and Jack went to the park, Jack gave a letter to",
+      "answer_token": " Lily",
+      "incorrect_answer_token": " Paul",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0091",
+      "clean": "When Paul and Grace went to the park, Grace gave a bag to",
+      "corrupted": "When Jane and Sarah went to the park, Sarah gave a bag to",
+      "answer_token": " Paul",
+      "incorrect_answer_token": " Grace",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0092",
+      "clean": "When Sarah and Tom went to the store, Tom gave a note to",
+      "corrupted": "When Mike and Anna went to the store, Anna gave a note to",
+      "answer_token": " Sarah",
+      "incorrect_answer_token": " Tom",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0093",
+      "clean": "When Paul and Sam went to the station, Sam gave a gift to",
+      "corrupted": "When Mary and Lily went to the station, Lily gave a gift to",
+      "answer_token": " Paul",
+      "incorrect_answer_token": " Sam",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0094",
+      "clean": "When Sarah and Mark went to the station, Mark gave a drink to",
+      "corrupted": "When Tom and Alice went to the station, Alice gave a drink to",
+      "answer_token": " Sarah",
+      "incorrect_answer_token": " Mark",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0095",
+      "clean": "When Mark and Sam went to the school, Sam gave a ticket to",
+      "corrupted": "When Bob and Mary went to the school, Mary gave a ticket to",
+      "answer_token": " Mark",
+      "incorrect_answer_token": " Sam",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0096",
+      "clean": "When Sarah and Alice went to the school, Alice gave a ball to",
+      "corrupted": "When Emma and Mary went to the school, Mary gave a ball to",
+      "answer_token": " Sarah",
+      "incorrect_answer_token": " Alice",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0097",
+      "clean": "When Mary and Jack went to the cafe, Jack gave a book to",
+      "corrupted": "When Paul and John went to the cafe, John gave a book to",
+      "answer_token": " Mary",
+      "incorrect_answer_token": " Jack",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0098",
+      "clean": "When Alice and Bob went to the library, Bob gave a ticket to",
+      "corrupted": "When Lily and Tom went to the library, Tom gave a ticket to",
+      "answer_token": " Alice",
+      "incorrect_answer_token": " Bob",
+      "answer_position": 14
+    },
+    {
+      "id": "en_0099",
+      "clean": "When Emma and Alice went to the station, Alice gave a ticket to",
+      "corrupted": "When Mary and David went to the station, David gave a ticket to",
+      "answer_token": " Emma",
+      "incorrect_answer_token": " Alice",
+      "answer_position": 14
+    }
+  ]
+}

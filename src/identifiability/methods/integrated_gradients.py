@@ -13,9 +13,11 @@
 
 from __future__ import annotations
 
+from collections.abc import Mapping
+
 import torch
 
-from identifiability.contract import ComponentScores, TaskSpec
+from identifiability.contract import ComponentScores, PromptPair, TaskSpec
 from identifiability.methods.base import CircuitMethod
 from identifiability.model.loader import load_model_by_name
 
@@ -34,6 +36,10 @@ class IntegratedGradients(CircuitMethod):
         model=None,
         tokenizer=None,
     ) -> None:
+        if n_steps < 2:
+            raise ValueError("n_steps 必须 >= 2")
+        if baseline not in {"corrupted", "zero"}:
+            raise ValueError("baseline 必须是 'corrupted' 或 'zero'")
         if position_alignment not in {"absolute", "answer_relative"}:
             raise ValueError(
                 "position_alignment 必须是 'absolute' 或 'answer_relative'"
@@ -54,60 +60,111 @@ class IntegratedGradients(CircuitMethod):
         #: 供测试注入已加载的模型/分词器，避免重复加载
         self._model = model
         self._tokenizer = tokenizer
+        self._runtime_device: str | None = None
 
     # ------------------------------------------------------------------ #
     # 对外接口
     # ------------------------------------------------------------------ #
     def score(self, task: TaskSpec) -> ComponentScores:
         """对 task 里所有 prompt 跑 EAP-IG，聚合出 (layer, token) 重要性分数。"""
-        if self._model is None or self._tokenizer is None:
-            model, tokenizer = load_model_by_name(
-                task.model_name,
-                device=self.device,
-                dtype=self.dtype or "bfloat16",
-                model_path=self.model_path,
-            )
-        else:
-            model, tokenizer = self._model, self._tokenizer
+        prompt_attributions = {
+            prompt.id: self.attribution_for_prompt(task, prompt)
+            for prompt in task.prompts
+        }
+        return self.aggregate_prompt_attributions(task, prompt_attributions)
 
-        # 设备优先取显式参数，否则从已加载模型反推（如注入的测试模型）
-        device = self.device or str(next(model.parameters()).device)
+    def attribution_for_prompt(
+        self,
+        task: TaskSpec,
+        prompt: PromptPair,
+    ) -> dict[tuple[int, int], float]:
+        """计算单条 prompt 的带符号 node-level IG。
 
-        mlp_modules = self._find_mlp_layers(model)
+        这个公开接口供长时间实验逐条保存结果和断点续跑。返回值保持带符号；
+        正式 ``ComponentScores`` 仍由 :meth:`aggregate_prompt_attributions`
+        按原口径执行“跨 prompt 平均后取绝对值”。
+        """
+        model, tokenizer, device, mlp_modules = self._runtime(task)
+        return self._attribution_for_prompt(
+            model,
+            tokenizer,
+            mlp_modules,
+            prompt,
+            device,
+            task.token_positions,
+        )
 
-        # 逐 prompt 累加归因，最后统一平均
+    def aggregate_prompt_attributions(
+        self,
+        task: TaskSpec,
+        prompt_attributions: Mapping[
+            str, Mapping[tuple[int, int], float]
+        ],
+        *,
+        extra_method_params: Mapping[str, object] | None = None,
+    ) -> ComponentScores:
+        """把逐样本带符号归因聚合成契约规定的非负正式分数。"""
+        if not prompt_attributions:
+            raise ValueError("prompt_attributions 为空")
+
+        expected_ids = {prompt.id for prompt in task.prompts}
+        unknown_ids = sorted(set(prompt_attributions) - expected_ids)
+        if unknown_ids:
+            raise ValueError(f"存在 task 之外的 prompt id：{unknown_ids[:5]}")
+
         accum: dict[tuple[int, int], float] = {}
-        for prompt in task.prompts:
-            attr = self._attribution_for_prompt(
-                model, tokenizer, mlp_modules, prompt, device, task.token_positions
-            )
+        for attr in prompt_attributions.values():
             for key, value in attr.items():
-                accum[key] = accum.get(key, 0.0) + value
+                accum[key] = accum.get(key, 0.0) + float(value)
 
-        # 对整批 prompt 取平均、取绝对值；并把 component_scope 网格写全（缺失补 0）
-        n = len(task.prompts)
-        scores: dict[tuple[int, int], float] = {}
-        for layer in task.layers:
-            for pos in task.token_positions:
-                raw = accum.get((layer, pos), 0.0) / n
-                scores[(layer, pos)] = float(abs(raw))
+        n = len(prompt_attributions)
+        scores = {
+            (layer, pos): float(abs(accum.get((layer, pos), 0.0) / n))
+            for layer in task.layers
+            for pos in task.token_positions
+        }
+        params: dict[str, object] = {
+            "baseline": self.baseline,
+            "n_steps": self.n_steps,
+            "dtype": self.dtype,
+            "device": self._runtime_device or self.device,
+            "position_alignment": self.position_alignment,
+            "prepend_bos": True,
+            "aggregation": "abs(mean_signed_attribution_over_prompts)",
+            "num_prompts": n,
+        }
+        if extra_method_params:
+            params.update(extra_method_params)
 
         result = ComponentScores(
             method=self.name,
             task=task.task,
             model_name=task.model_name,
             component_scores=scores,
-            method_params={
-                "baseline": self.baseline,
-                "n_steps": self.n_steps,
-                "dtype": self.dtype,
-                "device": device,
-                "position_alignment": self.position_alignment,
-                "prepend_bos": True,
-            },
+            method_params=params,
         )
         result.ensure_valid(task)
         return result
+
+    def _runtime(self, task: TaskSpec):
+        """惰性加载并缓存模型运行时，避免逐 prompt 重复初始化。"""
+        if self._model is None or self._tokenizer is None:
+            self._model, self._tokenizer = load_model_by_name(
+                task.model_name,
+                device=self.device,
+                dtype=self.dtype or "bfloat16",
+                model_path=self.model_path,
+            )
+        model, tokenizer = self._model, self._tokenizer
+
+        # 设备优先取显式参数，否则从已加载模型反推（如注入的测试模型）
+        device = self.device or str(next(model.parameters()).device)
+        self._runtime_device = device
+        mlp_modules = self._find_mlp_layers(model)
+        invalid_layers = sorted(set(task.layers) - set(range(len(mlp_modules))))
+        if invalid_layers:
+            raise ValueError(f"task 层编号超出模型范围：{invalid_layers}")
+        return model, tokenizer, device, mlp_modules
 
     # ------------------------------------------------------------------ #
     # 单条 prompt 的 node 级积分梯度
@@ -125,10 +182,12 @@ class IntegratedGradients(CircuitMethod):
         clean_ids = self._token_ids(tokenizer, prompt.clean, device)
         corr_ids = self._token_ids(tokenizer, prompt.corrupted, device)
 
-        # clean 与 corrupted 模板相同、长度应一致；保险起见按较短者对齐
-        seq = min(clean_ids.shape[1], corr_ids.shape[1])
-        clean_ids = clean_ids[:, :seq]
-        corr_ids = corr_ids[:, :seq]
+        if clean_ids.shape != corr_ids.shape:
+            raise ValueError(
+                f"prompt {prompt.id} 的 clean/corrupted token 长度不同："
+                f"{clean_ids.shape[1]} != {corr_ids.shape[1]}"
+            )
+        seq = clean_ids.shape[1]
 
         # token 位置对齐（与 B 的 activation_patching 约定一致）：
         # - answer_relative：真实答案位置 = 末位 token（"to"），逻辑位置 0..12 右对齐到它；
@@ -142,6 +201,16 @@ class IntegratedGradients(CircuitMethod):
         else:
             answer_position = prompt.answer_position
             actual_positions = {lp: lp for lp in token_positions}
+
+        out_of_range = sorted(
+            real_pos
+            for real_pos in set(actual_positions.values()) | {answer_position}
+            if real_pos < 0 or real_pos >= seq
+        )
+        if out_of_range:
+            raise ValueError(
+                f"prompt {prompt.id} 的 token 位置越界：{out_of_range}；序列长度={seq}"
+            )
 
         h_clean = self._cache_mlp_outputs(model, clean_ids, mlp_modules)
         if self.baseline == "corrupted":
@@ -169,10 +238,14 @@ class IntegratedGradients(CircuitMethod):
             logit_diff = (
                 logits[0, answer_position, ans_id] - logits[0, answer_position, inc_id]
             )
-            logit_diff.backward()
-            for i, it in enumerate(interp):
-                if it.grad is not None:
-                    grad_acc[i] = grad_acc[i] + it.grad.detach()
+            grads = torch.autograd.grad(
+                logit_diff,
+                interp,
+                allow_unused=True,
+            )
+            for i, grad in enumerate(grads):
+                if grad is not None:
+                    grad_acc[i] = grad_acc[i] + grad.detach()
 
         # 归因 = Σ_hidden( Δ ⊙ mean_α ∇_h )，按逻辑 token 位置映射到真实位置
         attr: dict[tuple[int, int], float] = {}
@@ -207,8 +280,8 @@ class IntegratedGradients(CircuitMethod):
     def _single_token_id(tokenizer, text: str) -> int:
         """把单个 token 文本（如 " Mary"）转成 token id。"""
         ids = tokenizer(text, add_special_tokens=False).input_ids
-        if not ids:
-            raise ValueError(f"无法把 {text!r} 切成 token")
+        if len(ids) != 1:
+            raise ValueError(f"{text!r} 必须编码为单个 token，实际得到 {ids}")
         return int(ids[0])
 
     @staticmethod

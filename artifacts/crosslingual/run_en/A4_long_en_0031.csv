@@ -1,0 +1,981 @@
+method,example_id,layer,position,token_str,feature_index,score,score_type,is_error_node
+attribution_graph,en_0031,0,1,When,6818,0.1884765625,signed_sum,False
+attribution_graph,en_0031,0,1,When,6818,0.1884765625,abs_sum,False
+attribution_graph,en_0031,0,2, Ben,1771,0.185546875,signed_sum,False
+attribution_graph,en_0031,0,2, Ben,1771,0.185546875,abs_sum,False
+attribution_graph,en_0031,0,2, Ben,6603,0.185546875,signed_sum,False
+attribution_graph,en_0031,0,2, Ben,6603,0.185546875,abs_sum,False
+attribution_graph,en_0031,0,2, Ben,11755,0.240234375,signed_sum,False
+attribution_graph,en_0031,0,2, Ben,11755,0.240234375,abs_sum,False
+attribution_graph,en_0031,0,3, and,10209,0.23046875,signed_sum,False
+attribution_graph,en_0031,0,3, and,10209,0.23046875,abs_sum,False
+attribution_graph,en_0031,0,4, Mary,2951,-0.203125,signed_sum,False
+attribution_graph,en_0031,0,4, Mary,2951,0.203125,abs_sum,False
+attribution_graph,en_0031,0,4, Mary,11375,0.16796875,signed_sum,False
+attribution_graph,en_0031,0,4, Mary,11375,0.16796875,abs_sum,False
+attribution_graph,en_0031,0,5, went,6515,0.142578125,signed_sum,False
+attribution_graph,en_0031,0,5, went,6515,0.142578125,abs_sum,False
+attribution_graph,en_0031,0,5, went,7081,0.162109375,signed_sum,False
+attribution_graph,en_0031,0,5, went,7081,0.162109375,abs_sum,False
+attribution_graph,en_0031,0,6, to,2605,-0.1845703125,signed_sum,False
+attribution_graph,en_0031,0,6, to,2605,0.1845703125,abs_sum,False
+attribution_graph,en_0031,0,8, station,3601,-0.1484375,signed_sum,False
+attribution_graph,en_0031,0,8, station,3601,0.1484375,abs_sum,False
+attribution_graph,en_0031,0,8, station,4939,-0.1552734375,signed_sum,False
+attribution_graph,en_0031,0,8, station,4939,0.1552734375,abs_sum,False
+attribution_graph,en_0031,0,8, station,5006,-0.173828125,signed_sum,False
+attribution_graph,en_0031,0,8, station,5006,0.173828125,abs_sum,False
+attribution_graph,en_0031,0,8, station,6389,-0.1669921875,signed_sum,False
+attribution_graph,en_0031,0,8, station,6389,0.1669921875,abs_sum,False
+attribution_graph,en_0031,0,8, station,7157,0.154296875,signed_sum,False
+attribution_graph,en_0031,0,8, station,7157,0.154296875,abs_sum,False
+attribution_graph,en_0031,0,8, station,8714,0.146484375,signed_sum,False
+attribution_graph,en_0031,0,8, station,8714,0.146484375,abs_sum,False
+attribution_graph,en_0031,0,8, station,14988,0.197265625,signed_sum,False
+attribution_graph,en_0031,0,8, station,14988,0.197265625,abs_sum,False
+attribution_graph,en_0031,0,9,",",16252,-0.201171875,signed_sum,False
+attribution_graph,en_0031,0,9,",",16252,0.201171875,abs_sum,False
+attribution_graph,en_0031,0,10, Mary,2951,0.205078125,signed_sum,False
+attribution_graph,en_0031,0,10, Mary,2951,0.205078125,abs_sum,False
+attribution_graph,en_0031,0,10, Mary,7081,-0.3046875,signed_sum,False
+attribution_graph,en_0031,0,10, Mary,7081,0.3046875,abs_sum,False
+attribution_graph,en_0031,0,10, Mary,7236,0.15234375,signed_sum,False
+attribution_graph,en_0031,0,10, Mary,7236,0.15234375,abs_sum,False
+attribution_graph,en_0031,0,10, Mary,7277,0.1455078125,signed_sum,False
+attribution_graph,en_0031,0,10, Mary,7277,0.1455078125,abs_sum,False
+attribution_graph,en_0031,0,10, Mary,11366,0.18359375,signed_sum,False
+attribution_graph,en_0031,0,10, Mary,11366,0.18359375,abs_sum,False
+attribution_graph,en_0031,0,11, gave,7081,-0.1962890625,signed_sum,False
+attribution_graph,en_0031,0,11, gave,7081,0.1962890625,abs_sum,False
+attribution_graph,en_0031,0,13, drink,1656,-0.162109375,signed_sum,False
+attribution_graph,en_0031,0,13, drink,1656,0.162109375,abs_sum,False
+attribution_graph,en_0031,0,13, drink,16076,0.1748046875,signed_sum,False
+attribution_graph,en_0031,0,13, drink,16076,0.1748046875,abs_sum,False
+attribution_graph,en_0031,0,14, to,2605,-0.1826171875,signed_sum,False
+attribution_graph,en_0031,0,14, to,2605,0.1826171875,abs_sum,False
+attribution_graph,en_0031,0,14, to,4135,0.169921875,signed_sum,False
+attribution_graph,en_0031,0,14, to,4135,0.169921875,abs_sum,False
+attribution_graph,en_0031,0,14, to,7081,-0.9453125,signed_sum,False
+attribution_graph,en_0031,0,14, to,7081,0.9453125,abs_sum,False
+attribution_graph,en_0031,0,14, to,9204,-0.5625,signed_sum,False
+attribution_graph,en_0031,0,14, to,9204,0.5625,abs_sum,False
+attribution_graph,en_0031,0,14, to,15844,-0.19921875,signed_sum,False
+attribution_graph,en_0031,0,14, to,15844,0.19921875,abs_sum,False
+attribution_graph,en_0031,0,14, to,16252,-0.30859375,signed_sum,False
+attribution_graph,en_0031,0,14, to,16252,0.30859375,abs_sum,False
+attribution_graph,en_0031,1,2, Ben,3760,0.65234375,signed_sum,False
+attribution_graph,en_0031,1,2, Ben,3760,0.65234375,abs_sum,False
+attribution_graph,en_0031,1,2, Ben,6320,0.31640625,signed_sum,False
+attribution_graph,en_0031,1,2, Ben,6320,0.31640625,abs_sum,False
+attribution_graph,en_0031,1,2, Ben,10400,0.2001953125,signed_sum,False
+attribution_graph,en_0031,1,2, Ben,10400,0.2001953125,abs_sum,False
+attribution_graph,en_0031,1,4, Mary,3148,0.1806640625,signed_sum,False
+attribution_graph,en_0031,1,4, Mary,3148,0.1806640625,abs_sum,False
+attribution_graph,en_0031,1,4, Mary,3872,0.1767578125,signed_sum,False
+attribution_graph,en_0031,1,4, Mary,3872,0.1767578125,abs_sum,False
+attribution_graph,en_0031,1,4, Mary,5525,-0.146484375,signed_sum,False
+attribution_graph,en_0031,1,4, Mary,5525,0.146484375,abs_sum,False
+attribution_graph,en_0031,1,4, Mary,14306,0.306640625,signed_sum,False
+attribution_graph,en_0031,1,4, Mary,14306,0.306640625,abs_sum,False
+attribution_graph,en_0031,1,8, station,3148,0.5703125,signed_sum,False
+attribution_graph,en_0031,1,8, station,3148,0.5703125,abs_sum,False
+attribution_graph,en_0031,1,8, station,3872,0.26171875,signed_sum,False
+attribution_graph,en_0031,1,8, station,3872,0.26171875,abs_sum,False
+attribution_graph,en_0031,1,8, station,4498,-0.142578125,signed_sum,False
+attribution_graph,en_0031,1,8, station,4498,0.142578125,abs_sum,False
+attribution_graph,en_0031,1,8, station,10118,0.2109375,signed_sum,False
+attribution_graph,en_0031,1,8, station,10118,0.2109375,abs_sum,False
+attribution_graph,en_0031,1,8, station,12700,-0.259765625,signed_sum,False
+attribution_graph,en_0031,1,8, station,12700,0.259765625,abs_sum,False
+attribution_graph,en_0031,1,9,",",3148,0.353515625,signed_sum,False
+attribution_graph,en_0031,1,9,",",3148,0.353515625,abs_sum,False
+attribution_graph,en_0031,1,10, Mary,5525,0.30859375,signed_sum,False
+attribution_graph,en_0031,1,10, Mary,5525,0.30859375,abs_sum,False
+attribution_graph,en_0031,1,10, Mary,14306,1.1484375,signed_sum,False
+attribution_graph,en_0031,1,10, Mary,14306,1.1484375,abs_sum,False
+attribution_graph,en_0031,1,13, drink,3148,0.255859375,signed_sum,False
+attribution_graph,en_0031,1,13, drink,3148,0.255859375,abs_sum,False
+attribution_graph,en_0031,1,13, drink,3872,0.23828125,signed_sum,False
+attribution_graph,en_0031,1,13, drink,3872,0.23828125,abs_sum,False
+attribution_graph,en_0031,1,13, drink,12705,-0.158203125,signed_sum,False
+attribution_graph,en_0031,1,13, drink,12705,0.158203125,abs_sum,False
+attribution_graph,en_0031,1,14, to,3148,0.21875,signed_sum,False
+attribution_graph,en_0031,1,14, to,3148,0.21875,abs_sum,False
+attribution_graph,en_0031,2,11, gave,7299,0.14453125,signed_sum,False
+attribution_graph,en_0031,2,11, gave,7299,0.14453125,abs_sum,False
+attribution_graph,en_0031,2,13, drink,7549,-0.13671875,signed_sum,False
+attribution_graph,en_0031,2,13, drink,7549,0.13671875,abs_sum,False
+attribution_graph,en_0031,2,14, to,2218,-0.2158203125,signed_sum,False
+attribution_graph,en_0031,2,14, to,2218,0.2158203125,abs_sum,False
+attribution_graph,en_0031,2,14, to,9552,-0.20703125,signed_sum,False
+attribution_graph,en_0031,2,14, to,9552,0.20703125,abs_sum,False
+attribution_graph,en_0031,3,9,",",5514,0.19921875,signed_sum,False
+attribution_graph,en_0031,3,9,",",5514,0.19921875,abs_sum,False
+attribution_graph,en_0031,3,10, Mary,7080,0.357421875,signed_sum,False
+attribution_graph,en_0031,3,10, Mary,7080,0.357421875,abs_sum,False
+attribution_graph,en_0031,3,14, to,308,-0.2119140625,signed_sum,False
+attribution_graph,en_0031,3,14, to,308,0.2119140625,abs_sum,False
+attribution_graph,en_0031,4,2, Ben,6165,0.1875,signed_sum,False
+attribution_graph,en_0031,4,2, Ben,6165,0.1875,abs_sum,False
+attribution_graph,en_0031,4,4, Mary,14177,-0.2197265625,signed_sum,False
+attribution_graph,en_0031,4,4, Mary,14177,0.2197265625,abs_sum,False
+attribution_graph,en_0031,4,11, gave,9676,-0.15625,signed_sum,False
+attribution_graph,en_0031,4,11, gave,9676,0.15625,abs_sum,False
+attribution_graph,en_0031,5,14, to,11818,-0.138671875,signed_sum,False
+attribution_graph,en_0031,5,14, to,11818,0.138671875,abs_sum,False
+attribution_graph,en_0031,6,4, Mary,11320,0.2421875,signed_sum,False
+attribution_graph,en_0031,6,4, Mary,11320,0.2421875,abs_sum,False
+attribution_graph,en_0031,6,8, station,6417,-0.142578125,signed_sum,False
+attribution_graph,en_0031,6,8, station,6417,0.142578125,abs_sum,False
+attribution_graph,en_0031,6,14, to,703,-0.16796875,signed_sum,False
+attribution_graph,en_0031,6,14, to,703,0.16796875,abs_sum,False
+attribution_graph,en_0031,6,14, to,6075,-0.17578125,signed_sum,False
+attribution_graph,en_0031,6,14, to,6075,0.17578125,abs_sum,False
+attribution_graph,en_0031,7,14, to,12279,-0.2275390625,signed_sum,False
+attribution_graph,en_0031,7,14, to,12279,0.2275390625,abs_sum,False
+attribution_graph,en_0031,8,8, station,8388,-0.1630859375,signed_sum,False
+attribution_graph,en_0031,8,8, station,8388,0.1630859375,abs_sum,False
+attribution_graph,en_0031,8,14, to,6664,-0.185546875,signed_sum,False
+attribution_graph,en_0031,8,14, to,6664,0.185546875,abs_sum,False
+attribution_graph,en_0031,9,14, to,12614,-0.1376953125,signed_sum,False
+attribution_graph,en_0031,9,14, to,12614,0.1376953125,abs_sum,False
+attribution_graph,en_0031,11,14, to,5620,-0.208984375,signed_sum,False
+attribution_graph,en_0031,11,14, to,5620,0.208984375,abs_sum,False
+attribution_graph,en_0031,12,8, station,9861,0.14453125,signed_sum,False
+attribution_graph,en_0031,12,8, station,9861,0.14453125,abs_sum,False
+attribution_graph,en_0031,14,2, Ben,12055,2.78125,signed_sum,False
+attribution_graph,en_0031,14,2, Ben,12055,2.78125,abs_sum,False
+attribution_graph,en_0031,15,2, Ben,12567,5.03125,signed_sum,False
+attribution_graph,en_0031,15,2, Ben,12567,5.03125,abs_sum,False
+attribution_graph,en_0031,15,4, Mary,2447,-1.390625,signed_sum,False
+attribution_graph,en_0031,15,4, Mary,2447,1.390625,abs_sum,False
+attribution_graph,en_0031,15,14, to,2465,-0.259765625,signed_sum,False
+attribution_graph,en_0031,15,14, to,2465,0.259765625,abs_sum,False
+attribution_graph,en_0031,15,14, to,9133,-0.255859375,signed_sum,False
+attribution_graph,en_0031,15,14, to,9133,0.255859375,abs_sum,False
+attribution_graph,en_0031,15,14, to,15562,0.380859375,signed_sum,False
+attribution_graph,en_0031,15,14, to,15562,0.380859375,abs_sum,False
+attribution_graph,en_0031,16,14, to,2829,0.703125,signed_sum,False
+attribution_graph,en_0031,16,14, to,2829,0.703125,abs_sum,False
+attribution_graph,en_0031,16,14, to,8851,-0.69921875,signed_sum,False
+attribution_graph,en_0031,16,14, to,8851,0.69921875,abs_sum,False
+attribution_graph,en_0031,17,4, Mary,9584,-0.58984375,signed_sum,False
+attribution_graph,en_0031,17,4, Mary,9584,0.58984375,abs_sum,False
+attribution_graph,en_0031,17,14, to,13063,-0.392578125,signed_sum,False
+attribution_graph,en_0031,17,14, to,13063,0.392578125,abs_sum,False
+attribution_graph,en_0031,18,2, Ben,313,0.9140625,signed_sum,False
+attribution_graph,en_0031,18,2, Ben,313,0.9140625,abs_sum,False
+attribution_graph,en_0031,18,2, Ben,13196,3.53125,signed_sum,False
+attribution_graph,en_0031,18,2, Ben,13196,3.53125,abs_sum,False
+attribution_graph,en_0031,18,2, Ben,13539,1.0859375,signed_sum,False
+attribution_graph,en_0031,18,2, Ben,13539,1.0859375,abs_sum,False
+attribution_graph,en_0031,18,2, Ben,16191,0.1884765625,signed_sum,False
+attribution_graph,en_0031,18,2, Ben,16191,0.1884765625,abs_sum,False
+attribution_graph,en_0031,18,2, Ben,16280,1.1015625,signed_sum,False
+attribution_graph,en_0031,18,2, Ben,16280,1.1015625,abs_sum,False
+attribution_graph,en_0031,18,3, and,13196,0.1396484375,signed_sum,False
+attribution_graph,en_0031,18,3, and,13196,0.1396484375,abs_sum,False
+attribution_graph,en_0031,18,4, Mary,5428,-0.96875,signed_sum,False
+attribution_graph,en_0031,18,4, Mary,5428,0.96875,abs_sum,False
+attribution_graph,en_0031,18,4, Mary,13283,-1.015625,signed_sum,False
+attribution_graph,en_0031,18,4, Mary,13283,1.015625,abs_sum,False
+attribution_graph,en_0031,18,14, to,10982,-0.150390625,signed_sum,False
+attribution_graph,en_0031,18,14, to,10982,0.150390625,abs_sum,False
+attribution_graph,en_0031,18,14, to,11620,0.146484375,signed_sum,False
+attribution_graph,en_0031,18,14, to,11620,0.146484375,abs_sum,False
+attribution_graph,en_0031,19,4, Mary,4875,-0.189453125,signed_sum,False
+attribution_graph,en_0031,19,4, Mary,4875,0.189453125,abs_sum,False
+attribution_graph,en_0031,19,14, to,1669,0.177734375,signed_sum,False
+attribution_graph,en_0031,19,14, to,1669,0.177734375,abs_sum,False
+attribution_graph,en_0031,20,14, to,3156,-0.2421875,signed_sum,False
+attribution_graph,en_0031,20,14, to,3156,0.2421875,abs_sum,False
+attribution_graph,en_0031,20,14, to,6732,-0.640625,signed_sum,False
+attribution_graph,en_0031,20,14, to,6732,0.640625,abs_sum,False
+attribution_graph,en_0031,20,14, to,12640,0.173828125,signed_sum,False
+attribution_graph,en_0031,20,14, to,12640,0.173828125,abs_sum,False
+attribution_graph,en_0031,20,14, to,14762,-0.19140625,signed_sum,False
+attribution_graph,en_0031,20,14, to,14762,0.19140625,abs_sum,False
+attribution_graph,en_0031,22,14, to,9086,-0.1513671875,signed_sum,False
+attribution_graph,en_0031,22,14, to,9086,0.1513671875,abs_sum,False
+attribution_graph,en_0031,25,14, to,9787,0.228515625,signed_sum,False
+attribution_graph,en_0031,25,14, to,9787,0.228515625,abs_sum,False
+attribution_graph,en_0031,0,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,en_0031,0,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,en_0031,0,1,When,-1,-0.06298828125,signed_sum,True
+attribution_graph,en_0031,0,1,When,-1,0.06298828125,abs_sum,True
+attribution_graph,en_0031,0,2, Ben,-1,0.10205078125,signed_sum,True
+attribution_graph,en_0031,0,2, Ben,-1,0.10205078125,abs_sum,True
+attribution_graph,en_0031,0,3, and,-1,-0.037353515625,signed_sum,True
+attribution_graph,en_0031,0,3, and,-1,0.037353515625,abs_sum,True
+attribution_graph,en_0031,0,4, Mary,-1,-0.02783203125,signed_sum,True
+attribution_graph,en_0031,0,4, Mary,-1,0.02783203125,abs_sum,True
+attribution_graph,en_0031,0,5, went,-1,0.05126953125,signed_sum,True
+attribution_graph,en_0031,0,5, went,-1,0.05126953125,abs_sum,True
+attribution_graph,en_0031,0,6, to,-1,-0.026123046875,signed_sum,True
+attribution_graph,en_0031,0,6, to,-1,0.026123046875,abs_sum,True
+attribution_graph,en_0031,0,7, the,-1,-0.01318359375,signed_sum,True
+attribution_graph,en_0031,0,7, the,-1,0.01318359375,abs_sum,True
+attribution_graph,en_0031,0,8, station,-1,0.16015625,signed_sum,True
+attribution_graph,en_0031,0,8, station,-1,0.16015625,abs_sum,True
+attribution_graph,en_0031,0,9,",",-1,-0.0238037109375,signed_sum,True
+attribution_graph,en_0031,0,9,",",-1,0.0238037109375,abs_sum,True
+attribution_graph,en_0031,0,10, Mary,-1,-0.052001953125,signed_sum,True
+attribution_graph,en_0031,0,10, Mary,-1,0.052001953125,abs_sum,True
+attribution_graph,en_0031,0,11, gave,-1,0.0576171875,signed_sum,True
+attribution_graph,en_0031,0,11, gave,-1,0.0576171875,abs_sum,True
+attribution_graph,en_0031,0,12, a,-1,0.0250244140625,signed_sum,True
+attribution_graph,en_0031,0,12, a,-1,0.0250244140625,abs_sum,True
+attribution_graph,en_0031,0,13, drink,-1,-0.0159912109375,signed_sum,True
+attribution_graph,en_0031,0,13, drink,-1,0.0159912109375,abs_sum,True
+attribution_graph,en_0031,0,14, to,-1,-0.03125,signed_sum,True
+attribution_graph,en_0031,0,14, to,-1,0.03125,abs_sum,True
+attribution_graph,en_0031,1,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,en_0031,1,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,en_0031,1,1,When,-1,0.015869140625,signed_sum,True
+attribution_graph,en_0031,1,1,When,-1,0.015869140625,abs_sum,True
+attribution_graph,en_0031,1,2, Ben,-1,0.05224609375,signed_sum,True
+attribution_graph,en_0031,1,2, Ben,-1,0.05224609375,abs_sum,True
+attribution_graph,en_0031,1,3, and,-1,0.0118408203125,signed_sum,True
+attribution_graph,en_0031,1,3, and,-1,0.0118408203125,abs_sum,True
+attribution_graph,en_0031,1,4, Mary,-1,-0.087890625,signed_sum,True
+attribution_graph,en_0031,1,4, Mary,-1,0.087890625,abs_sum,True
+attribution_graph,en_0031,1,5, went,-1,0.003448486328125,signed_sum,True
+attribution_graph,en_0031,1,5, went,-1,0.003448486328125,abs_sum,True
+attribution_graph,en_0031,1,6, to,-1,-0.005035400390625,signed_sum,True
+attribution_graph,en_0031,1,6, to,-1,0.005035400390625,abs_sum,True
+attribution_graph,en_0031,1,7, the,-1,-0.0133056640625,signed_sum,True
+attribution_graph,en_0031,1,7, the,-1,0.0133056640625,abs_sum,True
+attribution_graph,en_0031,1,8, station,-1,0.0291748046875,signed_sum,True
+attribution_graph,en_0031,1,8, station,-1,0.0291748046875,abs_sum,True
+attribution_graph,en_0031,1,9,",",-1,-0.02783203125,signed_sum,True
+attribution_graph,en_0031,1,9,",",-1,0.02783203125,abs_sum,True
+attribution_graph,en_0031,1,10, Mary,-1,-0.0498046875,signed_sum,True
+attribution_graph,en_0031,1,10, Mary,-1,0.0498046875,abs_sum,True
+attribution_graph,en_0031,1,11, gave,-1,0.005096435546875,signed_sum,True
+attribution_graph,en_0031,1,11, gave,-1,0.005096435546875,abs_sum,True
+attribution_graph,en_0031,1,12, a,-1,0.00634765625,signed_sum,True
+attribution_graph,en_0031,1,12, a,-1,0.00634765625,abs_sum,True
+attribution_graph,en_0031,1,13, drink,-1,0.068359375,signed_sum,True
+attribution_graph,en_0031,1,13, drink,-1,0.068359375,abs_sum,True
+attribution_graph,en_0031,1,14, to,-1,0.1845703125,signed_sum,True
+attribution_graph,en_0031,1,14, to,-1,0.1845703125,abs_sum,True
+attribution_graph,en_0031,2,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,en_0031,2,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,en_0031,2,1,When,-1,0.0303955078125,signed_sum,True
+attribution_graph,en_0031,2,1,When,-1,0.0303955078125,abs_sum,True
+attribution_graph,en_0031,2,2, Ben,-1,0.005615234375,signed_sum,True
+attribution_graph,en_0031,2,2, Ben,-1,0.005615234375,abs_sum,True
+attribution_graph,en_0031,2,3, and,-1,-0.0159912109375,signed_sum,True
+attribution_graph,en_0031,2,3, and,-1,0.0159912109375,abs_sum,True
+attribution_graph,en_0031,2,4, Mary,-1,-0.0289306640625,signed_sum,True
+attribution_graph,en_0031,2,4, Mary,-1,0.0289306640625,abs_sum,True
+attribution_graph,en_0031,2,5, went,-1,-0.0791015625,signed_sum,True
+attribution_graph,en_0031,2,5, went,-1,0.0791015625,abs_sum,True
+attribution_graph,en_0031,2,6, to,-1,-0.004180908203125,signed_sum,True
+attribution_graph,en_0031,2,6, to,-1,0.004180908203125,abs_sum,True
+attribution_graph,en_0031,2,7, the,-1,-0.00035858154296875,signed_sum,True
+attribution_graph,en_0031,2,7, the,-1,0.00035858154296875,abs_sum,True
+attribution_graph,en_0031,2,8, station,-1,0.5,signed_sum,True
+attribution_graph,en_0031,2,8, station,-1,0.5,abs_sum,True
+attribution_graph,en_0031,2,9,",",-1,0.0145263671875,signed_sum,True
+attribution_graph,en_0031,2,9,",",-1,0.0145263671875,abs_sum,True
+attribution_graph,en_0031,2,10, Mary,-1,0.0283203125,signed_sum,True
+attribution_graph,en_0031,2,10, Mary,-1,0.0283203125,abs_sum,True
+attribution_graph,en_0031,2,11, gave,-1,0.06005859375,signed_sum,True
+attribution_graph,en_0031,2,11, gave,-1,0.06005859375,abs_sum,True
+attribution_graph,en_0031,2,12, a,-1,-0.044921875,signed_sum,True
+attribution_graph,en_0031,2,12, a,-1,0.044921875,abs_sum,True
+attribution_graph,en_0031,2,13, drink,-1,0.042724609375,signed_sum,True
+attribution_graph,en_0031,2,13, drink,-1,0.042724609375,abs_sum,True
+attribution_graph,en_0031,2,14, to,-1,-0.060791015625,signed_sum,True
+attribution_graph,en_0031,2,14, to,-1,0.060791015625,abs_sum,True
+attribution_graph,en_0031,3,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,en_0031,3,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,en_0031,3,1,When,-1,0.0184326171875,signed_sum,True
+attribution_graph,en_0031,3,1,When,-1,0.0184326171875,abs_sum,True
+attribution_graph,en_0031,3,2, Ben,-1,0.055908203125,signed_sum,True
+attribution_graph,en_0031,3,2, Ben,-1,0.055908203125,abs_sum,True
+attribution_graph,en_0031,3,3, and,-1,0.01519775390625,signed_sum,True
+attribution_graph,en_0031,3,3, and,-1,0.01519775390625,abs_sum,True
+attribution_graph,en_0031,3,4, Mary,-1,0.142578125,signed_sum,True
+attribution_graph,en_0031,3,4, Mary,-1,0.142578125,abs_sum,True
+attribution_graph,en_0031,3,5, went,-1,0.0751953125,signed_sum,True
+attribution_graph,en_0031,3,5, went,-1,0.0751953125,abs_sum,True
+attribution_graph,en_0031,3,6, to,-1,0.034912109375,signed_sum,True
+attribution_graph,en_0031,3,6, to,-1,0.034912109375,abs_sum,True
+attribution_graph,en_0031,3,7, the,-1,0.0230712890625,signed_sum,True
+attribution_graph,en_0031,3,7, the,-1,0.0230712890625,abs_sum,True
+attribution_graph,en_0031,3,8, station,-1,0.1396484375,signed_sum,True
+attribution_graph,en_0031,3,8, station,-1,0.1396484375,abs_sum,True
+attribution_graph,en_0031,3,9,",",-1,0.0673828125,signed_sum,True
+attribution_graph,en_0031,3,9,",",-1,0.0673828125,abs_sum,True
+attribution_graph,en_0031,3,10, Mary,-1,0.0150146484375,signed_sum,True
+attribution_graph,en_0031,3,10, Mary,-1,0.0150146484375,abs_sum,True
+attribution_graph,en_0031,3,11, gave,-1,0.0230712890625,signed_sum,True
+attribution_graph,en_0031,3,11, gave,-1,0.0230712890625,abs_sum,True
+attribution_graph,en_0031,3,12, a,-1,-0.0262451171875,signed_sum,True
+attribution_graph,en_0031,3,12, a,-1,0.0262451171875,abs_sum,True
+attribution_graph,en_0031,3,13, drink,-1,-0.06591796875,signed_sum,True
+attribution_graph,en_0031,3,13, drink,-1,0.06591796875,abs_sum,True
+attribution_graph,en_0031,3,14, to,-1,0.07763671875,signed_sum,True
+attribution_graph,en_0031,3,14, to,-1,0.07763671875,abs_sum,True
+attribution_graph,en_0031,4,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,en_0031,4,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,en_0031,4,1,When,-1,-0.036865234375,signed_sum,True
+attribution_graph,en_0031,4,1,When,-1,0.036865234375,abs_sum,True
+attribution_graph,en_0031,4,2, Ben,-1,-0.022216796875,signed_sum,True
+attribution_graph,en_0031,4,2, Ben,-1,0.022216796875,abs_sum,True
+attribution_graph,en_0031,4,3, and,-1,0.00019931793212890625,signed_sum,True
+attribution_graph,en_0031,4,3, and,-1,0.00019931793212890625,abs_sum,True
+attribution_graph,en_0031,4,4, Mary,-1,0.055419921875,signed_sum,True
+attribution_graph,en_0031,4,4, Mary,-1,0.055419921875,abs_sum,True
+attribution_graph,en_0031,4,5, went,-1,-0.0771484375,signed_sum,True
+attribution_graph,en_0031,4,5, went,-1,0.0771484375,abs_sum,True
+attribution_graph,en_0031,4,6, to,-1,0.018798828125,signed_sum,True
+attribution_graph,en_0031,4,6, to,-1,0.018798828125,abs_sum,True
+attribution_graph,en_0031,4,7, the,-1,-0.0108642578125,signed_sum,True
+attribution_graph,en_0031,4,7, the,-1,0.0108642578125,abs_sum,True
+attribution_graph,en_0031,4,8, station,-1,-0.2734375,signed_sum,True
+attribution_graph,en_0031,4,8, station,-1,0.2734375,abs_sum,True
+attribution_graph,en_0031,4,9,",",-1,-0.0556640625,signed_sum,True
+attribution_graph,en_0031,4,9,",",-1,0.0556640625,abs_sum,True
+attribution_graph,en_0031,4,10, Mary,-1,0.08544921875,signed_sum,True
+attribution_graph,en_0031,4,10, Mary,-1,0.08544921875,abs_sum,True
+attribution_graph,en_0031,4,11, gave,-1,-0.0277099609375,signed_sum,True
+attribution_graph,en_0031,4,11, gave,-1,0.0277099609375,abs_sum,True
+attribution_graph,en_0031,4,12, a,-1,-0.0390625,signed_sum,True
+attribution_graph,en_0031,4,12, a,-1,0.0390625,abs_sum,True
+attribution_graph,en_0031,4,13, drink,-1,0.0927734375,signed_sum,True
+attribution_graph,en_0031,4,13, drink,-1,0.0927734375,abs_sum,True
+attribution_graph,en_0031,4,14, to,-1,0.04345703125,signed_sum,True
+attribution_graph,en_0031,4,14, to,-1,0.04345703125,abs_sum,True
+attribution_graph,en_0031,5,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,en_0031,5,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,en_0031,5,1,When,-1,-0.00457763671875,signed_sum,True
+attribution_graph,en_0031,5,1,When,-1,0.00457763671875,abs_sum,True
+attribution_graph,en_0031,5,2, Ben,-1,0.0206298828125,signed_sum,True
+attribution_graph,en_0031,5,2, Ben,-1,0.0206298828125,abs_sum,True
+attribution_graph,en_0031,5,3, and,-1,-0.0145263671875,signed_sum,True
+attribution_graph,en_0031,5,3, and,-1,0.0145263671875,abs_sum,True
+attribution_graph,en_0031,5,4, Mary,-1,-0.0272216796875,signed_sum,True
+attribution_graph,en_0031,5,4, Mary,-1,0.0272216796875,abs_sum,True
+attribution_graph,en_0031,5,5, went,-1,-0.07666015625,signed_sum,True
+attribution_graph,en_0031,5,5, went,-1,0.07666015625,abs_sum,True
+attribution_graph,en_0031,5,6, to,-1,-0.032470703125,signed_sum,True
+attribution_graph,en_0031,5,6, to,-1,0.032470703125,abs_sum,True
+attribution_graph,en_0031,5,7, the,-1,-0.03271484375,signed_sum,True
+attribution_graph,en_0031,5,7, the,-1,0.03271484375,abs_sum,True
+attribution_graph,en_0031,5,8, station,-1,0.06982421875,signed_sum,True
+attribution_graph,en_0031,5,8, station,-1,0.06982421875,abs_sum,True
+attribution_graph,en_0031,5,9,",",-1,-0.1044921875,signed_sum,True
+attribution_graph,en_0031,5,9,",",-1,0.1044921875,abs_sum,True
+attribution_graph,en_0031,5,10, Mary,-1,0.02978515625,signed_sum,True
+attribution_graph,en_0031,5,10, Mary,-1,0.02978515625,abs_sum,True
+attribution_graph,en_0031,5,11, gave,-1,0.0703125,signed_sum,True
+attribution_graph,en_0031,5,11, gave,-1,0.0703125,abs_sum,True
+attribution_graph,en_0031,5,12, a,-1,0.057373046875,signed_sum,True
+attribution_graph,en_0031,5,12, a,-1,0.057373046875,abs_sum,True
+attribution_graph,en_0031,5,13, drink,-1,-0.056640625,signed_sum,True
+attribution_graph,en_0031,5,13, drink,-1,0.056640625,abs_sum,True
+attribution_graph,en_0031,5,14, to,-1,-0.27734375,signed_sum,True
+attribution_graph,en_0031,5,14, to,-1,0.27734375,abs_sum,True
+attribution_graph,en_0031,6,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,en_0031,6,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,en_0031,6,1,When,-1,0.006103515625,signed_sum,True
+attribution_graph,en_0031,6,1,When,-1,0.006103515625,abs_sum,True
+attribution_graph,en_0031,6,2, Ben,-1,0.2255859375,signed_sum,True
+attribution_graph,en_0031,6,2, Ben,-1,0.2255859375,abs_sum,True
+attribution_graph,en_0031,6,3, and,-1,0.0296630859375,signed_sum,True
+attribution_graph,en_0031,6,3, and,-1,0.0296630859375,abs_sum,True
+attribution_graph,en_0031,6,4, Mary,-1,-0.1962890625,signed_sum,True
+attribution_graph,en_0031,6,4, Mary,-1,0.1962890625,abs_sum,True
+attribution_graph,en_0031,6,5, went,-1,-0.0281982421875,signed_sum,True
+attribution_graph,en_0031,6,5, went,-1,0.0281982421875,abs_sum,True
+attribution_graph,en_0031,6,6, to,-1,-0.0205078125,signed_sum,True
+attribution_graph,en_0031,6,6, to,-1,0.0205078125,abs_sum,True
+attribution_graph,en_0031,6,7, the,-1,-0.006439208984375,signed_sum,True
+attribution_graph,en_0031,6,7, the,-1,0.006439208984375,abs_sum,True
+attribution_graph,en_0031,6,8, station,-1,-0.1591796875,signed_sum,True
+attribution_graph,en_0031,6,8, station,-1,0.1591796875,abs_sum,True
+attribution_graph,en_0031,6,9,",",-1,0.055908203125,signed_sum,True
+attribution_graph,en_0031,6,9,",",-1,0.055908203125,abs_sum,True
+attribution_graph,en_0031,6,10, Mary,-1,-0.2294921875,signed_sum,True
+attribution_graph,en_0031,6,10, Mary,-1,0.2294921875,abs_sum,True
+attribution_graph,en_0031,6,11, gave,-1,-0.05859375,signed_sum,True
+attribution_graph,en_0031,6,11, gave,-1,0.05859375,abs_sum,True
+attribution_graph,en_0031,6,12, a,-1,-0.0107421875,signed_sum,True
+attribution_graph,en_0031,6,12, a,-1,0.0107421875,abs_sum,True
+attribution_graph,en_0031,6,13, drink,-1,0.00055694580078125,signed_sum,True
+attribution_graph,en_0031,6,13, drink,-1,0.00055694580078125,abs_sum,True
+attribution_graph,en_0031,6,14, to,-1,-0.09814453125,signed_sum,True
+attribution_graph,en_0031,6,14, to,-1,0.09814453125,abs_sum,True
+attribution_graph,en_0031,7,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,en_0031,7,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,en_0031,7,1,When,-1,-0.0004673004150390625,signed_sum,True
+attribution_graph,en_0031,7,1,When,-1,0.0004673004150390625,abs_sum,True
+attribution_graph,en_0031,7,2, Ben,-1,0.003692626953125,signed_sum,True
+attribution_graph,en_0031,7,2, Ben,-1,0.003692626953125,abs_sum,True
+attribution_graph,en_0031,7,3, and,-1,0.0125732421875,signed_sum,True
+attribution_graph,en_0031,7,3, and,-1,0.0125732421875,abs_sum,True
+attribution_graph,en_0031,7,4, Mary,-1,0.054931640625,signed_sum,True
+attribution_graph,en_0031,7,4, Mary,-1,0.054931640625,abs_sum,True
+attribution_graph,en_0031,7,5, went,-1,-0.00347900390625,signed_sum,True
+attribution_graph,en_0031,7,5, went,-1,0.00347900390625,abs_sum,True
+attribution_graph,en_0031,7,6, to,-1,-0.0027313232421875,signed_sum,True
+attribution_graph,en_0031,7,6, to,-1,0.0027313232421875,abs_sum,True
+attribution_graph,en_0031,7,7, the,-1,0.02001953125,signed_sum,True
+attribution_graph,en_0031,7,7, the,-1,0.02001953125,abs_sum,True
+attribution_graph,en_0031,7,8, station,-1,0.19140625,signed_sum,True
+attribution_graph,en_0031,7,8, station,-1,0.19140625,abs_sum,True
+attribution_graph,en_0031,7,9,",",-1,0.032958984375,signed_sum,True
+attribution_graph,en_0031,7,9,",",-1,0.032958984375,abs_sum,True
+attribution_graph,en_0031,7,10, Mary,-1,0.0810546875,signed_sum,True
+attribution_graph,en_0031,7,10, Mary,-1,0.0810546875,abs_sum,True
+attribution_graph,en_0031,7,11, gave,-1,0.0137939453125,signed_sum,True
+attribution_graph,en_0031,7,11, gave,-1,0.0137939453125,abs_sum,True
+attribution_graph,en_0031,7,12, a,-1,-0.0005340576171875,signed_sum,True
+attribution_graph,en_0031,7,12, a,-1,0.0005340576171875,abs_sum,True
+attribution_graph,en_0031,7,13, drink,-1,0.1142578125,signed_sum,True
+attribution_graph,en_0031,7,13, drink,-1,0.1142578125,abs_sum,True
+attribution_graph,en_0031,7,14, to,-1,0.0810546875,signed_sum,True
+attribution_graph,en_0031,7,14, to,-1,0.0810546875,abs_sum,True
+attribution_graph,en_0031,8,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,en_0031,8,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,en_0031,8,1,When,-1,0.001373291015625,signed_sum,True
+attribution_graph,en_0031,8,1,When,-1,0.001373291015625,abs_sum,True
+attribution_graph,en_0031,8,2, Ben,-1,0.01519775390625,signed_sum,True
+attribution_graph,en_0031,8,2, Ben,-1,0.01519775390625,abs_sum,True
+attribution_graph,en_0031,8,3, and,-1,-0.05322265625,signed_sum,True
+attribution_graph,en_0031,8,3, and,-1,0.05322265625,abs_sum,True
+attribution_graph,en_0031,8,4, Mary,-1,-0.1953125,signed_sum,True
+attribution_graph,en_0031,8,4, Mary,-1,0.1953125,abs_sum,True
+attribution_graph,en_0031,8,5, went,-1,-0.08544921875,signed_sum,True
+attribution_graph,en_0031,8,5, went,-1,0.08544921875,abs_sum,True
+attribution_graph,en_0031,8,6, to,-1,-0.043212890625,signed_sum,True
+attribution_graph,en_0031,8,6, to,-1,0.043212890625,abs_sum,True
+attribution_graph,en_0031,8,7, the,-1,0.01373291015625,signed_sum,True
+attribution_graph,en_0031,8,7, the,-1,0.01373291015625,abs_sum,True
+attribution_graph,en_0031,8,8, station,-1,0.0130615234375,signed_sum,True
+attribution_graph,en_0031,8,8, station,-1,0.0130615234375,abs_sum,True
+attribution_graph,en_0031,8,9,",",-1,-0.2333984375,signed_sum,True
+attribution_graph,en_0031,8,9,",",-1,0.2333984375,abs_sum,True
+attribution_graph,en_0031,8,10, Mary,-1,0.03759765625,signed_sum,True
+attribution_graph,en_0031,8,10, Mary,-1,0.03759765625,abs_sum,True
+attribution_graph,en_0031,8,11, gave,-1,-0.09130859375,signed_sum,True
+attribution_graph,en_0031,8,11, gave,-1,0.09130859375,abs_sum,True
+attribution_graph,en_0031,8,12, a,-1,-0.031005859375,signed_sum,True
+attribution_graph,en_0031,8,12, a,-1,0.031005859375,abs_sum,True
+attribution_graph,en_0031,8,13, drink,-1,0.050537109375,signed_sum,True
+attribution_graph,en_0031,8,13, drink,-1,0.050537109375,abs_sum,True
+attribution_graph,en_0031,8,14, to,-1,-0.30078125,signed_sum,True
+attribution_graph,en_0031,8,14, to,-1,0.30078125,abs_sum,True
+attribution_graph,en_0031,9,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,en_0031,9,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,en_0031,9,1,When,-1,-0.00113677978515625,signed_sum,True
+attribution_graph,en_0031,9,1,When,-1,0.00113677978515625,abs_sum,True
+attribution_graph,en_0031,9,2, Ben,-1,-0.059814453125,signed_sum,True
+attribution_graph,en_0031,9,2, Ben,-1,0.059814453125,abs_sum,True
+attribution_graph,en_0031,9,3, and,-1,0.0201416015625,signed_sum,True
+attribution_graph,en_0031,9,3, and,-1,0.0201416015625,abs_sum,True
+attribution_graph,en_0031,9,4, Mary,-1,0.0203857421875,signed_sum,True
+attribution_graph,en_0031,9,4, Mary,-1,0.0203857421875,abs_sum,True
+attribution_graph,en_0031,9,5, went,-1,-0.047119140625,signed_sum,True
+attribution_graph,en_0031,9,5, went,-1,0.047119140625,abs_sum,True
+attribution_graph,en_0031,9,6, to,-1,-0.002227783203125,signed_sum,True
+attribution_graph,en_0031,9,6, to,-1,0.002227783203125,abs_sum,True
+attribution_graph,en_0031,9,7, the,-1,0.0048828125,signed_sum,True
+attribution_graph,en_0031,9,7, the,-1,0.0048828125,abs_sum,True
+attribution_graph,en_0031,9,8, station,-1,-0.072265625,signed_sum,True
+attribution_graph,en_0031,9,8, station,-1,0.072265625,abs_sum,True
+attribution_graph,en_0031,9,9,",",-1,-0.2470703125,signed_sum,True
+attribution_graph,en_0031,9,9,",",-1,0.2470703125,abs_sum,True
+attribution_graph,en_0031,9,10, Mary,-1,-0.232421875,signed_sum,True
+attribution_graph,en_0031,9,10, Mary,-1,0.232421875,abs_sum,True
+attribution_graph,en_0031,9,11, gave,-1,0.0306396484375,signed_sum,True
+attribution_graph,en_0031,9,11, gave,-1,0.0306396484375,abs_sum,True
+attribution_graph,en_0031,9,12, a,-1,-0.025634765625,signed_sum,True
+attribution_graph,en_0031,9,12, a,-1,0.025634765625,abs_sum,True
+attribution_graph,en_0031,9,13, drink,-1,-0.0234375,signed_sum,True
+attribution_graph,en_0031,9,13, drink,-1,0.0234375,abs_sum,True
+attribution_graph,en_0031,9,14, to,-1,0.1728515625,signed_sum,True
+attribution_graph,en_0031,9,14, to,-1,0.1728515625,abs_sum,True
+attribution_graph,en_0031,10,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,en_0031,10,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,en_0031,10,1,When,-1,-0.0004291534423828125,signed_sum,True
+attribution_graph,en_0031,10,1,When,-1,0.0004291534423828125,abs_sum,True
+attribution_graph,en_0031,10,2, Ben,-1,0.107421875,signed_sum,True
+attribution_graph,en_0031,10,2, Ben,-1,0.107421875,abs_sum,True
+attribution_graph,en_0031,10,3, and,-1,-0.00921630859375,signed_sum,True
+attribution_graph,en_0031,10,3, and,-1,0.00921630859375,abs_sum,True
+attribution_graph,en_0031,10,4, Mary,-1,0.0157470703125,signed_sum,True
+attribution_graph,en_0031,10,4, Mary,-1,0.0157470703125,abs_sum,True
+attribution_graph,en_0031,10,5, went,-1,-0.02294921875,signed_sum,True
+attribution_graph,en_0031,10,5, went,-1,0.02294921875,abs_sum,True
+attribution_graph,en_0031,10,6, to,-1,-0.033935546875,signed_sum,True
+attribution_graph,en_0031,10,6, to,-1,0.033935546875,abs_sum,True
+attribution_graph,en_0031,10,7, the,-1,0.021728515625,signed_sum,True
+attribution_graph,en_0031,10,7, the,-1,0.021728515625,abs_sum,True
+attribution_graph,en_0031,10,8, station,-1,-0.10302734375,signed_sum,True
+attribution_graph,en_0031,10,8, station,-1,0.10302734375,abs_sum,True
+attribution_graph,en_0031,10,9,",",-1,0.10888671875,signed_sum,True
+attribution_graph,en_0031,10,9,",",-1,0.10888671875,abs_sum,True
+attribution_graph,en_0031,10,10, Mary,-1,-0.1259765625,signed_sum,True
+attribution_graph,en_0031,10,10, Mary,-1,0.1259765625,abs_sum,True
+attribution_graph,en_0031,10,11, gave,-1,-0.0654296875,signed_sum,True
+attribution_graph,en_0031,10,11, gave,-1,0.0654296875,abs_sum,True
+attribution_graph,en_0031,10,12, a,-1,-0.0146484375,signed_sum,True
+attribution_graph,en_0031,10,12, a,-1,0.0146484375,abs_sum,True
+attribution_graph,en_0031,10,13, drink,-1,-0.091796875,signed_sum,True
+attribution_graph,en_0031,10,13, drink,-1,0.091796875,abs_sum,True
+attribution_graph,en_0031,10,14, to,-1,-0.1220703125,signed_sum,True
+attribution_graph,en_0031,10,14, to,-1,0.1220703125,abs_sum,True
+attribution_graph,en_0031,11,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,en_0031,11,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,en_0031,11,1,When,-1,0.0006256103515625,signed_sum,True
+attribution_graph,en_0031,11,1,When,-1,0.0006256103515625,abs_sum,True
+attribution_graph,en_0031,11,2, Ben,-1,0.0262451171875,signed_sum,True
+attribution_graph,en_0031,11,2, Ben,-1,0.0262451171875,abs_sum,True
+attribution_graph,en_0031,11,3, and,-1,-0.012939453125,signed_sum,True
+attribution_graph,en_0031,11,3, and,-1,0.012939453125,abs_sum,True
+attribution_graph,en_0031,11,4, Mary,-1,0.030029296875,signed_sum,True
+attribution_graph,en_0031,11,4, Mary,-1,0.030029296875,abs_sum,True
+attribution_graph,en_0031,11,5, went,-1,0.04541015625,signed_sum,True
+attribution_graph,en_0031,11,5, went,-1,0.04541015625,abs_sum,True
+attribution_graph,en_0031,11,6, to,-1,0.031494140625,signed_sum,True
+attribution_graph,en_0031,11,6, to,-1,0.031494140625,abs_sum,True
+attribution_graph,en_0031,11,7, the,-1,-0.03271484375,signed_sum,True
+attribution_graph,en_0031,11,7, the,-1,0.03271484375,abs_sum,True
+attribution_graph,en_0031,11,8, station,-1,-0.0869140625,signed_sum,True
+attribution_graph,en_0031,11,8, station,-1,0.0869140625,abs_sum,True
+attribution_graph,en_0031,11,9,",",-1,0.09228515625,signed_sum,True
+attribution_graph,en_0031,11,9,",",-1,0.09228515625,abs_sum,True
+attribution_graph,en_0031,11,10, Mary,-1,-0.0147705078125,signed_sum,True
+attribution_graph,en_0031,11,10, Mary,-1,0.0147705078125,abs_sum,True
+attribution_graph,en_0031,11,11, gave,-1,-0.004608154296875,signed_sum,True
+attribution_graph,en_0031,11,11, gave,-1,0.004608154296875,abs_sum,True
+attribution_graph,en_0031,11,12, a,-1,-0.05126953125,signed_sum,True
+attribution_graph,en_0031,11,12, a,-1,0.05126953125,abs_sum,True
+attribution_graph,en_0031,11,13, drink,-1,0.045654296875,signed_sum,True
+attribution_graph,en_0031,11,13, drink,-1,0.045654296875,abs_sum,True
+attribution_graph,en_0031,11,14, to,-1,0.1669921875,signed_sum,True
+attribution_graph,en_0031,11,14, to,-1,0.1669921875,abs_sum,True
+attribution_graph,en_0031,12,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,en_0031,12,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,en_0031,12,1,When,-1,0.0009765625,signed_sum,True
+attribution_graph,en_0031,12,1,When,-1,0.0009765625,abs_sum,True
+attribution_graph,en_0031,12,2, Ben,-1,0.0380859375,signed_sum,True
+attribution_graph,en_0031,12,2, Ben,-1,0.0380859375,abs_sum,True
+attribution_graph,en_0031,12,3, and,-1,-0.0013275146484375,signed_sum,True
+attribution_graph,en_0031,12,3, and,-1,0.0013275146484375,abs_sum,True
+attribution_graph,en_0031,12,4, Mary,-1,0.0732421875,signed_sum,True
+attribution_graph,en_0031,12,4, Mary,-1,0.0732421875,abs_sum,True
+attribution_graph,en_0031,12,5, went,-1,0.032470703125,signed_sum,True
+attribution_graph,en_0031,12,5, went,-1,0.032470703125,abs_sum,True
+attribution_graph,en_0031,12,6, to,-1,-0.01275634765625,signed_sum,True
+attribution_graph,en_0031,12,6, to,-1,0.01275634765625,abs_sum,True
+attribution_graph,en_0031,12,7, the,-1,0.00543212890625,signed_sum,True
+attribution_graph,en_0031,12,7, the,-1,0.00543212890625,abs_sum,True
+attribution_graph,en_0031,12,8, station,-1,-0.036865234375,signed_sum,True
+attribution_graph,en_0031,12,8, station,-1,0.036865234375,abs_sum,True
+attribution_graph,en_0031,12,9,",",-1,-0.26171875,signed_sum,True
+attribution_graph,en_0031,12,9,",",-1,0.26171875,abs_sum,True
+attribution_graph,en_0031,12,10, Mary,-1,0.181640625,signed_sum,True
+attribution_graph,en_0031,12,10, Mary,-1,0.181640625,abs_sum,True
+attribution_graph,en_0031,12,11, gave,-1,-0.07275390625,signed_sum,True
+attribution_graph,en_0031,12,11, gave,-1,0.07275390625,abs_sum,True
+attribution_graph,en_0031,12,12, a,-1,-0.005096435546875,signed_sum,True
+attribution_graph,en_0031,12,12, a,-1,0.005096435546875,abs_sum,True
+attribution_graph,en_0031,12,13, drink,-1,0.2138671875,signed_sum,True
+attribution_graph,en_0031,12,13, drink,-1,0.2138671875,abs_sum,True
+attribution_graph,en_0031,12,14, to,-1,-0.255859375,signed_sum,True
+attribution_graph,en_0031,12,14, to,-1,0.255859375,abs_sum,True
+attribution_graph,en_0031,13,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,en_0031,13,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,en_0031,13,1,When,-1,0.000743865966796875,signed_sum,True
+attribution_graph,en_0031,13,1,When,-1,0.000743865966796875,abs_sum,True
+attribution_graph,en_0031,13,2, Ben,-1,0.11962890625,signed_sum,True
+attribution_graph,en_0031,13,2, Ben,-1,0.11962890625,abs_sum,True
+attribution_graph,en_0031,13,3, and,-1,0.043212890625,signed_sum,True
+attribution_graph,en_0031,13,3, and,-1,0.043212890625,abs_sum,True
+attribution_graph,en_0031,13,4, Mary,-1,-0.053466796875,signed_sum,True
+attribution_graph,en_0031,13,4, Mary,-1,0.053466796875,abs_sum,True
+attribution_graph,en_0031,13,5, went,-1,0.01470947265625,signed_sum,True
+attribution_graph,en_0031,13,5, went,-1,0.01470947265625,abs_sum,True
+attribution_graph,en_0031,13,6, to,-1,0.0247802734375,signed_sum,True
+attribution_graph,en_0031,13,6, to,-1,0.0247802734375,abs_sum,True
+attribution_graph,en_0031,13,7, the,-1,0.0250244140625,signed_sum,True
+attribution_graph,en_0031,13,7, the,-1,0.0250244140625,abs_sum,True
+attribution_graph,en_0031,13,8, station,-1,0.09765625,signed_sum,True
+attribution_graph,en_0031,13,8, station,-1,0.09765625,abs_sum,True
+attribution_graph,en_0031,13,9,",",-1,0.00726318359375,signed_sum,True
+attribution_graph,en_0031,13,9,",",-1,0.00726318359375,abs_sum,True
+attribution_graph,en_0031,13,10, Mary,-1,-0.279296875,signed_sum,True
+attribution_graph,en_0031,13,10, Mary,-1,0.279296875,abs_sum,True
+attribution_graph,en_0031,13,11, gave,-1,0.0986328125,signed_sum,True
+attribution_graph,en_0031,13,11, gave,-1,0.0986328125,abs_sum,True
+attribution_graph,en_0031,13,12, a,-1,0.0118408203125,signed_sum,True
+attribution_graph,en_0031,13,12, a,-1,0.0118408203125,abs_sum,True
+attribution_graph,en_0031,13,13, drink,-1,-0.022705078125,signed_sum,True
+attribution_graph,en_0031,13,13, drink,-1,0.022705078125,abs_sum,True
+attribution_graph,en_0031,13,14, to,-1,-0.341796875,signed_sum,True
+attribution_graph,en_0031,13,14, to,-1,0.341796875,abs_sum,True
+attribution_graph,en_0031,14,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,en_0031,14,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,en_0031,14,1,When,-1,-0.000156402587890625,signed_sum,True
+attribution_graph,en_0031,14,1,When,-1,0.000156402587890625,abs_sum,True
+attribution_graph,en_0031,14,2, Ben,-1,0.326171875,signed_sum,True
+attribution_graph,en_0031,14,2, Ben,-1,0.326171875,abs_sum,True
+attribution_graph,en_0031,14,3, and,-1,-0.01483154296875,signed_sum,True
+attribution_graph,en_0031,14,3, and,-1,0.01483154296875,abs_sum,True
+attribution_graph,en_0031,14,4, Mary,-1,-0.248046875,signed_sum,True
+attribution_graph,en_0031,14,4, Mary,-1,0.248046875,abs_sum,True
+attribution_graph,en_0031,14,5, went,-1,-0.02685546875,signed_sum,True
+attribution_graph,en_0031,14,5, went,-1,0.02685546875,abs_sum,True
+attribution_graph,en_0031,14,6, to,-1,0.0196533203125,signed_sum,True
+attribution_graph,en_0031,14,6, to,-1,0.0196533203125,abs_sum,True
+attribution_graph,en_0031,14,7, the,-1,0.00567626953125,signed_sum,True
+attribution_graph,en_0031,14,7, the,-1,0.00567626953125,abs_sum,True
+attribution_graph,en_0031,14,8, station,-1,0.234375,signed_sum,True
+attribution_graph,en_0031,14,8, station,-1,0.234375,abs_sum,True
+attribution_graph,en_0031,14,9,",",-1,0.298828125,signed_sum,True
+attribution_graph,en_0031,14,9,",",-1,0.298828125,abs_sum,True
+attribution_graph,en_0031,14,10, Mary,-1,-0.41015625,signed_sum,True
+attribution_graph,en_0031,14,10, Mary,-1,0.41015625,abs_sum,True
+attribution_graph,en_0031,14,11, gave,-1,-0.011962890625,signed_sum,True
+attribution_graph,en_0031,14,11, gave,-1,0.011962890625,abs_sum,True
+attribution_graph,en_0031,14,12, a,-1,-0.0106201171875,signed_sum,True
+attribution_graph,en_0031,14,12, a,-1,0.0106201171875,abs_sum,True
+attribution_graph,en_0031,14,13, drink,-1,-0.062255859375,signed_sum,True
+attribution_graph,en_0031,14,13, drink,-1,0.062255859375,abs_sum,True
+attribution_graph,en_0031,14,14, to,-1,-0.279296875,signed_sum,True
+attribution_graph,en_0031,14,14, to,-1,0.279296875,abs_sum,True
+attribution_graph,en_0031,15,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,en_0031,15,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,en_0031,15,1,When,-1,-0.000926971435546875,signed_sum,True
+attribution_graph,en_0031,15,1,When,-1,0.000926971435546875,abs_sum,True
+attribution_graph,en_0031,15,2, Ben,-1,0.0322265625,signed_sum,True
+attribution_graph,en_0031,15,2, Ben,-1,0.0322265625,abs_sum,True
+attribution_graph,en_0031,15,3, and,-1,-0.0162353515625,signed_sum,True
+attribution_graph,en_0031,15,3, and,-1,0.0162353515625,abs_sum,True
+attribution_graph,en_0031,15,4, Mary,-1,-0.1416015625,signed_sum,True
+attribution_graph,en_0031,15,4, Mary,-1,0.1416015625,abs_sum,True
+attribution_graph,en_0031,15,5, went,-1,-0.0311279296875,signed_sum,True
+attribution_graph,en_0031,15,5, went,-1,0.0311279296875,abs_sum,True
+attribution_graph,en_0031,15,6, to,-1,0.003662109375,signed_sum,True
+attribution_graph,en_0031,15,6, to,-1,0.003662109375,abs_sum,True
+attribution_graph,en_0031,15,7, the,-1,-0.01556396484375,signed_sum,True
+attribution_graph,en_0031,15,7, the,-1,0.01556396484375,abs_sum,True
+attribution_graph,en_0031,15,8, station,-1,-0.060302734375,signed_sum,True
+attribution_graph,en_0031,15,8, station,-1,0.060302734375,abs_sum,True
+attribution_graph,en_0031,15,9,",",-1,-0.0035400390625,signed_sum,True
+attribution_graph,en_0031,15,9,",",-1,0.0035400390625,abs_sum,True
+attribution_graph,en_0031,15,10, Mary,-1,0.0673828125,signed_sum,True
+attribution_graph,en_0031,15,10, Mary,-1,0.0673828125,abs_sum,True
+attribution_graph,en_0031,15,11, gave,-1,-0.04638671875,signed_sum,True
+attribution_graph,en_0031,15,11, gave,-1,0.04638671875,abs_sum,True
+attribution_graph,en_0031,15,12, a,-1,0.0023040771484375,signed_sum,True
+attribution_graph,en_0031,15,12, a,-1,0.0023040771484375,abs_sum,True
+attribution_graph,en_0031,15,13, drink,-1,-0.01300048828125,signed_sum,True
+attribution_graph,en_0031,15,13, drink,-1,0.01300048828125,abs_sum,True
+attribution_graph,en_0031,15,14, to,-1,-0.41015625,signed_sum,True
+attribution_graph,en_0031,15,14, to,-1,0.41015625,abs_sum,True
+attribution_graph,en_0031,16,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,en_0031,16,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,en_0031,16,1,When,-1,0.000255584716796875,signed_sum,True
+attribution_graph,en_0031,16,1,When,-1,0.000255584716796875,abs_sum,True
+attribution_graph,en_0031,16,2, Ben,-1,-0.126953125,signed_sum,True
+attribution_graph,en_0031,16,2, Ben,-1,0.126953125,abs_sum,True
+attribution_graph,en_0031,16,3, and,-1,0.019775390625,signed_sum,True
+attribution_graph,en_0031,16,3, and,-1,0.019775390625,abs_sum,True
+attribution_graph,en_0031,16,4, Mary,-1,-0.193359375,signed_sum,True
+attribution_graph,en_0031,16,4, Mary,-1,0.193359375,abs_sum,True
+attribution_graph,en_0031,16,5, went,-1,0.005096435546875,signed_sum,True
+attribution_graph,en_0031,16,5, went,-1,0.005096435546875,abs_sum,True
+attribution_graph,en_0031,16,6, to,-1,-0.00067138671875,signed_sum,True
+attribution_graph,en_0031,16,6, to,-1,0.00067138671875,abs_sum,True
+attribution_graph,en_0031,16,7, the,-1,0.01019287109375,signed_sum,True
+attribution_graph,en_0031,16,7, the,-1,0.01019287109375,abs_sum,True
+attribution_graph,en_0031,16,8, station,-1,-0.1591796875,signed_sum,True
+attribution_graph,en_0031,16,8, station,-1,0.1591796875,abs_sum,True
+attribution_graph,en_0031,16,9,",",-1,-0.6796875,signed_sum,True
+attribution_graph,en_0031,16,9,",",-1,0.6796875,abs_sum,True
+attribution_graph,en_0031,16,10, Mary,-1,-0.150390625,signed_sum,True
+attribution_graph,en_0031,16,10, Mary,-1,0.150390625,abs_sum,True
+attribution_graph,en_0031,16,11, gave,-1,-0.0869140625,signed_sum,True
+attribution_graph,en_0031,16,11, gave,-1,0.0869140625,abs_sum,True
+attribution_graph,en_0031,16,12, a,-1,-0.0107421875,signed_sum,True
+attribution_graph,en_0031,16,12, a,-1,0.0107421875,abs_sum,True
+attribution_graph,en_0031,16,13, drink,-1,0.07373046875,signed_sum,True
+attribution_graph,en_0031,16,13, drink,-1,0.07373046875,abs_sum,True
+attribution_graph,en_0031,16,14, to,-1,-0.376953125,signed_sum,True
+attribution_graph,en_0031,16,14, to,-1,0.376953125,abs_sum,True
+attribution_graph,en_0031,17,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,en_0031,17,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,en_0031,17,1,When,-1,0.00072479248046875,signed_sum,True
+attribution_graph,en_0031,17,1,When,-1,0.00072479248046875,abs_sum,True
+attribution_graph,en_0031,17,2, Ben,-1,0.162109375,signed_sum,True
+attribution_graph,en_0031,17,2, Ben,-1,0.162109375,abs_sum,True
+attribution_graph,en_0031,17,3, and,-1,0.00185394287109375,signed_sum,True
+attribution_graph,en_0031,17,3, and,-1,0.00185394287109375,abs_sum,True
+attribution_graph,en_0031,17,4, Mary,-1,0.0927734375,signed_sum,True
+attribution_graph,en_0031,17,4, Mary,-1,0.0927734375,abs_sum,True
+attribution_graph,en_0031,17,5, went,-1,0.0220947265625,signed_sum,True
+attribution_graph,en_0031,17,5, went,-1,0.0220947265625,abs_sum,True
+attribution_graph,en_0031,17,6, to,-1,-0.00347900390625,signed_sum,True
+attribution_graph,en_0031,17,6, to,-1,0.00347900390625,abs_sum,True
+attribution_graph,en_0031,17,7, the,-1,0.00421142578125,signed_sum,True
+attribution_graph,en_0031,17,7, the,-1,0.00421142578125,abs_sum,True
+attribution_graph,en_0031,17,8, station,-1,-0.0213623046875,signed_sum,True
+attribution_graph,en_0031,17,8, station,-1,0.0213623046875,abs_sum,True
+attribution_graph,en_0031,17,9,",",-1,0.287109375,signed_sum,True
+attribution_graph,en_0031,17,9,",",-1,0.287109375,abs_sum,True
+attribution_graph,en_0031,17,10, Mary,-1,0.09033203125,signed_sum,True
+attribution_graph,en_0031,17,10, Mary,-1,0.09033203125,abs_sum,True
+attribution_graph,en_0031,17,11, gave,-1,0.11279296875,signed_sum,True
+attribution_graph,en_0031,17,11, gave,-1,0.11279296875,abs_sum,True
+attribution_graph,en_0031,17,12, a,-1,-0.003448486328125,signed_sum,True
+attribution_graph,en_0031,17,12, a,-1,0.003448486328125,abs_sum,True
+attribution_graph,en_0031,17,13, drink,-1,0.044677734375,signed_sum,True
+attribution_graph,en_0031,17,13, drink,-1,0.044677734375,abs_sum,True
+attribution_graph,en_0031,17,14, to,-1,0.0712890625,signed_sum,True
+attribution_graph,en_0031,17,14, to,-1,0.0712890625,abs_sum,True
+attribution_graph,en_0031,18,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,en_0031,18,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,en_0031,18,1,When,-1,0.00128936767578125,signed_sum,True
+attribution_graph,en_0031,18,1,When,-1,0.00128936767578125,abs_sum,True
+attribution_graph,en_0031,18,2, Ben,-1,-0.035888671875,signed_sum,True
+attribution_graph,en_0031,18,2, Ben,-1,0.035888671875,abs_sum,True
+attribution_graph,en_0031,18,3, and,-1,-0.181640625,signed_sum,True
+attribution_graph,en_0031,18,3, and,-1,0.181640625,abs_sum,True
+attribution_graph,en_0031,18,4, Mary,-1,0.06298828125,signed_sum,True
+attribution_graph,en_0031,18,4, Mary,-1,0.06298828125,abs_sum,True
+attribution_graph,en_0031,18,5, went,-1,0.00122833251953125,signed_sum,True
+attribution_graph,en_0031,18,5, went,-1,0.00122833251953125,abs_sum,True
+attribution_graph,en_0031,18,6, to,-1,0.00180816650390625,signed_sum,True
+attribution_graph,en_0031,18,6, to,-1,0.00180816650390625,abs_sum,True
+attribution_graph,en_0031,18,7, the,-1,0.00762939453125,signed_sum,True
+attribution_graph,en_0031,18,7, the,-1,0.00762939453125,abs_sum,True
+attribution_graph,en_0031,18,8, station,-1,0.0301513671875,signed_sum,True
+attribution_graph,en_0031,18,8, station,-1,0.0301513671875,abs_sum,True
+attribution_graph,en_0031,18,9,",",-1,-0.0751953125,signed_sum,True
+attribution_graph,en_0031,18,9,",",-1,0.0751953125,abs_sum,True
+attribution_graph,en_0031,18,10, Mary,-1,0.1376953125,signed_sum,True
+attribution_graph,en_0031,18,10, Mary,-1,0.1376953125,abs_sum,True
+attribution_graph,en_0031,18,11, gave,-1,-0.1943359375,signed_sum,True
+attribution_graph,en_0031,18,11, gave,-1,0.1943359375,abs_sum,True
+attribution_graph,en_0031,18,12, a,-1,-0.0068359375,signed_sum,True
+attribution_graph,en_0031,18,12, a,-1,0.0068359375,abs_sum,True
+attribution_graph,en_0031,18,13, drink,-1,0.032470703125,signed_sum,True
+attribution_graph,en_0031,18,13, drink,-1,0.032470703125,abs_sum,True
+attribution_graph,en_0031,18,14, to,-1,-0.87890625,signed_sum,True
+attribution_graph,en_0031,18,14, to,-1,0.87890625,abs_sum,True
+attribution_graph,en_0031,19,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,en_0031,19,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,en_0031,19,1,When,-1,-0.0003147125244140625,signed_sum,True
+attribution_graph,en_0031,19,1,When,-1,0.0003147125244140625,abs_sum,True
+attribution_graph,en_0031,19,2, Ben,-1,0.11669921875,signed_sum,True
+attribution_graph,en_0031,19,2, Ben,-1,0.11669921875,abs_sum,True
+attribution_graph,en_0031,19,3, and,-1,-0.06640625,signed_sum,True
+attribution_graph,en_0031,19,3, and,-1,0.06640625,abs_sum,True
+attribution_graph,en_0031,19,4, Mary,-1,-0.0849609375,signed_sum,True
+attribution_graph,en_0031,19,4, Mary,-1,0.0849609375,abs_sum,True
+attribution_graph,en_0031,19,5, went,-1,0.002288818359375,signed_sum,True
+attribution_graph,en_0031,19,5, went,-1,0.002288818359375,abs_sum,True
+attribution_graph,en_0031,19,6, to,-1,-4.2438507080078125e-05,signed_sum,True
+attribution_graph,en_0031,19,6, to,-1,4.2438507080078125e-05,abs_sum,True
+attribution_graph,en_0031,19,7, the,-1,-0.00213623046875,signed_sum,True
+attribution_graph,en_0031,19,7, the,-1,0.00213623046875,abs_sum,True
+attribution_graph,en_0031,19,8, station,-1,-0.09716796875,signed_sum,True
+attribution_graph,en_0031,19,8, station,-1,0.09716796875,abs_sum,True
+attribution_graph,en_0031,19,9,",",-1,-0.263671875,signed_sum,True
+attribution_graph,en_0031,19,9,",",-1,0.263671875,abs_sum,True
+attribution_graph,en_0031,19,10, Mary,-1,-0.037353515625,signed_sum,True
+attribution_graph,en_0031,19,10, Mary,-1,0.037353515625,abs_sum,True
+attribution_graph,en_0031,19,11, gave,-1,-0.216796875,signed_sum,True
+attribution_graph,en_0031,19,11, gave,-1,0.216796875,abs_sum,True
+attribution_graph,en_0031,19,12, a,-1,0.005401611328125,signed_sum,True
+attribution_graph,en_0031,19,12, a,-1,0.005401611328125,abs_sum,True
+attribution_graph,en_0031,19,13, drink,-1,-0.07666015625,signed_sum,True
+attribution_graph,en_0031,19,13, drink,-1,0.07666015625,abs_sum,True
+attribution_graph,en_0031,19,14, to,-1,-0.96484375,signed_sum,True
+attribution_graph,en_0031,19,14, to,-1,0.96484375,abs_sum,True
+attribution_graph,en_0031,20,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,en_0031,20,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,en_0031,20,1,When,-1,-8.0108642578125e-05,signed_sum,True
+attribution_graph,en_0031,20,1,When,-1,8.0108642578125e-05,abs_sum,True
+attribution_graph,en_0031,20,2, Ben,-1,0.0361328125,signed_sum,True
+attribution_graph,en_0031,20,2, Ben,-1,0.0361328125,abs_sum,True
+attribution_graph,en_0031,20,3, and,-1,-0.047607421875,signed_sum,True
+attribution_graph,en_0031,20,3, and,-1,0.047607421875,abs_sum,True
+attribution_graph,en_0031,20,4, Mary,-1,-0.04931640625,signed_sum,True
+attribution_graph,en_0031,20,4, Mary,-1,0.04931640625,abs_sum,True
+attribution_graph,en_0031,20,5, went,-1,0.0003681182861328125,signed_sum,True
+attribution_graph,en_0031,20,5, went,-1,0.0003681182861328125,abs_sum,True
+attribution_graph,en_0031,20,6, to,-1,0.001495361328125,signed_sum,True
+attribution_graph,en_0031,20,6, to,-1,0.001495361328125,abs_sum,True
+attribution_graph,en_0031,20,7, the,-1,0.006866455078125,signed_sum,True
+attribution_graph,en_0031,20,7, the,-1,0.006866455078125,abs_sum,True
+attribution_graph,en_0031,20,8, station,-1,0.00811767578125,signed_sum,True
+attribution_graph,en_0031,20,8, station,-1,0.00811767578125,abs_sum,True
+attribution_graph,en_0031,20,9,",",-1,-0.17578125,signed_sum,True
+attribution_graph,en_0031,20,9,",",-1,0.17578125,abs_sum,True
+attribution_graph,en_0031,20,10, Mary,-1,-0.10205078125,signed_sum,True
+attribution_graph,en_0031,20,10, Mary,-1,0.10205078125,abs_sum,True
+attribution_graph,en_0031,20,11, gave,-1,-0.07470703125,signed_sum,True
+attribution_graph,en_0031,20,11, gave,-1,0.07470703125,abs_sum,True
+attribution_graph,en_0031,20,12, a,-1,-0.00433349609375,signed_sum,True
+attribution_graph,en_0031,20,12, a,-1,0.00433349609375,abs_sum,True
+attribution_graph,en_0031,20,13, drink,-1,0.06982421875,signed_sum,True
+attribution_graph,en_0031,20,13, drink,-1,0.06982421875,abs_sum,True
+attribution_graph,en_0031,20,14, to,-1,-0.58203125,signed_sum,True
+attribution_graph,en_0031,20,14, to,-1,0.58203125,abs_sum,True
+attribution_graph,en_0031,21,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,en_0031,21,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,en_0031,21,1,When,-1,-0.000408172607421875,signed_sum,True
+attribution_graph,en_0031,21,1,When,-1,0.000408172607421875,abs_sum,True
+attribution_graph,en_0031,21,2, Ben,-1,0.34375,signed_sum,True
+attribution_graph,en_0031,21,2, Ben,-1,0.34375,abs_sum,True
+attribution_graph,en_0031,21,3, and,-1,0.01544189453125,signed_sum,True
+attribution_graph,en_0031,21,3, and,-1,0.01544189453125,abs_sum,True
+attribution_graph,en_0031,21,4, Mary,-1,0.03662109375,signed_sum,True
+attribution_graph,en_0031,21,4, Mary,-1,0.03662109375,abs_sum,True
+attribution_graph,en_0031,21,5, went,-1,-0.0003070831298828125,signed_sum,True
+attribution_graph,en_0031,21,5, went,-1,0.0003070831298828125,abs_sum,True
+attribution_graph,en_0031,21,6, to,-1,0.004486083984375,signed_sum,True
+attribution_graph,en_0031,21,6, to,-1,0.004486083984375,abs_sum,True
+attribution_graph,en_0031,21,7, the,-1,0.007720947265625,signed_sum,True
+attribution_graph,en_0031,21,7, the,-1,0.007720947265625,abs_sum,True
+attribution_graph,en_0031,21,8, station,-1,0.0157470703125,signed_sum,True
+attribution_graph,en_0031,21,8, station,-1,0.0157470703125,abs_sum,True
+attribution_graph,en_0031,21,9,",",-1,-0.146484375,signed_sum,True
+attribution_graph,en_0031,21,9,",",-1,0.146484375,abs_sum,True
+attribution_graph,en_0031,21,10, Mary,-1,-0.04443359375,signed_sum,True
+attribution_graph,en_0031,21,10, Mary,-1,0.04443359375,abs_sum,True
+attribution_graph,en_0031,21,11, gave,-1,-0.033203125,signed_sum,True
+attribution_graph,en_0031,21,11, gave,-1,0.033203125,abs_sum,True
+attribution_graph,en_0031,21,12, a,-1,0.002044677734375,signed_sum,True
+attribution_graph,en_0031,21,12, a,-1,0.002044677734375,abs_sum,True
+attribution_graph,en_0031,21,13, drink,-1,0.01495361328125,signed_sum,True
+attribution_graph,en_0031,21,13, drink,-1,0.01495361328125,abs_sum,True
+attribution_graph,en_0031,21,14, to,-1,-0.005218505859375,signed_sum,True
+attribution_graph,en_0031,21,14, to,-1,0.005218505859375,abs_sum,True
+attribution_graph,en_0031,22,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,en_0031,22,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,en_0031,22,1,When,-1,-0.0002498626708984375,signed_sum,True
+attribution_graph,en_0031,22,1,When,-1,0.0002498626708984375,abs_sum,True
+attribution_graph,en_0031,22,2, Ben,-1,0.035400390625,signed_sum,True
+attribution_graph,en_0031,22,2, Ben,-1,0.035400390625,abs_sum,True
+attribution_graph,en_0031,22,3, and,-1,0.1181640625,signed_sum,True
+attribution_graph,en_0031,22,3, and,-1,0.1181640625,abs_sum,True
+attribution_graph,en_0031,22,4, Mary,-1,-0.00677490234375,signed_sum,True
+attribution_graph,en_0031,22,4, Mary,-1,0.00677490234375,abs_sum,True
+attribution_graph,en_0031,22,5, went,-1,0.00106048583984375,signed_sum,True
+attribution_graph,en_0031,22,5, went,-1,0.00106048583984375,abs_sum,True
+attribution_graph,en_0031,22,6, to,-1,-0.00531005859375,signed_sum,True
+attribution_graph,en_0031,22,6, to,-1,0.00531005859375,abs_sum,True
+attribution_graph,en_0031,22,7, the,-1,-0.0026092529296875,signed_sum,True
+attribution_graph,en_0031,22,7, the,-1,0.0026092529296875,abs_sum,True
+attribution_graph,en_0031,22,8, station,-1,-0.03466796875,signed_sum,True
+attribution_graph,en_0031,22,8, station,-1,0.03466796875,abs_sum,True
+attribution_graph,en_0031,22,9,",",-1,0.06884765625,signed_sum,True
+attribution_graph,en_0031,22,9,",",-1,0.06884765625,abs_sum,True
+attribution_graph,en_0031,22,10, Mary,-1,-0.07177734375,signed_sum,True
+attribution_graph,en_0031,22,10, Mary,-1,0.07177734375,abs_sum,True
+attribution_graph,en_0031,22,11, gave,-1,-0.15625,signed_sum,True
+attribution_graph,en_0031,22,11, gave,-1,0.15625,abs_sum,True
+attribution_graph,en_0031,22,12, a,-1,-0.0001068115234375,signed_sum,True
+attribution_graph,en_0031,22,12, a,-1,0.0001068115234375,abs_sum,True
+attribution_graph,en_0031,22,13, drink,-1,0.0030059814453125,signed_sum,True
+attribution_graph,en_0031,22,13, drink,-1,0.0030059814453125,abs_sum,True
+attribution_graph,en_0031,22,14, to,-1,-0.474609375,signed_sum,True
+attribution_graph,en_0031,22,14, to,-1,0.474609375,abs_sum,True
+attribution_graph,en_0031,23,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,en_0031,23,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,en_0031,23,1,When,-1,-0.000690460205078125,signed_sum,True
+attribution_graph,en_0031,23,1,When,-1,0.000690460205078125,abs_sum,True
+attribution_graph,en_0031,23,2, Ben,-1,-0.008544921875,signed_sum,True
+attribution_graph,en_0031,23,2, Ben,-1,0.008544921875,abs_sum,True
+attribution_graph,en_0031,23,3, and,-1,0.09375,signed_sum,True
+attribution_graph,en_0031,23,3, and,-1,0.09375,abs_sum,True
+attribution_graph,en_0031,23,4, Mary,-1,0.01043701171875,signed_sum,True
+attribution_graph,en_0031,23,4, Mary,-1,0.01043701171875,abs_sum,True
+attribution_graph,en_0031,23,5, went,-1,-0.0037841796875,signed_sum,True
+attribution_graph,en_0031,23,5, went,-1,0.0037841796875,abs_sum,True
+attribution_graph,en_0031,23,6, to,-1,-0.00141143798828125,signed_sum,True
+attribution_graph,en_0031,23,6, to,-1,0.00141143798828125,abs_sum,True
+attribution_graph,en_0031,23,7, the,-1,-0.0030517578125,signed_sum,True
+attribution_graph,en_0031,23,7, the,-1,0.0030517578125,abs_sum,True
+attribution_graph,en_0031,23,8, station,-1,0.003814697265625,signed_sum,True
+attribution_graph,en_0031,23,8, station,-1,0.003814697265625,abs_sum,True
+attribution_graph,en_0031,23,9,",",-1,-0.006011962890625,signed_sum,True
+attribution_graph,en_0031,23,9,",",-1,0.006011962890625,abs_sum,True
+attribution_graph,en_0031,23,10, Mary,-1,-0.041259765625,signed_sum,True
+attribution_graph,en_0031,23,10, Mary,-1,0.041259765625,abs_sum,True
+attribution_graph,en_0031,23,11, gave,-1,0.0751953125,signed_sum,True
+attribution_graph,en_0031,23,11, gave,-1,0.0751953125,abs_sum,True
+attribution_graph,en_0031,23,12, a,-1,0.003021240234375,signed_sum,True
+attribution_graph,en_0031,23,12, a,-1,0.003021240234375,abs_sum,True
+attribution_graph,en_0031,23,13, drink,-1,-0.00933837890625,signed_sum,True
+attribution_graph,en_0031,23,13, drink,-1,0.00933837890625,abs_sum,True
+attribution_graph,en_0031,23,14, to,-1,0.0810546875,signed_sum,True
+attribution_graph,en_0031,23,14, to,-1,0.0810546875,abs_sum,True
+attribution_graph,en_0031,24,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,en_0031,24,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,en_0031,24,1,When,-1,-8.058547973632812e-05,signed_sum,True
+attribution_graph,en_0031,24,1,When,-1,8.058547973632812e-05,abs_sum,True
+attribution_graph,en_0031,24,2, Ben,-1,-0.00665283203125,signed_sum,True
+attribution_graph,en_0031,24,2, Ben,-1,0.00665283203125,abs_sum,True
+attribution_graph,en_0031,24,3, and,-1,-0.0103759765625,signed_sum,True
+attribution_graph,en_0031,24,3, and,-1,0.0103759765625,abs_sum,True
+attribution_graph,en_0031,24,4, Mary,-1,0.0050048828125,signed_sum,True
+attribution_graph,en_0031,24,4, Mary,-1,0.0050048828125,abs_sum,True
+attribution_graph,en_0031,24,5, went,-1,0.0003833770751953125,signed_sum,True
+attribution_graph,en_0031,24,5, went,-1,0.0003833770751953125,abs_sum,True
+attribution_graph,en_0031,24,6, to,-1,-0.000820159912109375,signed_sum,True
+attribution_graph,en_0031,24,6, to,-1,0.000820159912109375,abs_sum,True
+attribution_graph,en_0031,24,7, the,-1,0.00124359130859375,signed_sum,True
+attribution_graph,en_0031,24,7, the,-1,0.00124359130859375,abs_sum,True
+attribution_graph,en_0031,24,8, station,-1,-0.0037384033203125,signed_sum,True
+attribution_graph,en_0031,24,8, station,-1,0.0037384033203125,abs_sum,True
+attribution_graph,en_0031,24,9,",",-1,-0.171875,signed_sum,True
+attribution_graph,en_0031,24,9,",",-1,0.171875,abs_sum,True
+attribution_graph,en_0031,24,10, Mary,-1,0.006134033203125,signed_sum,True
+attribution_graph,en_0031,24,10, Mary,-1,0.006134033203125,abs_sum,True
+attribution_graph,en_0031,24,11, gave,-1,0.06298828125,signed_sum,True
+attribution_graph,en_0031,24,11, gave,-1,0.06298828125,abs_sum,True
+attribution_graph,en_0031,24,12, a,-1,-0.0029144287109375,signed_sum,True
+attribution_graph,en_0031,24,12, a,-1,0.0029144287109375,abs_sum,True
+attribution_graph,en_0031,24,13, drink,-1,-0.02978515625,signed_sum,True
+attribution_graph,en_0031,24,13, drink,-1,0.02978515625,abs_sum,True
+attribution_graph,en_0031,24,14, to,-1,-0.23828125,signed_sum,True
+attribution_graph,en_0031,24,14, to,-1,0.23828125,abs_sum,True
+attribution_graph,en_0031,25,0,<bos>,-1,0.0,signed_sum,True
+attribution_graph,en_0031,25,0,<bos>,-1,0.0,abs_sum,True
+attribution_graph,en_0031,25,1,When,-1,0.0,signed_sum,True
+attribution_graph,en_0031,25,1,When,-1,0.0,abs_sum,True
+attribution_graph,en_0031,25,2, Ben,-1,0.0,signed_sum,True
+attribution_graph,en_0031,25,2, Ben,-1,0.0,abs_sum,True
+attribution_graph,en_0031,25,3, and,-1,0.0,signed_sum,True
+attribution_graph,en_0031,25,3, and,-1,0.0,abs_sum,True
+attribution_graph,en_0031,25,4, Mary,-1,0.0,signed_sum,True
+attribution_graph,en_0031,25,4, Mary,-1,0.0,abs_sum,True
+attribution_graph,en_0031,25,5, went,-1,0.0,signed_sum,True
+attribution_graph,en_0031,25,5, went,-1,0.0,abs_sum,True
+attribution_graph,en_0031,25,6, to,-1,0.0,signed_sum,True
+attribution_graph,en_0031,25,6, to,-1,0.0,abs_sum,True
+attribution_graph,en_0031,25,7, the,-1,0.0,signed_sum,True
+attribution_graph,en_0031,25,7, the,-1,0.0,abs_sum,True
+attribution_graph,en_0031,25,8, station,-1,0.0,signed_sum,True
+attribution_graph,en_0031,25,8, station,-1,0.0,abs_sum,True
+attribution_graph,en_0031,25,9,",",-1,0.0,signed_sum,True
+attribution_graph,en_0031,25,9,",",-1,0.0,abs_sum,True
+attribution_graph,en_0031,25,10, Mary,-1,0.0,signed_sum,True
+attribution_graph,en_0031,25,10, Mary,-1,0.0,abs_sum,True
+attribution_graph,en_0031,25,11, gave,-1,0.0,signed_sum,True
+attribution_graph,en_0031,25,11, gave,-1,0.0,abs_sum,True
+attribution_graph,en_0031,25,12, a,-1,0.0,signed_sum,True
+attribution_graph,en_0031,25,12, a,-1,0.0,abs_sum,True
+attribution_graph,en_0031,25,13, drink,-1,0.0,signed_sum,True
+attribution_graph,en_0031,25,13, drink,-1,0.0,abs_sum,True
+attribution_graph,en_0031,25,14, to,-1,-3.28125,signed_sum,True
+attribution_graph,en_0031,25,14, to,-1,3.28125,abs_sum,True
