@@ -34,5 +34,3 @@ uv run --no-sync identifiability workspace
 ## 数据解释边界
 
 A、B、C 的现有任务样本并非完全相同。方法间 Top-k Jaccard、Spearman、Kendall 只能作描述性比较。B 的 26 层 end 排序和 79 对定向修补结果不可混为一个指标；后者的配对置信区间来自原始统计 JSON，当前归档没有逐对原始文件，不能从这个 JSON 重算 bootstrap。
-
-当前 `integration/multilingual-yaml` 分支仍处于未完成合并状态。本次修改没有提交或推送。
