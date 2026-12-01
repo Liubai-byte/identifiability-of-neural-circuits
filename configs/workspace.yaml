@@ -1,0 +1,44 @@
+# One entry point: uv run --no-sync identifiability workspace
+mode: evaluate_existing  # evaluate_existing | run_methods
+input_dir: artifacts/crosslingual
+methods: [A, B, C]
+conditions: [en, zh, zh_enname]
+top_k: [5, 10, 20]
+roles: [io, s1, s2, place, object, end]
+output:
+  root: results/multilingual_workspace
+  name: abc_multilingual  # 自定义文件夹前缀；自动加 UTC 分钟和防覆盖序号
+sources:
+  A:
+    en: {scores: run_en/scores_attribution_graph.json, task: src/identifiability/data/crosslingual/ab_v1/task_en.json, roles: src/identifiability/data/crosslingual/ab_v1/roles_en.json}
+    zh: {scores: run_zh/scores_attribution_graph.json, task: src/identifiability/data/crosslingual/ab_v1/task_zh.json, roles: src/identifiability/data/crosslingual/ab_v1/roles_zh.json}
+    zh_enname: {scores: run_zh_enname/scores_attribution_graph.json, task: src/identifiability/data/crosslingual/ab_v1/task_zh_enname.json, roles: src/identifiability/data/crosslingual/ab_v1/roles_zh_enname.json}
+  B:
+    head:
+      en: {scores: head_scores_en.json}
+      zh: {scores: head_scores_zh.json}
+      zh_enname: {scores: head_scores_zh_enname.json}
+    mlp_end:
+      pilot:
+        en: {scores: method_b/pilot/scores_activation_patching_en_discovery.json, task: method_b/pilot/task_en_discovery.json}
+        zh: {scores: method_b/pilot/scores_activation_patching_zh_discovery.json, task: method_b/pilot/task_zh_discovery.json}
+      followup:
+        en: {scores: method_b/followup/scores_activation_patching_en_discovery.json, task: method_b/followup/task_en_discovery.json}
+        zh: {scores: method_b/followup/scores_activation_patching_zh_discovery.json, task: method_b/followup/task_zh_discovery.json}
+      heldout:
+        en: {scores: method_b/heldout/scores_activation_patching_en_test.json, task: method_b/heldout/task_en_test.json}
+        zh: {scores: method_b/heldout/scores_activation_patching_zh_test.json, task: method_b/heldout/task_zh_test.json}
+    targeted_zh_enname: method_b/zh_enname/zh_enname_mlp_summary.json
+  C:
+    en: {scores: method_c/runs/en/full/scores_integrated_gradients.json, task: method_c/tasks/task_en_paired.json, roles: method_c/tasks/roles_en_paired.json}
+    zh: {scores: method_c/runs/zh/full/scores_integrated_gradients.json, task: method_c/tasks/task_zh_paired.json, roles: method_c/tasks/roles_zh_paired.json}
+    zh_enname: {scores: method_c/runs/zh_enname/full/scores_integrated_gradients.json, task: method_c/tasks/task_zh_enname_paired.json, roles: method_c/tasks/roles_zh_enname_paired.json}
+# mode: run_methods 时按 methods 顺序、每种语言依次执行。需要模型依赖和权重。
+run_methods:
+  tasks:
+    en: src/identifiability/data/crosslingual/ab_v1/task_en.json
+    zh: src/identifiability/data/crosslingual/ab_v1/task_zh.json
+    zh_enname: src/identifiability/data/crosslingual/ab_v1/task_zh_enname.json
+  A: {clt: mntss/clt-gemma-2-2b-426k, max_feature_nodes: 100, batch_size: 512}
+  B: {model_path: models/gemma-2-2b, dtype: bfloat16, position_alignment: absolute}
+  C: {model_path: models/gemma-2-2b, dtype: bfloat16, position_alignment: absolute, n_steps: 30, baseline: corrupted}

@@ -1,0 +1,44 @@
+# Supplemental comparison for B's archived EN/ZH end-position MLP results.
+# Pilot, followup, and heldout are kept separate; do not pool their prompts or scores.
+output_root: results/crosslingual_evaluation
+conditions: [en, zh]
+top_k: [5, 10, 20]
+method_a:
+  en:
+    scores: artifacts/crosslingual/run_en/scores_attribution_graph.json
+    task: src/identifiability/data/crosslingual/ab_v1/task_en.json
+  zh:
+    scores: artifacts/crosslingual/run_zh/scores_attribution_graph.json
+    task: src/identifiability/data/crosslingual/ab_v1/task_zh.json
+method_c:
+  en:
+    scores: artifacts/crosslingual/method_c/runs/en/full/scores_integrated_gradients.json
+    task: artifacts/crosslingual/method_c/tasks/task_en_paired.json
+  zh:
+    scores: artifacts/crosslingual/method_c/runs/zh/full/scores_integrated_gradients.json
+    task: artifacts/crosslingual/method_c/tasks/task_zh_paired.json
+method_b:
+  pilot:
+    en:
+      scores: artifacts/crosslingual/method_b/pilot/scores_activation_patching_en_discovery.json
+      task: artifacts/crosslingual/method_b/pilot/task_en_discovery.json
+    zh:
+      scores: artifacts/crosslingual/method_b/pilot/scores_activation_patching_zh_discovery.json
+      task: artifacts/crosslingual/method_b/pilot/task_zh_discovery.json
+  followup:
+    en:
+      scores: artifacts/crosslingual/method_b/followup/scores_activation_patching_en_discovery.json
+      task: artifacts/crosslingual/method_b/followup/task_en_discovery.json
+    zh:
+      scores: artifacts/crosslingual/method_b/followup/scores_activation_patching_zh_discovery.json
+      task: artifacts/crosslingual/method_b/followup/task_zh_discovery.json
+  heldout:
+    en:
+      scores: artifacts/crosslingual/method_b/heldout/scores_activation_patching_en_test.json
+      task: artifacts/crosslingual/method_b/heldout/task_en_test.json
+    zh:
+      scores: artifacts/crosslingual/method_b/heldout/scores_activation_patching_zh_test.json
+      task: artifacts/crosslingual/method_b/heldout/task_zh_test.json
+# Separate matched 79-pair experiment: signed patch effects at layers 23-25.
+# This is not a 26-layer ComponentScores grid and is reported separately.
+targeted_zh_enname_summary: artifacts/crosslingual/method_b/zh_enname/zh_enname_mlp_summary.json

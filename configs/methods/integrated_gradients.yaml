@@ -1,0 +1,6 @@
+method: integrated_gradients
+scores_file: results/consistency_ioi_discovery/02_ready/scores_integrated_gradients.json
+
+expected:
+  split: discovery
+  position_alignment: answer_relative

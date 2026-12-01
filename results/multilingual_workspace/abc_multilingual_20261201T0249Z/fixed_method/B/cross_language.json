@@ -1,0 +1,5315 @@
+{
+  "en_vs_zh": {
+    "n_components": 208,
+    "spearman": -0.1712513268577342,
+    "kendall_tau_b": -0.12931995540691194,
+    "undefined_reason": null,
+    "top_k": {
+      "5": {
+        "effective_k": 5,
+        "jaccard": 0.0,
+        "disagreement": 1.0,
+        "common_count": 0,
+        "common": [],
+        "only_first": [
+          "2/5",
+          "25/4",
+          "22/4",
+          "20/6",
+          "18/6"
+        ],
+        "only_second": [
+          "23/5",
+          "22/1",
+          "20/7",
+          "23/7",
+          "25/2"
+        ],
+        "boundary_tie_first": 1,
+        "boundary_tie_second": 1
+      },
+      "10": {
+        "effective_k": 10,
+        "jaccard": 0.1111111111111111,
+        "disagreement": 0.8888888888888888,
+        "common_count": 2,
+        "common": [
+          "22/5",
+          "23/5"
+        ],
+        "only_first": [
+          "2/5",
+          "25/4",
+          "22/4",
+          "20/6",
+          "18/6",
+          "18/5",
+          "16/2",
+          "20/2"
+        ],
+        "only_second": [
+          "22/1",
+          "20/7",
+          "23/7",
+          "25/2",
+          "25/5",
+          "22/3",
+          "18/4",
+          "24/3"
+        ],
+        "boundary_tie_first": 1,
+        "boundary_tie_second": 1
+      },
+      "20": {
+        "effective_k": 20,
+        "jaccard": 0.17647058823529413,
+        "disagreement": 0.8235294117647058,
+        "common_count": 6,
+        "common": [
+          "19/0",
+          "22/3",
+          "22/5",
+          "23/5",
+          "23/7",
+          "24/3"
+        ],
+        "only_first": [
+          "2/5",
+          "25/4",
+          "22/4",
+          "20/6",
+          "18/6",
+          "18/5",
+          "16/2",
+          "20/2",
+          "20/3",
+          "21/1",
+          "19/1",
+          "22/2",
+          "22/0",
+          "17/3"
+        ],
+        "only_second": [
+          "22/1",
+          "20/7",
+          "25/2",
+          "25/5",
+          "18/4",
+          "1/1",
+          "17/0",
+          "3/0",
+          "25/6",
+          "17/5",
+          "25/7",
+          "14/5",
+          "4/5",
+          "24/1"
+        ],
+        "boundary_tie_first": 1,
+        "boundary_tie_second": 1
+      }
+    },
+    "rank_disagreement": [
+      {
+        "component": "22/4",
+        "score_first": 0.3580750524997711,
+        "score_second": -4.289906978607178,
+        "rank_first": 3.0,
+        "rank_second": 208.0,
+        "absolute_rank_difference": 205.0
+      },
+      {
+        "component": "2/5",
+        "score_first": 0.4636632800102234,
+        "score_second": -1.4297751188278198,
+        "rank_first": 1.0,
+        "rank_second": 204.0,
+        "absolute_rank_difference": 203.0
+      },
+      {
+        "component": "20/6",
+        "score_first": 0.329476535320282,
+        "score_second": -2.9688549041748047,
+        "rank_first": 4.0,
+        "rank_second": 207.0,
+        "absolute_rank_difference": 203.0
+      },
+      {
+        "component": "25/5",
+        "score_first": -0.788532555103302,
+        "score_second": 0.9289965629577637,
+        "rank_first": 208.0,
+        "rank_second": 6.0,
+        "absolute_rank_difference": 202.0
+      },
+      {
+        "component": "25/4",
+        "score_first": 0.45433980226516724,
+        "score_second": -1.2373831272125244,
+        "rank_first": 2.0,
+        "rank_second": 203.0,
+        "absolute_rank_difference": 201.0
+      },
+      {
+        "component": "18/5",
+        "score_first": 0.20510746538639069,
+        "score_second": -2.3135194778442383,
+        "rank_first": 6.0,
+        "rank_second": 206.0,
+        "absolute_rank_difference": 200.0
+      },
+      {
+        "component": "20/3",
+        "score_first": 0.06871698796749115,
+        "score_second": -1.8818047046661377,
+        "rank_first": 12.0,
+        "rank_second": 205.0,
+        "absolute_rank_difference": 193.0
+      },
+      {
+        "component": "18/4",
+        "score_first": -0.031362976878881454,
+        "score_second": 0.44050028920173645,
+        "rank_first": 201.0,
+        "rank_second": 9.0,
+        "absolute_rank_difference": 192.0
+      },
+      {
+        "component": "17/5",
+        "score_first": -0.03295181691646576,
+        "score_second": 0.19769252836704254,
+        "rank_first": 202.0,
+        "rank_second": 16.0,
+        "absolute_rank_difference": 186.0
+      },
+      {
+        "component": "16/2",
+        "score_first": 0.14886482059955597,
+        "score_second": -0.2605440020561218,
+        "rank_first": 8.0,
+        "rank_second": 193.0,
+        "absolute_rank_difference": 185.0
+      },
+      {
+        "component": "19/1",
+        "score_first": 0.05440659821033478,
+        "score_second": -0.5520785450935364,
+        "rank_first": 16.0,
+        "rank_second": 200.0,
+        "absolute_rank_difference": 184.0
+      },
+      {
+        "component": "22/0",
+        "score_first": 0.04990337789058685,
+        "score_second": -0.6382262110710144,
+        "rank_first": 18.0,
+        "rank_second": 202.0,
+        "absolute_rank_difference": 184.0
+      },
+      {
+        "component": "17/0",
+        "score_first": -0.012845402583479881,
+        "score_second": 0.2732296288013458,
+        "rank_first": 194.0,
+        "rank_second": 12.0,
+        "absolute_rank_difference": 182.0
+      },
+      {
+        "component": "21/5",
+        "score_first": -0.0517154224216938,
+        "score_second": 0.09923767298460007,
+        "rank_first": 205.0,
+        "rank_second": 24.0,
+        "absolute_rank_difference": 181.0
+      },
+      {
+        "component": "18/7",
+        "score_first": 0.036514539271593094,
+        "score_second": -0.5864123702049255,
+        "rank_first": 22.0,
+        "rank_second": 201.0,
+        "absolute_rank_difference": 179.0
+      },
+      {
+        "component": "22/6",
+        "score_first": 0.04133620858192444,
+        "score_second": -0.43099692463874817,
+        "rank_first": 21.0,
+        "rank_second": 199.0,
+        "absolute_rank_difference": 178.0
+      },
+      {
+        "component": "3/3",
+        "score_first": 0.027950292453169823,
+        "score_second": -0.3841536045074463,
+        "rank_first": 24.0,
+        "rank_second": 198.0,
+        "absolute_rank_difference": 174.0
+      },
+      {
+        "component": "17/3",
+        "score_first": 0.042607631534338,
+        "score_second": -0.2861829102039337,
+        "rank_first": 20.0,
+        "rank_second": 194.0,
+        "absolute_rank_difference": 174.0
+      },
+      {
+        "component": "22/2",
+        "score_first": 0.05060439929366112,
+        "score_second": -0.20955809950828552,
+        "rank_first": 17.0,
+        "rank_second": 189.0,
+        "absolute_rank_difference": 172.0
+      },
+      {
+        "component": "24/7",
+        "score_first": 0.028898416087031364,
+        "score_second": -0.30315178632736206,
+        "rank_first": 23.0,
+        "rank_second": 195.0,
+        "absolute_rank_difference": 172.0
+      },
+      {
+        "component": "14/2",
+        "score_first": -0.01104862429201603,
+        "score_second": 0.10717827081680298,
+        "rank_first": 191.0,
+        "rank_second": 23.0,
+        "absolute_rank_difference": 168.0
+      },
+      {
+        "component": "18/6",
+        "score_first": 0.3222651779651642,
+        "score_second": -0.09910524636507034,
+        "rank_first": 5.0,
+        "rank_second": 170.0,
+        "absolute_rank_difference": 165.0
+      },
+      {
+        "component": "22/7",
+        "score_first": 0.024347571656107903,
+        "score_second": -0.21250993013381958,
+        "rank_first": 26.0,
+        "rank_second": 190.0,
+        "absolute_rank_difference": 164.0
+      },
+      {
+        "component": "1/1",
+        "score_first": -0.004529694095253944,
+        "score_second": 0.3192126154899597,
+        "rank_first": 174.0,
+        "rank_second": 11.0,
+        "absolute_rank_difference": 163.0
+      },
+      {
+        "component": "21/1",
+        "score_first": 0.061720214784145355,
+        "score_second": -0.11151277273893356,
+        "rank_first": 14.0,
+        "rank_second": 175.0,
+        "absolute_rank_difference": 161.0
+      },
+      {
+        "component": "13/6",
+        "score_first": -0.03529597446322441,
+        "score_second": 0.04174255207180977,
+        "rank_first": 203.0,
+        "rank_second": 43.0,
+        "absolute_rank_difference": 160.0
+      },
+      {
+        "component": "20/7",
+        "score_first": -0.003414369886741042,
+        "score_second": 2.690835475921631,
+        "rank_first": 161.0,
+        "rank_second": 3.0,
+        "absolute_rank_difference": 158.0
+      },
+      {
+        "component": "12/7",
+        "score_first": -0.008015424013137817,
+        "score_second": 0.061205845326185226,
+        "rank_first": 187.0,
+        "rank_second": 30.0,
+        "absolute_rank_difference": 157.0
+      },
+      {
+        "component": "18/3",
+        "score_first": -0.005994451232254505,
+        "score_second": 0.08018390834331512,
+        "rank_first": 181.0,
+        "rank_second": 27.0,
+        "absolute_rank_difference": 154.0
+      },
+      {
+        "component": "23/6",
+        "score_first": -0.006904296111315489,
+        "score_second": 0.059397514909505844,
+        "rank_first": 185.0,
+        "rank_second": 31.0,
+        "absolute_rank_difference": 154.0
+      },
+      {
+        "component": "7/5",
+        "score_first": -0.011990386992692947,
+        "score_second": 0.05102020874619484,
+        "rank_first": 192.0,
+        "rank_second": 40.0,
+        "absolute_rank_difference": 152.0
+      },
+      {
+        "component": "19/2",
+        "score_first": -0.004286692012101412,
+        "score_second": 0.13309751451015472,
+        "rank_first": 172.0,
+        "rank_second": 21.0,
+        "absolute_rank_difference": 151.0
+      },
+      {
+        "component": "14/3",
+        "score_first": 0.02201785333454609,
+        "score_second": -0.1254410296678543,
+        "rank_first": 28.0,
+        "rank_second": 178.0,
+        "absolute_rank_difference": 150.0
+      },
+      {
+        "component": "1/6",
+        "score_first": -0.006277258507907391,
+        "score_second": 0.0563783124089241,
+        "rank_first": 182.0,
+        "rank_second": 33.0,
+        "absolute_rank_difference": 149.0
+      },
+      {
+        "component": "24/5",
+        "score_first": 0.007433739956468344,
+        "score_second": -0.22397196292877197,
+        "rank_first": 42.0,
+        "rank_second": 191.0,
+        "absolute_rank_difference": 149.0
+      },
+      {
+        "component": "23/2",
+        "score_first": 0.026120958849787712,
+        "score_second": -0.09967142343521118,
+        "rank_first": 25.0,
+        "rank_second": 171.0,
+        "absolute_rank_difference": 146.0
+      },
+      {
+        "component": "14/7",
+        "score_first": -0.004137146752327681,
+        "score_second": 0.09094187617301941,
+        "rank_first": 169.0,
+        "rank_second": 25.0,
+        "absolute_rank_difference": 144.0
+      },
+      {
+        "component": "7/4",
+        "score_first": 0.00813379418104887,
+        "score_second": -0.1350356936454773,
+        "rank_first": 39.0,
+        "rank_second": 181.0,
+        "absolute_rank_difference": 142.0
+      },
+      {
+        "component": "17/2",
+        "score_first": 0.008715148083865643,
+        "score_second": -0.12584398686885834,
+        "rank_first": 38.0,
+        "rank_second": 179.0,
+        "absolute_rank_difference": 141.0
+      },
+      {
+        "component": "0/2",
+        "score_first": -0.0027923542074859142,
+        "score_second": 0.08366122841835022,
+        "rank_first": 157.0,
+        "rank_second": 26.0,
+        "absolute_rank_difference": 131.0
+      },
+      {
+        "component": "12/3",
+        "score_first": 0.005955920089036226,
+        "score_second": -0.14585016667842865,
+        "rank_first": 52.0,
+        "rank_second": 183.0,
+        "absolute_rank_difference": 131.0
+      },
+      {
+        "component": "13/5",
+        "score_first": -0.004590468015521765,
+        "score_second": 0.03976045921444893,
+        "rank_first": 175.0,
+        "rank_second": 46.0,
+        "absolute_rank_difference": 129.0
+      },
+      {
+        "component": "16/4",
+        "score_first": -0.005700918845832348,
+        "score_second": 0.03582249581813812,
+        "rank_first": 180.0,
+        "rank_second": 51.0,
+        "absolute_rank_difference": 129.0
+      },
+      {
+        "component": "13/2",
+        "score_first": -0.0038058520294725895,
+        "score_second": 0.055685363709926605,
+        "rank_first": 162.0,
+        "rank_second": 34.0,
+        "absolute_rank_difference": 128.0
+      },
+      {
+        "component": "2/4",
+        "score_first": 0.005767085123807192,
+        "score_second": -0.12727895379066467,
+        "rank_first": 53.0,
+        "rank_second": 180.0,
+        "absolute_rank_difference": 127.0
+      },
+      {
+        "component": "16/7",
+        "score_first": -0.006710937712341547,
+        "score_second": 0.02754434570670128,
+        "rank_first": 184.0,
+        "rank_second": 62.0,
+        "absolute_rank_difference": 122.0
+      },
+      {
+        "component": "3/5",
+        "score_first": 0.00630723824724555,
+        "score_second": -0.08617696911096573,
+        "rank_first": 49.0,
+        "rank_second": 169.0,
+        "absolute_rank_difference": 120.0
+      },
+      {
+        "component": "13/7",
+        "score_first": 0.023390667513012886,
+        "score_second": -0.03980475291609764,
+        "rank_first": 27.0,
+        "rank_second": 147.0,
+        "absolute_rank_difference": 120.0
+      },
+      {
+        "component": "14/6",
+        "score_first": 0.00679842010140419,
+        "score_second": -0.07076221704483032,
+        "rank_first": 46.0,
+        "rank_second": 165.0,
+        "absolute_rank_difference": 119.0
+      },
+      {
+        "component": "4/0",
+        "score_first": 0.002791929291561246,
+        "score_second": -0.12041269987821579,
+        "rank_first": 62.0,
+        "rank_second": 177.0,
+        "absolute_rank_difference": 115.0
+      },
+      {
+        "component": "6/6",
+        "score_first": -0.0016365110641345382,
+        "score_second": 0.05354083701968193,
+        "rank_first": 147.0,
+        "rank_second": 39.0,
+        "absolute_rank_difference": 108.0
+      },
+      {
+        "component": "4/6",
+        "score_first": 0.0030605108477175236,
+        "score_second": -0.07512451708316803,
+        "rank_first": 60.0,
+        "rank_second": 167.0,
+        "absolute_rank_difference": 107.0
+      },
+      {
+        "component": "9/6",
+        "score_first": -0.003937181085348129,
+        "score_second": 0.028974689543247223,
+        "rank_first": 167.0,
+        "rank_second": 60.0,
+        "absolute_rank_difference": 107.0
+      },
+      {
+        "component": "18/0",
+        "score_first": -0.0010104215471073985,
+        "score_second": 0.05535973608493805,
+        "rank_first": 136.0,
+        "rank_second": 36.0,
+        "absolute_rank_difference": 100.0
+      },
+      {
+        "component": "1/7",
+        "score_first": -0.000979280797764659,
+        "score_second": 0.055630121380090714,
+        "rank_first": 133.0,
+        "rank_second": 35.0,
+        "absolute_rank_difference": 98.0
+      },
+      {
+        "component": "11/4",
+        "score_first": 0.006677075754851103,
+        "score_second": -0.03947453200817108,
+        "rank_first": 47.0,
+        "rank_second": 145.0,
+        "absolute_rank_difference": 98.0
+      },
+      {
+        "component": "9/7",
+        "score_first": -0.0015162235358729959,
+        "score_second": 0.03718019649386406,
+        "rank_first": 145.0,
+        "rank_second": 49.0,
+        "absolute_rank_difference": 96.0
+      },
+      {
+        "component": "12/2",
+        "score_first": 0.007948648184537888,
+        "score_second": -0.029104411602020264,
+        "rank_first": 40.0,
+        "rank_second": 135.0,
+        "absolute_rank_difference": 95.0
+      },
+      {
+        "component": "24/0",
+        "score_first": 0.0014029924059286714,
+        "score_second": -0.1042478010058403,
+        "rank_first": 79.0,
+        "rank_second": 173.0,
+        "absolute_rank_difference": 94.0
+      },
+      {
+        "component": "10/6",
+        "score_first": -0.004719527903944254,
+        "score_second": 0.010629577562212944,
+        "rank_first": 176.0,
+        "rank_second": 83.0,
+        "absolute_rank_difference": 93.0
+      },
+      {
+        "component": "2/2",
+        "score_first": -0.00426604924723506,
+        "score_second": 0.011606273241341114,
+        "rank_first": 171.0,
+        "rank_second": 79.0,
+        "absolute_rank_difference": 92.0
+      },
+      {
+        "component": "23/3",
+        "score_first": 0.01657296158373356,
+        "score_second": -0.018122317269444466,
+        "rank_first": 30.0,
+        "rank_second": 122.0,
+        "absolute_rank_difference": 92.0
+      },
+      {
+        "component": "19/3",
+        "score_first": -0.0013869047397747636,
+        "score_second": 0.03659714385867119,
+        "rank_first": 141.0,
+        "rank_second": 50.0,
+        "absolute_rank_difference": 91.0
+      },
+      {
+        "component": "11/0",
+        "score_first": -0.0027975013945251703,
+        "score_second": 0.020408032462000847,
+        "rank_first": 158.0,
+        "rank_second": 68.0,
+        "absolute_rank_difference": 90.0
+      },
+      {
+        "component": "2/7",
+        "score_first": -0.0006552455015480518,
+        "score_second": 0.0552477203309536,
+        "rank_first": 126.0,
+        "rank_second": 37.0,
+        "absolute_rank_difference": 89.0
+      },
+      {
+        "component": "20/2",
+        "score_first": 0.14804624021053314,
+        "score_second": 0.0014392042066901922,
+        "rank_first": 9.0,
+        "rank_second": 98.0,
+        "absolute_rank_difference": 89.0
+      },
+      {
+        "component": "5/7",
+        "score_first": -0.0027403647545725107,
+        "score_second": 0.019091617316007614,
+        "rank_first": 156.0,
+        "rank_second": 69.0,
+        "absolute_rank_difference": 87.0
+      },
+      {
+        "component": "5/3",
+        "score_first": -0.0013441256014630198,
+        "score_second": 0.03196265548467636,
+        "rank_first": 140.0,
+        "rank_second": 54.0,
+        "absolute_rank_difference": 86.0
+      },
+      {
+        "component": "2/6",
+        "score_first": 0.0015031095826998353,
+        "score_second": -0.05448324233293533,
+        "rank_first": 74.0,
+        "rank_second": 159.0,
+        "absolute_rank_difference": 85.0
+      },
+      {
+        "component": "4/7",
+        "score_first": -0.0007657915120944381,
+        "score_second": 0.040780436247587204,
+        "rank_first": 129.0,
+        "rank_second": 44.0,
+        "absolute_rank_difference": 85.0
+      },
+      {
+        "component": "10/7",
+        "score_first": -0.0016682508867233992,
+        "score_second": 0.02746174857020378,
+        "rank_first": 148.0,
+        "rank_second": 63.0,
+        "absolute_rank_difference": 85.0
+      },
+      {
+        "component": "10/2",
+        "score_first": -0.002505694283172488,
+        "score_second": 0.015242830850183964,
+        "rank_first": 155.0,
+        "rank_second": 71.0,
+        "absolute_rank_difference": 84.0
+      },
+      {
+        "component": "3/4",
+        "score_first": 0.001952981110662222,
+        "score_second": -0.04561776667833328,
+        "rank_first": 70.0,
+        "rank_second": 153.0,
+        "absolute_rank_difference": 83.0
+      },
+      {
+        "component": "5/1",
+        "score_first": 0.002120677847415209,
+        "score_second": -0.04460086300969124,
+        "rank_first": 68.0,
+        "rank_second": 151.0,
+        "absolute_rank_difference": 83.0
+      },
+      {
+        "component": "13/3",
+        "score_first": -0.0014136243844404817,
+        "score_second": 0.022814232856035233,
+        "rank_first": 142.0,
+        "rank_second": 65.0,
+        "absolute_rank_difference": 77.0
+      },
+      {
+        "component": "4/2",
+        "score_first": 0.0008354844758287072,
+        "score_second": -0.05980238318443298,
+        "rank_first": 85.0,
+        "rank_second": 161.0,
+        "absolute_rank_difference": 76.0
+      },
+      {
+        "component": "8/3",
+        "score_first": -0.0017487264703959227,
+        "score_second": 0.013931801542639732,
+        "rank_first": 150.0,
+        "rank_second": 74.0,
+        "absolute_rank_difference": 76.0
+      },
+      {
+        "component": "10/0",
+        "score_first": -0.003845941973850131,
+        "score_second": 0.00707644410431385,
+        "rank_first": 163.0,
+        "rank_second": 87.0,
+        "absolute_rank_difference": 76.0
+      },
+      {
+        "component": "13/0",
+        "score_first": 0.007903289049863815,
+        "score_second": -0.012570623308420181,
+        "rank_first": 41.0,
+        "rank_second": 117.0,
+        "absolute_rank_difference": 76.0
+      },
+      {
+        "component": "17/7",
+        "score_first": 0.004635843448340893,
+        "score_second": -0.027176223695278168,
+        "rank_first": 57.0,
+        "rank_second": 132.0,
+        "absolute_rank_difference": 75.0
+      },
+      {
+        "component": "11/6",
+        "score_first": -0.0038574866484850645,
+        "score_second": 0.005969362333416939,
+        "rank_first": 164.0,
+        "rank_second": 90.0,
+        "absolute_rank_difference": 74.0
+      },
+      {
+        "component": "11/7",
+        "score_first": -0.006581325549632311,
+        "score_second": -0.005054686218500137,
+        "rank_first": 183.0,
+        "rank_second": 109.0,
+        "absolute_rank_difference": 74.0
+      },
+      {
+        "component": "17/1",
+        "score_first": -0.003917642869055271,
+        "score_second": 0.005142999347299337,
+        "rank_first": 165.0,
+        "rank_second": 91.0,
+        "absolute_rank_difference": 74.0
+      },
+      {
+        "component": "25/1",
+        "score_first": 0.007089798338711262,
+        "score_second": -0.009509260766208172,
+        "rank_first": 43.0,
+        "rank_second": 115.0,
+        "absolute_rank_difference": 72.0
+      },
+      {
+        "component": "8/4",
+        "score_first": -0.003290792927145958,
+        "score_second": 0.0065970285795629025,
+        "rank_first": 160.0,
+        "rank_second": 89.0,
+        "absolute_rank_difference": 71.0
+      },
+      {
+        "component": "10/1",
+        "score_first": 0.005652782507240772,
+        "score_second": -0.02018030174076557,
+        "rank_first": 54.0,
+        "rank_second": 125.0,
+        "absolute_rank_difference": 71.0
+      },
+      {
+        "component": "11/1",
+        "score_first": -0.0018703341484069824,
+        "score_second": 0.011518556624650955,
+        "rank_first": 151.0,
+        "rank_second": 80.0,
+        "absolute_rank_difference": 71.0
+      },
+      {
+        "component": "17/4",
+        "score_first": -0.021241197362542152,
+        "score_second": -0.023228157311677933,
+        "rank_first": 198.0,
+        "rank_second": 129.0,
+        "absolute_rank_difference": 69.0
+      },
+      {
+        "component": "0/5",
+        "score_first": -0.0001181076659122482,
+        "score_second": -0.14398427307605743,
+        "rank_first": 114.0,
+        "rank_second": 182.0,
+        "absolute_rank_difference": 68.0
+      },
+      {
+        "component": "0/6",
+        "score_first": -0.0001754411932779476,
+        "score_second": 0.0381423756480217,
+        "rank_first": 116.0,
+        "rank_second": 48.0,
+        "absolute_rank_difference": 68.0
+      },
+      {
+        "component": "10/4",
+        "score_first": -0.0004518784990068525,
+        "score_second": 0.03032109886407852,
+        "rank_first": 122.0,
+        "rank_second": 55.0,
+        "absolute_rank_difference": 67.0
+      },
+      {
+        "component": "15/2",
+        "score_first": 0.0005934354849159718,
+        "score_second": 0.12474389374256134,
+        "rank_first": 89.0,
+        "rank_second": 22.0,
+        "absolute_rank_difference": 67.0
+      },
+      {
+        "component": "6/2",
+        "score_first": 0.00042731835856102407,
+        "score_second": -0.05767108500003815,
+        "rank_first": 95.0,
+        "rank_second": 160.0,
+        "absolute_rank_difference": 65.0
+      },
+      {
+        "component": "6/7",
+        "score_first": -0.00035925619886256754,
+        "score_second": 0.029877323657274246,
+        "rank_first": 120.0,
+        "rank_second": 56.0,
+        "absolute_rank_difference": 64.0
+      },
+      {
+        "component": "6/5",
+        "score_first": 0.006341912783682346,
+        "score_second": -0.007478087674826384,
+        "rank_first": 48.0,
+        "rank_second": 111.0,
+        "absolute_rank_difference": 63.0
+      },
+      {
+        "component": "11/2",
+        "score_first": 0.0012429291382431984,
+        "score_second": -0.0387113057076931,
+        "rank_first": 81.0,
+        "rank_second": 143.0,
+        "absolute_rank_difference": 62.0
+      },
+      {
+        "component": "12/0",
+        "score_first": 0.0014937343075871468,
+        "score_second": -0.032518815249204636,
+        "rank_first": 76.0,
+        "rank_second": 137.0,
+        "absolute_rank_difference": 61.0
+      },
+      {
+        "component": "25/0",
+        "score_first": 0.00022082730720285326,
+        "score_second": 0.05490456521511078,
+        "rank_first": 99.0,
+        "rank_second": 38.0,
+        "absolute_rank_difference": 61.0
+      },
+      {
+        "component": "3/1",
+        "score_first": -0.0011485157301649451,
+        "score_second": 0.012876194901764393,
+        "rank_first": 137.0,
+        "rank_second": 78.0,
+        "absolute_rank_difference": 59.0
+      },
+      {
+        "component": "9/0",
+        "score_first": 0.000449512735940516,
+        "score_second": -0.044950298964977264,
+        "rank_first": 94.0,
+        "rank_second": 152.0,
+        "absolute_rank_difference": 58.0
+      },
+      {
+        "component": "8/1",
+        "score_first": 0.0068817888386547565,
+        "score_second": 0.001045298995450139,
+        "rank_first": 45.0,
+        "rank_second": 102.0,
+        "absolute_rank_difference": 57.0
+      },
+      {
+        "component": "5/4",
+        "score_first": -0.0008634033147245646,
+        "score_second": -0.1944085657596588,
+        "rank_first": 132.0,
+        "rank_second": 188.0,
+        "absolute_rank_difference": 56.0
+      },
+      {
+        "component": "9/4",
+        "score_first": 0.0012328022858127952,
+        "score_second": 0.07870284467935562,
+        "rank_first": 82.0,
+        "rank_second": 28.0,
+        "absolute_rank_difference": 54.0
+      },
+      {
+        "component": "2/1",
+        "score_first": 0.005215841345489025,
+        "score_second": -0.004871215205639601,
+        "rank_first": 55.0,
+        "rank_second": 108.0,
+        "absolute_rank_difference": 53.0
+      },
+      {
+        "component": "15/4",
+        "score_first": 0.003271833760663867,
+        "score_second": -0.008578849956393242,
+        "rank_first": 59.0,
+        "rank_second": 112.0,
+        "absolute_rank_difference": 53.0
+      },
+      {
+        "component": "21/6",
+        "score_first": -0.0013240555999800563,
+        "score_second": 0.007534590549767017,
+        "rank_first": 139.0,
+        "rank_second": 86.0,
+        "absolute_rank_difference": 53.0
+      },
+      {
+        "component": "24/1",
+        "score_first": 0.0015431051142513752,
+        "score_second": 0.14353236556053162,
+        "rank_first": 73.0,
+        "rank_second": 20.0,
+        "absolute_rank_difference": 53.0
+      },
+      {
+        "component": "9/1",
+        "score_first": -0.0009846363682299852,
+        "score_second": 0.010639786720275879,
+        "rank_first": 134.0,
+        "rank_second": 82.0,
+        "absolute_rank_difference": 52.0
+      },
+      {
+        "component": "10/5",
+        "score_first": 0.002944756066426635,
+        "score_second": -0.008670325390994549,
+        "rank_first": 61.0,
+        "rank_second": 113.0,
+        "absolute_rank_difference": 52.0
+      },
+      {
+        "component": "12/1",
+        "score_first": -0.0005401881062425673,
+        "score_second": 0.014158708043396473,
+        "rank_first": 124.0,
+        "rank_second": 72.0,
+        "absolute_rank_difference": 52.0
+      },
+      {
+        "component": "3/0",
+        "score_first": 0.0022563785314559937,
+        "score_second": 0.2715337872505188,
+        "rank_first": 64.0,
+        "rank_second": 13.0,
+        "absolute_rank_difference": 51.0
+      },
+      {
+        "component": "20/5",
+        "score_first": -0.0004444404330570251,
+        "score_second": -0.10286758095026016,
+        "rank_first": 121.0,
+        "rank_second": 172.0,
+        "absolute_rank_difference": 51.0
+      },
+      {
+        "component": "7/1",
+        "score_first": -0.002268475014716387,
+        "score_second": 0.000999745330773294,
+        "rank_first": 152.0,
+        "rank_second": 103.0,
+        "absolute_rank_difference": 49.0
+      },
+      {
+        "component": "7/2",
+        "score_first": -0.013592882081866264,
+        "score_second": -0.03959404304623604,
+        "rank_first": 195.0,
+        "rank_second": 146.0,
+        "absolute_rank_difference": 49.0
+      },
+      {
+        "component": "6/1",
+        "score_first": -0.003936257213354111,
+        "score_second": -0.015334883704781532,
+        "rank_first": 166.0,
+        "rank_second": 119.0,
+        "absolute_rank_difference": 47.0
+      },
+      {
+        "component": "15/1",
+        "score_first": 0.0014462291728705168,
+        "score_second": -0.0194617360830307,
+        "rank_first": 77.0,
+        "rank_second": 124.0,
+        "absolute_rank_difference": 47.0
+      },
+      {
+        "component": "0/3",
+        "score_first": -0.005515460856258869,
+        "score_second": -0.028170686215162277,
+        "rank_first": 179.0,
+        "rank_second": 133.0,
+        "absolute_rank_difference": 46.0
+      },
+      {
+        "component": "6/4",
+        "score_first": -6.750665488652885e-05,
+        "score_second": 0.02070031128823757,
+        "rank_first": 113.0,
+        "rank_second": 67.0,
+        "absolute_rank_difference": 46.0
+      },
+      {
+        "component": "8/7",
+        "score_first": 0.00016006075020413846,
+        "score_second": 0.02897854521870613,
+        "rank_first": 103.0,
+        "rank_second": 59.0,
+        "absolute_rank_difference": 44.0
+      },
+      {
+        "component": "11/5",
+        "score_first": -0.019220979884266853,
+        "score_second": -0.04815978929400444,
+        "rank_first": 197.0,
+        "rank_second": 154.0,
+        "absolute_rank_difference": 43.0
+      },
+      {
+        "component": "19/6",
+        "score_first": 0.0012900532456114888,
+        "score_second": -0.01824645698070526,
+        "rank_first": 80.0,
+        "rank_second": 123.0,
+        "absolute_rank_difference": 43.0
+      },
+      {
+        "component": "25/3",
+        "score_first": -0.0014548928011208773,
+        "score_second": -0.18437901139259338,
+        "rank_first": 144.0,
+        "rank_second": 187.0,
+        "absolute_rank_difference": 43.0
+      },
+      {
+        "component": "16/1",
+        "score_first": 0.00020947965094819665,
+        "score_second": -0.037828464061021805,
+        "rank_first": 100.0,
+        "rank_second": 142.0,
+        "absolute_rank_difference": 42.0
+      },
+      {
+        "component": "21/3",
+        "score_first": -0.0008564325980842113,
+        "score_second": 0.0067504458129405975,
+        "rank_first": 130.0,
+        "rank_second": 88.0,
+        "absolute_rank_difference": 42.0
+      },
+      {
+        "component": "15/7",
+        "score_first": -0.0358695350587368,
+        "score_second": -0.06330075860023499,
+        "rank_first": 204.0,
+        "rank_second": 163.0,
+        "absolute_rank_difference": 41.0
+      },
+      {
+        "component": "0/1",
+        "score_first": -0.001000489923171699,
+        "score_second": 0.002670272486284375,
+        "rank_first": 135.0,
+        "rank_second": 95.0,
+        "absolute_rank_difference": 40.0
+      },
+      {
+        "component": "1/4",
+        "score_first": 0.000688717351295054,
+        "score_second": -0.021862680092453957,
+        "rank_first": 87.0,
+        "rank_second": 127.0,
+        "absolute_rank_difference": 40.0
+      },
+      {
+        "component": "12/5",
+        "score_first": 0.00222932081669569,
+        "score_second": -0.0028018546290695667,
+        "rank_first": 66.0,
+        "rank_second": 105.0,
+        "absolute_rank_difference": 39.0
+      },
+      {
+        "component": "13/1",
+        "score_first": 7.001616177149117e-05,
+        "score_second": 0.020912526175379753,
+        "rank_first": 105.0,
+        "rank_second": 66.0,
+        "absolute_rank_difference": 39.0
+      },
+      {
+        "component": "17/6",
+        "score_first": -0.009877380914986134,
+        "score_second": -0.040763065218925476,
+        "rank_first": 188.0,
+        "rank_second": 149.0,
+        "absolute_rank_difference": 39.0
+      },
+      {
+        "component": "1/2",
+        "score_first": 0.000942481157835573,
+        "score_second": -0.015911879017949104,
+        "rank_first": 84.0,
+        "rank_second": 121.0,
+        "absolute_rank_difference": 37.0
+      },
+      {
+        "component": "3/2",
+        "score_first": -0.02163585275411606,
+        "score_second": -0.06170858442783356,
+        "rank_first": 199.0,
+        "rank_second": 162.0,
+        "absolute_rank_difference": 37.0
+      },
+      {
+        "component": "12/4",
+        "score_first": 0.0005753180594183505,
+        "score_second": 0.033010128885507584,
+        "rank_first": 90.0,
+        "rank_second": 53.0,
+        "absolute_rank_difference": 37.0
+      },
+      {
+        "component": "2/3",
+        "score_first": 0.0014394709141924977,
+        "score_second": -0.009248219430446625,
+        "rank_first": 78.0,
+        "rank_second": 114.0,
+        "absolute_rank_difference": 36.0
+      },
+      {
+        "component": "9/2",
+        "score_first": -0.00419960729777813,
+        "score_second": -0.028800692409276962,
+        "rank_first": 170.0,
+        "rank_second": 134.0,
+        "absolute_rank_difference": 36.0
+      },
+      {
+        "component": "15/5",
+        "score_first": -0.022174283862113953,
+        "score_second": -0.06618121266365051,
+        "rank_first": 200.0,
+        "rank_second": 164.0,
+        "absolute_rank_difference": 36.0
+      },
+      {
+        "component": "23/1",
+        "score_first": -0.007467225193977356,
+        "score_second": -0.04184765741229057,
+        "rank_first": 186.0,
+        "rank_second": 150.0,
+        "absolute_rank_difference": 36.0
+      },
+      {
+        "component": "25/6",
+        "score_first": 0.006077547091990709,
+        "score_second": 0.2227531373500824,
+        "rank_first": 51.0,
+        "rank_second": 15.0,
+        "absolute_rank_difference": 36.0
+      },
+      {
+        "component": "1/3",
+        "score_first": -0.00017248094081878662,
+        "score_second": 0.0114623187109828,
+        "rank_first": 115.0,
+        "rank_second": 81.0,
+        "absolute_rank_difference": 34.0
+      },
+      {
+        "component": "5/5",
+        "score_first": 0.00029066146817058325,
+        "score_second": -0.024090908467769623,
+        "rank_first": 98.0,
+        "rank_second": 130.0,
+        "absolute_rank_difference": 32.0
+      },
+      {
+        "component": "15/6",
+        "score_first": 0.016581133008003235,
+        "score_second": 0.027758169919252396,
+        "rank_first": 29.0,
+        "rank_second": 61.0,
+        "absolute_rank_difference": 32.0
+      },
+      {
+        "component": "22/1",
+        "score_first": 0.011405493132770061,
+        "score_second": 4.011189937591553,
+        "rank_first": 34.0,
+        "rank_second": 2.0,
+        "absolute_rank_difference": 32.0
+      },
+      {
+        "component": "9/3",
+        "score_first": 0.002570060547441244,
+        "score_second": 0.05900600552558899,
+        "rank_first": 63.0,
+        "rank_second": 32.0,
+        "absolute_rank_difference": 31.0
+      },
+      {
+        "component": "11/3",
+        "score_first": 0.002254650928080082,
+        "score_second": 0.001954000908881426,
+        "rank_first": 65.0,
+        "rank_second": 96.0,
+        "absolute_rank_difference": 31.0
+      },
+      {
+        "component": "25/2",
+        "score_first": 0.011041181161999702,
+        "score_second": 0.9514212608337402,
+        "rank_first": 35.0,
+        "rank_second": 5.0,
+        "absolute_rank_difference": 30.0
+      },
+      {
+        "component": "8/5",
+        "score_first": 0.0015006735920906067,
+        "score_second": 0.038771916180849075,
+        "rank_first": 75.0,
+        "rank_second": 47.0,
+        "absolute_rank_difference": 28.0
+      },
+      {
+        "component": "19/4",
+        "score_first": 0.0020092707127332687,
+        "score_second": 0.04228800907731056,
+        "rank_first": 69.0,
+        "rank_second": 42.0,
+        "absolute_rank_difference": 27.0
+      },
+      {
+        "component": "0/7",
+        "score_first": -0.00022879384050611407,
+        "score_second": 0.003278284100815654,
+        "rank_first": 118.0,
+        "rank_second": 94.0,
+        "absolute_rank_difference": 24.0
+      },
+      {
+        "component": "7/3",
+        "score_first": -0.001434024074114859,
+        "score_second": -0.015873340889811516,
+        "rank_first": 143.0,
+        "rank_second": 120.0,
+        "absolute_rank_difference": 23.0
+      },
+      {
+        "component": "0/4",
+        "score_first": 0.0022015348076820374,
+        "score_second": 0.040776222944259644,
+        "rank_first": 67.0,
+        "rank_second": 45.0,
+        "absolute_rank_difference": 22.0
+      },
+      {
+        "component": "3/6",
+        "score_first": -0.0002450816973578185,
+        "score_second": -0.03730180114507675,
+        "rank_first": 119.0,
+        "rank_second": 141.0,
+        "absolute_rank_difference": 22.0
+      },
+      {
+        "component": "19/5",
+        "score_first": -0.011012094095349312,
+        "score_second": -0.08542943000793457,
+        "rank_first": 190.0,
+        "rank_second": 168.0,
+        "absolute_rank_difference": 22.0
+      },
+      {
+        "component": "4/1",
+        "score_first": -0.0005395649932324886,
+        "score_second": -0.03931206464767456,
+        "rank_first": 123.0,
+        "rank_second": 144.0,
+        "absolute_rank_difference": 21.0
+      },
+      {
+        "component": "5/2",
+        "score_first": -0.004897295031696558,
+        "score_second": -0.05044073238968849,
+        "rank_first": 177.0,
+        "rank_second": 156.0,
+        "absolute_rank_difference": 21.0
+      },
+      {
+        "component": "20/4",
+        "score_first": 0.0003560084442142397,
+        "score_second": 0.013711268082261086,
+        "rank_first": 96.0,
+        "rank_second": 75.0,
+        "absolute_rank_difference": 21.0
+      },
+      {
+        "component": "3/7",
+        "score_first": -0.00019774939573835582,
+        "score_second": -0.031226186081767082,
+        "rank_first": 117.0,
+        "rank_second": 136.0,
+        "absolute_rank_difference": 19.0
+      },
+      {
+        "component": "5/6",
+        "score_first": 0.0009493223624303937,
+        "score_second": 0.022830050438642502,
+        "rank_first": 83.0,
+        "rank_second": 64.0,
+        "absolute_rank_difference": 19.0
+      },
+      {
+        "component": "13/4",
+        "score_first": 6.394792580977082e-05,
+        "score_second": -0.02025182731449604,
+        "rank_first": 107.0,
+        "rank_second": 126.0,
+        "absolute_rank_difference": 19.0
+      },
+      {
+        "component": "25/7",
+        "score_first": 0.010495288297533989,
+        "score_second": 0.19239087402820587,
+        "rank_first": 36.0,
+        "rank_second": 17.0,
+        "absolute_rank_difference": 19.0
+      },
+      {
+        "component": "19/7",
+        "score_first": 0.0005291587440297008,
+        "score_second": -0.005789114627987146,
+        "rank_first": 92.0,
+        "rank_second": 110.0,
+        "absolute_rank_difference": 18.0
+      },
+      {
+        "component": "7/6",
+        "score_first": 6.290775490924716e-05,
+        "score_second": 0.003936826717108488,
+        "rank_first": 108.0,
+        "rank_second": 92.0,
+        "absolute_rank_difference": 16.0
+      },
+      {
+        "component": "8/2",
+        "score_first": 0.0001981046807486564,
+        "score_second": 0.008955867029726505,
+        "rank_first": 101.0,
+        "rank_second": 85.0,
+        "absolute_rank_difference": 16.0
+      },
+      {
+        "component": "6/0",
+        "score_first": -0.002808978781104088,
+        "score_second": -0.10608863830566406,
+        "rank_first": 159.0,
+        "rank_second": 174.0,
+        "absolute_rank_difference": 15.0
+      },
+      {
+        "component": "14/5",
+        "score_first": 0.01145622506737709,
+        "score_second": 0.1654757708311081,
+        "rank_first": 33.0,
+        "rank_second": 18.0,
+        "absolute_rank_difference": 15.0
+      },
+      {
+        "component": "23/4",
+        "score_first": -0.13173197209835052,
+        "score_second": -0.2242106795310974,
+        "rank_first": 207.0,
+        "rank_second": 192.0,
+        "absolute_rank_difference": 15.0
+      },
+      {
+        "component": "20/0",
+        "score_first": -0.0024925675243139267,
+        "score_second": -0.03496837243437767,
+        "rank_first": 154.0,
+        "rank_second": 140.0,
+        "absolute_rank_difference": 14.0
+      },
+      {
+        "component": "4/5",
+        "score_first": 0.011595585383474827,
+        "score_second": 0.15070907771587372,
+        "rank_first": 32.0,
+        "rank_second": 19.0,
+        "absolute_rank_difference": 13.0
+      },
+      {
+        "component": "23/0",
+        "score_first": 0.006929501425474882,
+        "score_second": 0.029243633151054382,
+        "rank_first": 44.0,
+        "rank_second": 57.0,
+        "absolute_rank_difference": 13.0
+      },
+      {
+        "component": "24/6",
+        "score_first": 0.0018860955024138093,
+        "score_second": 0.010361267253756523,
+        "rank_first": 71.0,
+        "rank_second": 84.0,
+        "absolute_rank_difference": 13.0
+      },
+      {
+        "component": "6/3",
+        "score_first": 6.996306910878047e-05,
+        "score_second": -0.013426132500171661,
+        "rank_first": 106.0,
+        "rank_second": 118.0,
+        "absolute_rank_difference": 12.0
+      },
+      {
+        "component": "8/0",
+        "score_first": 0.00011323288345010951,
+        "score_second": -0.011051162146031857,
+        "rank_first": 104.0,
+        "rank_second": 116.0,
+        "absolute_rank_difference": 12.0
+      },
+      {
+        "component": "8/6",
+        "score_first": -1.3008865380470525e-06,
+        "score_second": 0.0014210623921826482,
+        "rank_first": 111.0,
+        "rank_second": 99.0,
+        "absolute_rank_difference": 12.0
+      },
+      {
+        "component": "21/0",
+        "score_first": 0.0045346287079155445,
+        "score_second": 0.01564367301762104,
+        "rank_first": 58.0,
+        "rank_second": 70.0,
+        "absolute_rank_difference": 12.0
+      },
+      {
+        "component": "1/5",
+        "score_first": -0.0007104024989530444,
+        "score_second": -0.03255808725953102,
+        "rank_first": 127.0,
+        "rank_second": 138.0,
+        "absolute_rank_difference": 11.0
+      },
+      {
+        "component": "4/3",
+        "score_first": -0.0015470305224880576,
+        "score_second": -0.051696859300136566,
+        "rank_first": 146.0,
+        "rank_second": 157.0,
+        "absolute_rank_difference": 11.0
+      },
+      {
+        "component": "21/2",
+        "score_first": 0.0005939721595495939,
+        "score_second": 0.01341473963111639,
+        "rank_first": 88.0,
+        "rank_second": 77.0,
+        "absolute_rank_difference": 11.0
+      },
+      {
+        "component": "23/7",
+        "score_first": 0.06015081703662872,
+        "score_second": 1.640110969543457,
+        "rank_first": 15.0,
+        "rank_second": 4.0,
+        "absolute_rank_difference": 11.0
+      },
+      {
+        "component": "7/7",
+        "score_first": 0.0007456627208739519,
+        "score_second": 0.01352572999894619,
+        "rank_first": 86.0,
+        "rank_second": 76.0,
+        "absolute_rank_difference": 10.0
+      },
+      {
+        "component": "15/3",
+        "score_first": -0.0012260016519576311,
+        "score_second": -0.040282126516103745,
+        "rank_first": 138.0,
+        "rank_second": 148.0,
+        "absolute_rank_difference": 10.0
+      },
+      {
+        "component": "16/5",
+        "score_first": -0.012490800581872463,
+        "score_second": -0.15671756863594055,
+        "rank_first": 193.0,
+        "rank_second": 184.0,
+        "absolute_rank_difference": 9.0
+      },
+      {
+        "component": "24/2",
+        "score_first": -0.08460881561040878,
+        "score_second": -0.33364373445510864,
+        "rank_first": 206.0,
+        "rank_second": 197.0,
+        "absolute_rank_difference": 9.0
+      },
+      {
+        "component": "4/4",
+        "score_first": 0.000508887751493603,
+        "score_second": 0.0010566869750618935,
+        "rank_first": 93.0,
+        "rank_second": 101.0,
+        "absolute_rank_difference": 8.0
+      },
+      {
+        "component": "9/5",
+        "score_first": -0.0008571590296924114,
+        "score_second": -0.03256172314286232,
+        "rank_first": 131.0,
+        "rank_second": 139.0,
+        "absolute_rank_difference": 8.0
+      },
+      {
+        "component": "16/3",
+        "score_first": -0.005114068277180195,
+        "score_second": -0.16896724700927734,
+        "rank_first": 178.0,
+        "rank_second": 186.0,
+        "absolute_rank_difference": 8.0
+      },
+      {
+        "component": "21/4",
+        "score_first": 0.006173580884933472,
+        "score_second": 0.02904823049902916,
+        "rank_first": 50.0,
+        "rank_second": 58.0,
+        "absolute_rank_difference": 8.0
+      },
+      {
+        "component": "2/0",
+        "score_first": 0.0005320105119608343,
+        "score_second": 0.0016080009518191218,
+        "rank_first": 91.0,
+        "rank_second": 97.0,
+        "absolute_rank_difference": 6.0
+      },
+      {
+        "component": "12/6",
+        "score_first": -0.0016762861050665379,
+        "score_second": -0.04849571734666824,
+        "rank_first": 149.0,
+        "rank_second": 155.0,
+        "absolute_rank_difference": 6.0
+      },
+      {
+        "component": "14/1",
+        "score_first": -2.1323859982658178e-05,
+        "score_second": -0.002903569024056196,
+        "rank_first": 112.0,
+        "rank_second": 106.0,
+        "absolute_rank_difference": 6.0
+      },
+      {
+        "component": "15/0",
+        "score_first": 3.9966966141946614e-05,
+        "score_second": -0.0015892375959083438,
+        "rank_first": 110.0,
+        "rank_second": 104.0,
+        "absolute_rank_difference": 6.0
+      },
+      {
+        "component": "20/1",
+        "score_first": -0.0006453479290939867,
+        "score_second": -0.027127541601657867,
+        "rank_first": 125.0,
+        "rank_second": 131.0,
+        "absolute_rank_difference": 6.0
+      },
+      {
+        "component": "23/5",
+        "score_first": 0.18800674378871918,
+        "score_second": 4.297541618347168,
+        "rank_first": 7.0,
+        "rank_second": 1.0,
+        "absolute_rank_difference": 6.0
+      },
+      {
+        "component": "19/0",
+        "score_first": 0.043240729719400406,
+        "score_second": 0.23689357936382294,
+        "rank_first": 19.0,
+        "rank_second": 14.0,
+        "absolute_rank_difference": 5.0
+      },
+      {
+        "component": "21/7",
+        "score_first": -0.00228694174438715,
+        "score_second": -0.05249699950218201,
+        "rank_first": 153.0,
+        "rank_second": 158.0,
+        "absolute_rank_difference": 5.0
+      },
+      {
+        "component": "5/0",
+        "score_first": 0.009362539276480675,
+        "score_second": 0.04250961169600487,
+        "rank_first": 37.0,
+        "rank_second": 41.0,
+        "absolute_rank_difference": 4.0
+      },
+      {
+        "component": "14/4",
+        "score_first": -0.010658993385732174,
+        "score_second": -0.16857698559761047,
+        "rank_first": 189.0,
+        "rank_second": 185.0,
+        "absolute_rank_difference": 4.0
+      },
+      {
+        "component": "16/0",
+        "score_first": 0.00506434915587306,
+        "score_second": 0.035183534026145935,
+        "rank_first": 56.0,
+        "rank_second": 52.0,
+        "absolute_rank_difference": 4.0
+      },
+      {
+        "component": "18/1",
+        "score_first": 0.00029630959033966064,
+        "score_second": 0.003921707160770893,
+        "rank_first": 97.0,
+        "rank_second": 93.0,
+        "absolute_rank_difference": 4.0
+      },
+      {
+        "component": "18/2",
+        "score_first": -0.004374142270535231,
+        "score_second": -0.11885283142328262,
+        "rank_first": 173.0,
+        "rank_second": 176.0,
+        "absolute_rank_difference": 3.0
+      },
+      {
+        "component": "22/3",
+        "score_first": 0.08559077233076096,
+        "score_second": 0.6510848999023438,
+        "rank_first": 11.0,
+        "rank_second": 8.0,
+        "absolute_rank_difference": 3.0
+      },
+      {
+        "component": "22/5",
+        "score_first": 0.08935697376728058,
+        "score_second": 0.795783519744873,
+        "rank_first": 10.0,
+        "rank_second": 7.0,
+        "absolute_rank_difference": 3.0
+      },
+      {
+        "component": "24/3",
+        "score_first": 0.06493593752384186,
+        "score_second": 0.41352730989456177,
+        "rank_first": 13.0,
+        "rank_second": 10.0,
+        "absolute_rank_difference": 3.0
+      },
+      {
+        "component": "0/0",
+        "score_first": 5.720386252505705e-05,
+        "score_second": -0.004486043006181717,
+        "rank_first": 109.0,
+        "rank_second": 107.0,
+        "absolute_rank_difference": 2.0
+      },
+      {
+        "component": "1/0",
+        "score_first": -0.004043343476951122,
+        "score_second": -0.07429566979408264,
+        "rank_first": 168.0,
+        "rank_second": 166.0,
+        "absolute_rank_difference": 2.0
+      },
+      {
+        "component": "14/0",
+        "score_first": 0.00019469286780804396,
+        "score_second": 0.0014182472368702292,
+        "rank_first": 102.0,
+        "rank_second": 100.0,
+        "absolute_rank_difference": 2.0
+      },
+      {
+        "component": "16/6",
+        "score_first": 0.01351279765367508,
+        "score_second": 0.06586964428424835,
+        "rank_first": 31.0,
+        "rank_second": 29.0,
+        "absolute_rank_difference": 2.0
+      },
+      {
+        "component": "7/0",
+        "score_first": 0.001750094466842711,
+        "score_second": 0.014064605347812176,
+        "rank_first": 72.0,
+        "rank_second": 73.0,
+        "absolute_rank_difference": 1.0
+      },
+      {
+        "component": "10/3",
+        "score_first": -0.0007484233938157558,
+        "score_second": -0.022083435207605362,
+        "rank_first": 128.0,
+        "rank_second": 128.0,
+        "absolute_rank_difference": 0.0
+      },
+      {
+        "component": "24/4",
+        "score_first": -0.018138030543923378,
+        "score_second": -0.32006409764289856,
+        "rank_first": 196.0,
+        "rank_second": 196.0,
+        "absolute_rank_difference": 0.0
+      }
+    ]
+  },
+  "en_vs_zh_enname": {
+    "n_components": 208,
+    "spearman": 0.5326366996847546,
+    "kendall_tau_b": 0.4141583054626533,
+    "undefined_reason": null,
+    "top_k": {
+      "5": {
+        "effective_k": 5,
+        "jaccard": 0.6666666666666666,
+        "disagreement": 0.33333333333333337,
+        "common_count": 4,
+        "common": [
+          "2/5",
+          "18/6",
+          "22/4",
+          "25/4"
+        ],
+        "only_first": [
+          "20/6"
+        ],
+        "only_second": [
+          "18/5"
+        ],
+        "boundary_tie_first": 1,
+        "boundary_tie_second": 1
+      },
+      "10": {
+        "effective_k": 10,
+        "jaccard": 0.6666666666666666,
+        "disagreement": 0.33333333333333337,
+        "common_count": 8,
+        "common": [
+          "2/5",
+          "16/2",
+          "18/5",
+          "18/6",
+          "20/2",
+          "20/6",
+          "22/4",
+          "25/4"
+        ],
+        "only_first": [
+          "23/5",
+          "22/5"
+        ],
+        "only_second": [
+          "19/1",
+          "20/3"
+        ],
+        "boundary_tie_first": 1,
+        "boundary_tie_second": 1
+      },
+      "20": {
+        "effective_k": 20,
+        "jaccard": 0.8181818181818182,
+        "disagreement": 0.18181818181818177,
+        "common_count": 18,
+        "common": [
+          "2/5",
+          "16/2",
+          "17/3",
+          "18/5",
+          "18/6",
+          "19/0",
+          "19/1",
+          "20/2",
+          "20/3",
+          "20/6",
+          "21/1",
+          "22/0",
+          "22/2",
+          "22/3",
+          "22/4",
+          "23/7",
+          "24/3",
+          "25/4"
+        ],
+        "only_first": [
+          "23/5",
+          "22/5"
+        ],
+        "only_second": [
+          "16/3",
+          "23/2"
+        ],
+        "boundary_tie_first": 1,
+        "boundary_tie_second": 1
+      }
+    },
+    "rank_disagreement": [
+      {
+        "component": "23/5",
+        "score_first": 0.18800674378871918,
+        "score_second": -0.06266393512487411,
+        "rank_first": 7.0,
+        "rank_second": 206.0,
+        "absolute_rank_difference": 199.0
+      },
+      {
+        "component": "22/5",
+        "score_first": 0.08935697376728058,
+        "score_second": -0.022875487804412842,
+        "rank_first": 10.0,
+        "rank_second": 202.0,
+        "absolute_rank_difference": 192.0
+      },
+      {
+        "component": "15/6",
+        "score_first": 0.016581133008003235,
+        "score_second": -0.009857561439275742,
+        "rank_first": 29.0,
+        "rank_second": 196.0,
+        "absolute_rank_difference": 167.0
+      },
+      {
+        "component": "16/3",
+        "score_first": -0.005114068277180195,
+        "score_second": 0.03575481101870537,
+        "rank_first": 178.0,
+        "rank_second": 16.0,
+        "absolute_rank_difference": 162.0
+      },
+      {
+        "component": "11/5",
+        "score_first": -0.019220979884266853,
+        "score_second": 0.010072868317365646,
+        "rank_first": 197.0,
+        "rank_second": 36.0,
+        "absolute_rank_difference": 161.0
+      },
+      {
+        "component": "14/5",
+        "score_first": 0.01145622506737709,
+        "score_second": -0.006406093016266823,
+        "rank_first": 33.0,
+        "rank_second": 190.0,
+        "absolute_rank_difference": 157.0
+      },
+      {
+        "component": "19/5",
+        "score_first": -0.011012094095349312,
+        "score_second": 0.008012392558157444,
+        "rank_first": 190.0,
+        "rank_second": 39.0,
+        "absolute_rank_difference": 151.0
+      },
+      {
+        "component": "7/4",
+        "score_first": 0.00813379418104887,
+        "score_second": -0.00520184263586998,
+        "rank_first": 39.0,
+        "rank_second": 188.0,
+        "absolute_rank_difference": 149.0
+      },
+      {
+        "component": "11/4",
+        "score_first": 0.006677075754851103,
+        "score_second": -0.007878110744059086,
+        "rank_first": 47.0,
+        "rank_second": 193.0,
+        "absolute_rank_difference": 146.0
+      },
+      {
+        "component": "15/5",
+        "score_first": -0.022174283862113953,
+        "score_second": 0.003659806214272976,
+        "rank_first": 200.0,
+        "rank_second": 59.0,
+        "absolute_rank_difference": 141.0
+      },
+      {
+        "component": "20/7",
+        "score_first": -0.003414369886741042,
+        "score_second": 0.02328161895275116,
+        "rank_first": 161.0,
+        "rank_second": 23.0,
+        "absolute_rank_difference": 138.0
+      },
+      {
+        "component": "7/5",
+        "score_first": -0.011990386992692947,
+        "score_second": 0.003980736713856459,
+        "rank_first": 192.0,
+        "rank_second": 56.0,
+        "absolute_rank_difference": 136.0
+      },
+      {
+        "component": "23/6",
+        "score_first": -0.006904296111315489,
+        "score_second": 0.004912184551358223,
+        "rank_first": 185.0,
+        "rank_second": 51.0,
+        "absolute_rank_difference": 134.0
+      },
+      {
+        "component": "18/3",
+        "score_first": -0.005994451232254505,
+        "score_second": 0.004317613318562508,
+        "rank_first": 181.0,
+        "rank_second": 53.0,
+        "absolute_rank_difference": 128.0
+      },
+      {
+        "component": "14/4",
+        "score_first": -0.010658993385732174,
+        "score_second": 0.0033021324779838324,
+        "rank_first": 189.0,
+        "rank_second": 62.0,
+        "absolute_rank_difference": 127.0
+      },
+      {
+        "component": "17/2",
+        "score_first": 0.008715148083865643,
+        "score_second": -0.0007826885557733476,
+        "rank_first": 38.0,
+        "rank_second": 159.0,
+        "absolute_rank_difference": 121.0
+      },
+      {
+        "component": "19/4",
+        "score_first": 0.0020092707127332687,
+        "score_second": -0.005305898375809193,
+        "rank_first": 69.0,
+        "rank_second": 189.0,
+        "absolute_rank_difference": 120.0
+      },
+      {
+        "component": "9/3",
+        "score_first": 0.002570060547441244,
+        "score_second": -0.0035107808653265238,
+        "rank_first": 63.0,
+        "rank_second": 180.0,
+        "absolute_rank_difference": 117.0
+      },
+      {
+        "component": "7/2",
+        "score_first": -0.013592882081866264,
+        "score_second": 0.0016912630526348948,
+        "rank_first": 195.0,
+        "rank_second": 79.0,
+        "absolute_rank_difference": 116.0
+      },
+      {
+        "component": "10/1",
+        "score_first": 0.005652782507240772,
+        "score_second": -0.0013714218512177467,
+        "rank_first": 54.0,
+        "rank_second": 167.0,
+        "absolute_rank_difference": 113.0
+      },
+      {
+        "component": "18/2",
+        "score_first": -0.004374142270535231,
+        "score_second": 0.0030919816344976425,
+        "rank_first": 173.0,
+        "rank_second": 63.0,
+        "absolute_rank_difference": 110.0
+      },
+      {
+        "component": "11/3",
+        "score_first": 0.002254650928080082,
+        "score_second": -0.0021662970539182425,
+        "rank_first": 65.0,
+        "rank_second": 173.0,
+        "absolute_rank_difference": 108.0
+      },
+      {
+        "component": "1/1",
+        "score_first": -0.004529694095253944,
+        "score_second": 0.0025029012467712164,
+        "rank_first": 174.0,
+        "rank_second": 67.0,
+        "absolute_rank_difference": 107.0
+      },
+      {
+        "component": "12/2",
+        "score_first": 0.007948648184537888,
+        "score_second": -0.00036123243626207113,
+        "rank_first": 40.0,
+        "rank_second": 147.0,
+        "absolute_rank_difference": 107.0
+      },
+      {
+        "component": "7/1",
+        "score_first": -0.002268475014716387,
+        "score_second": 0.005112912505865097,
+        "rank_first": 152.0,
+        "rank_second": 50.0,
+        "absolute_rank_difference": 102.0
+      },
+      {
+        "component": "8/5",
+        "score_first": 0.0015006735920906067,
+        "score_second": -0.002696700394153595,
+        "rank_first": 75.0,
+        "rank_second": 175.0,
+        "absolute_rank_difference": 100.0
+      },
+      {
+        "component": "16/5",
+        "score_first": -0.012490800581872463,
+        "score_second": 0.0008314463775604963,
+        "rank_first": 193.0,
+        "rank_second": 94.0,
+        "absolute_rank_difference": 99.0
+      },
+      {
+        "component": "2/2",
+        "score_first": -0.00426604924723506,
+        "score_second": 0.002160834614187479,
+        "rank_first": 171.0,
+        "rank_second": 74.0,
+        "absolute_rank_difference": 97.0
+      },
+      {
+        "component": "2/3",
+        "score_first": 0.0014394709141924977,
+        "score_second": -0.002505752258002758,
+        "rank_first": 78.0,
+        "rank_second": 174.0,
+        "absolute_rank_difference": 96.0
+      },
+      {
+        "component": "8/4",
+        "score_first": -0.003290792927145958,
+        "score_second": 0.002948552370071411,
+        "rank_first": 160.0,
+        "rank_second": 64.0,
+        "absolute_rank_difference": 96.0
+      },
+      {
+        "component": "9/6",
+        "score_first": -0.003937181085348129,
+        "score_second": 0.0018832482164725661,
+        "rank_first": 167.0,
+        "rank_second": 77.0,
+        "absolute_rank_difference": 90.0
+      },
+      {
+        "component": "7/3",
+        "score_first": -0.001434024074114859,
+        "score_second": 0.004289587493985891,
+        "rank_first": 143.0,
+        "rank_second": 54.0,
+        "absolute_rank_difference": 89.0
+      },
+      {
+        "component": "14/7",
+        "score_first": -0.004137146752327681,
+        "score_second": 0.0015168350655585527,
+        "rank_first": 169.0,
+        "rank_second": 81.0,
+        "absolute_rank_difference": 88.0
+      },
+      {
+        "component": "10/6",
+        "score_first": -0.004719527903944254,
+        "score_second": 0.0010263751028105617,
+        "rank_first": 176.0,
+        "rank_second": 91.0,
+        "absolute_rank_difference": 85.0
+      },
+      {
+        "component": "5/1",
+        "score_first": 0.002120677847415209,
+        "score_second": -0.0004230601480230689,
+        "rank_first": 68.0,
+        "rank_second": 150.0,
+        "absolute_rank_difference": 82.0
+      },
+      {
+        "component": "21/4",
+        "score_first": 0.006173580884933472,
+        "score_second": -2.0442885215743445e-05,
+        "rank_first": 50.0,
+        "rank_second": 130.0,
+        "absolute_rank_difference": 80.0
+      },
+      {
+        "component": "8/0",
+        "score_first": 0.00011323288345010951,
+        "score_second": -0.0039973133243620396,
+        "rank_first": 104.0,
+        "rank_second": 181.0,
+        "absolute_rank_difference": 77.0
+      },
+      {
+        "component": "9/2",
+        "score_first": -0.00419960729777813,
+        "score_second": 0.0007701423019170761,
+        "rank_first": 170.0,
+        "rank_second": 99.0,
+        "absolute_rank_difference": 71.0
+      },
+      {
+        "component": "5/6",
+        "score_first": 0.0009493223624303937,
+        "score_second": -0.0005455842474475503,
+        "rank_first": 83.0,
+        "rank_second": 153.0,
+        "absolute_rank_difference": 70.0
+      },
+      {
+        "component": "5/7",
+        "score_first": -0.0027403647545725107,
+        "score_second": 0.0012160656042397022,
+        "rank_first": 156.0,
+        "rank_second": 86.0,
+        "absolute_rank_difference": 70.0
+      },
+      {
+        "component": "19/3",
+        "score_first": -0.0013869047397747636,
+        "score_second": 0.0024155445862561464,
+        "rank_first": 141.0,
+        "rank_second": 72.0,
+        "absolute_rank_difference": 69.0
+      },
+      {
+        "component": "1/6",
+        "score_first": -0.006277258507907391,
+        "score_second": 0.00026615869137458503,
+        "rank_first": 182.0,
+        "rank_second": 115.0,
+        "absolute_rank_difference": 67.0
+      },
+      {
+        "component": "2/0",
+        "score_first": 0.0005320105119608343,
+        "score_second": -0.0007138159708119929,
+        "rank_first": 91.0,
+        "rank_second": 157.0,
+        "absolute_rank_difference": 66.0
+      },
+      {
+        "component": "14/6",
+        "score_first": 0.00679842010140419,
+        "score_second": 0.0003048405342269689,
+        "rank_first": 46.0,
+        "rank_second": 112.0,
+        "absolute_rank_difference": 66.0
+      },
+      {
+        "component": "20/5",
+        "score_first": -0.0004444404330570251,
+        "score_second": -0.005062086973339319,
+        "rank_first": 121.0,
+        "rank_second": 187.0,
+        "absolute_rank_difference": 66.0
+      },
+      {
+        "component": "12/7",
+        "score_first": -0.008015424013137817,
+        "score_second": 0.00012670631986111403,
+        "rank_first": 187.0,
+        "rank_second": 122.0,
+        "absolute_rank_difference": 65.0
+      },
+      {
+        "component": "13/4",
+        "score_first": 6.394792580977082e-05,
+        "score_second": -0.001434032921679318,
+        "rank_first": 107.0,
+        "rank_second": 168.0,
+        "absolute_rank_difference": 61.0
+      },
+      {
+        "component": "21/3",
+        "score_first": -0.0008564325980842113,
+        "score_second": 0.002494160318747163,
+        "rank_first": 130.0,
+        "rank_second": 69.0,
+        "absolute_rank_difference": 61.0
+      },
+      {
+        "component": "1/2",
+        "score_first": 0.000942481157835573,
+        "score_second": -0.0001946526754181832,
+        "rank_first": 84.0,
+        "rank_second": 136.0,
+        "absolute_rank_difference": 52.0
+      },
+      {
+        "component": "11/0",
+        "score_first": -0.0027975013945251703,
+        "score_second": 0.0003905032644979656,
+        "rank_first": 158.0,
+        "rank_second": 106.0,
+        "absolute_rank_difference": 52.0
+      },
+      {
+        "component": "2/6",
+        "score_first": 0.0015031095826998353,
+        "score_second": 6.495884008472785e-05,
+        "rank_first": 74.0,
+        "rank_second": 125.0,
+        "absolute_rank_difference": 51.0
+      },
+      {
+        "component": "5/3",
+        "score_first": -0.0013441256014630198,
+        "score_second": 0.0011045952560380101,
+        "rank_first": 140.0,
+        "rank_second": 89.0,
+        "absolute_rank_difference": 51.0
+      },
+      {
+        "component": "10/2",
+        "score_first": -0.002505694283172488,
+        "score_second": 0.00036882099811919034,
+        "rank_first": 155.0,
+        "rank_second": 107.0,
+        "absolute_rank_difference": 48.0
+      },
+      {
+        "component": "12/0",
+        "score_first": 0.0014937343075871468,
+        "score_second": 0.00011738835019059479,
+        "rank_first": 76.0,
+        "rank_second": 123.0,
+        "absolute_rank_difference": 47.0
+      },
+      {
+        "component": "9/5",
+        "score_first": -0.0008571590296924114,
+        "score_second": 0.0012211925350129604,
+        "rank_first": 131.0,
+        "rank_second": 85.0,
+        "absolute_rank_difference": 46.0
+      },
+      {
+        "component": "16/1",
+        "score_first": 0.00020947965094819665,
+        "score_second": -0.00034928752575069666,
+        "rank_first": 100.0,
+        "rank_second": 146.0,
+        "absolute_rank_difference": 46.0
+      },
+      {
+        "component": "3/1",
+        "score_first": -0.0011485157301649451,
+        "score_second": -0.0042706448584795,
+        "rank_first": 137.0,
+        "rank_second": 182.0,
+        "absolute_rank_difference": 45.0
+      },
+      {
+        "component": "5/4",
+        "score_first": -0.0008634033147245646,
+        "score_second": -0.0028292539063841105,
+        "rank_first": 132.0,
+        "rank_second": 177.0,
+        "absolute_rank_difference": 45.0
+      },
+      {
+        "component": "9/7",
+        "score_first": -0.0015162235358729959,
+        "score_second": 0.0006488306098617613,
+        "rank_first": 145.0,
+        "rank_second": 100.0,
+        "absolute_rank_difference": 45.0
+      },
+      {
+        "component": "7/7",
+        "score_first": 0.0007456627208739519,
+        "score_second": 0.006848371587693691,
+        "rank_first": 86.0,
+        "rank_second": 42.0,
+        "absolute_rank_difference": 44.0
+      },
+      {
+        "component": "13/1",
+        "score_first": 7.001616177149117e-05,
+        "score_second": -0.00038434521411545575,
+        "rank_first": 105.0,
+        "rank_second": 149.0,
+        "absolute_rank_difference": 44.0
+      },
+      {
+        "component": "12/6",
+        "score_first": -0.0016762861050665379,
+        "score_second": -0.0069776736199855804,
+        "rank_first": 149.0,
+        "rank_second": 191.0,
+        "absolute_rank_difference": 42.0
+      },
+      {
+        "component": "4/7",
+        "score_first": -0.0007657915120944381,
+        "score_second": -0.0016884395154193044,
+        "rank_first": 129.0,
+        "rank_second": 170.0,
+        "absolute_rank_difference": 41.0
+      },
+      {
+        "component": "11/1",
+        "score_first": -0.0018703341484069824,
+        "score_second": 0.00031985557870939374,
+        "rank_first": 151.0,
+        "rank_second": 110.0,
+        "absolute_rank_difference": 41.0
+      },
+      {
+        "component": "3/7",
+        "score_first": -0.00019774939573835582,
+        "score_second": -0.0006977380253374577,
+        "rank_first": 117.0,
+        "rank_second": 155.0,
+        "absolute_rank_difference": 38.0
+      },
+      {
+        "component": "6/2",
+        "score_first": 0.00042731835856102407,
+        "score_second": -0.0001538880605949089,
+        "rank_first": 95.0,
+        "rank_second": 133.0,
+        "absolute_rank_difference": 38.0
+      },
+      {
+        "component": "24/0",
+        "score_first": 0.0014029924059286714,
+        "score_second": 0.00020419032080098987,
+        "rank_first": 79.0,
+        "rank_second": 117.0,
+        "absolute_rank_difference": 38.0
+      },
+      {
+        "component": "0/2",
+        "score_first": -0.0027923542074859142,
+        "score_second": 0.00016878254245966673,
+        "rank_first": 157.0,
+        "rank_second": 120.0,
+        "absolute_rank_difference": 37.0
+      },
+      {
+        "component": "1/7",
+        "score_first": -0.000979280797764659,
+        "score_second": 0.0007822901243343949,
+        "rank_first": 133.0,
+        "rank_second": 96.0,
+        "absolute_rank_difference": 37.0
+      },
+      {
+        "component": "2/7",
+        "score_first": -0.0006552455015480518,
+        "score_second": -0.0011145226890221238,
+        "rank_first": 126.0,
+        "rank_second": 163.0,
+        "absolute_rank_difference": 37.0
+      },
+      {
+        "component": "6/7",
+        "score_first": -0.00035925619886256754,
+        "score_second": 0.0012963846093043685,
+        "rank_first": 120.0,
+        "rank_second": 83.0,
+        "absolute_rank_difference": 37.0
+      },
+      {
+        "component": "0/0",
+        "score_first": 5.720386252505705e-05,
+        "score_second": -0.00034131176653318107,
+        "rank_first": 109.0,
+        "rank_second": 145.0,
+        "absolute_rank_difference": 36.0
+      },
+      {
+        "component": "18/0",
+        "score_first": -0.0010104215471073985,
+        "score_second": 0.0004898136248812079,
+        "rank_first": 136.0,
+        "rank_second": 102.0,
+        "absolute_rank_difference": 34.0
+      },
+      {
+        "component": "10/4",
+        "score_first": -0.0004518784990068525,
+        "score_second": -0.0006619436899200082,
+        "rank_first": 122.0,
+        "rank_second": 154.0,
+        "absolute_rank_difference": 32.0
+      },
+      {
+        "component": "12/5",
+        "score_first": 0.00222932081669569,
+        "score_second": 0.0007740966975688934,
+        "rank_first": 66.0,
+        "rank_second": 98.0,
+        "absolute_rank_difference": 32.0
+      },
+      {
+        "component": "15/2",
+        "score_first": 0.0005934354849159718,
+        "score_second": 0.00014885466953273863,
+        "rank_first": 89.0,
+        "rank_second": 121.0,
+        "absolute_rank_difference": 32.0
+      },
+      {
+        "component": "9/1",
+        "score_first": -0.0009846363682299852,
+        "score_second": 0.0004319448780734092,
+        "rank_first": 134.0,
+        "rank_second": 103.0,
+        "absolute_rank_difference": 31.0
+      },
+      {
+        "component": "0/5",
+        "score_first": -0.0001181076659122482,
+        "score_second": -0.00034046065411530435,
+        "rank_first": 114.0,
+        "rank_second": 144.0,
+        "absolute_rank_difference": 30.0
+      },
+      {
+        "component": "8/7",
+        "score_first": 0.00016006075020413846,
+        "score_second": 0.0023251683451235294,
+        "rank_first": 103.0,
+        "rank_second": 73.0,
+        "absolute_rank_difference": 30.0
+      },
+      {
+        "component": "15/0",
+        "score_first": 3.9966966141946614e-05,
+        "score_second": -0.00027797327493317425,
+        "rank_first": 110.0,
+        "rank_second": 139.0,
+        "absolute_rank_difference": 29.0
+      },
+      {
+        "component": "17/7",
+        "score_first": 0.004635843448340893,
+        "score_second": 0.013613714836537838,
+        "rank_first": 57.0,
+        "rank_second": 28.0,
+        "absolute_rank_difference": 29.0
+      },
+      {
+        "component": "5/5",
+        "score_first": 0.00029066146817058325,
+        "score_second": 5.1993763918289915e-05,
+        "rank_first": 98.0,
+        "rank_second": 126.0,
+        "absolute_rank_difference": 28.0
+      },
+      {
+        "component": "1/0",
+        "score_first": -0.004043343476951122,
+        "score_second": -0.0003092513361480087,
+        "rank_first": 168.0,
+        "rank_second": 141.0,
+        "absolute_rank_difference": 27.0
+      },
+      {
+        "component": "11/7",
+        "score_first": -0.006581325549632311,
+        "score_second": -0.0007097827037796378,
+        "rank_first": 183.0,
+        "rank_second": 156.0,
+        "absolute_rank_difference": 27.0
+      },
+      {
+        "component": "4/3",
+        "score_first": -0.0015470305224880576,
+        "score_second": -0.002082508523017168,
+        "rank_first": 146.0,
+        "rank_second": 172.0,
+        "absolute_rank_difference": 26.0
+      },
+      {
+        "component": "6/3",
+        "score_first": 6.996306910878047e-05,
+        "score_second": -9.411961946170777e-05,
+        "rank_first": 106.0,
+        "rank_second": 132.0,
+        "absolute_rank_difference": 26.0
+      },
+      {
+        "component": "6/0",
+        "score_first": -0.002808978781104088,
+        "score_second": -0.0042968736961483955,
+        "rank_first": 159.0,
+        "rank_second": 183.0,
+        "absolute_rank_difference": 24.0
+      },
+      {
+        "component": "12/1",
+        "score_first": -0.0005401881062425673,
+        "score_second": -0.00036181736504659057,
+        "rank_first": 124.0,
+        "rank_second": 148.0,
+        "absolute_rank_difference": 24.0
+      },
+      {
+        "component": "19/7",
+        "score_first": 0.0005291587440297008,
+        "score_second": 0.002501291921362281,
+        "rank_first": 92.0,
+        "rank_second": 68.0,
+        "absolute_rank_difference": 24.0
+      },
+      {
+        "component": "20/1",
+        "score_first": -0.0006453479290939867,
+        "score_second": 0.0005266814259812236,
+        "rank_first": 125.0,
+        "rank_second": 101.0,
+        "absolute_rank_difference": 24.0
+      },
+      {
+        "component": "24/6",
+        "score_first": 0.0018860955024138093,
+        "score_second": 0.0008001306559890509,
+        "rank_first": 71.0,
+        "rank_second": 95.0,
+        "absolute_rank_difference": 24.0
+      },
+      {
+        "component": "1/5",
+        "score_first": -0.0007104024989530444,
+        "score_second": 0.0004179274255875498,
+        "rank_first": 127.0,
+        "rank_second": 104.0,
+        "absolute_rank_difference": 23.0
+      },
+      {
+        "component": "10/0",
+        "score_first": -0.003845941973850131,
+        "score_second": -0.0002838869404513389,
+        "rank_first": 163.0,
+        "rank_second": 140.0,
+        "absolute_rank_difference": 23.0
+      },
+      {
+        "component": "12/3",
+        "score_first": 0.005955920089036226,
+        "score_second": 0.012624812312424183,
+        "rank_first": 52.0,
+        "rank_second": 29.0,
+        "absolute_rank_difference": 23.0
+      },
+      {
+        "component": "13/5",
+        "score_first": -0.004590468015521765,
+        "score_second": -0.0005207321373745799,
+        "rank_first": 175.0,
+        "rank_second": 152.0,
+        "absolute_rank_difference": 23.0
+      },
+      {
+        "component": "21/6",
+        "score_first": -0.0013240555999800563,
+        "score_second": -0.0009853539522737265,
+        "rank_first": 139.0,
+        "rank_second": 162.0,
+        "absolute_rank_difference": 23.0
+      },
+      {
+        "component": "21/7",
+        "score_first": -0.00228694174438715,
+        "score_second": -0.0027857653331011534,
+        "rank_first": 153.0,
+        "rank_second": 176.0,
+        "absolute_rank_difference": 23.0
+      },
+      {
+        "component": "7/6",
+        "score_first": 6.290775490924716e-05,
+        "score_second": 4.560262823360972e-06,
+        "rank_first": 108.0,
+        "rank_second": 128.0,
+        "absolute_rank_difference": 20.0
+      },
+      {
+        "component": "16/0",
+        "score_first": 0.00506434915587306,
+        "score_second": 0.001972469035536051,
+        "rank_first": 56.0,
+        "rank_second": 76.0,
+        "absolute_rank_difference": 20.0
+      },
+      {
+        "component": "25/3",
+        "score_first": -0.0014548928011208773,
+        "score_second": -0.0011204106267541647,
+        "rank_first": 144.0,
+        "rank_second": 164.0,
+        "absolute_rank_difference": 20.0
+      },
+      {
+        "component": "4/6",
+        "score_first": 0.0030605108477175236,
+        "score_second": 0.006861099507659674,
+        "rank_first": 60.0,
+        "rank_second": 41.0,
+        "absolute_rank_difference": 19.0
+      },
+      {
+        "component": "15/7",
+        "score_first": -0.0358695350587368,
+        "score_second": -0.004674120340496302,
+        "rank_first": 204.0,
+        "rank_second": 185.0,
+        "absolute_rank_difference": 19.0
+      },
+      {
+        "component": "25/0",
+        "score_first": 0.00022082730720285326,
+        "score_second": 0.00019645012798719108,
+        "rank_first": 99.0,
+        "rank_second": 118.0,
+        "absolute_rank_difference": 19.0
+      },
+      {
+        "component": "0/6",
+        "score_first": -0.0001754411932779476,
+        "score_second": -0.00017445895355194807,
+        "rank_first": 116.0,
+        "rank_second": 134.0,
+        "absolute_rank_difference": 18.0
+      },
+      {
+        "component": "4/4",
+        "score_first": 0.000508887751493603,
+        "score_second": 0.0003066612407565117,
+        "rank_first": 93.0,
+        "rank_second": 111.0,
+        "absolute_rank_difference": 18.0
+      },
+      {
+        "component": "14/0",
+        "score_first": 0.00019469286780804396,
+        "score_second": 0.00017297212616540492,
+        "rank_first": 102.0,
+        "rank_second": 119.0,
+        "absolute_rank_difference": 17.0
+      },
+      {
+        "component": "7/0",
+        "score_first": 0.001750094466842711,
+        "score_second": 0.001110737444832921,
+        "rank_first": 72.0,
+        "rank_second": 88.0,
+        "absolute_rank_difference": 16.0
+      },
+      {
+        "component": "18/1",
+        "score_first": 0.00029630959033966064,
+        "score_second": 0.0002860784297809005,
+        "rank_first": 97.0,
+        "rank_second": 113.0,
+        "absolute_rank_difference": 16.0
+      },
+      {
+        "component": "14/1",
+        "score_first": -2.1323859982658178e-05,
+        "score_second": 5.42733823749586e-06,
+        "rank_first": 112.0,
+        "rank_second": 127.0,
+        "absolute_rank_difference": 15.0
+      },
+      {
+        "component": "24/5",
+        "score_first": 0.007433739956468344,
+        "score_second": 0.014510559849441051,
+        "rank_first": 42.0,
+        "rank_second": 27.0,
+        "absolute_rank_difference": 15.0
+      },
+      {
+        "component": "0/3",
+        "score_first": -0.005515460856258869,
+        "score_second": -0.0012121304171159863,
+        "rank_first": 179.0,
+        "rank_second": 165.0,
+        "absolute_rank_difference": 14.0
+      },
+      {
+        "component": "9/0",
+        "score_first": 0.000449512735940516,
+        "score_second": 0.00033402242115698755,
+        "rank_first": 94.0,
+        "rank_second": 108.0,
+        "absolute_rank_difference": 14.0
+      },
+      {
+        "component": "10/3",
+        "score_first": -0.0007484233938157558,
+        "score_second": -0.000317649741191417,
+        "rank_first": 128.0,
+        "rank_second": 142.0,
+        "absolute_rank_difference": 14.0
+      },
+      {
+        "component": "20/4",
+        "score_first": 0.0003560084442142397,
+        "score_second": 0.0014864387921988964,
+        "rank_first": 96.0,
+        "rank_second": 82.0,
+        "absolute_rank_difference": 14.0
+      },
+      {
+        "component": "22/7",
+        "score_first": 0.024347571656107903,
+        "score_second": 0.006914845667779446,
+        "rank_first": 26.0,
+        "rank_second": 40.0,
+        "absolute_rank_difference": 14.0
+      },
+      {
+        "component": "25/6",
+        "score_first": 0.006077547091990709,
+        "score_second": 0.009799587540328503,
+        "rank_first": 51.0,
+        "rank_second": 37.0,
+        "absolute_rank_difference": 14.0
+      },
+      {
+        "component": "4/0",
+        "score_first": 0.002791929291561246,
+        "score_second": 0.002087774919345975,
+        "rank_first": 62.0,
+        "rank_second": 75.0,
+        "absolute_rank_difference": 13.0
+      },
+      {
+        "component": "4/5",
+        "score_first": 0.011595585383474827,
+        "score_second": 0.006458336021751165,
+        "rank_first": 32.0,
+        "rank_second": 45.0,
+        "absolute_rank_difference": 13.0
+      },
+      {
+        "component": "6/1",
+        "score_first": -0.003936257213354111,
+        "score_second": -0.0035043975804001093,
+        "rank_first": 166.0,
+        "rank_second": 179.0,
+        "absolute_rank_difference": 13.0
+      },
+      {
+        "component": "10/7",
+        "score_first": -0.0016682508867233992,
+        "score_second": -0.00018228506087325513,
+        "rank_first": 148.0,
+        "rank_second": 135.0,
+        "absolute_rank_difference": 13.0
+      },
+      {
+        "component": "15/1",
+        "score_first": 0.0014462291728705168,
+        "score_second": 0.0010489418637007475,
+        "rank_first": 77.0,
+        "rank_second": 90.0,
+        "absolute_rank_difference": 13.0
+      },
+      {
+        "component": "8/3",
+        "score_first": -0.0017487264703959227,
+        "score_second": -0.00022631358297076076,
+        "rank_first": 150.0,
+        "rank_second": 138.0,
+        "absolute_rank_difference": 12.0
+      },
+      {
+        "component": "22/6",
+        "score_first": 0.04133620858192444,
+        "score_second": 0.011577844619750977,
+        "rank_first": 21.0,
+        "rank_second": 33.0,
+        "absolute_rank_difference": 12.0
+      },
+      {
+        "component": "5/0",
+        "score_first": 0.009362539276480675,
+        "score_second": 0.005238688085228205,
+        "rank_first": 37.0,
+        "rank_second": 48.0,
+        "absolute_rank_difference": 11.0
+      },
+      {
+        "component": "5/2",
+        "score_first": -0.004897295031696558,
+        "score_second": -0.0012377449311316013,
+        "rank_first": 177.0,
+        "rank_second": 166.0,
+        "absolute_rank_difference": 11.0
+      },
+      {
+        "component": "19/2",
+        "score_first": -0.004286692012101412,
+        "score_second": -0.0009779264219105244,
+        "rank_first": 172.0,
+        "rank_second": 161.0,
+        "absolute_rank_difference": 11.0
+      },
+      {
+        "component": "21/0",
+        "score_first": 0.0045346287079155445,
+        "score_second": 0.005654661450535059,
+        "rank_first": 58.0,
+        "rank_second": 47.0,
+        "absolute_rank_difference": 11.0
+      },
+      {
+        "component": "0/4",
+        "score_first": 0.0022015348076820374,
+        "score_second": 0.003935030195862055,
+        "rank_first": 67.0,
+        "rank_second": 57.0,
+        "absolute_rank_difference": 10.0
+      },
+      {
+        "component": "1/4",
+        "score_first": 0.000688717351295054,
+        "score_second": 0.0007804095512256026,
+        "rank_first": 87.0,
+        "rank_second": 97.0,
+        "absolute_rank_difference": 10.0
+      },
+      {
+        "component": "3/6",
+        "score_first": -0.0002450816973578185,
+        "score_second": 0.0003221271908842027,
+        "rank_first": 119.0,
+        "rank_second": 109.0,
+        "absolute_rank_difference": 10.0
+      },
+      {
+        "component": "6/6",
+        "score_first": -0.0016365110641345382,
+        "score_second": -0.00021257145272102207,
+        "rank_first": 147.0,
+        "rank_second": 137.0,
+        "absolute_rank_difference": 10.0
+      },
+      {
+        "component": "11/2",
+        "score_first": 0.0012429291382431984,
+        "score_second": 0.00244233850389719,
+        "rank_first": 81.0,
+        "rank_second": 71.0,
+        "absolute_rank_difference": 10.0
+      },
+      {
+        "component": "25/7",
+        "score_first": 0.010495288297533989,
+        "score_second": 0.01670929044485092,
+        "rank_first": 36.0,
+        "rank_second": 26.0,
+        "absolute_rank_difference": 10.0
+      },
+      {
+        "component": "3/4",
+        "score_first": 0.001952981110662222,
+        "score_second": 0.0033385446295142174,
+        "rank_first": 70.0,
+        "rank_second": 61.0,
+        "absolute_rank_difference": 9.0
+      },
+      {
+        "component": "3/5",
+        "score_first": 0.00630723824724555,
+        "score_second": 0.0037681409157812595,
+        "rank_first": 49.0,
+        "rank_second": 58.0,
+        "absolute_rank_difference": 9.0
+      },
+      {
+        "component": "13/2",
+        "score_first": -0.0038058520294725895,
+        "score_second": -0.0019365906482562423,
+        "rank_first": 162.0,
+        "rank_second": 171.0,
+        "absolute_rank_difference": 9.0
+      },
+      {
+        "component": "13/3",
+        "score_first": -0.0014136243844404817,
+        "score_second": -0.0004865183727815747,
+        "rank_first": 142.0,
+        "rank_second": 151.0,
+        "absolute_rank_difference": 9.0
+      },
+      {
+        "component": "15/3",
+        "score_first": -0.0012260016519576311,
+        "score_second": -1.8784687199513428e-05,
+        "rank_first": 138.0,
+        "rank_second": 129.0,
+        "absolute_rank_difference": 9.0
+      },
+      {
+        "component": "19/1",
+        "score_first": 0.05440659821033478,
+        "score_second": 0.14301759004592896,
+        "rank_first": 16.0,
+        "rank_second": 7.0,
+        "absolute_rank_difference": 9.0
+      },
+      {
+        "component": "0/1",
+        "score_first": -0.001000489923171699,
+        "score_second": -0.0003244144900236279,
+        "rank_first": 135.0,
+        "rank_second": 143.0,
+        "absolute_rank_difference": 8.0
+      },
+      {
+        "component": "4/1",
+        "score_first": -0.0005395649932324886,
+        "score_second": -9.160981426248327e-05,
+        "rank_first": 123.0,
+        "rank_second": 131.0,
+        "absolute_rank_difference": 8.0
+      },
+      {
+        "component": "6/4",
+        "score_first": -6.750665488652885e-05,
+        "score_second": 0.0003920210583601147,
+        "rank_first": 113.0,
+        "rank_second": 105.0,
+        "absolute_rank_difference": 8.0
+      },
+      {
+        "component": "8/2",
+        "score_first": 0.0001981046807486564,
+        "score_second": 0.000890720693860203,
+        "rank_first": 101.0,
+        "rank_second": 93.0,
+        "absolute_rank_difference": 8.0
+      },
+      {
+        "component": "17/1",
+        "score_first": -0.003917642869055271,
+        "score_second": -0.0007179446402005851,
+        "rank_first": 165.0,
+        "rank_second": 158.0,
+        "absolute_rank_difference": 7.0
+      },
+      {
+        "component": "17/3",
+        "score_first": 0.042607631534338,
+        "score_second": 0.045767806470394135,
+        "rank_first": 20.0,
+        "rank_second": 13.0,
+        "absolute_rank_difference": 7.0
+      },
+      {
+        "component": "19/0",
+        "score_first": 0.043240729719400406,
+        "score_second": 0.052734557539224625,
+        "rank_first": 19.0,
+        "rank_second": 12.0,
+        "absolute_rank_difference": 7.0
+      },
+      {
+        "component": "24/7",
+        "score_first": 0.028898416087031364,
+        "score_second": 0.012407642789185047,
+        "rank_first": 23.0,
+        "rank_second": 30.0,
+        "absolute_rank_difference": 7.0
+      },
+      {
+        "component": "0/7",
+        "score_first": -0.00022879384050611407,
+        "score_second": 9.043781028594822e-05,
+        "rank_first": 118.0,
+        "rank_second": 124.0,
+        "absolute_rank_difference": 6.0
+      },
+      {
+        "component": "15/4",
+        "score_first": 0.003271833760663867,
+        "score_second": 0.002677583135664463,
+        "rank_first": 59.0,
+        "rank_second": 65.0,
+        "absolute_rank_difference": 6.0
+      },
+      {
+        "component": "17/6",
+        "score_first": -0.009877380914986134,
+        "score_second": -0.008208554238080978,
+        "rank_first": 188.0,
+        "rank_second": 194.0,
+        "absolute_rank_difference": 6.0
+      },
+      {
+        "component": "20/0",
+        "score_first": -0.0024925675243139267,
+        "score_second": -0.0008992822258733213,
+        "rank_first": 154.0,
+        "rank_second": 160.0,
+        "absolute_rank_difference": 6.0
+      },
+      {
+        "component": "21/1",
+        "score_first": 0.061720214784145355,
+        "score_second": 0.02705978788435459,
+        "rank_first": 14.0,
+        "rank_second": 20.0,
+        "absolute_rank_difference": 6.0
+      },
+      {
+        "component": "23/2",
+        "score_first": 0.026120958849787712,
+        "score_second": 0.028266478329896927,
+        "rank_first": 25.0,
+        "rank_second": 19.0,
+        "absolute_rank_difference": 6.0
+      },
+      {
+        "component": "24/2",
+        "score_first": -0.08460881561040878,
+        "score_second": -0.01713215932250023,
+        "rank_first": 206.0,
+        "rank_second": 200.0,
+        "absolute_rank_difference": 6.0
+      },
+      {
+        "component": "4/2",
+        "score_first": 0.0008354844758287072,
+        "score_second": 0.00167827308177948,
+        "rank_first": 85.0,
+        "rank_second": 80.0,
+        "absolute_rank_difference": 5.0
+      },
+      {
+        "component": "8/6",
+        "score_first": -1.3008865380470525e-06,
+        "score_second": 0.0002239546738564968,
+        "rank_first": 111.0,
+        "rank_second": 116.0,
+        "absolute_rank_difference": 5.0
+      },
+      {
+        "component": "11/6",
+        "score_first": -0.0038574866484850645,
+        "score_second": -0.0014510579640045762,
+        "rank_first": 164.0,
+        "rank_second": 169.0,
+        "absolute_rank_difference": 5.0
+      },
+      {
+        "component": "13/6",
+        "score_first": -0.03529597446322441,
+        "score_second": -0.013166767545044422,
+        "rank_first": 203.0,
+        "rank_second": 198.0,
+        "absolute_rank_difference": 5.0
+      },
+      {
+        "component": "17/4",
+        "score_first": -0.021241197362542152,
+        "score_second": -0.025351736694574356,
+        "rank_first": 198.0,
+        "rank_second": 203.0,
+        "absolute_rank_difference": 5.0
+      },
+      {
+        "component": "17/5",
+        "score_first": -0.03295181691646576,
+        "score_second": -0.010839929804205894,
+        "rank_first": 202.0,
+        "rank_second": 197.0,
+        "absolute_rank_difference": 5.0
+      },
+      {
+        "component": "23/3",
+        "score_first": 0.01657296158373356,
+        "score_second": 0.010917799547314644,
+        "rank_first": 30.0,
+        "rank_second": 35.0,
+        "absolute_rank_difference": 5.0
+      },
+      {
+        "component": "24/4",
+        "score_first": -0.018138030543923378,
+        "score_second": -0.018883204087615013,
+        "rank_first": 196.0,
+        "rank_second": 201.0,
+        "absolute_rank_difference": 5.0
+      },
+      {
+        "component": "25/1",
+        "score_first": 0.007089798338711262,
+        "score_second": 0.008300045505166054,
+        "rank_first": 43.0,
+        "rank_second": 38.0,
+        "absolute_rank_difference": 5.0
+      },
+      {
+        "component": "14/2",
+        "score_first": -0.01104862429201603,
+        "score_second": -0.009738421067595482,
+        "rank_first": 191.0,
+        "rank_second": 195.0,
+        "absolute_rank_difference": 4.0
+      },
+      {
+        "component": "14/3",
+        "score_first": 0.02201785333454609,
+        "score_second": 0.022586321458220482,
+        "rank_first": 28.0,
+        "rank_second": 24.0,
+        "absolute_rank_difference": 4.0
+      },
+      {
+        "component": "20/3",
+        "score_first": 0.06871698796749115,
+        "score_second": 0.11878719925880432,
+        "rank_first": 12.0,
+        "rank_second": 8.0,
+        "absolute_rank_difference": 4.0
+      },
+      {
+        "component": "3/3",
+        "score_first": 0.027950292453169823,
+        "score_second": 0.026699617505073547,
+        "rank_first": 24.0,
+        "rank_second": 21.0,
+        "absolute_rank_difference": 3.0
+      },
+      {
+        "component": "13/0",
+        "score_first": 0.007903289049863815,
+        "score_second": 0.006544751580804586,
+        "rank_first": 41.0,
+        "rank_second": 44.0,
+        "absolute_rank_difference": 3.0
+      },
+      {
+        "component": "18/4",
+        "score_first": -0.031362976878881454,
+        "score_second": -0.03900924324989319,
+        "rank_first": 201.0,
+        "rank_second": 204.0,
+        "absolute_rank_difference": 3.0
+      },
+      {
+        "component": "22/0",
+        "score_first": 0.04990337789058685,
+        "score_second": 0.03994940593838692,
+        "rank_first": 18.0,
+        "rank_second": 15.0,
+        "absolute_rank_difference": 3.0
+      },
+      {
+        "component": "22/1",
+        "score_first": 0.011405493132770061,
+        "score_second": 0.012381725013256073,
+        "rank_first": 34.0,
+        "rank_second": 31.0,
+        "absolute_rank_difference": 3.0
+      },
+      {
+        "component": "22/3",
+        "score_first": 0.08559077233076096,
+        "score_second": 0.04392145574092865,
+        "rank_first": 11.0,
+        "rank_second": 14.0,
+        "absolute_rank_difference": 3.0
+      },
+      {
+        "component": "24/1",
+        "score_first": 0.0015431051142513752,
+        "score_second": 0.0024808994494378567,
+        "rank_first": 73.0,
+        "rank_second": 70.0,
+        "absolute_rank_difference": 3.0
+      },
+      {
+        "component": "3/0",
+        "score_first": 0.0022563785314559937,
+        "score_second": 0.002585088834166527,
+        "rank_first": 64.0,
+        "rank_second": 66.0,
+        "absolute_rank_difference": 2.0
+      },
+      {
+        "component": "8/1",
+        "score_first": 0.0068817888386547565,
+        "score_second": 0.006715214345604181,
+        "rank_first": 45.0,
+        "rank_second": 43.0,
+        "absolute_rank_difference": 2.0
+      },
+      {
+        "component": "9/4",
+        "score_first": 0.0012328022858127952,
+        "score_second": 0.0012291225139051676,
+        "rank_first": 82.0,
+        "rank_second": 84.0,
+        "absolute_rank_difference": 2.0
+      },
+      {
+        "component": "12/4",
+        "score_first": 0.0005753180594183505,
+        "score_second": 0.001012775581330061,
+        "rank_first": 90.0,
+        "rank_second": 92.0,
+        "absolute_rank_difference": 2.0
+      },
+      {
+        "component": "13/7",
+        "score_first": 0.023390667513012886,
+        "score_second": 0.019677581265568733,
+        "rank_first": 27.0,
+        "rank_second": 25.0,
+        "absolute_rank_difference": 2.0
+      },
+      {
+        "component": "16/2",
+        "score_first": 0.14886482059955597,
+        "score_second": 0.06452057510614395,
+        "rank_first": 8.0,
+        "rank_second": 10.0,
+        "absolute_rank_difference": 2.0
+      },
+      {
+        "component": "16/4",
+        "score_first": -0.005700918845832348,
+        "score_second": -0.003060540184378624,
+        "rank_first": 180.0,
+        "rank_second": 178.0,
+        "absolute_rank_difference": 2.0
+      },
+      {
+        "component": "16/7",
+        "score_first": -0.006710937712341547,
+        "score_second": -0.005030232481658459,
+        "rank_first": 184.0,
+        "rank_second": 186.0,
+        "absolute_rank_difference": 2.0
+      },
+      {
+        "component": "17/0",
+        "score_first": -0.012845402583479881,
+        "score_second": -0.007470186799764633,
+        "rank_first": 194.0,
+        "rank_second": 192.0,
+        "absolute_rank_difference": 2.0
+      },
+      {
+        "component": "19/6",
+        "score_first": 0.0012900532456114888,
+        "score_second": 0.0017887400463223457,
+        "rank_first": 80.0,
+        "rank_second": 78.0,
+        "absolute_rank_difference": 2.0
+      },
+      {
+        "component": "20/6",
+        "score_first": 0.329476535320282,
+        "score_second": 0.15111878514289856,
+        "rank_first": 4.0,
+        "rank_second": 6.0,
+        "absolute_rank_difference": 2.0
+      },
+      {
+        "component": "21/5",
+        "score_first": -0.0517154224216938,
+        "score_second": -0.07493904232978821,
+        "rank_first": 205.0,
+        "rank_second": 207.0,
+        "absolute_rank_difference": 2.0
+      },
+      {
+        "component": "22/4",
+        "score_first": 0.3580750524997711,
+        "score_second": 0.3531370460987091,
+        "rank_first": 3.0,
+        "rank_second": 1.0,
+        "absolute_rank_difference": 2.0
+      },
+      {
+        "component": "23/0",
+        "score_first": 0.006929501425474882,
+        "score_second": 0.005956903100013733,
+        "rank_first": 44.0,
+        "rank_second": 46.0,
+        "absolute_rank_difference": 2.0
+      },
+      {
+        "component": "23/1",
+        "score_first": -0.007467225193977356,
+        "score_second": -0.004407426808029413,
+        "rank_first": 186.0,
+        "rank_second": 184.0,
+        "absolute_rank_difference": 2.0
+      },
+      {
+        "component": "23/4",
+        "score_first": -0.13173197209835052,
+        "score_second": -0.056603752076625824,
+        "rank_first": 207.0,
+        "rank_second": 205.0,
+        "absolute_rank_difference": 2.0
+      },
+      {
+        "component": "23/7",
+        "score_first": 0.06015081703662872,
+        "score_second": 0.03159227967262268,
+        "rank_first": 15.0,
+        "rank_second": 17.0,
+        "absolute_rank_difference": 2.0
+      },
+      {
+        "component": "24/3",
+        "score_first": 0.06493593752384186,
+        "score_second": 0.06281988322734833,
+        "rank_first": 13.0,
+        "rank_second": 11.0,
+        "absolute_rank_difference": 2.0
+      },
+      {
+        "component": "1/3",
+        "score_first": -0.00017248094081878662,
+        "score_second": 0.0002769300772342831,
+        "rank_first": 115.0,
+        "rank_second": 114.0,
+        "absolute_rank_difference": 1.0
+      },
+      {
+        "component": "2/4",
+        "score_first": 0.005767085123807192,
+        "score_second": 0.004634158220142126,
+        "rank_first": 53.0,
+        "rank_second": 52.0,
+        "absolute_rank_difference": 1.0
+      },
+      {
+        "component": "2/5",
+        "score_first": 0.4636632800102234,
+        "score_second": 0.3125278055667877,
+        "rank_first": 1.0,
+        "rank_second": 2.0,
+        "absolute_rank_difference": 1.0
+      },
+      {
+        "component": "6/5",
+        "score_first": 0.006341912783682346,
+        "score_second": 0.005188778508454561,
+        "rank_first": 48.0,
+        "rank_second": 49.0,
+        "absolute_rank_difference": 1.0
+      },
+      {
+        "component": "10/5",
+        "score_first": 0.002944756066426635,
+        "score_second": 0.0034178178757429123,
+        "rank_first": 61.0,
+        "rank_second": 60.0,
+        "absolute_rank_difference": 1.0
+      },
+      {
+        "component": "16/6",
+        "score_first": 0.01351279765367508,
+        "score_second": 0.011675739660859108,
+        "rank_first": 31.0,
+        "rank_second": 32.0,
+        "absolute_rank_difference": 1.0
+      },
+      {
+        "component": "18/5",
+        "score_first": 0.20510746538639069,
+        "score_second": 0.1602131724357605,
+        "rank_first": 6.0,
+        "rank_second": 5.0,
+        "absolute_rank_difference": 1.0
+      },
+      {
+        "component": "18/6",
+        "score_first": 0.3222651779651642,
+        "score_second": 0.2732921242713928,
+        "rank_first": 5.0,
+        "rank_second": 4.0,
+        "absolute_rank_difference": 1.0
+      },
+      {
+        "component": "21/2",
+        "score_first": 0.0005939721595495939,
+        "score_second": 0.0011309465626254678,
+        "rank_first": 88.0,
+        "rank_second": 87.0,
+        "absolute_rank_difference": 1.0
+      },
+      {
+        "component": "22/2",
+        "score_first": 0.05060439929366112,
+        "score_second": 0.028375793248414993,
+        "rank_first": 17.0,
+        "rank_second": 18.0,
+        "absolute_rank_difference": 1.0
+      },
+      {
+        "component": "25/2",
+        "score_first": 0.011041181161999702,
+        "score_second": 0.011323342099785805,
+        "rank_first": 35.0,
+        "rank_second": 34.0,
+        "absolute_rank_difference": 1.0
+      },
+      {
+        "component": "25/4",
+        "score_first": 0.45433980226516724,
+        "score_second": 0.3049927055835724,
+        "rank_first": 2.0,
+        "rank_second": 3.0,
+        "absolute_rank_difference": 1.0
+      },
+      {
+        "component": "2/1",
+        "score_first": 0.005215841345489025,
+        "score_second": 0.004237626679241657,
+        "rank_first": 55.0,
+        "rank_second": 55.0,
+        "absolute_rank_difference": 0.0
+      },
+      {
+        "component": "3/2",
+        "score_first": -0.02163585275411606,
+        "score_second": -0.015404782257974148,
+        "rank_first": 199.0,
+        "rank_second": 199.0,
+        "absolute_rank_difference": 0.0
+      },
+      {
+        "component": "18/7",
+        "score_first": 0.036514539271593094,
+        "score_second": 0.024090459570288658,
+        "rank_first": 22.0,
+        "rank_second": 22.0,
+        "absolute_rank_difference": 0.0
+      },
+      {
+        "component": "20/2",
+        "score_first": 0.14804624021053314,
+        "score_second": 0.09719714522361755,
+        "rank_first": 9.0,
+        "rank_second": 9.0,
+        "absolute_rank_difference": 0.0
+      },
+      {
+        "component": "25/5",
+        "score_first": -0.788532555103302,
+        "score_second": -0.25965824723243713,
+        "rank_first": 208.0,
+        "rank_second": 208.0,
+        "absolute_rank_difference": 0.0
+      }
+    ]
+  },
+  "zh_vs_zh_enname": {
+    "n_components": 208,
+    "spearman": -0.17268886719687637,
+    "kendall_tau_b": -0.11389817911557043,
+    "undefined_reason": null,
+    "top_k": {
+      "5": {
+        "effective_k": 5,
+        "jaccard": 0.0,
+        "disagreement": 1.0,
+        "common_count": 0,
+        "common": [],
+        "only_first": [
+          "23/5",
+          "22/1",
+          "20/7",
+          "23/7",
+          "25/2"
+        ],
+        "only_second": [
+          "22/4",
+          "2/5",
+          "25/4",
+          "18/6",
+          "18/5"
+        ],
+        "boundary_tie_first": 1,
+        "boundary_tie_second": 1
+      },
+      "10": {
+        "effective_k": 10,
+        "jaccard": 0.0,
+        "disagreement": 1.0,
+        "common_count": 0,
+        "common": [],
+        "only_first": [
+          "23/5",
+          "22/1",
+          "20/7",
+          "23/7",
+          "25/2",
+          "25/5",
+          "22/5",
+          "22/3",
+          "18/4",
+          "24/3"
+        ],
+        "only_second": [
+          "22/4",
+          "2/5",
+          "25/4",
+          "18/6",
+          "18/5",
+          "20/6",
+          "19/1",
+          "20/3",
+          "20/2",
+          "16/2"
+        ],
+        "boundary_tie_first": 1,
+        "boundary_tie_second": 1
+      },
+      "20": {
+        "effective_k": 20,
+        "jaccard": 0.1111111111111111,
+        "disagreement": 0.8888888888888888,
+        "common_count": 4,
+        "common": [
+          "19/0",
+          "22/3",
+          "23/7",
+          "24/3"
+        ],
+        "only_first": [
+          "23/5",
+          "22/1",
+          "20/7",
+          "25/2",
+          "25/5",
+          "22/5",
+          "18/4",
+          "1/1",
+          "17/0",
+          "3/0",
+          "25/6",
+          "17/5",
+          "25/7",
+          "14/5",
+          "4/5",
+          "24/1"
+        ],
+        "only_second": [
+          "22/4",
+          "2/5",
+          "25/4",
+          "18/6",
+          "18/5",
+          "20/6",
+          "19/1",
+          "20/3",
+          "20/2",
+          "16/2",
+          "17/3",
+          "22/0",
+          "16/3",
+          "22/2",
+          "23/2",
+          "21/1"
+        ],
+        "boundary_tie_first": 1,
+        "boundary_tie_second": 1
+      }
+    },
+    "rank_disagreement": [
+      {
+        "component": "22/4",
+        "score_first": -4.289906978607178,
+        "score_second": 0.3531370460987091,
+        "rank_first": 208.0,
+        "rank_second": 1.0,
+        "absolute_rank_difference": 207.0
+      },
+      {
+        "component": "23/5",
+        "score_first": 4.297541618347168,
+        "score_second": -0.06266393512487411,
+        "rank_first": 1.0,
+        "rank_second": 206.0,
+        "absolute_rank_difference": 205.0
+      },
+      {
+        "component": "2/5",
+        "score_first": -1.4297751188278198,
+        "score_second": 0.3125278055667877,
+        "rank_first": 204.0,
+        "rank_second": 2.0,
+        "absolute_rank_difference": 202.0
+      },
+      {
+        "component": "25/5",
+        "score_first": 0.9289965629577637,
+        "score_second": -0.25965824723243713,
+        "rank_first": 6.0,
+        "rank_second": 208.0,
+        "absolute_rank_difference": 202.0
+      },
+      {
+        "component": "18/5",
+        "score_first": -2.3135194778442383,
+        "score_second": 0.1602131724357605,
+        "rank_first": 206.0,
+        "rank_second": 5.0,
+        "absolute_rank_difference": 201.0
+      },
+      {
+        "component": "20/6",
+        "score_first": -2.9688549041748047,
+        "score_second": 0.15111878514289856,
+        "rank_first": 207.0,
+        "rank_second": 6.0,
+        "absolute_rank_difference": 201.0
+      },
+      {
+        "component": "25/4",
+        "score_first": -1.2373831272125244,
+        "score_second": 0.3049927055835724,
+        "rank_first": 203.0,
+        "rank_second": 3.0,
+        "absolute_rank_difference": 200.0
+      },
+      {
+        "component": "20/3",
+        "score_first": -1.8818047046661377,
+        "score_second": 0.11878719925880432,
+        "rank_first": 205.0,
+        "rank_second": 8.0,
+        "absolute_rank_difference": 197.0
+      },
+      {
+        "component": "18/4",
+        "score_first": 0.44050028920173645,
+        "score_second": -0.03900924324989319,
+        "rank_first": 9.0,
+        "rank_second": 204.0,
+        "absolute_rank_difference": 195.0
+      },
+      {
+        "component": "22/5",
+        "score_first": 0.795783519744873,
+        "score_second": -0.022875487804412842,
+        "rank_first": 7.0,
+        "rank_second": 202.0,
+        "absolute_rank_difference": 195.0
+      },
+      {
+        "component": "19/1",
+        "score_first": -0.5520785450935364,
+        "score_second": 0.14301759004592896,
+        "rank_first": 200.0,
+        "rank_second": 7.0,
+        "absolute_rank_difference": 193.0
+      },
+      {
+        "component": "22/0",
+        "score_first": -0.6382262110710144,
+        "score_second": 0.03994940593838692,
+        "rank_first": 202.0,
+        "rank_second": 15.0,
+        "absolute_rank_difference": 187.0
+      },
+      {
+        "component": "16/2",
+        "score_first": -0.2605440020561218,
+        "score_second": 0.06452057510614395,
+        "rank_first": 193.0,
+        "rank_second": 10.0,
+        "absolute_rank_difference": 183.0
+      },
+      {
+        "component": "21/5",
+        "score_first": 0.09923767298460007,
+        "score_second": -0.07493904232978821,
+        "rank_first": 24.0,
+        "rank_second": 207.0,
+        "absolute_rank_difference": 183.0
+      },
+      {
+        "component": "17/3",
+        "score_first": -0.2861829102039337,
+        "score_second": 0.045767806470394135,
+        "rank_first": 194.0,
+        "rank_second": 13.0,
+        "absolute_rank_difference": 181.0
+      },
+      {
+        "component": "17/5",
+        "score_first": 0.19769252836704254,
+        "score_second": -0.010839929804205894,
+        "rank_first": 16.0,
+        "rank_second": 197.0,
+        "absolute_rank_difference": 181.0
+      },
+      {
+        "component": "17/0",
+        "score_first": 0.2732296288013458,
+        "score_second": -0.007470186799764633,
+        "rank_first": 12.0,
+        "rank_second": 192.0,
+        "absolute_rank_difference": 180.0
+      },
+      {
+        "component": "18/7",
+        "score_first": -0.5864123702049255,
+        "score_second": 0.024090459570288658,
+        "rank_first": 201.0,
+        "rank_second": 22.0,
+        "absolute_rank_difference": 179.0
+      },
+      {
+        "component": "3/3",
+        "score_first": -0.3841536045074463,
+        "score_second": 0.026699617505073547,
+        "rank_first": 198.0,
+        "rank_second": 21.0,
+        "absolute_rank_difference": 177.0
+      },
+      {
+        "component": "14/2",
+        "score_first": 0.10717827081680298,
+        "score_second": -0.009738421067595482,
+        "rank_first": 23.0,
+        "rank_second": 195.0,
+        "absolute_rank_difference": 172.0
+      },
+      {
+        "component": "14/5",
+        "score_first": 0.1654757708311081,
+        "score_second": -0.006406093016266823,
+        "rank_first": 18.0,
+        "rank_second": 190.0,
+        "absolute_rank_difference": 172.0
+      },
+      {
+        "component": "22/2",
+        "score_first": -0.20955809950828552,
+        "score_second": 0.028375793248414993,
+        "rank_first": 189.0,
+        "rank_second": 18.0,
+        "absolute_rank_difference": 171.0
+      },
+      {
+        "component": "16/3",
+        "score_first": -0.16896724700927734,
+        "score_second": 0.03575481101870537,
+        "rank_first": 186.0,
+        "rank_second": 16.0,
+        "absolute_rank_difference": 170.0
+      },
+      {
+        "component": "18/6",
+        "score_first": -0.09910524636507034,
+        "score_second": 0.2732921242713928,
+        "rank_first": 170.0,
+        "rank_second": 4.0,
+        "absolute_rank_difference": 166.0
+      },
+      {
+        "component": "22/6",
+        "score_first": -0.43099692463874817,
+        "score_second": 0.011577844619750977,
+        "rank_first": 199.0,
+        "rank_second": 33.0,
+        "absolute_rank_difference": 166.0
+      },
+      {
+        "component": "24/7",
+        "score_first": -0.30315178632736206,
+        "score_second": 0.012407642789185047,
+        "rank_first": 195.0,
+        "rank_second": 30.0,
+        "absolute_rank_difference": 165.0
+      },
+      {
+        "component": "24/5",
+        "score_first": -0.22397196292877197,
+        "score_second": 0.014510559849441051,
+        "rank_first": 191.0,
+        "rank_second": 27.0,
+        "absolute_rank_difference": 164.0
+      },
+      {
+        "component": "13/6",
+        "score_first": 0.04174255207180977,
+        "score_second": -0.013166767545044422,
+        "rank_first": 43.0,
+        "rank_second": 198.0,
+        "absolute_rank_difference": 155.0
+      },
+      {
+        "component": "21/1",
+        "score_first": -0.11151277273893356,
+        "score_second": 0.02705978788435459,
+        "rank_first": 175.0,
+        "rank_second": 20.0,
+        "absolute_rank_difference": 155.0
+      },
+      {
+        "component": "12/3",
+        "score_first": -0.14585016667842865,
+        "score_second": 0.012624812312424183,
+        "rank_first": 183.0,
+        "rank_second": 29.0,
+        "absolute_rank_difference": 154.0
+      },
+      {
+        "component": "14/3",
+        "score_first": -0.1254410296678543,
+        "score_second": 0.022586321458220482,
+        "rank_first": 178.0,
+        "rank_second": 24.0,
+        "absolute_rank_difference": 154.0
+      },
+      {
+        "component": "23/2",
+        "score_first": -0.09967142343521118,
+        "score_second": 0.028266478329896927,
+        "rank_first": 171.0,
+        "rank_second": 19.0,
+        "absolute_rank_difference": 152.0
+      },
+      {
+        "component": "22/7",
+        "score_first": -0.21250993013381958,
+        "score_second": 0.006914845667779446,
+        "rank_first": 190.0,
+        "rank_second": 40.0,
+        "absolute_rank_difference": 150.0
+      },
+      {
+        "component": "9/3",
+        "score_first": 0.05900600552558899,
+        "score_second": -0.0035107808653265238,
+        "rank_first": 32.0,
+        "rank_second": 180.0,
+        "absolute_rank_difference": 148.0
+      },
+      {
+        "component": "19/4",
+        "score_first": 0.04228800907731056,
+        "score_second": -0.005305898375809193,
+        "rank_first": 42.0,
+        "rank_second": 189.0,
+        "absolute_rank_difference": 147.0
+      },
+      {
+        "component": "19/2",
+        "score_first": 0.13309751451015472,
+        "score_second": -0.0009779264219105244,
+        "rank_first": 21.0,
+        "rank_second": 161.0,
+        "absolute_rank_difference": 140.0
+      },
+      {
+        "component": "13/2",
+        "score_first": 0.055685363709926605,
+        "score_second": -0.0019365906482562423,
+        "rank_first": 34.0,
+        "rank_second": 171.0,
+        "absolute_rank_difference": 137.0
+      },
+      {
+        "component": "15/6",
+        "score_first": 0.027758169919252396,
+        "score_second": -0.009857561439275742,
+        "rank_first": 61.0,
+        "rank_second": 196.0,
+        "absolute_rank_difference": 135.0
+      },
+      {
+        "component": "19/5",
+        "score_first": -0.08542943000793457,
+        "score_second": 0.008012392558157444,
+        "rank_first": 168.0,
+        "rank_second": 39.0,
+        "absolute_rank_difference": 129.0
+      },
+      {
+        "component": "2/4",
+        "score_first": -0.12727895379066467,
+        "score_second": 0.004634158220142126,
+        "rank_first": 180.0,
+        "rank_second": 52.0,
+        "absolute_rank_difference": 128.0
+      },
+      {
+        "component": "8/5",
+        "score_first": 0.038771916180849075,
+        "score_second": -0.002696700394153595,
+        "rank_first": 47.0,
+        "rank_second": 175.0,
+        "absolute_rank_difference": 128.0
+      },
+      {
+        "component": "16/4",
+        "score_first": 0.03582249581813812,
+        "score_second": -0.003060540184378624,
+        "rank_first": 51.0,
+        "rank_second": 178.0,
+        "absolute_rank_difference": 127.0
+      },
+      {
+        "component": "2/7",
+        "score_first": 0.0552477203309536,
+        "score_second": -0.0011145226890221238,
+        "rank_first": 37.0,
+        "rank_second": 163.0,
+        "absolute_rank_difference": 126.0
+      },
+      {
+        "component": "4/6",
+        "score_first": -0.07512451708316803,
+        "score_second": 0.006861099507659674,
+        "rank_first": 167.0,
+        "rank_second": 41.0,
+        "absolute_rank_difference": 126.0
+      },
+      {
+        "component": "4/7",
+        "score_first": 0.040780436247587204,
+        "score_second": -0.0016884395154193044,
+        "rank_first": 44.0,
+        "rank_second": 170.0,
+        "absolute_rank_difference": 126.0
+      },
+      {
+        "component": "16/7",
+        "score_first": 0.02754434570670128,
+        "score_second": -0.005030232481658459,
+        "rank_first": 62.0,
+        "rank_second": 186.0,
+        "absolute_rank_difference": 124.0
+      },
+      {
+        "component": "14/4",
+        "score_first": -0.16857698559761047,
+        "score_second": 0.0033021324779838324,
+        "rank_first": 185.0,
+        "rank_second": 62.0,
+        "absolute_rank_difference": 123.0
+      },
+      {
+        "component": "13/7",
+        "score_first": -0.03980475291609764,
+        "score_second": 0.019677581265568733,
+        "rank_first": 147.0,
+        "rank_second": 25.0,
+        "absolute_rank_difference": 122.0
+      },
+      {
+        "component": "11/5",
+        "score_first": -0.04815978929400444,
+        "score_second": 0.010072868317365646,
+        "rank_first": 154.0,
+        "rank_second": 36.0,
+        "absolute_rank_difference": 118.0
+      },
+      {
+        "component": "18/2",
+        "score_first": -0.11885283142328262,
+        "score_second": 0.0030919816344976425,
+        "rank_first": 176.0,
+        "rank_second": 63.0,
+        "absolute_rank_difference": 113.0
+      },
+      {
+        "component": "3/5",
+        "score_first": -0.08617696911096573,
+        "score_second": 0.0037681409157812595,
+        "rank_first": 169.0,
+        "rank_second": 58.0,
+        "absolute_rank_difference": 111.0
+      },
+      {
+        "component": "13/5",
+        "score_first": 0.03976045921444893,
+        "score_second": -0.0005207321373745799,
+        "rank_first": 46.0,
+        "rank_second": 152.0,
+        "absolute_rank_difference": 106.0
+      },
+      {
+        "component": "15/5",
+        "score_first": -0.06618121266365051,
+        "score_second": 0.003659806214272976,
+        "rank_first": 164.0,
+        "rank_second": 59.0,
+        "absolute_rank_difference": 105.0
+      },
+      {
+        "component": "3/1",
+        "score_first": 0.012876194901764393,
+        "score_second": -0.0042706448584795,
+        "rank_first": 78.0,
+        "rank_second": 182.0,
+        "absolute_rank_difference": 104.0
+      },
+      {
+        "component": "17/7",
+        "score_first": -0.027176223695278168,
+        "score_second": 0.013613714836537838,
+        "rank_first": 132.0,
+        "rank_second": 28.0,
+        "absolute_rank_difference": 104.0
+      },
+      {
+        "component": "4/0",
+        "score_first": -0.12041269987821579,
+        "score_second": 0.002087774919345975,
+        "rank_first": 177.0,
+        "rank_second": 75.0,
+        "absolute_rank_difference": 102.0
+      },
+      {
+        "component": "10/4",
+        "score_first": 0.03032109886407852,
+        "score_second": -0.0006619436899200082,
+        "rank_first": 55.0,
+        "rank_second": 154.0,
+        "absolute_rank_difference": 99.0
+      },
+      {
+        "component": "15/2",
+        "score_first": 0.12474389374256134,
+        "score_second": 0.00014885466953273863,
+        "rank_first": 22.0,
+        "rank_second": 121.0,
+        "absolute_rank_difference": 99.0
+      },
+      {
+        "component": "6/6",
+        "score_first": 0.05354083701968193,
+        "score_second": -0.00021257145272102207,
+        "rank_first": 39.0,
+        "rank_second": 137.0,
+        "absolute_rank_difference": 98.0
+      },
+      {
+        "component": "0/2",
+        "score_first": 0.08366122841835022,
+        "score_second": 0.00016878254245966673,
+        "rank_first": 26.0,
+        "rank_second": 120.0,
+        "absolute_rank_difference": 94.0
+      },
+      {
+        "component": "3/4",
+        "score_first": -0.04561776667833328,
+        "score_second": 0.0033385446295142174,
+        "rank_first": 153.0,
+        "rank_second": 61.0,
+        "absolute_rank_difference": 92.0
+      },
+      {
+        "component": "12/7",
+        "score_first": 0.061205845326185226,
+        "score_second": 0.00012670631986111403,
+        "rank_first": 30.0,
+        "rank_second": 122.0,
+        "absolute_rank_difference": 92.0
+      },
+      {
+        "component": "16/5",
+        "score_first": -0.15671756863594055,
+        "score_second": 0.0008314463775604963,
+        "rank_first": 184.0,
+        "rank_second": 94.0,
+        "absolute_rank_difference": 90.0
+      },
+      {
+        "component": "5/6",
+        "score_first": 0.022830050438642502,
+        "score_second": -0.0005455842474475503,
+        "rank_first": 64.0,
+        "rank_second": 153.0,
+        "absolute_rank_difference": 89.0
+      },
+      {
+        "component": "20/2",
+        "score_first": 0.0014392042066901922,
+        "score_second": 0.09719714522361755,
+        "rank_first": 98.0,
+        "rank_second": 9.0,
+        "absolute_rank_difference": 89.0
+      },
+      {
+        "component": "23/3",
+        "score_first": -0.018122317269444466,
+        "score_second": 0.010917799547314644,
+        "rank_first": 122.0,
+        "rank_second": 35.0,
+        "absolute_rank_difference": 87.0
+      },
+      {
+        "component": "0/6",
+        "score_first": 0.0381423756480217,
+        "score_second": -0.00017445895355194807,
+        "rank_first": 48.0,
+        "rank_second": 134.0,
+        "absolute_rank_difference": 86.0
+      },
+      {
+        "component": "13/3",
+        "score_first": 0.022814232856035233,
+        "score_second": -0.0004865183727815747,
+        "rank_first": 65.0,
+        "rank_second": 151.0,
+        "absolute_rank_difference": 86.0
+      },
+      {
+        "component": "13/1",
+        "score_first": 0.020912526175379753,
+        "score_second": -0.00038434521411545575,
+        "rank_first": 66.0,
+        "rank_second": 149.0,
+        "absolute_rank_difference": 83.0
+      },
+      {
+        "component": "1/6",
+        "score_first": 0.0563783124089241,
+        "score_second": 0.00026615869137458503,
+        "rank_first": 33.0,
+        "rank_second": 115.0,
+        "absolute_rank_difference": 82.0
+      },
+      {
+        "component": "4/2",
+        "score_first": -0.05980238318443298,
+        "score_second": 0.00167827308177948,
+        "rank_first": 161.0,
+        "rank_second": 80.0,
+        "absolute_rank_difference": 81.0
+      },
+      {
+        "component": "25/0",
+        "score_first": 0.05490456521511078,
+        "score_second": 0.00019645012798719108,
+        "rank_first": 38.0,
+        "rank_second": 118.0,
+        "absolute_rank_difference": 80.0
+      },
+      {
+        "component": "11/6",
+        "score_first": 0.005969362333416939,
+        "score_second": -0.0014510579640045762,
+        "rank_first": 90.0,
+        "rank_second": 169.0,
+        "absolute_rank_difference": 79.0
+      },
+      {
+        "component": "11/3",
+        "score_first": 0.001954000908881426,
+        "score_second": -0.0021662970539182425,
+        "rank_first": 96.0,
+        "rank_second": 173.0,
+        "absolute_rank_difference": 77.0
+      },
+      {
+        "component": "25/1",
+        "score_first": -0.009509260766208172,
+        "score_second": 0.008300045505166054,
+        "rank_first": 115.0,
+        "rank_second": 38.0,
+        "absolute_rank_difference": 77.0
+      },
+      {
+        "component": "12/1",
+        "score_first": 0.014158708043396473,
+        "score_second": -0.00036181736504659057,
+        "rank_first": 72.0,
+        "rank_second": 148.0,
+        "absolute_rank_difference": 76.0
+      },
+      {
+        "component": "21/6",
+        "score_first": 0.007534590549767017,
+        "score_second": -0.0009853539522737265,
+        "rank_first": 86.0,
+        "rank_second": 162.0,
+        "absolute_rank_difference": 76.0
+      },
+      {
+        "component": "17/4",
+        "score_first": -0.023228157311677933,
+        "score_second": -0.025351736694574356,
+        "rank_first": 129.0,
+        "rank_second": 203.0,
+        "absolute_rank_difference": 74.0
+      },
+      {
+        "component": "13/0",
+        "score_first": -0.012570623308420181,
+        "score_second": 0.006544751580804586,
+        "rank_first": 117.0,
+        "rank_second": 44.0,
+        "absolute_rank_difference": 73.0
+      },
+      {
+        "component": "10/7",
+        "score_first": 0.02746174857020378,
+        "score_second": -0.00018228506087325513,
+        "rank_first": 63.0,
+        "rank_second": 135.0,
+        "absolute_rank_difference": 72.0
+      },
+      {
+        "component": "11/2",
+        "score_first": -0.0387113057076931,
+        "score_second": 0.00244233850389719,
+        "rank_first": 143.0,
+        "rank_second": 71.0,
+        "absolute_rank_difference": 72.0
+      },
+      {
+        "component": "21/4",
+        "score_first": 0.02904823049902916,
+        "score_second": -2.0442885215743445e-05,
+        "rank_first": 58.0,
+        "rank_second": 130.0,
+        "absolute_rank_difference": 72.0
+      },
+      {
+        "component": "7/2",
+        "score_first": -0.03959404304623604,
+        "score_second": 0.0016912630526348948,
+        "rank_first": 146.0,
+        "rank_second": 79.0,
+        "absolute_rank_difference": 67.0
+      },
+      {
+        "component": "17/1",
+        "score_first": 0.005142999347299337,
+        "score_second": -0.0007179446402005851,
+        "rank_first": 91.0,
+        "rank_second": 158.0,
+        "absolute_rank_difference": 67.0
+      },
+      {
+        "component": "7/3",
+        "score_first": -0.015873340889811516,
+        "score_second": 0.004289587493985891,
+        "rank_first": 120.0,
+        "rank_second": 54.0,
+        "absolute_rank_difference": 66.0
+      },
+      {
+        "component": "18/0",
+        "score_first": 0.05535973608493805,
+        "score_second": 0.0004898136248812079,
+        "rank_first": 36.0,
+        "rank_second": 102.0,
+        "absolute_rank_difference": 66.0
+      },
+      {
+        "component": "8/0",
+        "score_first": -0.011051162146031857,
+        "score_second": -0.0039973133243620396,
+        "rank_first": 116.0,
+        "rank_second": 181.0,
+        "absolute_rank_difference": 65.0
+      },
+      {
+        "component": "8/3",
+        "score_first": 0.013931801542639732,
+        "score_second": -0.00022631358297076076,
+        "rank_first": 74.0,
+        "rank_second": 138.0,
+        "absolute_rank_difference": 64.0
+      },
+      {
+        "component": "6/5",
+        "score_first": -0.007478087674826384,
+        "score_second": 0.005188778508454561,
+        "rank_first": 111.0,
+        "rank_second": 49.0,
+        "absolute_rank_difference": 62.0
+      },
+      {
+        "component": "1/7",
+        "score_first": 0.055630121380090714,
+        "score_second": 0.0007822901243343949,
+        "rank_first": 35.0,
+        "rank_second": 96.0,
+        "absolute_rank_difference": 61.0
+      },
+      {
+        "component": "2/0",
+        "score_first": 0.0016080009518191218,
+        "score_second": -0.0007138159708119929,
+        "rank_first": 97.0,
+        "rank_second": 157.0,
+        "absolute_rank_difference": 60.0
+      },
+      {
+        "component": "2/3",
+        "score_first": -0.009248219430446625,
+        "score_second": -0.002505752258002758,
+        "rank_first": 114.0,
+        "rank_second": 174.0,
+        "absolute_rank_difference": 60.0
+      },
+      {
+        "component": "6/1",
+        "score_first": -0.015334883704781532,
+        "score_second": -0.0035043975804001093,
+        "rank_first": 119.0,
+        "rank_second": 179.0,
+        "absolute_rank_difference": 60.0
+      },
+      {
+        "component": "8/1",
+        "score_first": 0.001045298995450139,
+        "score_second": 0.006715214345604181,
+        "rank_first": 102.0,
+        "rank_second": 43.0,
+        "absolute_rank_difference": 59.0
+      },
+      {
+        "component": "1/1",
+        "score_first": 0.3192126154899597,
+        "score_second": 0.0025029012467712164,
+        "rank_first": 11.0,
+        "rank_second": 67.0,
+        "absolute_rank_difference": 56.0
+      },
+      {
+        "component": "9/4",
+        "score_first": 0.07870284467935562,
+        "score_second": 0.0012291225139051676,
+        "rank_first": 28.0,
+        "rank_second": 84.0,
+        "absolute_rank_difference": 56.0
+      },
+      {
+        "component": "14/7",
+        "score_first": 0.09094187617301941,
+        "score_second": 0.0015168350655585527,
+        "rank_first": 25.0,
+        "rank_second": 81.0,
+        "absolute_rank_difference": 56.0
+      },
+      {
+        "component": "24/0",
+        "score_first": -0.1042478010058403,
+        "score_second": 0.00020419032080098987,
+        "rank_first": 173.0,
+        "rank_second": 117.0,
+        "absolute_rank_difference": 56.0
+      },
+      {
+        "component": "9/5",
+        "score_first": -0.03256172314286232,
+        "score_second": 0.0012211925350129604,
+        "rank_first": 139.0,
+        "rank_second": 85.0,
+        "absolute_rank_difference": 54.0
+      },
+      {
+        "component": "2/1",
+        "score_first": -0.004871215205639601,
+        "score_second": 0.004237626679241657,
+        "rank_first": 108.0,
+        "rank_second": 55.0,
+        "absolute_rank_difference": 53.0
+      },
+      {
+        "component": "3/0",
+        "score_first": 0.2715337872505188,
+        "score_second": 0.002585088834166527,
+        "rank_first": 13.0,
+        "rank_second": 66.0,
+        "absolute_rank_difference": 53.0
+      },
+      {
+        "component": "7/1",
+        "score_first": 0.000999745330773294,
+        "score_second": 0.005112912505865097,
+        "rank_first": 103.0,
+        "rank_second": 50.0,
+        "absolute_rank_difference": 53.0
+      },
+      {
+        "component": "10/0",
+        "score_first": 0.00707644410431385,
+        "score_second": -0.0002838869404513389,
+        "rank_first": 87.0,
+        "rank_second": 140.0,
+        "absolute_rank_difference": 53.0
+      },
+      {
+        "component": "10/5",
+        "score_first": -0.008670325390994549,
+        "score_second": 0.0034178178757429123,
+        "rank_first": 113.0,
+        "rank_second": 60.0,
+        "absolute_rank_difference": 53.0
+      },
+      {
+        "component": "14/6",
+        "score_first": -0.07076221704483032,
+        "score_second": 0.0003048405342269689,
+        "rank_first": 165.0,
+        "rank_second": 112.0,
+        "absolute_rank_difference": 53.0
+      },
+      {
+        "component": "9/7",
+        "score_first": 0.03718019649386406,
+        "score_second": 0.0006488306098617613,
+        "rank_first": 49.0,
+        "rank_second": 100.0,
+        "absolute_rank_difference": 51.0
+      },
+      {
+        "component": "24/1",
+        "score_first": 0.14353236556053162,
+        "score_second": 0.0024808994494378567,
+        "rank_first": 20.0,
+        "rank_second": 70.0,
+        "absolute_rank_difference": 50.0
+      },
+      {
+        "component": "0/1",
+        "score_first": 0.002670272486284375,
+        "score_second": -0.0003244144900236279,
+        "rank_first": 95.0,
+        "rank_second": 143.0,
+        "absolute_rank_difference": 48.0
+      },
+      {
+        "component": "11/4",
+        "score_first": -0.03947453200817108,
+        "score_second": -0.007878110744059086,
+        "rank_first": 145.0,
+        "rank_second": 193.0,
+        "absolute_rank_difference": 48.0
+      },
+      {
+        "component": "11/7",
+        "score_first": -0.005054686218500137,
+        "score_second": -0.0007097827037796378,
+        "rank_first": 109.0,
+        "rank_second": 156.0,
+        "absolute_rank_difference": 47.0
+      },
+      {
+        "component": "15/4",
+        "score_first": -0.008578849956393242,
+        "score_second": 0.002677583135664463,
+        "rank_first": 112.0,
+        "rank_second": 65.0,
+        "absolute_rank_difference": 47.0
+      },
+      {
+        "component": "17/6",
+        "score_first": -0.040763065218925476,
+        "score_second": -0.008208554238080978,
+        "rank_first": 149.0,
+        "rank_second": 194.0,
+        "absolute_rank_difference": 45.0
+      },
+      {
+        "component": "19/6",
+        "score_first": -0.01824645698070526,
+        "score_second": 0.0017887400463223457,
+        "rank_first": 123.0,
+        "rank_second": 78.0,
+        "absolute_rank_difference": 45.0
+      },
+      {
+        "component": "9/0",
+        "score_first": -0.044950298964977264,
+        "score_second": 0.00033402242115698755,
+        "rank_first": 152.0,
+        "rank_second": 108.0,
+        "absolute_rank_difference": 44.0
+      },
+      {
+        "component": "10/1",
+        "score_first": -0.02018030174076557,
+        "score_second": -0.0013714218512177467,
+        "rank_first": 125.0,
+        "rank_second": 167.0,
+        "absolute_rank_difference": 42.0
+      },
+      {
+        "component": "13/4",
+        "score_first": -0.02025182731449604,
+        "score_second": -0.001434032921679318,
+        "rank_first": 126.0,
+        "rank_second": 168.0,
+        "absolute_rank_difference": 42.0
+      },
+      {
+        "component": "19/7",
+        "score_first": -0.005789114627987146,
+        "score_second": 0.002501291921362281,
+        "rank_first": 110.0,
+        "rank_second": 68.0,
+        "absolute_rank_difference": 42.0
+      },
+      {
+        "component": "12/4",
+        "score_first": 0.033010128885507584,
+        "score_second": 0.001012775581330061,
+        "rank_first": 53.0,
+        "rank_second": 92.0,
+        "absolute_rank_difference": 39.0
+      },
+      {
+        "component": "0/0",
+        "score_first": -0.004486043006181717,
+        "score_second": -0.00034131176653318107,
+        "rank_first": 107.0,
+        "rank_second": 145.0,
+        "absolute_rank_difference": 38.0
+      },
+      {
+        "component": "0/5",
+        "score_first": -0.14398427307605743,
+        "score_second": -0.00034046065411530435,
+        "rank_first": 182.0,
+        "rank_second": 144.0,
+        "absolute_rank_difference": 38.0
+      },
+      {
+        "component": "6/4",
+        "score_first": 0.02070031128823757,
+        "score_second": 0.0003920210583601147,
+        "rank_first": 67.0,
+        "rank_second": 105.0,
+        "absolute_rank_difference": 38.0
+      },
+      {
+        "component": "11/0",
+        "score_first": 0.020408032462000847,
+        "score_second": 0.0003905032644979656,
+        "rank_first": 68.0,
+        "rank_second": 106.0,
+        "absolute_rank_difference": 38.0
+      },
+      {
+        "component": "3/2",
+        "score_first": -0.06170858442783356,
+        "score_second": -0.015404782257974148,
+        "rank_first": 162.0,
+        "rank_second": 199.0,
+        "absolute_rank_difference": 37.0
+      },
+      {
+        "component": "7/6",
+        "score_first": 0.003936826717108488,
+        "score_second": 4.560262823360972e-06,
+        "rank_first": 92.0,
+        "rank_second": 128.0,
+        "absolute_rank_difference": 36.0
+      },
+      {
+        "component": "10/2",
+        "score_first": 0.015242830850183964,
+        "score_second": 0.00036882099811919034,
+        "rank_first": 71.0,
+        "rank_second": 107.0,
+        "absolute_rank_difference": 36.0
+      },
+      {
+        "component": "12/6",
+        "score_first": -0.04849571734666824,
+        "score_second": -0.0069776736199855804,
+        "rank_first": 155.0,
+        "rank_second": 191.0,
+        "absolute_rank_difference": 36.0
+      },
+      {
+        "component": "5/3",
+        "score_first": 0.03196265548467636,
+        "score_second": 0.0011045952560380101,
+        "rank_first": 54.0,
+        "rank_second": 89.0,
+        "absolute_rank_difference": 35.0
+      },
+      {
+        "component": "9/2",
+        "score_first": -0.028800692409276962,
+        "score_second": 0.0007701423019170761,
+        "rank_first": 134.0,
+        "rank_second": 99.0,
+        "absolute_rank_difference": 35.0
+      },
+      {
+        "component": "15/0",
+        "score_first": -0.0015892375959083438,
+        "score_second": -0.00027797327493317425,
+        "rank_first": 104.0,
+        "rank_second": 139.0,
+        "absolute_rank_difference": 35.0
+      },
+      {
+        "component": "1/5",
+        "score_first": -0.03255808725953102,
+        "score_second": 0.0004179274255875498,
+        "rank_first": 138.0,
+        "rank_second": 104.0,
+        "absolute_rank_difference": 34.0
+      },
+      {
+        "component": "2/6",
+        "score_first": -0.05448324233293533,
+        "score_second": 6.495884008472785e-05,
+        "rank_first": 159.0,
+        "rank_second": 125.0,
+        "absolute_rank_difference": 34.0
+      },
+      {
+        "component": "7/7",
+        "score_first": 0.01352572999894619,
+        "score_second": 0.006848371587693691,
+        "rank_first": 76.0,
+        "rank_second": 42.0,
+        "absolute_rank_difference": 34.0
+      },
+      {
+        "component": "15/1",
+        "score_first": -0.0194617360830307,
+        "score_second": 0.0010489418637007475,
+        "rank_first": 124.0,
+        "rank_second": 90.0,
+        "absolute_rank_difference": 34.0
+      },
+      {
+        "component": "23/1",
+        "score_first": -0.04184765741229057,
+        "score_second": -0.004407426808029413,
+        "rank_first": 150.0,
+        "rank_second": 184.0,
+        "absolute_rank_difference": 34.0
+      },
+      {
+        "component": "1/3",
+        "score_first": 0.0114623187109828,
+        "score_second": 0.0002769300772342831,
+        "rank_first": 81.0,
+        "rank_second": 114.0,
+        "absolute_rank_difference": 33.0
+      },
+      {
+        "component": "0/3",
+        "score_first": -0.028170686215162277,
+        "score_second": -0.0012121304171159863,
+        "rank_first": 133.0,
+        "rank_second": 165.0,
+        "absolute_rank_difference": 32.0
+      },
+      {
+        "component": "3/6",
+        "score_first": -0.03730180114507675,
+        "score_second": 0.0003221271908842027,
+        "rank_first": 141.0,
+        "rank_second": 109.0,
+        "absolute_rank_difference": 32.0
+      },
+      {
+        "component": "0/7",
+        "score_first": 0.003278284100815654,
+        "score_second": 9.043781028594822e-05,
+        "rank_first": 94.0,
+        "rank_second": 124.0,
+        "absolute_rank_difference": 30.0
+      },
+      {
+        "component": "1/4",
+        "score_first": -0.021862680092453957,
+        "score_second": 0.0007804095512256026,
+        "rank_first": 127.0,
+        "rank_second": 97.0,
+        "absolute_rank_difference": 30.0
+      },
+      {
+        "component": "11/1",
+        "score_first": 0.011518556624650955,
+        "score_second": 0.00031985557870939374,
+        "rank_first": 80.0,
+        "rank_second": 110.0,
+        "absolute_rank_difference": 30.0
+      },
+      {
+        "component": "20/1",
+        "score_first": -0.027127541601657867,
+        "score_second": 0.0005266814259812236,
+        "rank_first": 131.0,
+        "rank_second": 101.0,
+        "absolute_rank_difference": 30.0
+      },
+      {
+        "component": "22/1",
+        "score_first": 4.011189937591553,
+        "score_second": 0.012381725013256073,
+        "rank_first": 2.0,
+        "rank_second": 31.0,
+        "absolute_rank_difference": 29.0
+      },
+      {
+        "component": "25/2",
+        "score_first": 0.9514212608337402,
+        "score_second": 0.011323342099785805,
+        "rank_first": 5.0,
+        "rank_second": 34.0,
+        "absolute_rank_difference": 29.0
+      },
+      {
+        "component": "6/2",
+        "score_first": -0.05767108500003815,
+        "score_second": -0.0001538880605949089,
+        "rank_first": 160.0,
+        "rank_second": 133.0,
+        "absolute_rank_difference": 27.0
+      },
+      {
+        "component": "6/7",
+        "score_first": 0.029877323657274246,
+        "score_second": 0.0012963846093043685,
+        "rank_first": 56.0,
+        "rank_second": 83.0,
+        "absolute_rank_difference": 27.0
+      },
+      {
+        "component": "4/5",
+        "score_first": 0.15070907771587372,
+        "score_second": 0.006458336021751165,
+        "rank_first": 19.0,
+        "rank_second": 45.0,
+        "absolute_rank_difference": 26.0
+      },
+      {
+        "component": "18/3",
+        "score_first": 0.08018390834331512,
+        "score_second": 0.004317613318562508,
+        "rank_first": 27.0,
+        "rank_second": 53.0,
+        "absolute_rank_difference": 26.0
+      },
+      {
+        "component": "1/0",
+        "score_first": -0.07429566979408264,
+        "score_second": -0.0003092513361480087,
+        "rank_first": 166.0,
+        "rank_second": 141.0,
+        "absolute_rank_difference": 25.0
+      },
+      {
+        "component": "8/4",
+        "score_first": 0.0065970285795629025,
+        "score_second": 0.002948552370071411,
+        "rank_first": 89.0,
+        "rank_second": 64.0,
+        "absolute_rank_difference": 25.0
+      },
+      {
+        "component": "16/0",
+        "score_first": 0.035183534026145935,
+        "score_second": 0.001972469035536051,
+        "rank_first": 52.0,
+        "rank_second": 76.0,
+        "absolute_rank_difference": 24.0
+      },
+      {
+        "component": "21/0",
+        "score_first": 0.01564367301762104,
+        "score_second": 0.005654661450535059,
+        "rank_first": 70.0,
+        "rank_second": 47.0,
+        "absolute_rank_difference": 23.0
+      },
+      {
+        "component": "25/3",
+        "score_first": -0.18437901139259338,
+        "score_second": -0.0011204106267541647,
+        "rank_first": 187.0,
+        "rank_second": 164.0,
+        "absolute_rank_difference": 23.0
+      },
+      {
+        "component": "15/7",
+        "score_first": -0.06330075860023499,
+        "score_second": -0.004674120340496302,
+        "rank_first": 163.0,
+        "rank_second": 185.0,
+        "absolute_rank_difference": 22.0
+      },
+      {
+        "component": "19/3",
+        "score_first": 0.03659714385867119,
+        "score_second": 0.0024155445862561464,
+        "rank_first": 50.0,
+        "rank_second": 72.0,
+        "absolute_rank_difference": 22.0
+      },
+      {
+        "component": "25/6",
+        "score_first": 0.2227531373500824,
+        "score_second": 0.009799587540328503,
+        "rank_first": 15.0,
+        "rank_second": 37.0,
+        "absolute_rank_difference": 22.0
+      },
+      {
+        "component": "9/1",
+        "score_first": 0.010639786720275879,
+        "score_second": 0.0004319448780734092,
+        "rank_first": 82.0,
+        "rank_second": 103.0,
+        "absolute_rank_difference": 21.0
+      },
+      {
+        "component": "14/1",
+        "score_first": -0.002903569024056196,
+        "score_second": 5.42733823749586e-06,
+        "rank_first": 106.0,
+        "rank_second": 127.0,
+        "absolute_rank_difference": 21.0
+      },
+      {
+        "component": "17/2",
+        "score_first": -0.12584398686885834,
+        "score_second": -0.0007826885557733476,
+        "rank_first": 179.0,
+        "rank_second": 159.0,
+        "absolute_rank_difference": 20.0
+      },
+      {
+        "component": "18/1",
+        "score_first": 0.003921707160770893,
+        "score_second": 0.0002860784297809005,
+        "rank_first": 93.0,
+        "rank_second": 113.0,
+        "absolute_rank_difference": 20.0
+      },
+      {
+        "component": "20/0",
+        "score_first": -0.03496837243437767,
+        "score_second": -0.0008992822258733213,
+        "rank_first": 140.0,
+        "rank_second": 160.0,
+        "absolute_rank_difference": 20.0
+      },
+      {
+        "component": "20/7",
+        "score_first": 2.690835475921631,
+        "score_second": 0.02328161895275116,
+        "rank_first": 3.0,
+        "rank_second": 23.0,
+        "absolute_rank_difference": 20.0
+      },
+      {
+        "component": "23/6",
+        "score_first": 0.059397514909505844,
+        "score_second": 0.004912184551358223,
+        "rank_first": 31.0,
+        "rank_second": 51.0,
+        "absolute_rank_difference": 20.0
+      },
+      {
+        "component": "3/7",
+        "score_first": -0.031226186081767082,
+        "score_second": -0.0006977380253374577,
+        "rank_first": 136.0,
+        "rank_second": 155.0,
+        "absolute_rank_difference": 19.0
+      },
+      {
+        "component": "14/0",
+        "score_first": 0.0014182472368702292,
+        "score_second": 0.00017297212616540492,
+        "rank_first": 100.0,
+        "rank_second": 119.0,
+        "absolute_rank_difference": 19.0
+      },
+      {
+        "component": "15/3",
+        "score_first": -0.040282126516103745,
+        "score_second": -1.8784687199513428e-05,
+        "rank_first": 148.0,
+        "rank_second": 129.0,
+        "absolute_rank_difference": 19.0
+      },
+      {
+        "component": "21/3",
+        "score_first": 0.0067504458129405975,
+        "score_second": 0.002494160318747163,
+        "rank_first": 88.0,
+        "rank_second": 69.0,
+        "absolute_rank_difference": 19.0
+      },
+      {
+        "component": "21/7",
+        "score_first": -0.05249699950218201,
+        "score_second": -0.0027857653331011534,
+        "rank_first": 158.0,
+        "rank_second": 176.0,
+        "absolute_rank_difference": 18.0
+      },
+      {
+        "component": "5/7",
+        "score_first": 0.019091617316007614,
+        "score_second": 0.0012160656042397022,
+        "rank_first": 69.0,
+        "rank_second": 86.0,
+        "absolute_rank_difference": 17.0
+      },
+      {
+        "component": "8/6",
+        "score_first": 0.0014210623921826482,
+        "score_second": 0.0002239546738564968,
+        "rank_first": 99.0,
+        "rank_second": 116.0,
+        "absolute_rank_difference": 17.0
+      },
+      {
+        "component": "9/6",
+        "score_first": 0.028974689543247223,
+        "score_second": 0.0018832482164725661,
+        "rank_first": 60.0,
+        "rank_second": 77.0,
+        "absolute_rank_difference": 17.0
+      },
+      {
+        "component": "7/5",
+        "score_first": 0.05102020874619484,
+        "score_second": 0.003980736713856459,
+        "rank_first": 40.0,
+        "rank_second": 56.0,
+        "absolute_rank_difference": 16.0
+      },
+      {
+        "component": "1/2",
+        "score_first": -0.015911879017949104,
+        "score_second": -0.0001946526754181832,
+        "rank_first": 121.0,
+        "rank_second": 136.0,
+        "absolute_rank_difference": 15.0
+      },
+      {
+        "component": "4/3",
+        "score_first": -0.051696859300136566,
+        "score_second": -0.002082508523017168,
+        "rank_first": 157.0,
+        "rank_second": 172.0,
+        "absolute_rank_difference": 15.0
+      },
+      {
+        "component": "7/0",
+        "score_first": 0.014064605347812176,
+        "score_second": 0.001110737444832921,
+        "rank_first": 73.0,
+        "rank_second": 88.0,
+        "absolute_rank_difference": 15.0
+      },
+      {
+        "component": "20/5",
+        "score_first": -0.10286758095026016,
+        "score_second": -0.005062086973339319,
+        "rank_first": 172.0,
+        "rank_second": 187.0,
+        "absolute_rank_difference": 15.0
+      },
+      {
+        "component": "6/3",
+        "score_first": -0.013426132500171661,
+        "score_second": -9.411961946170777e-05,
+        "rank_first": 118.0,
+        "rank_second": 132.0,
+        "absolute_rank_difference": 14.0
+      },
+      {
+        "component": "8/7",
+        "score_first": 0.02897854521870613,
+        "score_second": 0.0023251683451235294,
+        "rank_first": 59.0,
+        "rank_second": 73.0,
+        "absolute_rank_difference": 14.0
+      },
+      {
+        "component": "10/3",
+        "score_first": -0.022083435207605362,
+        "score_second": -0.000317649741191417,
+        "rank_first": 128.0,
+        "rank_second": 142.0,
+        "absolute_rank_difference": 14.0
+      },
+      {
+        "component": "12/0",
+        "score_first": -0.032518815249204636,
+        "score_second": 0.00011738835019059479,
+        "rank_first": 137.0,
+        "rank_second": 123.0,
+        "absolute_rank_difference": 14.0
+      },
+      {
+        "component": "4/1",
+        "score_first": -0.03931206464767456,
+        "score_second": -9.160981426248327e-05,
+        "rank_first": 144.0,
+        "rank_second": 131.0,
+        "absolute_rank_difference": 13.0
+      },
+      {
+        "component": "23/4",
+        "score_first": -0.2242106795310974,
+        "score_second": -0.056603752076625824,
+        "rank_first": 192.0,
+        "rank_second": 205.0,
+        "absolute_rank_difference": 13.0
+      },
+      {
+        "component": "23/7",
+        "score_first": 1.640110969543457,
+        "score_second": 0.03159227967262268,
+        "rank_first": 4.0,
+        "rank_second": 17.0,
+        "absolute_rank_difference": 13.0
+      },
+      {
+        "component": "0/4",
+        "score_first": 0.040776222944259644,
+        "score_second": 0.003935030195862055,
+        "rank_first": 45.0,
+        "rank_second": 57.0,
+        "absolute_rank_difference": 12.0
+      },
+      {
+        "component": "12/2",
+        "score_first": -0.029104411602020264,
+        "score_second": -0.00036123243626207113,
+        "rank_first": 135.0,
+        "rank_second": 147.0,
+        "absolute_rank_difference": 12.0
+      },
+      {
+        "component": "5/4",
+        "score_first": -0.1944085657596588,
+        "score_second": -0.0028292539063841105,
+        "rank_first": 188.0,
+        "rank_second": 177.0,
+        "absolute_rank_difference": 11.0
+      },
+      {
+        "component": "23/0",
+        "score_first": 0.029243633151054382,
+        "score_second": 0.005956903100013733,
+        "rank_first": 57.0,
+        "rank_second": 46.0,
+        "absolute_rank_difference": 11.0
+      },
+      {
+        "component": "24/6",
+        "score_first": 0.010361267253756523,
+        "score_second": 0.0008001306559890509,
+        "rank_first": 84.0,
+        "rank_second": 95.0,
+        "absolute_rank_difference": 11.0
+      },
+      {
+        "component": "4/4",
+        "score_first": 0.0010566869750618935,
+        "score_second": 0.0003066612407565117,
+        "rank_first": 101.0,
+        "rank_second": 111.0,
+        "absolute_rank_difference": 10.0
+      },
+      {
+        "component": "5/2",
+        "score_first": -0.05044073238968849,
+        "score_second": -0.0012377449311316013,
+        "rank_first": 156.0,
+        "rank_second": 166.0,
+        "absolute_rank_difference": 10.0
+      },
+      {
+        "component": "21/2",
+        "score_first": 0.01341473963111639,
+        "score_second": 0.0011309465626254678,
+        "rank_first": 77.0,
+        "rank_second": 87.0,
+        "absolute_rank_difference": 10.0
+      },
+      {
+        "component": "6/0",
+        "score_first": -0.10608863830566406,
+        "score_second": -0.0042968736961483955,
+        "rank_first": 174.0,
+        "rank_second": 183.0,
+        "absolute_rank_difference": 9.0
+      },
+      {
+        "component": "25/7",
+        "score_first": 0.19239087402820587,
+        "score_second": 0.01670929044485092,
+        "rank_first": 17.0,
+        "rank_second": 26.0,
+        "absolute_rank_difference": 9.0
+      },
+      {
+        "component": "8/2",
+        "score_first": 0.008955867029726505,
+        "score_second": 0.000890720693860203,
+        "rank_first": 85.0,
+        "rank_second": 93.0,
+        "absolute_rank_difference": 8.0
+      },
+      {
+        "component": "10/6",
+        "score_first": 0.010629577562212944,
+        "score_second": 0.0010263751028105617,
+        "rank_first": 83.0,
+        "rank_second": 91.0,
+        "absolute_rank_difference": 8.0
+      },
+      {
+        "component": "5/0",
+        "score_first": 0.04250961169600487,
+        "score_second": 0.005238688085228205,
+        "rank_first": 41.0,
+        "rank_second": 48.0,
+        "absolute_rank_difference": 7.0
+      },
+      {
+        "component": "7/4",
+        "score_first": -0.1350356936454773,
+        "score_second": -0.00520184263586998,
+        "rank_first": 181.0,
+        "rank_second": 188.0,
+        "absolute_rank_difference": 7.0
+      },
+      {
+        "component": "12/5",
+        "score_first": -0.0028018546290695667,
+        "score_second": 0.0007740966975688934,
+        "rank_first": 105.0,
+        "rank_second": 98.0,
+        "absolute_rank_difference": 7.0
+      },
+      {
+        "component": "20/4",
+        "score_first": 0.013711268082261086,
+        "score_second": 0.0014864387921988964,
+        "rank_first": 75.0,
+        "rank_second": 82.0,
+        "absolute_rank_difference": 7.0
+      },
+      {
+        "component": "22/3",
+        "score_first": 0.6510848999023438,
+        "score_second": 0.04392145574092865,
+        "rank_first": 8.0,
+        "rank_second": 14.0,
+        "absolute_rank_difference": 6.0
+      },
+      {
+        "component": "2/2",
+        "score_first": 0.011606273241341114,
+        "score_second": 0.002160834614187479,
+        "rank_first": 79.0,
+        "rank_second": 74.0,
+        "absolute_rank_difference": 5.0
+      },
+      {
+        "component": "24/4",
+        "score_first": -0.32006409764289856,
+        "score_second": -0.018883204087615013,
+        "rank_first": 196.0,
+        "rank_second": 201.0,
+        "absolute_rank_difference": 5.0
+      },
+      {
+        "component": "5/5",
+        "score_first": -0.024090908467769623,
+        "score_second": 5.1993763918289915e-05,
+        "rank_first": 130.0,
+        "rank_second": 126.0,
+        "absolute_rank_difference": 4.0
+      },
+      {
+        "component": "16/1",
+        "score_first": -0.037828464061021805,
+        "score_second": -0.00034928752575069666,
+        "rank_first": 142.0,
+        "rank_second": 146.0,
+        "absolute_rank_difference": 4.0
+      },
+      {
+        "component": "16/6",
+        "score_first": 0.06586964428424835,
+        "score_second": 0.011675739660859108,
+        "rank_first": 29.0,
+        "rank_second": 32.0,
+        "absolute_rank_difference": 3.0
+      },
+      {
+        "component": "24/2",
+        "score_first": -0.33364373445510864,
+        "score_second": -0.01713215932250023,
+        "rank_first": 197.0,
+        "rank_second": 200.0,
+        "absolute_rank_difference": 3.0
+      },
+      {
+        "component": "19/0",
+        "score_first": 0.23689357936382294,
+        "score_second": 0.052734557539224625,
+        "rank_first": 14.0,
+        "rank_second": 12.0,
+        "absolute_rank_difference": 2.0
+      },
+      {
+        "component": "5/1",
+        "score_first": -0.04460086300969124,
+        "score_second": -0.0004230601480230689,
+        "rank_first": 151.0,
+        "rank_second": 150.0,
+        "absolute_rank_difference": 1.0
+      },
+      {
+        "component": "24/3",
+        "score_first": 0.41352730989456177,
+        "score_second": 0.06281988322734833,
+        "rank_first": 10.0,
+        "rank_second": 11.0,
+        "absolute_rank_difference": 1.0
+      }
+    ]
+  }
+}

@@ -367,7 +367,7 @@ uv run python scripts/run_eval.py --config configs/ioi_gemma2b.yaml       # 读�
 
 | 成员 | 职责 | 对应模块 |
 |---|---|---|
-| A | 实现归因图 | `methods/attribution_graph.py` |
+| A | 运行归因图 | `scripts/run_full.py` + `scripts/graph_io.py`（`methods/attribution_graph.py` 目前仍是接口占位） |
 | B | 实现激活修补 | `methods/activation_patching.py` |
 | C | 实现内部 IG | `methods/integrated_gradients.py` |
 | D | 构建 evaluator | `alignment/` + `eval/` + `pipeline.py` |
@@ -382,6 +382,26 @@ uv run python scripts/run_eval.py --config configs/ioi_gemma2b.yaml       # 读�
 2. 因果有效性对比图：三方法 top-k 回路消融后的 accuracy drop。
 3. （可选）黄金回路召回报告：precision / recall。
 4. 一份分析报告：回答 RQ1–RQ3，回应 identifiability 问题，并给出「该信哪个方法」的实践建议。
+
+---
+
+## YAML 驱动的一致性评估
+
+每种方法的分数文件单独配置在 `configs/methods/`，总配置 `configs/compare_discovery.yaml` 选择 task、top-k 和输出目录。路径均相对于仓库根目录。
+
+```bash
+uv run identifiability evaluate --config configs/compare_discovery.yaml
+```
+
+此命令消费已经生成的 `scores.json`，不会重新运行需要模型权重或 GPU 的方法。输出包括每个 k 的 Jaccard 矩阵、Spearman/Kendall 矩阵、pairwise disagreement、top-k consensus、边界并列摘要和 `run_manifest.json`。当前 discovery 配置引用本机 `results/consistency_ioi_discovery/` 中的归档输入；该目录被 Git 忽略。
+
+单独运行一种方法使用 `configs/runs/` 下的配置，例如：
+
+```bash
+uv run identifiability run-method --config configs/runs/integrated_gradients_discovery.yaml
+```
+
+单方法 runner 当前支持激活修补和 IG。每次运行会在 `results/method_runs/` 下创建独立目录，目录名与分数文件名包含方法、run name 和 UTC 分钟时间戳；同一分钟重复运行时会追加序号，不覆盖已有结果。归因图的单方法 runner 暂未接入。
 
 ---
 
@@ -404,12 +424,12 @@ uv run python scripts/run_eval.py --config configs/ioi_gemma2b.yaml       # 读�
 ---
 ## 小组协作规范（跨语言扩展前必读）
 
-本节约定后续跨语言实验的任务、文件交接与审查方式。现有英文 IOI 主实验保持可复现；跨语言实验作为独立批次，不覆盖原有 `task_discovery.json`、`scores_activation_patching_aligned.json` 或其分析图。字段定义以 [CONTRACT.md](CONTRACT.md) 和 `src/identifiability/contract.py` 为准；本节只规定如何使用这些字段。
+本节约定后续跨语言实验的任务、文件交接与审查方式。现有英文 IOI 基线的本地副本归档在 `results/consistency_ioi_discovery/`（该目录由 `.gitignore` 忽略，不随仓库提交）；跨语言实验作为独立批次，不覆盖这些本地输入与分析结果。字段定义以 [CONTRACT.md](CONTRACT.md) 和 `src/identifiability/contract.py` 为准；本节只规定如何使用这些字段。
 
 ### 1. 任务边界与共同基线
 
 - 主问题：在同一个 `google/gemma-2-2b` 模型上，中英文**语义配对的 IOI** 是否依赖相同的 MLP 层与语义位置。fact recall 是另一任务；若开展，单独建立任务文件、结果与报告，不与 IOI 分数混算。
-- 当前 Method B 基线使用 [answer-aligned 复现说明](analysis/activation_patching_aligned/RUN.md)及 `scores_activation_patching_aligned.json`。旧文件 `scores_activation_patching.json` 采用绝对 token 位置，不进入最终比较。
+- 当前 Method B 基线使用 [answer-aligned 复现说明](docs/activation_patching.md)及本地归档中的 `02_ready/scores_activation_patching_aligned.json`。旧的绝对位置结果只保留在归档中，不进入最终比较。
 - 固定模型权重、tokenizer、hook (`blocks.{layer}.hook_mlp_out`)、dtype、评分目标和随机种子；任何一项改变都标为新实验，不沿用旧结果名称。
 - 先冻结中英文提示与 discovery / held-out 划分，再看回路分数。调试样本与最终报告样本的 ID 必须分开；不得根据最终一致性结果挑选提示或 top-k。
 

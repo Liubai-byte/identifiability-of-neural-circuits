@@ -1,0 +1,855 @@
+{
+  "schema_version": "1.0",
+  "task": "ioi",
+  "model_name": "google/gemma-2-2b",
+  "transcoders": "mntss/clt-gemma-2-2b-426k",
+  "metric": "logit_diff",
+  "component_scope": {
+    "unit": "mlp_layer_token",
+    "layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "token_positions": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  "prompts": [
+    {
+      "id": "zh_enname_0000",
+      "clean": "当Kate和Paul去了公园，Paul把一本书给了",
+      "corrupted": "当John和Emma去了公园，Emma把一本书给了",
+      "answer_token": " Kate",
+      "incorrect_answer_token": " Paul",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0001",
+      "clean": "当Jack和Mike去了公园，Mike把一本书给了",
+      "corrupted": "当Kate和Anna去了公园，Anna把一本书给了",
+      "answer_token": " Jack",
+      "incorrect_answer_token": " Mike",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0002",
+      "clean": "当Alice和Tom去了公园，Tom把一本书给了",
+      "corrupted": "当Lucy和Anna去了公园，Anna把一本书给了",
+      "answer_token": " Alice",
+      "incorrect_answer_token": " Tom",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0003",
+      "clean": "当Sarah和Lucy去了公园，Lucy把一本书给了",
+      "corrupted": "当Ben和Alice去了公园，Alice把一本书给了",
+      "answer_token": " Sarah",
+      "incorrect_answer_token": " Lucy",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0004",
+      "clean": "当Lucy和Anna去了公园，Anna把一本书给了",
+      "corrupted": "当Sam和Ben去了公园，Ben把一本书给了",
+      "answer_token": " Lucy",
+      "incorrect_answer_token": " Anna",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0005",
+      "clean": "当John和Ben去了公园，Ben把一本书给了",
+      "corrupted": "当Mary和Tom去了公园，Tom把一本书给了",
+      "answer_token": " John",
+      "incorrect_answer_token": " Ben",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0006",
+      "clean": "当Sam和Mike去了公园，Mike把一本书给了",
+      "corrupted": "当Lucy和David去了公园，David把一本书给了",
+      "answer_token": " Sam",
+      "incorrect_answer_token": " Mike",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0007",
+      "clean": "当Anna和Grace去了公园，Grace把一本书给了",
+      "corrupted": "当Emma和Sam去了公园，Sam把一本书给了",
+      "answer_token": " Anna",
+      "incorrect_answer_token": " Grace",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0008",
+      "clean": "当Sarah和Sam去了公园，Sam把一本书给了",
+      "corrupted": "当Mark和Ben去了公园，Ben把一本书给了",
+      "answer_token": " Sarah",
+      "incorrect_answer_token": " Sam",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0009",
+      "clean": "当Jack和Ben去了公园，Ben把一本书给了",
+      "corrupted": "当Lucy和Tom去了公园，Tom把一本书给了",
+      "answer_token": " Jack",
+      "incorrect_answer_token": " Ben",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0010",
+      "clean": "当Sam和Ben去了公园，Ben把一本书给了",
+      "corrupted": "当Jack和Jane去了公园，Jane把一本书给了",
+      "answer_token": " Sam",
+      "incorrect_answer_token": " Ben",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0011",
+      "clean": "当Lucy和Grace去了公园，Grace把一本书给了",
+      "corrupted": "当David和Jack去了公园，Jack把一本书给了",
+      "answer_token": " Lucy",
+      "incorrect_answer_token": " Grace",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0012",
+      "clean": "当Bob和John去了公园，John把一本书给了",
+      "corrupted": "当Lucy和Ben去了公园，Ben把一本书给了",
+      "answer_token": " Bob",
+      "incorrect_answer_token": " John",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0013",
+      "clean": "当Alice和Sam去了公园，Sam把一本书给了",
+      "corrupted": "当John和Sarah去了公园，Sarah把一本书给了",
+      "answer_token": " Alice",
+      "incorrect_answer_token": " Sam",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0014",
+      "clean": "当Lily和David去了公园，David把一本书给了",
+      "corrupted": "当Anna和Jane去了公园，Jane把一本书给了",
+      "answer_token": " Lily",
+      "incorrect_answer_token": " David",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0015",
+      "clean": "当Mike和Mark去了公园，Mark把一本书给了",
+      "corrupted": "当Sarah和Lucy去了公园，Lucy把一本书给了",
+      "answer_token": " Mike",
+      "incorrect_answer_token": " Mark",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0016",
+      "clean": "当Grace和Lucy去了公园，Lucy把一本书给了",
+      "corrupted": "当Anna和David去了公园，David把一本书给了",
+      "answer_token": " Grace",
+      "incorrect_answer_token": " Lucy",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0017",
+      "clean": "当Tom和David去了公园，David把一本书给了",
+      "corrupted": "当Paul和Anna去了公园，Anna把一本书给了",
+      "answer_token": " Tom",
+      "incorrect_answer_token": " David",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0018",
+      "clean": "当John和Tom去了公园，Tom把一本书给了",
+      "corrupted": "当Anna和Jack去了公园，Jack把一本书给了",
+      "answer_token": " John",
+      "incorrect_answer_token": " Tom",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0019",
+      "clean": "当Mary和Tom去了公园，Tom把一本书给了",
+      "corrupted": "当Emma和Bob去了公园，Bob把一本书给了",
+      "answer_token": " Mary",
+      "incorrect_answer_token": " Tom",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0020",
+      "clean": "当Mark和Tom去了公园，Tom把一本书给了",
+      "corrupted": "当John和Mary去了公园，Mary把一本书给了",
+      "answer_token": " Mark",
+      "incorrect_answer_token": " Tom",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0021",
+      "clean": "当Tom和Mike去了公园，Mike把一本书给了",
+      "corrupted": "当David和John去了公园，John把一本书给了",
+      "answer_token": " Tom",
+      "incorrect_answer_token": " Mike",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0022",
+      "clean": "当Sam和Tom去了公园，Tom把一本书给了",
+      "corrupted": "当Jack和Sarah去了公园，Sarah把一本书给了",
+      "answer_token": " Sam",
+      "incorrect_answer_token": " Tom",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0023",
+      "clean": "当Jack和Mark去了公园，Mark把一本书给了",
+      "corrupted": "当Mike和Bob去了公园，Bob把一本书给了",
+      "answer_token": " Jack",
+      "incorrect_answer_token": " Mark",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0024",
+      "clean": "当John和Tom去了公园，Tom把一本书给了",
+      "corrupted": "当Jane和Emma去了公园，Emma把一本书给了",
+      "answer_token": " John",
+      "incorrect_answer_token": " Tom",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0025",
+      "clean": "当Mike和Grace去了公园，Grace把一本书给了",
+      "corrupted": "当Bob和Anna去了公园，Anna把一本书给了",
+      "answer_token": " Mike",
+      "incorrect_answer_token": " Grace",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0026",
+      "clean": "当Bob和Lucy去了公园，Lucy把一本书给了",
+      "corrupted": "当Grace和Jack去了公园，Jack把一本书给了",
+      "answer_token": " Bob",
+      "incorrect_answer_token": " Lucy",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0027",
+      "clean": "当Bob和Mary去了公园，Mary把一本书给了",
+      "corrupted": "当Ben和Mike去了公园，Mike把一本书给了",
+      "answer_token": " Bob",
+      "incorrect_answer_token": " Mary",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0028",
+      "clean": "当Kate和Emma去了公园，Emma把一本书给了",
+      "corrupted": "当Alice和Mary去了公园，Mary把一本书给了",
+      "answer_token": " Kate",
+      "incorrect_answer_token": " Emma",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0029",
+      "clean": "当Lucy和John去了公园，John把一本书给了",
+      "corrupted": "当Sam和Jack去了公园，Jack把一本书给了",
+      "answer_token": " Lucy",
+      "incorrect_answer_token": " John",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0030",
+      "clean": "当Mike和Mark去了公园，Mark把一本书给了",
+      "corrupted": "当Jack和Kate去了公园，Kate把一本书给了",
+      "answer_token": " Mike",
+      "incorrect_answer_token": " Mark",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0031",
+      "clean": "当Kate和Paul去了公园，Paul把一本书给了",
+      "corrupted": "当Sarah和Mary去了公园，Mary把一本书给了",
+      "answer_token": " Kate",
+      "incorrect_answer_token": " Paul",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0032",
+      "clean": "当Bob和David去了公园，David把一本书给了",
+      "corrupted": "当Jack和Lily去了公园，Lily把一本书给了",
+      "answer_token": " Bob",
+      "incorrect_answer_token": " David",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0033",
+      "clean": "当John和Kate去了公园，Kate把一本书给了",
+      "corrupted": "当Mike和Sarah去了公园，Sarah把一本书给了",
+      "answer_token": " John",
+      "incorrect_answer_token": " Kate",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0034",
+      "clean": "当Sarah和Emma去了公园，Emma把一本书给了",
+      "corrupted": "当Anna和Lily去了公园，Lily把一本书给了",
+      "answer_token": " Sarah",
+      "incorrect_answer_token": " Emma",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0035",
+      "clean": "当John和Mike去了公园，Mike把一本书给了",
+      "corrupted": "当Mark和Lucy去了公园，Lucy把一本书给了",
+      "answer_token": " John",
+      "incorrect_answer_token": " Mike",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0036",
+      "clean": "当Paul和Anna去了公园，Anna把一本书给了",
+      "corrupted": "当Sam和Sarah去了公园，Sarah把一本书给了",
+      "answer_token": " Paul",
+      "incorrect_answer_token": " Anna",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0037",
+      "clean": "当Kate和Paul去了公园，Paul把一本书给了",
+      "corrupted": "当Lucy和Mary去了公园，Mary把一本书给了",
+      "answer_token": " Kate",
+      "incorrect_answer_token": " Paul",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0038",
+      "clean": "当Mary和Lily去了公园，Lily把一本书给了",
+      "corrupted": "当Alice和David去了公园，David把一本书给了",
+      "answer_token": " Mary",
+      "incorrect_answer_token": " Lily",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0039",
+      "clean": "当Jack和Emma去了公园，Emma把一本书给了",
+      "corrupted": "当Bob和Tom去了公园，Tom把一本书给了",
+      "answer_token": " Jack",
+      "incorrect_answer_token": " Emma",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0040",
+      "clean": "当Sarah和Mary去了公园，Mary把一本书给了",
+      "corrupted": "当Lucy和Lily去了公园，Lily把一本书给了",
+      "answer_token": " Sarah",
+      "incorrect_answer_token": " Mary",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0041",
+      "clean": "当Alice和Lily去了公园，Lily把一本书给了",
+      "corrupted": "当Kate和Tom去了公园，Tom把一本书给了",
+      "answer_token": " Alice",
+      "incorrect_answer_token": " Lily",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0042",
+      "clean": "当Mary和John去了公园，John把一本书给了",
+      "corrupted": "当Tom和Emma去了公园，Emma把一本书给了",
+      "answer_token": " Mary",
+      "incorrect_answer_token": " John",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0043",
+      "clean": "当Mark和Grace去了公园，Grace把一本书给了",
+      "corrupted": "当John和Lily去了公园，Lily把一本书给了",
+      "answer_token": " Mark",
+      "incorrect_answer_token": " Grace",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0044",
+      "clean": "当Mark和Ben去了公园，Ben把一本书给了",
+      "corrupted": "当Bob和Anna去了公园，Anna把一本书给了",
+      "answer_token": " Mark",
+      "incorrect_answer_token": " Ben",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0045",
+      "clean": "当Mary和Alice去了公园，Alice把一本书给了",
+      "corrupted": "当Anna和Lucy去了公园，Lucy把一本书给了",
+      "answer_token": " Mary",
+      "incorrect_answer_token": " Alice",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0046",
+      "clean": "当Mark和Sarah去了公园，Sarah把一本书给了",
+      "corrupted": "当Kate和John去了公园，John把一本书给了",
+      "answer_token": " Mark",
+      "incorrect_answer_token": " Sarah",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0047",
+      "clean": "当Bob和Alice去了公园，Alice把一本书给了",
+      "corrupted": "当Mark和Paul去了公园，Paul把一本书给了",
+      "answer_token": " Bob",
+      "incorrect_answer_token": " Alice",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0048",
+      "clean": "当Jack和Tom去了公园，Tom把一本书给了",
+      "corrupted": "当Ben和Emma去了公园，Emma把一本书给了",
+      "answer_token": " Jack",
+      "incorrect_answer_token": " Tom",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0049",
+      "clean": "当Bob和Lily去了公园，Lily把一本书给了",
+      "corrupted": "当Sarah和Lucy去了公园，Lucy把一本书给了",
+      "answer_token": " Bob",
+      "incorrect_answer_token": " Lily",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0050",
+      "clean": "当Jack和Paul去了公园，Paul把一本书给了",
+      "corrupted": "当Tom和Sam去了公园，Sam把一本书给了",
+      "answer_token": " Jack",
+      "incorrect_answer_token": " Paul",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0051",
+      "clean": "当Lucy和Sam去了公园，Sam把一本书给了",
+      "corrupted": "当Tom和Lily去了公园，Lily把一本书给了",
+      "answer_token": " Lucy",
+      "incorrect_answer_token": " Sam",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0052",
+      "clean": "当Paul和John去了公园，John把一本书给了",
+      "corrupted": "当Lucy和Mark去了公园，Mark把一本书给了",
+      "answer_token": " Paul",
+      "incorrect_answer_token": " John",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0053",
+      "clean": "当Grace和Kate去了公园，Kate把一本书给了",
+      "corrupted": "当Sarah和Sam去了公园，Sam把一本书给了",
+      "answer_token": " Grace",
+      "incorrect_answer_token": " Kate",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0054",
+      "clean": "当David和John去了公园，John把一本书给了",
+      "corrupted": "当Jane和Mary去了公园，Mary把一本书给了",
+      "answer_token": " David",
+      "incorrect_answer_token": " John",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0055",
+      "clean": "当Ben和Lily去了公园，Lily把一本书给了",
+      "corrupted": "当Jack和Jane去了公园，Jane把一本书给了",
+      "answer_token": " Ben",
+      "incorrect_answer_token": " Lily",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0056",
+      "clean": "当Paul和Sarah去了公园，Sarah把一本书给了",
+      "corrupted": "当Kate和Emma去了公园，Emma把一本书给了",
+      "answer_token": " Paul",
+      "incorrect_answer_token": " Sarah",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0057",
+      "clean": "当Paul和Anna去了公园，Anna把一本书给了",
+      "corrupted": "当Kate和Tom去了公园，Tom把一本书给了",
+      "answer_token": " Paul",
+      "incorrect_answer_token": " Anna",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0058",
+      "clean": "当Lily和Jane去了公园，Jane把一本书给了",
+      "corrupted": "当Anna和Tom去了公园，Tom把一本书给了",
+      "answer_token": " Lily",
+      "incorrect_answer_token": " Jane",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0059",
+      "clean": "当Emma和Anna去了公园，Anna把一本书给了",
+      "corrupted": "当John和David去了公园，David把一本书给了",
+      "answer_token": " Emma",
+      "incorrect_answer_token": " Anna",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0060",
+      "clean": "当Anna和Jane去了公园，Jane把一本书给了",
+      "corrupted": "当Paul和Kate去了公园，Kate把一本书给了",
+      "answer_token": " Anna",
+      "incorrect_answer_token": " Jane",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0061",
+      "clean": "当Sam和Mike去了公园，Mike把一本书给了",
+      "corrupted": "当Alice和Kate去了公园，Kate把一本书给了",
+      "answer_token": " Sam",
+      "incorrect_answer_token": " Mike",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0062",
+      "clean": "当Lucy和Mike去了公园，Mike把一本书给了",
+      "corrupted": "当Ben和Anna去了公园，Anna把一本书给了",
+      "answer_token": " Lucy",
+      "incorrect_answer_token": " Mike",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0063",
+      "clean": "当Lucy和Sam去了公园，Sam把一本书给了",
+      "corrupted": "当Mark和John去了公园，John把一本书给了",
+      "answer_token": " Lucy",
+      "incorrect_answer_token": " Sam",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0064",
+      "clean": "当Sam和Alice去了公园，Alice把一本书给了",
+      "corrupted": "当Paul和Lucy去了公园，Lucy把一本书给了",
+      "answer_token": " Sam",
+      "incorrect_answer_token": " Alice",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0065",
+      "clean": "当Sarah和Lily去了公园，Lily把一本书给了",
+      "corrupted": "当John和Tom去了公园，Tom把一本书给了",
+      "answer_token": " Sarah",
+      "incorrect_answer_token": " Lily",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0066",
+      "clean": "当John和Jack去了公园，Jack把一本书给了",
+      "corrupted": "当Mary和Lily去了公园，Lily把一本书给了",
+      "answer_token": " John",
+      "incorrect_answer_token": " Jack",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0067",
+      "clean": "当Alice和Jane去了公园，Jane把一本书给了",
+      "corrupted": "当Kate和Grace去了公园，Grace把一本书给了",
+      "answer_token": " Alice",
+      "incorrect_answer_token": " Jane",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0068",
+      "clean": "当Grace和Sarah去了公园，Sarah把一本书给了",
+      "corrupted": "当Ben和Tom去了公园，Tom把一本书给了",
+      "answer_token": " Grace",
+      "incorrect_answer_token": " Sarah",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0069",
+      "clean": "当Jack和Ben去了公园，Ben把一本书给了",
+      "corrupted": "当Jane和Lily去了公园，Lily把一本书给了",
+      "answer_token": " Jack",
+      "incorrect_answer_token": " Ben",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0070",
+      "clean": "当Mary和Sam去了公园，Sam把一本书给了",
+      "corrupted": "当Anna和Lucy去了公园，Lucy把一本书给了",
+      "answer_token": " Mary",
+      "incorrect_answer_token": " Sam",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0071",
+      "clean": "当Sarah和Mike去了公园，Mike把一本书给了",
+      "corrupted": "当Jack和Lucy去了公园，Lucy把一本书给了",
+      "answer_token": " Sarah",
+      "incorrect_answer_token": " Mike",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0072",
+      "clean": "当Kate和John去了公园，John把一本书给了",
+      "corrupted": "当Anna和Bob去了公园，Bob把一本书给了",
+      "answer_token": " Kate",
+      "incorrect_answer_token": " John",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0073",
+      "clean": "当Lucy和John去了公园，John把一本书给了",
+      "corrupted": "当Sarah和Ben去了公园，Ben把一本书给了",
+      "answer_token": " Lucy",
+      "incorrect_answer_token": " John",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0074",
+      "clean": "当Mike和Sarah去了公园，Sarah把一本书给了",
+      "corrupted": "当Bob和Kate去了公园，Kate把一本书给了",
+      "answer_token": " Mike",
+      "incorrect_answer_token": " Sarah",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0075",
+      "clean": "当Sam和Jane去了公园，Jane把一本书给了",
+      "corrupted": "当Kate和Mike去了公园，Mike把一本书给了",
+      "answer_token": " Sam",
+      "incorrect_answer_token": " Jane",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0076",
+      "clean": "当Mike和Alice去了公园，Alice把一本书给了",
+      "corrupted": "当Mary和John去了公园，John把一本书给了",
+      "answer_token": " Mike",
+      "incorrect_answer_token": " Alice",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0077",
+      "clean": "当Tom和Ben去了公园，Ben把一本书给了",
+      "corrupted": "当Kate和David去了公园，David把一本书给了",
+      "answer_token": " Tom",
+      "incorrect_answer_token": " Ben",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0078",
+      "clean": "当Tom和John去了公园，John把一本书给了",
+      "corrupted": "当Lily和Kate去了公园，Kate把一本书给了",
+      "answer_token": " Tom",
+      "incorrect_answer_token": " John",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0079",
+      "clean": "当Alice和Kate去了公园，Kate把一本书给了",
+      "corrupted": "当Lucy和Tom去了公园，Tom把一本书给了",
+      "answer_token": " Alice",
+      "incorrect_answer_token": " Kate",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0080",
+      "clean": "当Kate和Jane去了公园，Jane把一本书给了",
+      "corrupted": "当Mark和Anna去了公园，Anna把一本书给了",
+      "answer_token": " Kate",
+      "incorrect_answer_token": " Jane",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0081",
+      "clean": "当Sarah和John去了公园，John把一本书给了",
+      "corrupted": "当Tom和Ben去了公园，Ben把一本书给了",
+      "answer_token": " Sarah",
+      "incorrect_answer_token": " John",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0082",
+      "clean": "当Lily和Grace去了公园，Grace把一本书给了",
+      "corrupted": "当Anna和David去了公园，David把一本书给了",
+      "answer_token": " Lily",
+      "incorrect_answer_token": " Grace",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0083",
+      "clean": "当Lily和Jack去了公园，Jack把一本书给了",
+      "corrupted": "当Tom和Alice去了公园，Alice把一本书给了",
+      "answer_token": " Lily",
+      "incorrect_answer_token": " Jack",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0084",
+      "clean": "当Sarah和Tom去了公园，Tom把一本书给了",
+      "corrupted": "当Mike和Alice去了公园，Alice把一本书给了",
+      "answer_token": " Sarah",
+      "incorrect_answer_token": " Tom",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0085",
+      "clean": "当Alice和Mary去了公园，Mary把一本书给了",
+      "corrupted": "当Lily和Mike去了公园，Mike把一本书给了",
+      "answer_token": " Alice",
+      "incorrect_answer_token": " Mary",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0086",
+      "clean": "当Mike和Lucy去了公园，Lucy把一本书给了",
+      "corrupted": "当Emma和Sarah去了公园，Sarah把一本书给了",
+      "answer_token": " Mike",
+      "incorrect_answer_token": " Lucy",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0087",
+      "clean": "当Tom和Mark去了公园，Mark把一本书给了",
+      "corrupted": "当Mary和Paul去了公园，Paul把一本书给了",
+      "answer_token": " Tom",
+      "incorrect_answer_token": " Mark",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0088",
+      "clean": "当Mary和David去了公园，David把一本书给了",
+      "corrupted": "当Paul和Tom去了公园，Tom把一本书给了",
+      "answer_token": " Mary",
+      "incorrect_answer_token": " David",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0089",
+      "clean": "当Mary和Anna去了公园，Anna把一本书给了",
+      "corrupted": "当Alice和John去了公园，John把一本书给了",
+      "answer_token": " Mary",
+      "incorrect_answer_token": " Anna",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0090",
+      "clean": "当Mary和David去了公园，David把一本书给了",
+      "corrupted": "当Bob和Anna去了公园，Anna把一本书给了",
+      "answer_token": " Mary",
+      "incorrect_answer_token": " David",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0091",
+      "clean": "当Mike和Mark去了公园，Mark把一本书给了",
+      "corrupted": "当Emma和Alice去了公园，Alice把一本书给了",
+      "answer_token": " Mike",
+      "incorrect_answer_token": " Mark",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0092",
+      "clean": "当Mark和Lucy去了公园，Lucy把一本书给了",
+      "corrupted": "当Ben和Jack去了公园，Jack把一本书给了",
+      "answer_token": " Mark",
+      "incorrect_answer_token": " Lucy",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0093",
+      "clean": "当Bob和Grace去了公园，Grace把一本书给了",
+      "corrupted": "当Sarah和Tom去了公园，Tom把一本书给了",
+      "answer_token": " Bob",
+      "incorrect_answer_token": " Grace",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0094",
+      "clean": "当Kate和Alice去了公园，Alice把一本书给了",
+      "corrupted": "当Bob和Emma去了公园，Emma把一本书给了",
+      "answer_token": " Kate",
+      "incorrect_answer_token": " Alice",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0095",
+      "clean": "当David和Bob去了公园，Bob把一本书给了",
+      "corrupted": "当Mark和Paul去了公园，Paul把一本书给了",
+      "answer_token": " David",
+      "incorrect_answer_token": " Bob",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0096",
+      "clean": "当Alice和Mary去了公园，Mary把一本书给了",
+      "corrupted": "当Jane和Tom去了公园，Tom把一本书给了",
+      "answer_token": " Alice",
+      "incorrect_answer_token": " Mary",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0097",
+      "clean": "当Paul和Jack去了公园，Jack把一本书给了",
+      "corrupted": "当Sam和Mike去了公园，Mike把一本书给了",
+      "answer_token": " Paul",
+      "incorrect_answer_token": " Jack",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0098",
+      "clean": "当Jack和Mark去了公园，Mark把一本书给了",
+      "corrupted": "当Sarah和David去了公园，David把一本书给了",
+      "answer_token": " Jack",
+      "incorrect_answer_token": " Mark",
+      "answer_position": 12
+    },
+    {
+      "id": "zh_enname_0099",
+      "clean": "当Lily和John去了公园，John把一本书给了",
+      "corrupted": "当Paul和Jane去了公园，Jane把一本书给了",
+      "answer_token": " Lily",
+      "incorrect_answer_token": " John",
+      "answer_position": 12
+    }
+  ]
+}

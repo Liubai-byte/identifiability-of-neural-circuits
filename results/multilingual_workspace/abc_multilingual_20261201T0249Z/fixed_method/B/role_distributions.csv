@@ -1,0 +1,19 @@
+method,condition,role,observed,magnitude,share,scope
+B,en,io,True,0.0706803776032757,0.21160134363530267,condition-specific selected top heads ONLY; missing roles unmeasured
+B,en,s1,True,0.03735115650924854,0.11182106224802031,condition-specific selected top heads ONLY; missing roles unmeasured
+B,en,s2,True,0.029599580611102284,0.088614566598756,condition-specific selected top heads ONLY; missing roles unmeasured
+B,en,place,False,,,condition-specific selected top heads ONLY; missing roles unmeasured
+B,en,object,False,,,condition-specific selected top heads ONLY; missing roles unmeasured
+B,en,end,True,0.1963950137923348,0.5879630275179211,condition-specific selected top heads ONLY; missing roles unmeasured
+B,zh,io,True,0.021705875027691945,0.013986952468833294,condition-specific selected top heads ONLY; missing roles unmeasured
+B,zh,s1,True,0.015652478300035,0.010086231019146972,condition-specific selected top heads ONLY; missing roles unmeasured
+B,zh,s2,True,0.011377604579320178,0.007331564116033381,condition-specific selected top heads ONLY; missing roles unmeasured
+B,zh,place,False,,,condition-specific selected top heads ONLY; missing roles unmeasured
+B,zh,object,False,,,condition-specific selected top heads ONLY; missing roles unmeasured
+B,zh,end,True,1.5031299740076065,0.9685952523959863,condition-specific selected top heads ONLY; missing roles unmeasured
+B,zh_enname,io,True,0.06364532283041627,0.25482268189760077,condition-specific selected top heads ONLY; missing roles unmeasured
+B,zh_enname,s1,True,0.029661584004497855,0.11875883488715558,condition-specific selected top heads ONLY; missing roles unmeasured
+B,zh_enname,s2,True,0.014335342402046081,0.05739573992802519,condition-specific selected top heads ONLY; missing roles unmeasured
+B,zh_enname,place,False,,,condition-specific selected top heads ONLY; missing roles unmeasured
+B,zh_enname,object,False,,,condition-specific selected top heads ONLY; missing roles unmeasured
+B,zh_enname,end,True,0.14212092865782325,0.5690227432872185,condition-specific selected top heads ONLY; missing roles unmeasured

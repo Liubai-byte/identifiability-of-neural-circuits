@@ -1,0 +1,55 @@
+method,condition,role,observed,magnitude_mean,share,signed_mean,scope
+A,en,io,True,0.2882276109820645,0.2768354741652171,,all_MLP_layers; mean over role tokens
+A,en,s1,True,0.1564113782710847,0.15022925083747546,,all_MLP_layers; mean over role tokens
+A,en,s2,True,0.12835340745971735,0.12328026552960347,,all_MLP_layers; mean over role tokens
+A,en,place,True,0.08585961235535054,0.08246602890350525,,all_MLP_layers; mean over role tokens
+A,en,object,True,0.07897281638613171,0.07585143212312796,,all_MLP_layers; mean over role tokens
+A,en,end,True,0.3033264643187549,0.29133754844107074,,all_MLP_layers; mean over role tokens
+A,zh,io,True,0.2654280544456833,0.2646520198902747,,all_MLP_layers; mean over role tokens
+A,zh,s1,True,0.18743141201796176,0.18688341699611405,,all_MLP_layers; mean over role tokens
+A,zh,s2,True,0.11588951609741391,0.11555068880468862,,all_MLP_layers; mean over role tokens
+A,zh,place,True,0.059841134516535846,0.059666176416056725,,all_MLP_layers; mean over role tokens
+A,zh,object,True,0.07730896634848293,0.07708293738008834,,all_MLP_layers; mean over role tokens
+A,zh,end,True,0.297033199334244,0.29616476051277757,,all_MLP_layers; mean over role tokens
+A,zh_enname,io,True,0.2416374266539107,0.2515905939728309,,all_MLP_layers; mean over role tokens
+A,zh_enname,s1,True,0.1587060226272793,0.16524320364101397,,all_MLP_layers; mean over role tokens
+A,zh_enname,s2,True,0.11490040746009224,0.1196332131197899,,all_MLP_layers; mean over role tokens
+A,zh_enname,place,True,0.060138580026373796,0.0626157184300288,,all_MLP_layers; mean over role tokens
+A,zh_enname,object,True,0.076360654288173,0.07950598810188297,,all_MLP_layers; mean over role tokens
+A,zh_enname,end,True,0.3086959414145381,0.32141128273445346,,all_MLP_layers; mean over role tokens
+B,en,io,True,0.0706803776032757,0.21160134363530267,0.06756514115841128,condition-specific selected top heads ONLY; missing roles unmeasured
+B,en,s1,True,0.03735115650924854,0.11182106224802031,-0.031285460502840576,condition-specific selected top heads ONLY; missing roles unmeasured
+B,en,s2,True,0.029599580611102284,0.088614566598756,0.027497062901966275,condition-specific selected top heads ONLY; missing roles unmeasured
+B,en,place,False,,,,condition-specific selected top heads ONLY; missing roles unmeasured
+B,en,object,False,,,,condition-specific selected top heads ONLY; missing roles unmeasured
+B,en,end,True,0.1963950137923348,0.5879630275179211,0.19639264314073443,condition-specific selected top heads ONLY; missing roles unmeasured
+B,zh,io,True,0.021705875027691945,0.013986952468833294,0.02069628505851142,condition-specific selected top heads ONLY; missing roles unmeasured
+B,zh,s1,True,0.015652478300035,0.010086231019146972,0.009745251387357712,condition-specific selected top heads ONLY; missing roles unmeasured
+B,zh,s2,True,0.011377604579320178,0.007331564116033381,0.010695872380165384,condition-specific selected top heads ONLY; missing roles unmeasured
+B,zh,place,False,,,,condition-specific selected top heads ONLY; missing roles unmeasured
+B,zh,object,False,,,,condition-specific selected top heads ONLY; missing roles unmeasured
+B,zh,end,True,1.5031299740076065,0.9685952523959863,1.5031299740076065,condition-specific selected top heads ONLY; missing roles unmeasured
+B,zh_enname,io,True,0.06364532283041627,0.25482268189760077,0.05994353631976992,condition-specific selected top heads ONLY; missing roles unmeasured
+B,zh_enname,s1,True,0.029661584004497855,0.11875883488715558,-0.0294973237447266,condition-specific selected top heads ONLY; missing roles unmeasured
+B,zh_enname,s2,True,0.014335342402046081,0.05739573992802519,0.013555487709527369,condition-specific selected top heads ONLY; missing roles unmeasured
+B,zh_enname,place,False,,,,condition-specific selected top heads ONLY; missing roles unmeasured
+B,zh_enname,object,False,,,,condition-specific selected top heads ONLY; missing roles unmeasured
+B,zh_enname,end,True,0.14212092865782325,0.5690227432872185,0.14212092865782325,condition-specific selected top heads ONLY; missing roles unmeasured
+C,en,io,True,0.1320972271374642,0.3484120990278403,,all_MLP_layers; mean over role tokens
+C,en,s1,True,0.12899539177234354,0.3402308752896929,,all_MLP_layers; mean over role tokens
+C,en,s2,True,0.07749448941304132,0.2043950376898637,,all_MLP_layers; mean over role tokens
+C,en,place,True,0.0026244876476434562,0.006922198671411484,,all_MLP_layers; mean over role tokens
+C,en,object,True,0.002076842819268887,0.005477761961342114,,all_MLP_layers; mean over role tokens
+C,en,end,True,0.03585231868120341,0.09456202735984942,,all_MLP_layers; mean over role tokens
+C,zh,io,True,0.15568121071045213,0.39757627184249306,,all_MLP_layers; mean over role tokens
+C,zh,s1,True,0.10865018569506131,0.27746916642354263,,all_MLP_layers; mean over role tokens
+C,zh,s2,True,0.07739235745599636,0.1976434073581547,,all_MLP_layers; mean over role tokens
+C,zh,place,True,0.004671024267490094,0.011928789643141195,,all_MLP_layers; mean over role tokens
+C,zh,object,True,0.00562315927961698,0.014360337333993651,,all_MLP_layers; mean over role tokens
+C,zh,end,True,0.03955777204953707,0.10102202739867457,,all_MLP_layers; mean over role tokens
+C,zh_enname,io,True,0.2836045419252836,0.41253003461119747,,all_MLP_layers; mean over role tokens
+C,zh_enname,s1,True,0.22156176640437197,0.32228286099661063,,all_MLP_layers; mean over role tokens
+C,zh_enname,s2,True,0.1210429220016186,0.17606855117265155,,all_MLP_layers; mean over role tokens
+C,zh_enname,place,True,0.003602657375427393,0.005240411037454023,,all_MLP_layers; mean over role tokens
+C,zh_enname,object,True,0.004315310418605805,0.006277033309341396,,all_MLP_layers; mean over role tokens
+C,zh_enname,end,True,0.05334890817220394,0.07760110887274492,,all_MLP_layers; mean over role tokens

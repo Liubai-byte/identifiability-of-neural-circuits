@@ -1,4 +1,0 @@
-example_id,n_pos,mean_err_ratio,max_abs_dlogit,mean_abs_dlogit,argmax_agree,logit_diff_orig,logit_diff_repl,d_logit_diff,softcap,wall_seconds
-ioi_0000,15,0.458984375,27.25,7.34375,0,3.25,-1.4375,-4.6875,30.0,502.7
-ioi_0001,15,0.4609375,20.25,3.8125,0,4.125,-9.0,-13.125,30.0,1073.7
-ioi_0002,15,0.4765625,27.375,6.09375,0,4.625,-3.125,-7.75,30.0,507.2

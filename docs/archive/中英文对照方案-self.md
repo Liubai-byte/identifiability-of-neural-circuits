@@ -1,0 +1,1 @@
+3. **在共同数据上运行三种方法，按语言分别比较。**EN、ZH、ZH-EN-name 各自做 A/B、A/C、B/C 两两比较。数据使用同一个 TaskSpec，组件对齐到 (layer, token_position) 后，计算 Top‑k Jaccard、Spearman、Kendall，并列出高排名但没有共同选择的组件。不同方法原始分数的计算定义不同，重点比较排序和重叠；不要直接把原始分数大小解释成方法间的重要性高低。

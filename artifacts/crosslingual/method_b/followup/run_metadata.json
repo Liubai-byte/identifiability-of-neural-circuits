@@ -1,0 +1,16 @@
+{
+  "model": "google/gemma-2-2b",
+  "model_path": "/ai/B/.cache/huggingface/hub/models--google--gemma-2-2b/snapshots/c5ebcd40d208330abc697524c919956e692655cf",
+  "dtype": "bfloat16",
+  "device": "cuda:0",
+  "position_alignment": "answer_relative",
+  "hook": "blocks.{layer}.hook_mlp_out",
+  "aggregation": "mean absolute clean-patched logit difference change",
+  "split": "discovery",
+  "sample_count": 16,
+  "task_sha256": {
+    "en": "2df851ccc68c9f00d3e86cf838b0852e2a2071b510a3a0b509515fd7d90898ff",
+    "zh": "2b35b84417d04233b3ea333b166631395b732b6feae62ac2c80c0ff79dfc535a"
+  },
+  "git_commit": "9be13a5dd628dfe4c6a75164d4d7f7d337ca0dae"
+}

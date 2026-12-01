@@ -1,0 +1,6 @@
+method: attribution_graph
+scores_file: results/consistency_ioi_discovery/02_ready/scores_attribution_graph.json
+
+expected:
+  split: discovery
+  position_alignment: answer_relative
