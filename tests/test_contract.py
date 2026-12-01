@@ -61,3 +61,14 @@ def test_negative_score_fails():
         component_scores={(0, 12): -1.0},
     )
     assert any(">= 0" in e for e in cs.validate())
+
+
+def test_answer_relative_position_alignment_fails():
+    cs = ComponentScores(
+        method="activation_patching",
+        task="ioi",
+        model_name="google/gemma-2-2b",
+        component_scores={(0, 13): 0.1},
+        method_params={"position_alignment": "answer_relative_common_suffix"},
+    )
+    assert any("绝对位置" in e for e in cs.validate())

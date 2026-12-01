@@ -249,6 +249,14 @@ class ComponentScores:
             errs.append(f"metric 必须是 {DEFAULT_METRIC!r}，收到 {self.metric!r}")
         if not self.component_scores:
             errs.append("component_scores 为空")
+        position_alignment = self.method_params.get("position_alignment")
+        if position_alignment is not None and "absolute" not in str(
+            position_alignment
+        ).lower():
+            errs.append(
+                "CONTRACT.md 规定 token_position 是 prompt 中从零开始的绝对位置；"
+                f"收到 position_alignment={position_alignment!r}"
+            )
         for (layer, token_position), score in self.component_scores.items():
             if not math.isfinite(score):
                 errs.append(f"score 非有限值：({layer},{token_position}) -> {score}")

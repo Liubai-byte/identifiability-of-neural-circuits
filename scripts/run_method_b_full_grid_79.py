@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Run Method B's full layer x answer-relative-position scan on the frozen 79 IDs.
+"""Run Method B's full layer x absolute-token-position scan on the frozen 79 IDs.
 
 The script first materializes three matched conditions (EN, ZH, and Chinese
-sentences with the original English names), then chooses the longest suffix
-that is valid for every clean/corrupted prompt in every condition.  Logical
-position ``K-1`` is always the final prompt token and logical position ``0``
-is ``K-1`` tokens before it.  This avoids silently treating the same absolute
-token index as the same cross-language position.
+sentences with the original English names).  For each condition, the formal
+grid uses absolute zero-based prompt token positions from 0 through that
+condition's maximum prompt length minus one, as required by CONTRACT.md.
+Positions beyond a shorter prompt's length are explicit invalid cells with
+zero per-prompt effect, so every formal score retains the frozen denominator.
 
 Formal ComponentScores use Method B's established definition:
 
@@ -139,7 +139,6 @@ def prepare(output_dir: Path, model_path: Path) -> dict[str, Any]:
     tokenizer = AutoTokenizer.from_pretrained(str(model_path), local_files_only=True)
     records: list[dict[str, Any]] = []
     issues: list[dict[str, Any]] = []
-    all_lengths: list[int] = []
     for condition in CONDITIONS:
         for prompt in prompts[condition]:
             clean_ids = tokenizer.encode(prompt["clean"], add_special_tokens=True)
@@ -159,7 +158,6 @@ def prepare(output_dir: Path, model_path: Path) -> dict[str, Any]:
                 "incorrect_answer_token_ids": wrong_ids,
             }
             records.append(record)
-            all_lengths.extend((len(clean_ids), len(corrupted_ids)))
             if (
                 len(clean_ids) != len(corrupted_ids)
                 or len(answer_ids) != 1
@@ -170,31 +168,34 @@ def prepare(output_dir: Path, model_path: Path) -> dict[str, Any]:
         dump_json(output_dir / "preflight_failed.json", {"issues": issues})
         raise ValueError(f"preflight found {len(issues)} tokenization issues")
 
-    grid_width = min(all_lengths)
-    logical_positions = list(range(grid_width))
-    if grid_width <= 0:
-        raise ValueError("empty prompt after tokenization")
-
     output_dir.mkdir(parents=True, exist_ok=True)
     task_hashes: dict[str, str] = {}
+    absolute_positions_by_condition: dict[str, list[int]] = {}
     for condition in CONDITIONS:
+        condition_records = [
+            record for record in records if record["condition"] == condition
+        ]
+        max_length = max(record["clean_length"] for record in condition_records)
+        absolute_positions = list(range(max_length))
+        absolute_positions_by_condition[condition] = absolute_positions
         base = source_tasks["en" if condition == "en" else "zh"]
         task = {
             **{k: deepcopy(v) for k, v in base.items() if k != "prompts"},
             "component_scope": {
                 "unit": "mlp_layer_token",
                 "layers": list(range(26)),
-                "token_positions": logical_positions,
+                "token_positions": absolute_positions,
             },
             "prompts": [],
         }
+        lengths_by_id = {
+            record["id"]: record["clean_length"] for record in condition_records
+        }
         for prompt in prompts[condition]:
             derived = deepcopy(prompt)
-            # In this derived task, answer_position is the logical final-prompt
-            # coordinate. Actual positions remain recorded in preflight.json.
-            derived["answer_position"] = grid_width - 1
+            derived["answer_position"] = lengths_by_id[prompt["id"]] - 1
             task["prompts"].append(derived)
-        task_path = output_dir / f"task_{condition}_selected79_answer_relative.json"
+        task_path = output_dir / f"task_{condition}_selected79_absolute.json"
         dump_json(task_path, task)
         parsed = TaskSpec.from_json(task_path)
         errors = parsed.validate()
@@ -232,13 +233,16 @@ def prepare(output_dir: Path, model_path: Path) -> dict[str, Any]:
         "tokenizer_class": type(tokenizer).__name__,
         "prepend_bos": True,
         "length_distributions": length_distributions,
-        "grid_rule": "common valid right-aligned suffix across all conditions",
-        "grid_width": grid_width,
-        "logical_token_positions": logical_positions,
-        "relative_offset_formula": "relative_offset = token_position - (grid_width - 1)",
-        "actual_position_formula": "actual_position = sequence_length - grid_width + token_position",
-        "invalid_position_rule": "none admitted; grid is the all-condition length intersection",
-        "expected_component_scores_per_condition": 26 * grid_width,
+        "grid_rule": "per-condition union of absolute zero-based prompt positions",
+        "absolute_token_positions_by_condition": absolute_positions_by_condition,
+        "invalid_position_rule": (
+            "if token_position >= prompt sequence_length, per-prompt effect is "
+            "explicitly zero and remains in the frozen-79 aggregation denominator"
+        ),
+        "expected_component_scores_by_condition": {
+            condition: 26 * len(positions)
+            for condition, positions in absolute_positions_by_condition.items()
+        },
         "issues": issues,
         "records": records,
     }
@@ -266,16 +270,15 @@ def run_condition(
     model: Any,
     model_path: Path,
     layers: list[int],
-    logical_positions: list[int],
+    absolute_positions: list[int],
     limit: int,
     batch_size: int,
 ) -> tuple[Path, Path]:
-    task_path = output_dir / f"task_{condition}_selected79_answer_relative.json"
+    task_path = output_dir / f"task_{condition}_selected79_absolute.json"
     task = TaskSpec.from_json(task_path)
     prompts = task.prompts[: limit or None]
     if not prompts:
         raise ValueError("no prompts selected")
-    grid_width = len(task.token_positions)
     hook_names = {layer: f"blocks.{layer}.hook_mlp_out" for layer in layers}
     missing_hooks = set(hook_names.values()) - set(model.hook_dict)
     if missing_hooks:
@@ -289,24 +292,22 @@ def run_condition(
         )
         if seq_len != corrupted_len:
             raise ValueError(f"{prompt.id}: clean/corrupted length mismatch at runtime")
-        if seq_len < grid_width:
-            raise ValueError(f"{prompt.id}: runtime length {seq_len} < grid {grid_width}")
         positions_by_length[seq_len].append(prompt)
 
     is_full = (
         not limit
         and layers == task.layers
-        and logical_positions == task.token_positions
+        and absolute_positions == task.token_positions
     )
     tag = "full" if is_full else (
         f"smoke_n{len(prompts)}_l{'-'.join(map(str, layers))}"
-        f"_p{'-'.join(map(str, logical_positions))}"
+        f"_p{'-'.join(map(str, absolute_positions))}"
     )
     scores_path = output_dir / f"scores_activation_patching_{condition}_{tag}.json"
     details_path = output_dir / f"signed_effects_activation_patching_{condition}_{tag}.jsonl"
 
-    totals = {(layer, position): 0.0 for layer in layers for position in logical_positions}
-    counts = {(layer, position): 0 for layer in layers for position in logical_positions}
+    totals = {(layer, position): 0.0 for layer in layers for position in absolute_positions}
+    counts = {(layer, position): 0 for layer in layers for position in absolute_positions}
     with details_path.open("w", encoding="utf-8") as details, torch.inference_mode():
         for seq_len in sorted(positions_by_length):
             group = positions_by_length[seq_len]
@@ -348,15 +349,40 @@ def run_condition(
                 for layer in layers:
                     hook_name = hook_names[layer]
                     source = corrupted_cache[hook_name]
-                    for logical_position in logical_positions:
-                        actual_position = seq_len - grid_width + logical_position
+                    for token_position in absolute_positions:
+                        key = (layer, token_position)
+                        if token_position >= seq_len:
+                            for row, prompt in enumerate(batch_prompts):
+                                counts[key] += 1
+                                details.write(
+                                    json.dumps(
+                                        {
+                                            "source_id": prompt.id,
+                                            "language_condition": condition,
+                                            "layer": layer,
+                                            "token_position": token_position,
+                                            "actual_position": None,
+                                            "valid_position": False,
+                                            "sequence_length": seq_len,
+                                            "hook": hook_name,
+                                            "patch_direction": "clean_mlp_out<-paired_corrupted_mlp_out",
+                                            "clean_margin": float(clean_margins[row].cpu()),
+                                            "patched_clean_margin": float(clean_margins[row].cpu()),
+                                            "signed_effect_clean_minus_patched": 0.0,
+                                            "absolute_effect": 0.0,
+                                        },
+                                        ensure_ascii=False,
+                                    )
+                                    + "\n"
+                                )
+                            continue
 
                         def patch_mlp_out(
                             activation: torch.Tensor,
                             hook: Any,
                             *,
                             source_activation: torch.Tensor = source,
-                            position: int = actual_position,
+                            position: int = token_position,
                         ) -> torch.Tensor:
                             patched = activation.clone()
                             patched[:, position, :] = source_activation[:, position, :]
@@ -377,9 +403,8 @@ def run_condition(
                             if not math.isfinite(value):
                                 raise ValueError(
                                     f"non-finite effect for {condition}/{prompt.id}/"
-                                    f"L{layer}/P{logical_position}"
+                                    f"L{layer}/P{token_position}"
                                 )
-                            key = (layer, logical_position)
                             totals[key] += abs(value)
                             counts[key] += 1
                             details.write(
@@ -388,10 +413,9 @@ def run_condition(
                                         "source_id": prompt.id,
                                         "language_condition": condition,
                                         "layer": layer,
-                                        "token_position": logical_position,
-                                        "relative_offset": logical_position
-                                        - (grid_width - 1),
-                                        "actual_position": actual_position,
+                                        "token_position": token_position,
+                                        "actual_position": token_position,
+                                        "valid_position": True,
                                         "sequence_length": seq_len,
                                         "hook": hook_name,
                                         "patch_direction": "clean_mlp_out<-paired_corrupted_mlp_out",
@@ -431,10 +455,12 @@ def run_condition(
             "dtype": "bfloat16",
             "device": str(next(model.parameters()).device),
             "prepend_bos": True,
-            "position_alignment": "answer_relative_common_suffix",
-            "grid_width": grid_width,
-            "relative_offset_formula": "token_position-(grid_width-1)",
-            "invalid_position_rule": "none admitted; common all-condition suffix",
+            "position_alignment": "absolute_zero_based_prompt_index",
+            "absolute_token_positions": absolute_positions,
+            "invalid_position_rule": (
+                "token_position >= prompt sequence_length contributes explicit "
+                "zero with valid_position=false; denominator remains num_prompts"
+            ),
             "num_prompts": len(prompts),
             "language_condition": condition,
             "selected_id_sha256": ordered_id_sha256([p.id for p in prompts]),
@@ -449,7 +475,7 @@ def run_condition(
         },
     )
     result.ensure_valid(task)
-    if len(result.component_scores) != len(layers) * len(logical_positions):
+    if len(result.component_scores) != len(layers) * len(absolute_positions):
         raise ValueError("score grid has missing or duplicate units")
     result.to_json(scores_path)
     return scores_path, details_path
@@ -463,7 +489,7 @@ def main() -> None:
     parser.add_argument("--output-dir", type=Path, default=DEFAULT_OUTPUT_DIR)
     parser.add_argument("--layers", default="all", help="all or comma-separated layers")
     parser.add_argument(
-        "--positions", default="all", help="all or comma-separated logical positions"
+        "--positions", default="all", help="all or comma-separated absolute positions"
     )
     parser.add_argument("--limit", type=int, default=0)
     parser.add_argument("--batch-size", type=int, default=32)
@@ -478,10 +504,10 @@ def main() -> None:
         print(
             "prepared",
             preflight["selected_count"],
-            "IDs; grid_width=",
-            preflight["grid_width"],
-            "; expected scores/condition=",
-            preflight["expected_component_scores_per_condition"],
+            "IDs; absolute positions=",
+            preflight["absolute_token_positions_by_condition"],
+            "; expected scores=",
+            preflight["expected_component_scores_by_condition"],
             flush=True,
         )
     if args.phase == "prepare":
@@ -492,23 +518,25 @@ def main() -> None:
         parser.error("preflight.json missing; run --phase prepare first")
     preflight = load_json(preflight_path)
     full_layers = list(range(26))
-    full_positions = list(preflight["logical_token_positions"])
     layers = parse_int_selection(args.layers, full_layers, "layers")
-    positions = parse_int_selection(args.positions, full_positions, "positions")
 
     first_task = TaskSpec.from_json(
-        args.output_dir / "task_en_selected79_answer_relative.json"
+        args.output_dir / "task_en_selected79_absolute.json"
     )
     patcher = ActivationPatching(
         model_path=args.model_path,
         device="cuda:0",
         dtype="bfloat16",
-        position_alignment="answer_relative",
+        position_alignment="absolute",
     )
     model = patcher._load_model(first_task)
     model.eval()
     conditions = CONDITIONS if args.condition == "all" else (args.condition,)
     for condition in conditions:
+        full_positions = list(
+            preflight["absolute_token_positions_by_condition"][condition]
+        )
+        positions = parse_int_selection(args.positions, full_positions, "positions")
         scores_path, details_path = run_condition(
             condition,
             args.output_dir,
