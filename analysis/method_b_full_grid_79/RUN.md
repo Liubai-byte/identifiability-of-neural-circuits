@@ -28,32 +28,44 @@ quantity `clean_margin-patched_clean_margin` is stored in a separate JSONL.
 
 ## GPU environment
 
-Observed on 2026-12-01:
+Used for the formal run on 2026-12-01:
 
-- Project: `/ai/B/project/1903_project`
-- Environment: `/ai/B/project/1903_project/.venv`
-- PyTorch: `2.12.0a0+5aff3928d8.nv26.05`
+- Clean worktree: `/ai/B/project/1903_project_b79`
+- Model files: `/ai/B/project/1903_project/models/gemma-2-2b`
+- Python: `/ai/B/tools/python311/python/bin/python3.11`
+- Packages: `/ai/B/project/1903_project/.venv/lib/python3.11/site-packages`
+- PyTorch: `2.14.1+cu130`
 - CUDA available: `True`
 - GPU: NVIDIA GeForce RTX 5090
+
+The recovered `.venv/bin/python` symlink pointed to a removed system path, so
+the formal run used the preserved Python executable and the preserved venv
+site-packages explicitly. The system `/usr/bin/python` CUDA check was not used
+for the experiment because that interpreter did not contain the project
+dependencies.
 
 ## Commands
 
 Run from the repository root after checking out the intended commit.
 
 ```bash
-source .venv/bin/activate
-export PYTHONPATH=src
+export RUNPY=/ai/B/tools/python311/python/bin/python3.11
+export PYTHONPATH=src:/ai/B/project/1903_project/.venv/lib/python3.11/site-packages
 
 # Materialize the three derived tasks and determine K from actual tokenization.
-python scripts/run_method_b_full_grid_79.py --phase prepare
+$RUNPY scripts/run_method_b_full_grid_79.py --phase prepare \
+  --model-path /ai/B/project/1903_project/models/gemma-2-2b
 
 # Small smoke test: two IDs, two layers, first and final logical positions.
-# Replace `12` below if preflight.json reports a different final position.
-python scripts/run_method_b_full_grid_79.py \
-  --phase run --condition all --limit 2 --layers 23,25 --positions 0,12
+# The preflight reported K=14, so the final logical position is 13.
+$RUNPY scripts/run_method_b_full_grid_79.py \
+  --phase run --condition all --limit 2 --layers 23,25 --positions 0,13 \
+  --model-path /ai/B/project/1903_project/models/gemma-2-2b
 
 # Full formal scan after inspecting and validating the smoke outputs.
-python scripts/run_method_b_full_grid_79.py --phase run --condition all
+$RUNPY scripts/run_method_b_full_grid_79.py \
+  --phase run --condition all --batch-size 16 \
+  --model-path /ai/B/project/1903_project/models/gemma-2-2b
 ```
 
 For every formal condition, require:
@@ -64,3 +76,15 @@ For every formal condition, require:
 - no missing or duplicate `(layer, token_position)` pair;
 - the ordered-ID hash above and the task hashes recorded in metadata;
 - the mixed-name preflight to preserve the EN answer/incorrect-name mapping.
+
+## Completed run
+
+- Code commit: `4d7b4e719bcc28ff65fe22bf281ea6af250909c0`
+- Result commit: `063dcd0`
+- Preflight: 79 IDs, `K=14`, positions `0..13`, zero issues
+- Formal outputs: 364 unique non-negative finite cells per condition, 1,092 total
+- Signed detail: 28,756 rows per condition, 86,268 total
+- Contract validation: all three formal JSON files passed
+
+See `report_zh.md` for the parameter audit, descriptive results, and conclusion
+boundary.
