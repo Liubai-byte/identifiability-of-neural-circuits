@@ -14,14 +14,18 @@ coordinates are not numerically subtracted from these results.
 
 ## Grid and score definition
 
-The prepare phase tokenizes every clean/corrupted prompt in all three
-conditions and chooses the longest right-aligned suffix valid everywhere. If
-the minimum sequence length is `K`, formal token positions are `0..K-1`, with
-relative offset `token_position-(K-1)`. Thus `K-1` is the final prompt token.
-No invalid cell is admitted and no missing component may be silently scored as
-zero.
+`token_position` follows `CONTRACT.md`: it is the absolute zero-based token
+index in the prompt, including the prepended BOS.  The prepare phase tokenizes
+every clean/corrupted prompt and uses the per-condition union of absolute
+positions: EN `0..15`, ZH `0..14`, and ZH with English names `0..14`.
 
-For every layer and logical token position, the paired corrupted MLP output is
+For a shorter prompt, a union-grid position beyond its sequence length is an
+explicit invalid per-prompt cell.  It is recorded with
+`valid_position=false`, `actual_position=null`, and zero effect, and remains
+in the frozen-79 aggregation denominator.  This keeps the formal grid complete
+without relabeling an answer-relative coordinate as an absolute coordinate.
+
+For every layer and absolute token position, the paired corrupted MLP output is
 patched into the clean run at `blocks.{layer}.hook_mlp_out`. The formal score is
 `mean_prompt(abs(clean_margin-patched_clean_margin))`. The signed per-prompt
 quantity `clean_margin-patched_clean_margin` is stored in a separate JSONL.
@@ -52,14 +56,18 @@ Run from the repository root after checking out the intended commit.
 export RUNPY=/ai/B/tools/python311/python/bin/python3.11
 export PYTHONPATH=src:/ai/B/project/1903_project/.venv/lib/python3.11/site-packages
 
-# Materialize the three derived tasks and determine K from actual tokenization.
+# Materialize the three derived tasks and determine each absolute position union.
 $RUNPY scripts/run_method_b_full_grid_79.py --phase prepare \
   --model-path /ai/B/project/1903_project/models/gemma-2-2b
 
-# Small smoke test: two IDs, two layers, first and final logical positions.
-# The preflight reported K=14, so the final logical position is 13.
+# Small smoke test at two absolute positions shared by all condition scopes.
 $RUNPY scripts/run_method_b_full_grid_79.py \
-  --phase run --condition all --limit 2 --layers 23,25 --positions 0,13 \
+  --phase run --condition all --limit 2 --layers 23,25 --positions 0,14 \
+  --model-path /ai/B/project/1903_project/models/gemma-2-2b
+
+# Exercise EN's explicit invalid-position path (length-15 prompts lack index 15).
+$RUNPY scripts/run_method_b_full_grid_79.py \
+  --phase run --condition en --limit 2 --layers 23,25 --positions 15 \
   --model-path /ai/B/project/1903_project/models/gemma-2-2b
 
 # Full formal scan after inspecting and validating the smoke outputs.
@@ -70,21 +78,27 @@ $RUNPY scripts/run_method_b_full_grid_79.py \
 
 For every formal condition, require:
 
-- exactly `26*K` unique component rows;
+- exactly 416 unique component rows for EN and 390 for each other condition;
 - all scores finite and non-negative;
-- exactly `79*26*K` signed-detail rows;
+- exactly 32,864 EN signed-detail rows and 30,810 for each other condition;
 - no missing or duplicate `(layer, token_position)` pair;
+- every valid detail row has `token_position == actual_position`;
+- every invalid detail row has `actual_position=null` and zero effect;
 - the ordered-ID hash above and the task hashes recorded in metadata;
 - the mixed-name preflight to preserve the EN answer/incorrect-name mapping.
 
 ## Completed run
 
-- Code commit: `4d7b4e719bcc28ff65fe22bf281ea6af250909c0`
-- Result commit: `063dcd0`
-- Preflight: 79 IDs, `K=14`, positions `0..13`, zero issues
-- Formal outputs: 364 unique non-negative finite cells per condition, 1,092 total
-- Signed detail: 28,756 rows per condition, 86,268 total
+- Absolute-coordinate code commit: `60a135f4c470fbc377c085bc71dcdadba32136a1`
+- Corrected result commit: `ff0682e`
+- Preflight: 79 IDs, EN positions `0..15`, ZH/mixed positions `0..14`, zero issues
+- Formal outputs: 416 EN + 390 ZH + 390 mixed = 1,196 cells
+- Signed detail: 32,864 EN + 30,810 ZH + 30,810 mixed = 94,484 rows
 - Contract validation: all three formal JSON files passed
+
+The earlier result commit `063dcd0` used answer-relative suffix coordinates in
+the absolute `token_position` field and is superseded.  Do not use it for
+generic layer-token evaluation.
 
 See `report_zh.md` for the parameter audit, descriptive results, and conclusion
 boundary.
