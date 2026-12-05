@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-12-05T00:50:37.484210+00:00",
+  "created_at": "2026-12-05T00:54:25.799531+00:00",
   "status": "pass",
   "model_path": "/ai/B/project/1903_project/models/gemma-2-2b",
   "tokenizer_class": "GemmaTokenizer",
@@ -9,7 +9,8 @@
     "pairing_source contains pair_0000..pair_0099 in order",
     "three task files are paired by numeric suffix 0000..0099",
     "all prompt and candidate tokenizations match the supplied absolute grids",
-    "all supplied semantic role maps are stable and inside their grids"
+    "all supplied semantic role maps point to the expected names, place, and object",
+    "all clean and corrupted names agree with pairing_source content indices"
   ],
   "issues": [],
   "conditions": {
@@ -85,6 +86,12 @@
         "s2": 10,
         "object": 13
       },
+      "semantic_role_token_text": {
+        "place": "park",
+        "object": "book"
+      },
+      "resolved_pairing_name_index_count": 20,
+      "pair_id_and_content_index_checks": 100,
       "first_prompt_role_token_decodes": {
         "io": " Kate",
         "s1": " Paul",
@@ -164,6 +171,12 @@
         "s2": 8,
         "object": 11
       },
+      "semantic_role_token_text": {
+        "place": "公园",
+        "object": "本书"
+      },
+      "resolved_pairing_name_index_count": 20,
+      "pair_id_and_content_index_checks": 100,
       "first_prompt_role_token_decodes": {
         "io": "明",
         "s1": "丽",
@@ -243,6 +256,12 @@
         "s2": 8,
         "object": 11
       },
+      "semantic_role_token_text": {
+        "place": "公园",
+        "object": "本书"
+      },
+      "resolved_pairing_name_index_count": 20,
+      "pair_id_and_content_index_checks": 100,
       "first_prompt_role_token_decodes": {
         "io": "Kate",
         "s1": "Paul",
