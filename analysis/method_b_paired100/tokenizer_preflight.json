@@ -1,0 +1,256 @@
+{
+  "created_at": "2026-12-05T00:50:37.484210+00:00",
+  "status": "pass",
+  "model_path": "/ai/B/project/1903_project/models/gemma-2-2b",
+  "tokenizer_class": "GemmaTokenizer",
+  "position_semantics": "zero-based absolute positions in each full prompt tokenization, including BOS",
+  "checks": [
+    "all seven frozen input file hashes match input_manifest.json",
+    "pairing_source contains pair_0000..pair_0099 in order",
+    "three task files are paired by numeric suffix 0000..0099",
+    "all prompt and candidate tokenizations match the supplied absolute grids",
+    "all supplied semantic role maps are stable and inside their grids"
+  ],
+  "issues": [],
+  "conditions": {
+    "en": {
+      "task_sha256": "50beee9d840272f53c6cf3f623da47c18cd7352e714ac0108367017ccb211fd0",
+      "role_sha256": "31cb91fb78a69569c1138f7e9cad687c0b9eb722301a24e7808e206d55c63456",
+      "prompt_count": 100,
+      "ordered_id_sha256_newline_joined": "9c23e8c9c0f7aea9bb56e6224ae0ac93267156624f28ae47154ef5a9f74ee388",
+      "layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "absolute_token_positions": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "answer_positions": [
+        14
+      ],
+      "clean_length_distribution": {
+        "15": 100
+      },
+      "corrupted_length_distribution": {
+        "15": 100
+      },
+      "answer_token_length_distribution": {
+        "1": 100
+      },
+      "incorrect_answer_token_length_distribution": {
+        "1": 100
+      },
+      "semantic_role_positions": {
+        "io": 2,
+        "s1": 4,
+        "place": 8,
+        "s2": 10,
+        "object": 13
+      },
+      "first_prompt_role_token_decodes": {
+        "io": " Kate",
+        "s1": " Paul",
+        "place": " park",
+        "s2": " Paul",
+        "object": " book"
+      },
+      "expected_component_scores": 390
+    },
+    "zh": {
+      "task_sha256": "1c8d5cb05413dd92473cc53e210c546c1a00c0472c5ff203adc85fbb8375de05",
+      "role_sha256": "5086be9fac48b5302e71d4a8bd0d0ea3ddca572e3c7ced9e1162b04c82d8a4b1",
+      "prompt_count": 100,
+      "ordered_id_sha256_newline_joined": "a6171f3a54b00cf6e14a06d78fa2d594c03aea3e6d1f186d80a1ca04f953b06a",
+      "layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "absolute_token_positions": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "answer_positions": [
+        12
+      ],
+      "clean_length_distribution": {
+        "13": 100
+      },
+      "corrupted_length_distribution": {
+        "13": 100
+      },
+      "answer_token_length_distribution": {
+        "1": 100
+      },
+      "incorrect_answer_token_length_distribution": {
+        "1": 100
+      },
+      "semantic_role_positions": {
+        "io": 2,
+        "s1": 4,
+        "place": 6,
+        "s2": 8,
+        "object": 11
+      },
+      "first_prompt_role_token_decodes": {
+        "io": "明",
+        "s1": "丽",
+        "place": "公园",
+        "s2": "丽",
+        "object": "本书"
+      },
+      "expected_component_scores": 338
+    },
+    "zh_enname": {
+      "task_sha256": "6fb30dc54ceef9493df2b0c6fd2327fe87fa7144f2b6c7bdc39104162fb33549",
+      "role_sha256": "67dce6a67ab109fb9461a7118020a51d56c0363ec343a894c802fb3a9fff3b1f",
+      "prompt_count": 100,
+      "ordered_id_sha256_newline_joined": "0c9849db6c445a1ba1ecf1753edb44e9740184b11d8358a3bedad1327a05c1be",
+      "layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "absolute_token_positions": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "answer_positions": [
+        12
+      ],
+      "clean_length_distribution": {
+        "13": 100
+      },
+      "corrupted_length_distribution": {
+        "13": 100
+      },
+      "answer_token_length_distribution": {
+        "1": 100
+      },
+      "incorrect_answer_token_length_distribution": {
+        "1": 100
+      },
+      "semantic_role_positions": {
+        "io": 2,
+        "s1": 4,
+        "place": 6,
+        "s2": 8,
+        "object": 11
+      },
+      "first_prompt_role_token_decodes": {
+        "io": "Kate",
+        "s1": "Paul",
+        "place": "公园",
+        "s2": "Paul",
+        "object": "本书"
+      },
+      "expected_component_scores": 338
+    }
+  }
+}
