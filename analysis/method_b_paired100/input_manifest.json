@@ -50,6 +50,11 @@
     "zh": {"io": 2, "s1": 4, "place": 6, "s2": 8, "object": 11},
     "zh_enname": {"io": 2, "s1": 4, "place": 6, "s2": 8, "object": 11}
   },
+  "semantic_role_token_text": {
+    "en": {"place": "park", "object": "book"},
+    "zh": {"place": "公园", "object": "本书"},
+    "zh_enname": {"place": "公园", "object": "本书"}
+  },
   "comparison_policy": {
     "within_condition": "Use the complete absolute (layer, token_position) grid.",
     "zh_vs_zh_enname": "The complete 26x13 absolute grids are directly aligned.",
