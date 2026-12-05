@@ -1,0 +1,2900 @@
+{
+  "schema_version": "1.0",
+  "method": "activation_patching",
+  "unit": "mlp_layer_semantic_role",
+  "warning": "query is a declared addendum derived from task answer_position",
+  "component_scores_by_condition": {
+    "en": [
+      {
+        "layer": 0,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.1625
+      },
+      {
+        "layer": 0,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.2425
+      },
+      {
+        "layer": 0,
+        "role": "place",
+        "source_token_position": 8,
+        "score": 0.0725
+      },
+      {
+        "layer": 0,
+        "role": "s2",
+        "source_token_position": 10,
+        "score": 0.2575
+      },
+      {
+        "layer": 0,
+        "role": "object",
+        "source_token_position": 13,
+        "score": 0.05375
+      },
+      {
+        "layer": 0,
+        "role": "query",
+        "source_token_position": 14,
+        "score": 0.0525,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 1,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.10625
+      },
+      {
+        "layer": 1,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.13625
+      },
+      {
+        "layer": 1,
+        "role": "place",
+        "source_token_position": 8,
+        "score": 0.07125
+      },
+      {
+        "layer": 1,
+        "role": "s2",
+        "source_token_position": 10,
+        "score": 0.11
+      },
+      {
+        "layer": 1,
+        "role": "object",
+        "source_token_position": 13,
+        "score": 0.055
+      },
+      {
+        "layer": 1,
+        "role": "query",
+        "source_token_position": 14,
+        "score": 0.045,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 2,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.09875
+      },
+      {
+        "layer": 2,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.15875
+      },
+      {
+        "layer": 2,
+        "role": "place",
+        "source_token_position": 8,
+        "score": 0.05875
+      },
+      {
+        "layer": 2,
+        "role": "s2",
+        "source_token_position": 10,
+        "score": 0.11625
+      },
+      {
+        "layer": 2,
+        "role": "object",
+        "source_token_position": 13,
+        "score": 0.06
+      },
+      {
+        "layer": 2,
+        "role": "query",
+        "source_token_position": 14,
+        "score": 0.04625,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 3,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.08625
+      },
+      {
+        "layer": 3,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.15625
+      },
+      {
+        "layer": 3,
+        "role": "place",
+        "source_token_position": 8,
+        "score": 0.06
+      },
+      {
+        "layer": 3,
+        "role": "s2",
+        "source_token_position": 10,
+        "score": 0.11125
+      },
+      {
+        "layer": 3,
+        "role": "object",
+        "source_token_position": 13,
+        "score": 0.055
+      },
+      {
+        "layer": 3,
+        "role": "query",
+        "source_token_position": 14,
+        "score": 0.0525,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 4,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.1225
+      },
+      {
+        "layer": 4,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.165
+      },
+      {
+        "layer": 4,
+        "role": "place",
+        "source_token_position": 8,
+        "score": 0.07
+      },
+      {
+        "layer": 4,
+        "role": "s2",
+        "source_token_position": 10,
+        "score": 0.12875
+      },
+      {
+        "layer": 4,
+        "role": "object",
+        "source_token_position": 13,
+        "score": 0.05625
+      },
+      {
+        "layer": 4,
+        "role": "query",
+        "source_token_position": 14,
+        "score": 0.07,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 5,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.0825
+      },
+      {
+        "layer": 5,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.1525
+      },
+      {
+        "layer": 5,
+        "role": "place",
+        "source_token_position": 8,
+        "score": 0.0475
+      },
+      {
+        "layer": 5,
+        "role": "s2",
+        "source_token_position": 10,
+        "score": 0.095
+      },
+      {
+        "layer": 5,
+        "role": "object",
+        "source_token_position": 13,
+        "score": 0.0525
+      },
+      {
+        "layer": 5,
+        "role": "query",
+        "source_token_position": 14,
+        "score": 0.0675,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 6,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.10375
+      },
+      {
+        "layer": 6,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.20625
+      },
+      {
+        "layer": 6,
+        "role": "place",
+        "source_token_position": 8,
+        "score": 0.0625
+      },
+      {
+        "layer": 6,
+        "role": "s2",
+        "source_token_position": 10,
+        "score": 0.1075
+      },
+      {
+        "layer": 6,
+        "role": "object",
+        "source_token_position": 13,
+        "score": 0.0575
+      },
+      {
+        "layer": 6,
+        "role": "query",
+        "source_token_position": 14,
+        "score": 0.04625,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 7,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.0725
+      },
+      {
+        "layer": 7,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.16375
+      },
+      {
+        "layer": 7,
+        "role": "place",
+        "source_token_position": 8,
+        "score": 0.06125
+      },
+      {
+        "layer": 7,
+        "role": "s2",
+        "source_token_position": 10,
+        "score": 0.1175
+      },
+      {
+        "layer": 7,
+        "role": "object",
+        "source_token_position": 13,
+        "score": 0.0625
+      },
+      {
+        "layer": 7,
+        "role": "query",
+        "source_token_position": 14,
+        "score": 0.06875,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 8,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.075
+      },
+      {
+        "layer": 8,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.15375
+      },
+      {
+        "layer": 8,
+        "role": "place",
+        "source_token_position": 8,
+        "score": 0.065
+      },
+      {
+        "layer": 8,
+        "role": "s2",
+        "source_token_position": 10,
+        "score": 0.135
+      },
+      {
+        "layer": 8,
+        "role": "object",
+        "source_token_position": 13,
+        "score": 0.0575
+      },
+      {
+        "layer": 8,
+        "role": "query",
+        "source_token_position": 14,
+        "score": 0.07,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 9,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.07125
+      },
+      {
+        "layer": 9,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.11
+      },
+      {
+        "layer": 9,
+        "role": "place",
+        "source_token_position": 8,
+        "score": 0.065
+      },
+      {
+        "layer": 9,
+        "role": "s2",
+        "source_token_position": 10,
+        "score": 0.12125
+      },
+      {
+        "layer": 9,
+        "role": "object",
+        "source_token_position": 13,
+        "score": 0.0525
+      },
+      {
+        "layer": 9,
+        "role": "query",
+        "source_token_position": 14,
+        "score": 0.08375,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 10,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.06375
+      },
+      {
+        "layer": 10,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.1325
+      },
+      {
+        "layer": 10,
+        "role": "place",
+        "source_token_position": 8,
+        "score": 0.06875
+      },
+      {
+        "layer": 10,
+        "role": "s2",
+        "source_token_position": 10,
+        "score": 0.13875
+      },
+      {
+        "layer": 10,
+        "role": "object",
+        "source_token_position": 13,
+        "score": 0.0575
+      },
+      {
+        "layer": 10,
+        "role": "query",
+        "source_token_position": 14,
+        "score": 0.09625,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 11,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.0675
+      },
+      {
+        "layer": 11,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.1325
+      },
+      {
+        "layer": 11,
+        "role": "place",
+        "source_token_position": 8,
+        "score": 0.04625
+      },
+      {
+        "layer": 11,
+        "role": "s2",
+        "source_token_position": 10,
+        "score": 0.12375
+      },
+      {
+        "layer": 11,
+        "role": "object",
+        "source_token_position": 13,
+        "score": 0.05875
+      },
+      {
+        "layer": 11,
+        "role": "query",
+        "source_token_position": 14,
+        "score": 0.07125,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 12,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.07
+      },
+      {
+        "layer": 12,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.16125
+      },
+      {
+        "layer": 12,
+        "role": "place",
+        "source_token_position": 8,
+        "score": 0.05625
+      },
+      {
+        "layer": 12,
+        "role": "s2",
+        "source_token_position": 10,
+        "score": 0.12625
+      },
+      {
+        "layer": 12,
+        "role": "object",
+        "source_token_position": 13,
+        "score": 0.0575
+      },
+      {
+        "layer": 12,
+        "role": "query",
+        "source_token_position": 14,
+        "score": 0.0625,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 13,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.0775
+      },
+      {
+        "layer": 13,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.11125
+      },
+      {
+        "layer": 13,
+        "role": "place",
+        "source_token_position": 8,
+        "score": 0.055
+      },
+      {
+        "layer": 13,
+        "role": "s2",
+        "source_token_position": 10,
+        "score": 0.12625
+      },
+      {
+        "layer": 13,
+        "role": "object",
+        "source_token_position": 13,
+        "score": 0.05
+      },
+      {
+        "layer": 13,
+        "role": "query",
+        "source_token_position": 14,
+        "score": 0.11375,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 14,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.11875
+      },
+      {
+        "layer": 14,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.17375
+      },
+      {
+        "layer": 14,
+        "role": "place",
+        "source_token_position": 8,
+        "score": 0.0525
+      },
+      {
+        "layer": 14,
+        "role": "s2",
+        "source_token_position": 10,
+        "score": 0.13
+      },
+      {
+        "layer": 14,
+        "role": "object",
+        "source_token_position": 13,
+        "score": 0.05
+      },
+      {
+        "layer": 14,
+        "role": "query",
+        "source_token_position": 14,
+        "score": 0.11375,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 15,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.12375
+      },
+      {
+        "layer": 15,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.215
+      },
+      {
+        "layer": 15,
+        "role": "place",
+        "source_token_position": 8,
+        "score": 0.0475
+      },
+      {
+        "layer": 15,
+        "role": "s2",
+        "source_token_position": 10,
+        "score": 0.16625
+      },
+      {
+        "layer": 15,
+        "role": "object",
+        "source_token_position": 13,
+        "score": 0.05375
+      },
+      {
+        "layer": 15,
+        "role": "query",
+        "source_token_position": 14,
+        "score": 0.11375,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 16,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.16
+      },
+      {
+        "layer": 16,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.50375
+      },
+      {
+        "layer": 16,
+        "role": "place",
+        "source_token_position": 8,
+        "score": 0.05
+      },
+      {
+        "layer": 16,
+        "role": "s2",
+        "source_token_position": 10,
+        "score": 0.2575
+      },
+      {
+        "layer": 16,
+        "role": "object",
+        "source_token_position": 13,
+        "score": 0.03625
+      },
+      {
+        "layer": 16,
+        "role": "query",
+        "source_token_position": 14,
+        "score": 0.2175,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 17,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.2175
+      },
+      {
+        "layer": 17,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.46375
+      },
+      {
+        "layer": 17,
+        "role": "place",
+        "source_token_position": 8,
+        "score": 0.03625
+      },
+      {
+        "layer": 17,
+        "role": "s2",
+        "source_token_position": 10,
+        "score": 0.23875
+      },
+      {
+        "layer": 17,
+        "role": "object",
+        "source_token_position": 13,
+        "score": 0.045
+      },
+      {
+        "layer": 17,
+        "role": "query",
+        "source_token_position": 14,
+        "score": 0.23625,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 18,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.18
+      },
+      {
+        "layer": 18,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.43
+      },
+      {
+        "layer": 18,
+        "role": "place",
+        "source_token_position": 8,
+        "score": 0.03875
+      },
+      {
+        "layer": 18,
+        "role": "s2",
+        "source_token_position": 10,
+        "score": 0.18625
+      },
+      {
+        "layer": 18,
+        "role": "object",
+        "source_token_position": 13,
+        "score": 0.04875
+      },
+      {
+        "layer": 18,
+        "role": "query",
+        "source_token_position": 14,
+        "score": 0.14125,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 19,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.11375
+      },
+      {
+        "layer": 19,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.23125
+      },
+      {
+        "layer": 19,
+        "role": "place",
+        "source_token_position": 8,
+        "score": 0.04125
+      },
+      {
+        "layer": 19,
+        "role": "s2",
+        "source_token_position": 10,
+        "score": 0.165
+      },
+      {
+        "layer": 19,
+        "role": "object",
+        "source_token_position": 13,
+        "score": 0.04
+      },
+      {
+        "layer": 19,
+        "role": "query",
+        "source_token_position": 14,
+        "score": 0.135,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 20,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.1525
+      },
+      {
+        "layer": 20,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.155
+      },
+      {
+        "layer": 20,
+        "role": "place",
+        "source_token_position": 8,
+        "score": 0.04125
+      },
+      {
+        "layer": 20,
+        "role": "s2",
+        "source_token_position": 10,
+        "score": 0.29
+      },
+      {
+        "layer": 20,
+        "role": "object",
+        "source_token_position": 13,
+        "score": 0.0375
+      },
+      {
+        "layer": 20,
+        "role": "query",
+        "source_token_position": 14,
+        "score": 0.235,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 21,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.17375
+      },
+      {
+        "layer": 21,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.2475
+      },
+      {
+        "layer": 21,
+        "role": "place",
+        "source_token_position": 8,
+        "score": 0.035
+      },
+      {
+        "layer": 21,
+        "role": "s2",
+        "source_token_position": 10,
+        "score": 0.17875
+      },
+      {
+        "layer": 21,
+        "role": "object",
+        "source_token_position": 13,
+        "score": 0.03125
+      },
+      {
+        "layer": 21,
+        "role": "query",
+        "source_token_position": 14,
+        "score": 0.2,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 22,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.07125
+      },
+      {
+        "layer": 22,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.0575
+      },
+      {
+        "layer": 22,
+        "role": "place",
+        "source_token_position": 8,
+        "score": 0.02625
+      },
+      {
+        "layer": 22,
+        "role": "s2",
+        "source_token_position": 10,
+        "score": 0.04875
+      },
+      {
+        "layer": 22,
+        "role": "object",
+        "source_token_position": 13,
+        "score": 0.02
+      },
+      {
+        "layer": 22,
+        "role": "query",
+        "source_token_position": 14,
+        "score": 0.21,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 23,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.03875
+      },
+      {
+        "layer": 23,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.03375
+      },
+      {
+        "layer": 23,
+        "role": "place",
+        "source_token_position": 8,
+        "score": 0.0175
+      },
+      {
+        "layer": 23,
+        "role": "s2",
+        "source_token_position": 10,
+        "score": 0.02375
+      },
+      {
+        "layer": 23,
+        "role": "object",
+        "source_token_position": 13,
+        "score": 0.0225
+      },
+      {
+        "layer": 23,
+        "role": "query",
+        "source_token_position": 14,
+        "score": 0.14875,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 24,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.02
+      },
+      {
+        "layer": 24,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.0125
+      },
+      {
+        "layer": 24,
+        "role": "place",
+        "source_token_position": 8,
+        "score": 0.01125
+      },
+      {
+        "layer": 24,
+        "role": "s2",
+        "source_token_position": 10,
+        "score": 0.01375
+      },
+      {
+        "layer": 24,
+        "role": "object",
+        "source_token_position": 13,
+        "score": 0.0125
+      },
+      {
+        "layer": 24,
+        "role": "query",
+        "source_token_position": 14,
+        "score": 0.24625,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 25,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.0
+      },
+      {
+        "layer": 25,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.0
+      },
+      {
+        "layer": 25,
+        "role": "place",
+        "source_token_position": 8,
+        "score": 0.0
+      },
+      {
+        "layer": 25,
+        "role": "s2",
+        "source_token_position": 10,
+        "score": 0.0
+      },
+      {
+        "layer": 25,
+        "role": "object",
+        "source_token_position": 13,
+        "score": 0.0
+      },
+      {
+        "layer": 25,
+        "role": "query",
+        "source_token_position": 14,
+        "score": 0.32875,
+        "role_source": "derived from task answer_position; not in roles file"
+      }
+    ],
+    "zh": [
+      {
+        "layer": 0,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 1.191875
+      },
+      {
+        "layer": 0,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.809375
+      },
+      {
+        "layer": 0,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.07375
+      },
+      {
+        "layer": 0,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.56625
+      },
+      {
+        "layer": 0,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.0625
+      },
+      {
+        "layer": 0,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.056875,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 1,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.39875
+      },
+      {
+        "layer": 1,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.305
+      },
+      {
+        "layer": 1,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.068125
+      },
+      {
+        "layer": 1,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.141875
+      },
+      {
+        "layer": 1,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.06125
+      },
+      {
+        "layer": 1,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.05,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 2,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.529375
+      },
+      {
+        "layer": 2,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.305
+      },
+      {
+        "layer": 2,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.0675
+      },
+      {
+        "layer": 2,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.21
+      },
+      {
+        "layer": 2,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.061875
+      },
+      {
+        "layer": 2,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.0625,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 3,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.311875
+      },
+      {
+        "layer": 3,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.201875
+      },
+      {
+        "layer": 3,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.045625
+      },
+      {
+        "layer": 3,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.12875
+      },
+      {
+        "layer": 3,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.0575
+      },
+      {
+        "layer": 3,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.0625,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 4,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.48125
+      },
+      {
+        "layer": 4,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.314375
+      },
+      {
+        "layer": 4,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.06625
+      },
+      {
+        "layer": 4,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.179375
+      },
+      {
+        "layer": 4,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.06
+      },
+      {
+        "layer": 4,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.070625,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 5,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.33125
+      },
+      {
+        "layer": 5,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.285
+      },
+      {
+        "layer": 5,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.068125
+      },
+      {
+        "layer": 5,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.18375
+      },
+      {
+        "layer": 5,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.068125
+      },
+      {
+        "layer": 5,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.095625,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 6,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.3225
+      },
+      {
+        "layer": 6,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.31375
+      },
+      {
+        "layer": 6,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.0775
+      },
+      {
+        "layer": 6,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.21125
+      },
+      {
+        "layer": 6,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.065625
+      },
+      {
+        "layer": 6,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.075625,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 7,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.185
+      },
+      {
+        "layer": 7,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.22875
+      },
+      {
+        "layer": 7,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.078125
+      },
+      {
+        "layer": 7,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.274375
+      },
+      {
+        "layer": 7,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.0625
+      },
+      {
+        "layer": 7,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.084375,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 8,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.189375
+      },
+      {
+        "layer": 8,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.218125
+      },
+      {
+        "layer": 8,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.0575
+      },
+      {
+        "layer": 8,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.195625
+      },
+      {
+        "layer": 8,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.05125
+      },
+      {
+        "layer": 8,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.10125,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 9,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.18375
+      },
+      {
+        "layer": 9,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.18875
+      },
+      {
+        "layer": 9,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.064375
+      },
+      {
+        "layer": 9,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.198125
+      },
+      {
+        "layer": 9,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.083125
+      },
+      {
+        "layer": 9,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.0875,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 10,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.155
+      },
+      {
+        "layer": 10,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.213125
+      },
+      {
+        "layer": 10,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.065625
+      },
+      {
+        "layer": 10,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.201875
+      },
+      {
+        "layer": 10,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.06875
+      },
+      {
+        "layer": 10,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.085625,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 11,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.20375
+      },
+      {
+        "layer": 11,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.173125
+      },
+      {
+        "layer": 11,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.0575
+      },
+      {
+        "layer": 11,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.19625
+      },
+      {
+        "layer": 11,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.06625
+      },
+      {
+        "layer": 11,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.111875,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 12,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.20125
+      },
+      {
+        "layer": 12,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.210625
+      },
+      {
+        "layer": 12,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.05375
+      },
+      {
+        "layer": 12,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.239375
+      },
+      {
+        "layer": 12,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.06
+      },
+      {
+        "layer": 12,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.124375,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 13,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.1575
+      },
+      {
+        "layer": 13,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.191875
+      },
+      {
+        "layer": 13,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.061875
+      },
+      {
+        "layer": 13,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.173125
+      },
+      {
+        "layer": 13,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.050625
+      },
+      {
+        "layer": 13,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.135,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 14,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.281875
+      },
+      {
+        "layer": 14,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.25
+      },
+      {
+        "layer": 14,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.0575
+      },
+      {
+        "layer": 14,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.23
+      },
+      {
+        "layer": 14,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.061875
+      },
+      {
+        "layer": 14,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.17625,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 15,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.299375
+      },
+      {
+        "layer": 15,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.333125
+      },
+      {
+        "layer": 15,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.060625
+      },
+      {
+        "layer": 15,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.273125
+      },
+      {
+        "layer": 15,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.049375
+      },
+      {
+        "layer": 15,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.169375,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 16,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.22125
+      },
+      {
+        "layer": 16,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.238125
+      },
+      {
+        "layer": 16,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.045
+      },
+      {
+        "layer": 16,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.198125
+      },
+      {
+        "layer": 16,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.04375
+      },
+      {
+        "layer": 16,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.2325,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 17,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.2775
+      },
+      {
+        "layer": 17,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.365625
+      },
+      {
+        "layer": 17,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.055
+      },
+      {
+        "layer": 17,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.190625
+      },
+      {
+        "layer": 17,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.040625
+      },
+      {
+        "layer": 17,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.510625,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 18,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.38125
+      },
+      {
+        "layer": 18,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.3275
+      },
+      {
+        "layer": 18,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.036875
+      },
+      {
+        "layer": 18,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.19
+      },
+      {
+        "layer": 18,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.0575
+      },
+      {
+        "layer": 18,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.40875,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 19,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.204375
+      },
+      {
+        "layer": 19,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.214375
+      },
+      {
+        "layer": 19,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.04125
+      },
+      {
+        "layer": 19,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.130625
+      },
+      {
+        "layer": 19,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.05125
+      },
+      {
+        "layer": 19,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.289375,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 20,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.246875
+      },
+      {
+        "layer": 20,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.161875
+      },
+      {
+        "layer": 20,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.0475
+      },
+      {
+        "layer": 20,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.116875
+      },
+      {
+        "layer": 20,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.039375
+      },
+      {
+        "layer": 20,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.22375,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 21,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.295625
+      },
+      {
+        "layer": 21,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.29375
+      },
+      {
+        "layer": 21,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.041875
+      },
+      {
+        "layer": 21,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.14
+      },
+      {
+        "layer": 21,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.03625
+      },
+      {
+        "layer": 21,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.273125,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 22,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.1325
+      },
+      {
+        "layer": 22,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.08875
+      },
+      {
+        "layer": 22,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.02875
+      },
+      {
+        "layer": 22,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.07125
+      },
+      {
+        "layer": 22,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.043125
+      },
+      {
+        "layer": 22,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.240625,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 23,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.061875
+      },
+      {
+        "layer": 23,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.06625
+      },
+      {
+        "layer": 23,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.024375
+      },
+      {
+        "layer": 23,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.039375
+      },
+      {
+        "layer": 23,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.0275
+      },
+      {
+        "layer": 23,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.218125,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 24,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.041875
+      },
+      {
+        "layer": 24,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.039375
+      },
+      {
+        "layer": 24,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.01125
+      },
+      {
+        "layer": 24,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.015625
+      },
+      {
+        "layer": 24,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.015
+      },
+      {
+        "layer": 24,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.356875,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 25,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.0
+      },
+      {
+        "layer": 25,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.0
+      },
+      {
+        "layer": 25,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.0
+      },
+      {
+        "layer": 25,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.0
+      },
+      {
+        "layer": 25,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.0
+      },
+      {
+        "layer": 25,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.540625,
+        "role_source": "derived from task answer_position; not in roles file"
+      }
+    ],
+    "zh_enname": [
+      {
+        "layer": 0,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.36
+      },
+      {
+        "layer": 0,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.5125
+      },
+      {
+        "layer": 0,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.093125
+      },
+      {
+        "layer": 0,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.350625
+      },
+      {
+        "layer": 0,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.088125
+      },
+      {
+        "layer": 0,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.08875,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 1,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.19875
+      },
+      {
+        "layer": 1,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.2575
+      },
+      {
+        "layer": 1,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.09
+      },
+      {
+        "layer": 1,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.179375
+      },
+      {
+        "layer": 1,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.084375
+      },
+      {
+        "layer": 1,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.0775,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 2,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.24125
+      },
+      {
+        "layer": 2,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.253125
+      },
+      {
+        "layer": 2,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.0825
+      },
+      {
+        "layer": 2,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.14875
+      },
+      {
+        "layer": 2,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.085
+      },
+      {
+        "layer": 2,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.10625,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 3,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.165625
+      },
+      {
+        "layer": 3,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.218125
+      },
+      {
+        "layer": 3,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.096875
+      },
+      {
+        "layer": 3,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.13375
+      },
+      {
+        "layer": 3,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.093125
+      },
+      {
+        "layer": 3,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.0975,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 4,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.2275
+      },
+      {
+        "layer": 4,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.275625
+      },
+      {
+        "layer": 4,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.09875
+      },
+      {
+        "layer": 4,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.1525
+      },
+      {
+        "layer": 4,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.0825
+      },
+      {
+        "layer": 4,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.101875,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 5,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.2025
+      },
+      {
+        "layer": 5,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.206875
+      },
+      {
+        "layer": 5,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.103125
+      },
+      {
+        "layer": 5,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.168125
+      },
+      {
+        "layer": 5,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.10125
+      },
+      {
+        "layer": 5,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.1,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 6,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.18875
+      },
+      {
+        "layer": 6,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.265625
+      },
+      {
+        "layer": 6,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.095625
+      },
+      {
+        "layer": 6,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.1625
+      },
+      {
+        "layer": 6,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.09
+      },
+      {
+        "layer": 6,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.09875,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 7,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.16625
+      },
+      {
+        "layer": 7,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.321875
+      },
+      {
+        "layer": 7,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.093125
+      },
+      {
+        "layer": 7,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.18625
+      },
+      {
+        "layer": 7,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.105625
+      },
+      {
+        "layer": 7,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.109375,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 8,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.14375
+      },
+      {
+        "layer": 8,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.1975
+      },
+      {
+        "layer": 8,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.089375
+      },
+      {
+        "layer": 8,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.19
+      },
+      {
+        "layer": 8,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.098125
+      },
+      {
+        "layer": 8,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.116875,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 9,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.123125
+      },
+      {
+        "layer": 9,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.154375
+      },
+      {
+        "layer": 9,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.090625
+      },
+      {
+        "layer": 9,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.17875
+      },
+      {
+        "layer": 9,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.08875
+      },
+      {
+        "layer": 9,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.11375,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 10,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.1525
+      },
+      {
+        "layer": 10,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.205
+      },
+      {
+        "layer": 10,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.095
+      },
+      {
+        "layer": 10,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.193125
+      },
+      {
+        "layer": 10,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.095
+      },
+      {
+        "layer": 10,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.123125,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 11,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.149375
+      },
+      {
+        "layer": 11,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.21625
+      },
+      {
+        "layer": 11,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.085625
+      },
+      {
+        "layer": 11,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.171875
+      },
+      {
+        "layer": 11,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.098125
+      },
+      {
+        "layer": 11,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.12875,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 12,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.155
+      },
+      {
+        "layer": 12,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.2825
+      },
+      {
+        "layer": 12,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.081875
+      },
+      {
+        "layer": 12,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.18875
+      },
+      {
+        "layer": 12,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.086875
+      },
+      {
+        "layer": 12,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.1175,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 13,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.173125
+      },
+      {
+        "layer": 13,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.215625
+      },
+      {
+        "layer": 13,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.085
+      },
+      {
+        "layer": 13,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.198125
+      },
+      {
+        "layer": 13,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.09
+      },
+      {
+        "layer": 13,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.19,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 14,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.2125
+      },
+      {
+        "layer": 14,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.295625
+      },
+      {
+        "layer": 14,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.0825
+      },
+      {
+        "layer": 14,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.211875
+      },
+      {
+        "layer": 14,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.084375
+      },
+      {
+        "layer": 14,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.18,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 15,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.213125
+      },
+      {
+        "layer": 15,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.363125
+      },
+      {
+        "layer": 15,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.07875
+      },
+      {
+        "layer": 15,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.2975
+      },
+      {
+        "layer": 15,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.081875
+      },
+      {
+        "layer": 15,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.178125,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 16,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.525625
+      },
+      {
+        "layer": 16,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.94
+      },
+      {
+        "layer": 16,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.094375
+      },
+      {
+        "layer": 16,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.435625
+      },
+      {
+        "layer": 16,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.071875
+      },
+      {
+        "layer": 16,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.259375,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 17,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.64375
+      },
+      {
+        "layer": 17,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.851875
+      },
+      {
+        "layer": 17,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.080625
+      },
+      {
+        "layer": 17,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.365
+      },
+      {
+        "layer": 17,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.08
+      },
+      {
+        "layer": 17,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.354375,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 18,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.504375
+      },
+      {
+        "layer": 18,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.780625
+      },
+      {
+        "layer": 18,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.061875
+      },
+      {
+        "layer": 18,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.20625
+      },
+      {
+        "layer": 18,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.068125
+      },
+      {
+        "layer": 18,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.266875,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 19,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.265
+      },
+      {
+        "layer": 19,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.301875
+      },
+      {
+        "layer": 19,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.0575
+      },
+      {
+        "layer": 19,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.193125
+      },
+      {
+        "layer": 19,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.068125
+      },
+      {
+        "layer": 19,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.254375,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 20,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.2725
+      },
+      {
+        "layer": 20,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.245
+      },
+      {
+        "layer": 20,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.064375
+      },
+      {
+        "layer": 20,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.21
+      },
+      {
+        "layer": 20,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.068125
+      },
+      {
+        "layer": 20,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.394375,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 21,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.335
+      },
+      {
+        "layer": 21,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.465625
+      },
+      {
+        "layer": 21,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.056875
+      },
+      {
+        "layer": 21,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.13875
+      },
+      {
+        "layer": 21,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.056875
+      },
+      {
+        "layer": 21,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.231875,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 22,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.155
+      },
+      {
+        "layer": 22,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.09375
+      },
+      {
+        "layer": 22,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.048125
+      },
+      {
+        "layer": 22,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.08375
+      },
+      {
+        "layer": 22,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.0475
+      },
+      {
+        "layer": 22,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.3525,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 23,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.07875
+      },
+      {
+        "layer": 23,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.095625
+      },
+      {
+        "layer": 23,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.045
+      },
+      {
+        "layer": 23,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.04125
+      },
+      {
+        "layer": 23,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.04125
+      },
+      {
+        "layer": 23,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.24875,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 24,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.045
+      },
+      {
+        "layer": 24,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.031875
+      },
+      {
+        "layer": 24,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.018125
+      },
+      {
+        "layer": 24,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.021875
+      },
+      {
+        "layer": 24,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.02125
+      },
+      {
+        "layer": 24,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.5825,
+        "role_source": "derived from task answer_position; not in roles file"
+      },
+      {
+        "layer": 25,
+        "role": "io",
+        "source_token_position": 2,
+        "score": 0.0
+      },
+      {
+        "layer": 25,
+        "role": "s1",
+        "source_token_position": 4,
+        "score": 0.0
+      },
+      {
+        "layer": 25,
+        "role": "place",
+        "source_token_position": 6,
+        "score": 0.0
+      },
+      {
+        "layer": 25,
+        "role": "s2",
+        "source_token_position": 8,
+        "score": 0.0
+      },
+      {
+        "layer": 25,
+        "role": "object",
+        "source_token_position": 11,
+        "score": 0.0
+      },
+      {
+        "layer": 25,
+        "role": "query",
+        "source_token_position": 12,
+        "score": 0.561875,
+        "role_source": "derived from task answer_position; not in roles file"
+      }
+    ]
+  }
+}

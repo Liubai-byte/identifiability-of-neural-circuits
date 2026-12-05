@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "owner": "method_b",
+  "purpose": "B-side handoff only; cross-method evaluation is owned by D",
+  "primary_key": [
+    "layer",
+    "role"
+  ],
+  "primary_roles": [
+    "io",
+    "s1",
+    "place",
+    "s2",
+    "object"
+  ],
+  "conditions": {
+    "en": {
+      "task_file": "analysis/method_b_paired100/input/task_en_paired.json",
+      "task_sha256": "50beee9d840272f53c6cf3f623da47c18cd7352e714ac0108367017ccb211fd0",
+      "roles_file": "analysis/method_b_paired100/input/roles_en_paired.json",
+      "roles_sha256": "31cb91fb78a69569c1138f7e9cad687c0b9eb722301a24e7808e206d55c63456",
+      "scores_file": "analysis/method_b_paired100/results/scores_activation_patching_en.json",
+      "scores_sha256": "07dffc5274ed1fa53af27fec99e68205572dbfce6b06c3975eb1ec91760405a5",
+      "absolute_grid_cells": 390,
+      "primary_role_cells": 130,
+      "query_addendum_cells": 156,
+      "role_positions": {
+        "io": 2,
+        "s1": 4,
+        "place": 8,
+        "s2": 10,
+        "object": 13
+      },
+      "query_position": 14
+    },
+    "zh": {
+      "task_file": "analysis/method_b_paired100/input/task_zh_paired.json",
+      "task_sha256": "1c8d5cb05413dd92473cc53e210c546c1a00c0472c5ff203adc85fbb8375de05",
+      "roles_file": "analysis/method_b_paired100/input/roles_zh_paired.json",
+      "roles_sha256": "5086be9fac48b5302e71d4a8bd0d0ea3ddca572e3c7ced9e1162b04c82d8a4b1",
+      "scores_file": "analysis/method_b_paired100/results/scores_activation_patching_zh.json",
+      "scores_sha256": "6b9c13c7a84938a4a1af21f3e8655d8ed466db6117ce727286cf067f62d21dab",
+      "absolute_grid_cells": 338,
+      "primary_role_cells": 130,
+      "query_addendum_cells": 156,
+      "role_positions": {
+        "io": 2,
+        "s1": 4,
+        "place": 6,
+        "s2": 8,
+        "object": 11
+      },
+      "query_position": 12
+    },
+    "zh_enname": {
+      "task_file": "analysis/method_b_paired100/input/task_zh_enname_paired.json",
+      "task_sha256": "6fb30dc54ceef9493df2b0c6fd2327fe87fa7144f2b6c7bdc39104162fb33549",
+      "roles_file": "analysis/method_b_paired100/input/roles_zh_enname_paired.json",
+      "roles_sha256": "67dce6a67ab109fb9461a7118020a51d56c0363ec343a894c802fb3a9fff3b1f",
+      "scores_file": "analysis/method_b_paired100/results/scores_activation_patching_zh_enname.json",
+      "scores_sha256": "bafdcdf5fc2dcb14644cb71768c81b877eb466c248d7c32a5cd0afae64b1a10b",
+      "absolute_grid_cells": 338,
+      "primary_role_cells": 130,
+      "query_addendum_cells": 156,
+      "role_positions": {
+        "io": 2,
+        "s1": 4,
+        "place": 6,
+        "s2": 8,
+        "object": 11
+      },
+      "query_position": 12
+    }
+  }
+}
