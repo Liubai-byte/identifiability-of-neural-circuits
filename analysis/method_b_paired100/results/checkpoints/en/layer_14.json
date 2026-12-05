@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "created_at": "2026-12-05T01:03:05.478768+00:00",
+  "condition": "en",
+  "layer": 14,
+  "token_positions": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "prompt_count": 100,
+  "task_sha256": "50beee9d840272f53c6cf3f623da47c18cd7352e714ac0108367017ccb211fd0",
+  "signed_effect_file": "analysis/method_b_paired100/results/signed_effects/en/layer_14.jsonl",
+  "signed_effect_definition": "clean_margin-patched_clean_margin",
+  "aggregation": "mean_prompt(abs(signed_effect))",
+  "component_scores": [
+    {
+      "layer": 14,
+      "token_position": 0,
+      "score": 0.0
+    },
+    {
+      "layer": 14,
+      "token_position": 1,
+      "score": 0.0
+    },
+    {
+      "layer": 14,
+      "token_position": 2,
+      "score": 0.11875
+    },
+    {
+      "layer": 14,
+      "token_position": 3,
+      "score": 0.055
+    },
+    {
+      "layer": 14,
+      "token_position": 4,
+      "score": 0.17375
+    },
+    {
+      "layer": 14,
+      "token_position": 5,
+      "score": 0.05375
+    },
+    {
+      "layer": 14,
+      "token_position": 6,
+      "score": 0.0525
+    },
+    {
+      "layer": 14,
+      "token_position": 7,
+      "score": 0.04625
+    },
+    {
+      "layer": 14,
+      "token_position": 8,
+      "score": 0.0525
+    },
+    {
+      "layer": 14,
+      "token_position": 9,
+      "score": 0.04875
+    },
+    {
+      "layer": 14,
+      "token_position": 10,
+      "score": 0.13
+    },
+    {
+      "layer": 14,
+      "token_position": 11,
+      "score": 0.0575
+    },
+    {
+      "layer": 14,
+      "token_position": 12,
+      "score": 0.03875
+    },
+    {
+      "layer": 14,
+      "token_position": 13,
+      "score": 0.05
+    },
+    {
+      "layer": 14,
+      "token_position": 14,
+      "score": 0.11375
+    }
+  ]
+}

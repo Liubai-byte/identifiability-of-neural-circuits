@@ -1,0 +1,84 @@
+nohup: ignoring input
+Loading weights:   0%|          | 0/288 [00:00<?, ?it/s]Loading weights:   0%|          | 1/288 [00:01<04:57,  1.04s/it]Loading weights:  24%|██▍       | 69/288 [00:01<00:02, 73.69it/s]Loading weights:  31%|███       | 89/288 [00:01<00:02, 81.42it/s]Loading weights:  36%|███▋      | 105/288 [00:01<00:02, 88.76it/s]Loading weights:  42%|████▏     | 120/288 [00:01<00:01, 89.04it/s]Loading weights:  47%|████▋     | 135/288 [00:01<00:01, 91.35it/s]Loading weights:  51%|█████     | 147/288 [00:02<00:01, 88.52it/s]Loading weights:  55%|█████▍    | 158/288 [00:02<00:01, 92.27it/s]Loading weights:  59%|█████▊    | 169/288 [00:02<00:01, 95.36it/s]Loading weights:  62%|██████▎   | 180/288 [00:02<00:01, 93.66it/s]Loading weights:  66%|██████▋   | 191/288 [00:02<00:01, 83.01it/s]Loading weights:  70%|██████▉   | 201/288 [00:02<00:01, 82.89it/s]Loading weights:  74%|███████▎  | 212/288 [00:02<00:00, 88.11it/s]Loading weights:  81%|████████▏ | 234/288 [00:02<00:00, 101.33it/s]Loading weights:  85%|████████▌ | 245/288 [00:03<00:00, 99.21it/s] Loading weights:  89%|████████▉ | 256/288 [00:03<00:00, 86.67it/s]Loading weights:  93%|█████████▎| 267/288 [00:03<00:00, 91.08it/s]Loading weights:  97%|█████████▋| 278/288 [00:03<00:00, 93.61it/s]Loading weights: 100%|██████████| 288/288 [00:03<00:00, 83.67it/s]
+Loaded pretrained model google/gemma-2-2b into HookedTransformer
+completed en layer 0
+completed en layer 1
+completed en layer 2
+completed en layer 3
+completed en layer 4
+completed en layer 5
+completed en layer 6
+completed en layer 7
+completed en layer 8
+completed en layer 9
+completed en layer 10
+completed en layer 11
+completed en layer 12
+completed en layer 13
+completed en layer 14
+completed en layer 15
+completed en layer 16
+completed en layer 17
+completed en layer 18
+completed en layer 19
+completed en layer 20
+completed en layer 21
+completed en layer 22
+completed en layer 23
+completed en layer 24
+completed en layer 25
+saved /ai/B/project/1903_project_paired100/analysis/method_b_paired100/results/scores_activation_patching_en.json
+completed zh layer 0
+completed zh layer 1
+completed zh layer 2
+completed zh layer 3
+completed zh layer 4
+completed zh layer 5
+completed zh layer 6
+completed zh layer 7
+completed zh layer 8
+completed zh layer 9
+completed zh layer 10
+completed zh layer 11
+completed zh layer 12
+completed zh layer 13
+completed zh layer 14
+completed zh layer 15
+completed zh layer 16
+completed zh layer 17
+completed zh layer 18
+completed zh layer 19
+completed zh layer 20
+completed zh layer 21
+completed zh layer 22
+completed zh layer 23
+completed zh layer 24
+completed zh layer 25
+saved /ai/B/project/1903_project_paired100/analysis/method_b_paired100/results/scores_activation_patching_zh.json
+completed zh_enname layer 0
+completed zh_enname layer 1
+completed zh_enname layer 2
+completed zh_enname layer 3
+completed zh_enname layer 4
+completed zh_enname layer 5
+completed zh_enname layer 6
+completed zh_enname layer 7
+completed zh_enname layer 8
+completed zh_enname layer 9
+completed zh_enname layer 10
+completed zh_enname layer 11
+completed zh_enname layer 12
+completed zh_enname layer 13
+completed zh_enname layer 14
+completed zh_enname layer 15
+completed zh_enname layer 16
+completed zh_enname layer 17
+completed zh_enname layer 18
+completed zh_enname layer 19
+completed zh_enname layer 20
+completed zh_enname layer 21
+completed zh_enname layer 22
+completed zh_enname layer 23
+completed zh_enname layer 24
+completed zh_enname layer 25
+saved /ai/B/project/1903_project_paired100/analysis/method_b_paired100/results/scores_activation_patching_zh_enname.json
