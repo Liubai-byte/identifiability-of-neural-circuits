@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "purpose": "Method B paired100 frozen common inputs",
+  "source_archive": {
+    "filename": "tasks(1).zip",
+    "sha256": "83c1f4a5dc0ea9fe9c71abc1926f408788727adc3bc7e4e37611e4eb6bef0f4d"
+  },
+  "cohort": {
+    "pair_count": 100,
+    "conditions": [
+      "en",
+      "zh",
+      "zh_enname"
+    ],
+    "note": "This paired100 cohort is independent of Method B's earlier frozen-79 and discovery-100 cohorts."
+  },
+  "files": {
+    "input/pairing_source.json": "5b405cbc778a18bc62e359f37d1f0196b7ec3a26bc7e9412b6583314f646df05",
+    "input/roles_en_paired.json": "31cb91fb78a69569c1138f7e9cad687c0b9eb722301a24e7808e206d55c63456",
+    "input/roles_zh_enname_paired.json": "67dce6a67ab109fb9461a7118020a51d56c0363ec343a894c802fb3a9fff3b1f",
+    "input/roles_zh_paired.json": "5086be9fac48b5302e71d4a8bd0d0ea3ddca572e3c7ced9e1162b04c82d8a4b1",
+    "input/task_en_paired.json": "50beee9d840272f53c6cf3f623da47c18cd7352e714ac0108367017ccb211fd0",
+    "input/task_zh_enname_paired.json": "6fb30dc54ceef9493df2b0c6fd2327fe87fa7144f2b6c7bdc39104162fb33549",
+    "input/task_zh_paired.json": "1c8d5cb05413dd92473cc53e210c546c1a00c0472c5ff203adc85fbb8375de05"
+  },
+  "ordered_id_sha256_newline_joined": {
+    "en": "9c23e8c9c0f7aea9bb56e6224ae0ac93267156624f28ae47154ef5a9f74ee388",
+    "zh": "a6171f3a54b00cf6e14a06d78fa2d594c03aea3e6d1f186d80a1ca04f953b06a",
+    "zh_enname": "0c9849db6c445a1ba1ecf1753edb44e9740184b11d8358a3bedad1327a05c1be"
+  },
+  "formal_grids": {
+    "en": {
+      "layers": [0, 25],
+      "absolute_token_positions": [0, 14],
+      "component_count": 390
+    },
+    "zh": {
+      "layers": [0, 25],
+      "absolute_token_positions": [0, 12],
+      "component_count": 338
+    },
+    "zh_enname": {
+      "layers": [0, 25],
+      "absolute_token_positions": [0, 12],
+      "component_count": 338
+    }
+  },
+  "semantic_role_positions": {
+    "en": {"io": 2, "s1": 4, "place": 8, "s2": 10, "object": 13},
+    "zh": {"io": 2, "s1": 4, "place": 6, "s2": 8, "object": 11},
+    "zh_enname": {"io": 2, "s1": 4, "place": 6, "s2": 8, "object": 11}
+  },
+  "comparison_policy": {
+    "within_condition": "Use the complete absolute (layer, token_position) grid.",
+    "zh_vs_zh_enname": "The complete 26x13 absolute grids are directly aligned.",
+    "en_vs_zh_or_zh_enname": "Primary cross-language analysis projects to the five supplied semantic roles (26x5); do not truncate the English grid to positions 0..12."
+  }
+}
