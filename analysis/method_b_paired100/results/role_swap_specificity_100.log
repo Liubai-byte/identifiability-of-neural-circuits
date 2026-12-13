@@ -1,0 +1,7 @@
+frozen role-swap tasks [100, 100, 100]
+Loading weights:   0%|          | 0/288 [00:00<?, ?it/s]Loading weights:   0%|          | 1/288 [00:01<04:55,  1.03s/it]Loading weights:  28%|██▊       | 80/288 [00:01<00:02, 88.58it/s]Loading weights:  37%|███▋      | 106/288 [00:01<00:01, 96.23it/s]Loading weights:  44%|████▍     | 126/288 [00:01<00:01, 99.25it/s]Loading weights:  50%|████▉     | 143/288 [00:01<00:01, 107.00it/s]Loading weights:  55%|█████▌    | 159/288 [00:02<00:01, 87.67it/s] Loading weights:  60%|█████▉    | 172/288 [00:02<00:01, 92.08it/s]Loading weights:  66%|██████▌   | 190/288 [00:02<00:01, 94.40it/s]Loading weights:  70%|███████   | 202/288 [00:02<00:00, 99.10it/s]Loading weights:  77%|███████▋  | 221/288 [00:02<00:00, 118.02it/s]Loading weights:  82%|████████▏ | 235/288 [00:02<00:00, 99.48it/s] Loading weights:  86%|████████▌ | 247/288 [00:02<00:00, 83.91it/s]Loading weights:  93%|█████████▎| 267/288 [00:03<00:00, 87.82it/s]Loading weights:  97%|█████████▋| 278/288 [00:03<00:00, 79.03it/s]Loading weights: 100%|██████████| 288/288 [00:03<00:00, 86.56it/s]
+Loaded pretrained model google/gemma-2-2b into HookedTransformer
+specificity en done 100
+specificity zh done 100
+specificity zh_enname done 100
+saved analysis/method_b_paired100/results/role_swap_specificity_100.jsonl

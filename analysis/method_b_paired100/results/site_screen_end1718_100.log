@@ -1,0 +1,6 @@
+Loading weights:   0%|          | 0/288 [00:00<?, ?it/s]Loading weights:   0%|          | 1/288 [00:01<06:18,  1.32s/it]Loading weights:  31%|███       | 89/288 [00:01<00:02, 86.48it/s]Loading weights:  49%|████▊     | 140/288 [00:02<00:01, 83.84it/s]Loading weights:  60%|█████▉    | 172/288 [00:02<00:01, 77.86it/s]Loading weights:  67%|██████▋   | 194/288 [00:02<00:01, 77.44it/s]Loading weights:  73%|███████▎  | 211/288 [00:02<00:00, 84.37it/s]Loading weights:  79%|███████▉  | 227/288 [00:03<00:00, 76.65it/s]Loading weights:  83%|████████▎ | 240/288 [00:03<00:00, 80.00it/s]Loading weights:  88%|████████▊ | 253/288 [00:03<00:00, 81.66it/s]Loading weights:  93%|█████████▎| 267/288 [00:03<00:00, 90.14it/s]Loading weights: 100%|██████████| 288/288 [00:03<00:00, 77.39it/s]
+Loaded pretrained model google/gemma-2-2b into HookedTransformer
+en done 100
+zh done 100
+zh_enname done 100
+saved /ai/B/project/1903_project_paired100/analysis/method_b_paired100/results/site_screen_end1718_100.jsonl

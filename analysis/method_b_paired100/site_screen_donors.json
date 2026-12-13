@@ -1,0 +1,555 @@
+{
+  "schema_version": "1.0",
+  "cohort": "method_b_paired100",
+  "pairing_source_sha256": "5b405cbc778a18bc62e359f37d1f0196b7ec3a26bc7e9412b6583314f646df05",
+  "control_rule": "seed 1903; shuffled other pair indices; first three with corrupted name indices disjoint from recipient clean and corrupted names",
+  "controls": {
+    "pair_0000": [
+      "pair_0017",
+      "pair_0010",
+      "pair_0011"
+    ],
+    "pair_0001": [
+      "pair_0037",
+      "pair_0010",
+      "pair_0077"
+    ],
+    "pair_0002": [
+      "pair_0097",
+      "pair_0016",
+      "pair_0020"
+    ],
+    "pair_0003": [
+      "pair_0051",
+      "pair_0074",
+      "pair_0030"
+    ],
+    "pair_0004": [
+      "pair_0053",
+      "pair_0055",
+      "pair_0091"
+    ],
+    "pair_0005": [
+      "pair_0064",
+      "pair_0000",
+      "pair_0074"
+    ],
+    "pair_0006": [
+      "pair_0093",
+      "pair_0071",
+      "pair_0022"
+    ],
+    "pair_0007": [
+      "pair_0040",
+      "pair_0064",
+      "pair_0065"
+    ],
+    "pair_0008": [
+      "pair_0047",
+      "pair_0096",
+      "pair_0055"
+    ],
+    "pair_0009": [
+      "pair_0056",
+      "pair_0010",
+      "pair_0032"
+    ],
+    "pair_0010": [
+      "pair_0067",
+      "pair_0062",
+      "pair_0020"
+    ],
+    "pair_0011": [
+      "pair_0016",
+      "pair_0042",
+      "pair_0071"
+    ],
+    "pair_0012": [
+      "pair_0057",
+      "pair_0086",
+      "pair_0079"
+    ],
+    "pair_0013": [
+      "pair_0095",
+      "pair_0088",
+      "pair_0016"
+    ],
+    "pair_0014": [
+      "pair_0085",
+      "pair_0058",
+      "pair_0067"
+    ],
+    "pair_0015": [
+      "pair_0073",
+      "pair_0035",
+      "pair_0016"
+    ],
+    "pair_0016": [
+      "pair_0054",
+      "pair_0020",
+      "pair_0098"
+    ],
+    "pair_0017": [
+      "pair_0040",
+      "pair_0090",
+      "pair_0037"
+    ],
+    "pair_0018": [
+      "pair_0005",
+      "pair_0045",
+      "pair_0047"
+    ],
+    "pair_0019": [
+      "pair_0065",
+      "pair_0013",
+      "pair_0011"
+    ],
+    "pair_0020": [
+      "pair_0014",
+      "pair_0086",
+      "pair_0013"
+    ],
+    "pair_0021": [
+      "pair_0094",
+      "pair_0036",
+      "pair_0025"
+    ],
+    "pair_0022": [
+      "pair_0055",
+      "pair_0096",
+      "pair_0047"
+    ],
+    "pair_0023": [
+      "pair_0004",
+      "pair_0006",
+      "pair_0073"
+    ],
+    "pair_0024": [
+      "pair_0057",
+      "pair_0051",
+      "pair_0099"
+    ],
+    "pair_0025": [
+      "pair_0053",
+      "pair_0095",
+      "pair_0057"
+    ],
+    "pair_0026": [
+      "pair_0081",
+      "pair_0065",
+      "pair_0098"
+    ],
+    "pair_0027": [
+      "pair_0023",
+      "pair_0026",
+      "pair_0082"
+    ],
+    "pair_0028": [
+      "pair_0014",
+      "pair_0040",
+      "pair_0055"
+    ],
+    "pair_0029": [
+      "pair_0013",
+      "pair_0055",
+      "pair_0007"
+    ],
+    "pair_0030": [
+      "pair_0039",
+      "pair_0044",
+      "pair_0095"
+    ],
+    "pair_0031": [
+      "pair_0036",
+      "pair_0030",
+      "pair_0055"
+    ],
+    "pair_0032": [
+      "pair_0097",
+      "pair_0025",
+      "pair_0012"
+    ],
+    "pair_0033": [
+      "pair_0060",
+      "pair_0042",
+      "pair_0064"
+    ],
+    "pair_0034": [
+      "pair_0062",
+      "pair_0050",
+      "pair_0027"
+    ],
+    "pair_0035": [
+      "pair_0058",
+      "pair_0002",
+      "pair_0095"
+    ],
+    "pair_0036": [
+      "pair_0096",
+      "pair_0022",
+      "pair_0011"
+    ],
+    "pair_0037": [
+      "pair_0019",
+      "pair_0063",
+      "pair_0085"
+    ],
+    "pair_0038": [
+      "pair_0066",
+      "pair_0071",
+      "pair_0056"
+    ],
+    "pair_0039": [
+      "pair_0098",
+      "pair_0015",
+      "pair_0052"
+    ],
+    "pair_0040": [
+      "pair_0035",
+      "pair_0083",
+      "pair_0076"
+    ],
+    "pair_0041": [
+      "pair_0082",
+      "pair_0097",
+      "pair_0084"
+    ],
+    "pair_0042": [
+      "pair_0010",
+      "pair_0044",
+      "pair_0035"
+    ],
+    "pair_0043": [
+      "pair_0081",
+      "pair_0066",
+      "pair_0008"
+    ],
+    "pair_0044": [
+      "pair_0013",
+      "pair_0061",
+      "pair_0056"
+    ],
+    "pair_0045": [
+      "pair_0076",
+      "pair_0010",
+      "pair_0056"
+    ],
+    "pair_0046": [
+      "pair_0038",
+      "pair_0078",
+      "pair_0067"
+    ],
+    "pair_0047": [
+      "pair_0023",
+      "pair_0032",
+      "pair_0045"
+    ],
+    "pair_0048": [
+      "pair_0005",
+      "pair_0069",
+      "pair_0064"
+    ],
+    "pair_0049": [
+      "pair_0025",
+      "pair_0002",
+      "pair_0040"
+    ],
+    "pair_0050": [
+      "pair_0037",
+      "pair_0034",
+      "pair_0065"
+    ],
+    "pair_0051": [
+      "pair_0046",
+      "pair_0004",
+      "pair_0088"
+    ],
+    "pair_0052": [
+      "pair_0069",
+      "pair_0099",
+      "pair_0059"
+    ],
+    "pair_0053": [
+      "pair_0065",
+      "pair_0084",
+      "pair_0006"
+    ],
+    "pair_0054": [
+      "pair_0097",
+      "pair_0004",
+      "pair_0085"
+    ],
+    "pair_0055": [
+      "pair_0004",
+      "pair_0057",
+      "pair_0011"
+    ],
+    "pair_0056": [
+      "pair_0097",
+      "pair_0054",
+      "pair_0021"
+    ],
+    "pair_0057": [
+      "pair_0060",
+      "pair_0070",
+      "pair_0056"
+    ],
+    "pair_0058": [
+      "pair_0095",
+      "pair_0060",
+      "pair_0028"
+    ],
+    "pair_0059": [
+      "pair_0096",
+      "pair_0008",
+      "pair_0030"
+    ],
+    "pair_0060": [
+      "pair_0048",
+      "pair_0019",
+      "pair_0017"
+    ],
+    "pair_0061": [
+      "pair_0014",
+      "pair_0017",
+      "pair_0045"
+    ],
+    "pair_0062": [
+      "pair_0028",
+      "pair_0042",
+      "pair_0045"
+    ],
+    "pair_0063": [
+      "pair_0029",
+      "pair_0074",
+      "pair_0073"
+    ],
+    "pair_0064": [
+      "pair_0011",
+      "pair_0003",
+      "pair_0020"
+    ],
+    "pair_0065": [
+      "pair_0032",
+      "pair_0097",
+      "pair_0056"
+    ],
+    "pair_0066": [
+      "pair_0015",
+      "pair_0040",
+      "pair_0084"
+    ],
+    "pair_0067": [
+      "pair_0063",
+      "pair_0017",
+      "pair_0078"
+    ],
+    "pair_0068": [
+      "pair_0030",
+      "pair_0071",
+      "pair_0007"
+    ],
+    "pair_0069": [
+      "pair_0054",
+      "pair_0041",
+      "pair_0092"
+    ],
+    "pair_0070": [
+      "pair_0084",
+      "pair_0071",
+      "pair_0045"
+    ],
+    "pair_0071": [
+      "pair_0096",
+      "pair_0099",
+      "pair_0041"
+    ],
+    "pair_0072": [
+      "pair_0081",
+      "pair_0069",
+      "pair_0001"
+    ],
+    "pair_0073": [
+      "pair_0000",
+      "pair_0058",
+      "pair_0062"
+    ],
+    "pair_0074": [
+      "pair_0055",
+      "pair_0048",
+      "pair_0099"
+    ],
+    "pair_0075": [
+      "pair_0079",
+      "pair_0000",
+      "pair_0072"
+    ],
+    "pair_0076": [
+      "pair_0029",
+      "pair_0032",
+      "pair_0050"
+    ],
+    "pair_0077": [
+      "pair_0057",
+      "pair_0044",
+      "pair_0097"
+    ],
+    "pair_0078": [
+      "pair_0055",
+      "pair_0047",
+      "pair_0008"
+    ],
+    "pair_0079": [
+      "pair_0064",
+      "pair_0057",
+      "pair_0077"
+    ],
+    "pair_0080": [
+      "pair_0070",
+      "pair_0077",
+      "pair_0037"
+    ],
+    "pair_0081": [
+      "pair_0062",
+      "pair_0088",
+      "pair_0058"
+    ],
+    "pair_0082": [
+      "pair_0002",
+      "pair_0067",
+      "pair_0045"
+    ],
+    "pair_0083": [
+      "pair_0035",
+      "pair_0096",
+      "pair_0074"
+    ],
+    "pair_0084": [
+      "pair_0043",
+      "pair_0056",
+      "pair_0064"
+    ],
+    "pair_0085": [
+      "pair_0053",
+      "pair_0081",
+      "pair_0096"
+    ],
+    "pair_0086": [
+      "pair_0035",
+      "pair_0082",
+      "pair_0054"
+    ],
+    "pair_0087": [
+      "pair_0054",
+      "pair_0008",
+      "pair_0088"
+    ],
+    "pair_0088": [
+      "pair_0041",
+      "pair_0001",
+      "pair_0078"
+    ],
+    "pair_0089": [
+      "pair_0002",
+      "pair_0061",
+      "pair_0052"
+    ],
+    "pair_0090": [
+      "pair_0076",
+      "pair_0063",
+      "pair_0021"
+    ],
+    "pair_0091": [
+      "pair_0044",
+      "pair_0051",
+      "pair_0013"
+    ],
+    "pair_0092": [
+      "pair_0077",
+      "pair_0009",
+      "pair_0052"
+    ],
+    "pair_0093": [
+      "pair_0045",
+      "pair_0078",
+      "pair_0065"
+    ],
+    "pair_0094": [
+      "pair_0009",
+      "pair_0042",
+      "pair_0097"
+    ],
+    "pair_0095": [
+      "pair_0034",
+      "pair_0035",
+      "pair_0000"
+    ],
+    "pair_0096": [
+      "pair_0059",
+      "pair_0052",
+      "pair_0053"
+    ],
+    "pair_0097": [
+      "pair_0026",
+      "pair_0092",
+      "pair_0077"
+    ],
+    "pair_0098": [
+      "pair_0070",
+      "pair_0062",
+      "pair_0082"
+    ],
+    "pair_0099": [
+      "pair_0029",
+      "pair_0023",
+      "pair_0028"
+    ]
+  },
+  "sites": {
+    "l0_io": {
+      "layer": 0,
+      "role": "io"
+    },
+    "l0_s1": {
+      "layer": 0,
+      "role": "s1"
+    },
+    "l16_s1": {
+      "layer": 16,
+      "role": "s1"
+    },
+    "l17_io": {
+      "layer": 17,
+      "role": "io"
+    },
+    "l17_s1": {
+      "layer": 17,
+      "role": "s1"
+    },
+    "l17_end": {
+      "layer": 17,
+      "role": "end"
+    },
+    "l18_s1": {
+      "layer": 18,
+      "role": "s1"
+    },
+    "l18_end": {
+      "layer": 18,
+      "role": "end"
+    },
+    "l24_end": {
+      "layer": 24,
+      "role": "end"
+    },
+    "l25_end": {
+      "layer": 25,
+      "role": "end"
+    }
+  },
+  "task_sha256": {
+    "en": "50beee9d840272f53c6cf3f623da47c18cd7352e714ac0108367017ccb211fd0",
+    "zh": "1c8d5cb05413dd92473cc53e210c546c1a00c0472c5ff203adc85fbb8375de05",
+    "zh_enname": "6fb30dc54ceef9493df2b0c6fd2327fe87fa7144f2b6c7bdc39104162fb33549"
+  }
+}

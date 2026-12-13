@@ -1,0 +1,104 @@
+Loading weights:   0%|          | 0/288 [00:00<?, ?it/s]Loading weights:   0%|          | 1/288 [00:01<08:55,  1.87s/it]Loading weights:  39%|███▉      | 113/288 [00:02<00:02, 74.86it/s]Loading weights:  51%|█████     | 147/288 [00:02<00:01, 77.60it/s]Loading weights:  59%|█████▊    | 169/288 [00:02<00:01, 81.76it/s]Loading weights:  66%|██████▌   | 190/288 [00:02<00:01, 84.26it/s]Loading weights:  74%|███████▎  | 212/288 [00:03<00:00, 92.78it/s]Loading weights:  78%|███████▊  | 226/288 [00:03<00:00, 86.67it/s]Loading weights:  83%|████████▎ | 238/288 [00:03<00:00, 88.75it/s]Loading weights:  87%|████████▋ | 250/288 [00:03<00:00, 83.74it/s]Loading weights:  92%|█████████▏| 265/288 [00:03<00:00, 82.45it/s]Loading weights:  96%|█████████▌| 276/288 [00:03<00:00, 87.11it/s]Loading weights: 100%|██████████| 288/288 [00:03<00:00, 73.93it/s]
+Loaded pretrained model google/gemma-2-2b into HookedTransformer
+kept 100/100 pairs; excluded []
+done zh 100
+done zh_enname 100
+done zh_io_en 100
+done zh_s_en 100
+{
+  "n_pairs": 100,
+  "excluded": [],
+  "conditions": {
+    "zh": {
+      "matched_minus_controls_margin": [
+        -0.18104166666666666,
+        -0.31770833333333337,
+        -0.03541666666666665
+      ],
+      "correct_extra": [
+        0.1391666666666667,
+        0.05958333333333329,
+        0.2125
+      ],
+      "other_extra": [
+        0.3202083333333332,
+        0.1741666666666666,
+        0.4566666666666665
+      ]
+    },
+    "zh_enname": {
+      "matched_minus_controls_margin": [
+        0.5493750000000001,
+        0.38927083333333334,
+        0.7183333333333335
+      ],
+      "correct_extra": [
+        0.02458333333333325,
+        -0.052916666666666716,
+        0.10208333333333325
+      ],
+      "other_extra": [
+        -0.5247916666666668,
+        -0.6933333333333334,
+        -0.36281250000000004
+      ]
+    },
+    "zh_io_en": {
+      "matched_minus_controls_margin": [
+        -0.45708333333333334,
+        -0.6216666666666667,
+        -0.28291666666666665
+      ],
+      "correct_extra": [
+        -0.01979166666666652,
+        -0.09270833333333327,
+        0.0518750000000003
+      ],
+      "other_extra": [
+        0.43729166666666663,
+        0.27416666666666656,
+        0.5860416666666666
+      ]
+    },
+    "zh_s_en": {
+      "matched_minus_controls_margin": [
+        0.7712500000000001,
+        0.5908333333333334,
+        0.94625
+      ],
+      "correct_extra": [
+        0.25208333333333327,
+        0.18541666666666642,
+        0.3170833333333334
+      ],
+      "other_extra": [
+        -0.5191666666666667,
+        -0.68125,
+        -0.3560416666666667
+      ]
+    }
+  },
+  "contrasts": {
+    "zh_s_en - zh (English name in the WRONG role)": [
+      0.9522916666666668,
+      0.7330208333333335,
+      1.178125
+    ],
+    "zh_io_en - zh (English name in the CORRECT role)": [
+      -0.2760416666666667,
+      -0.385,
+      -0.1637500000000001
+    ],
+    "zh_enname - zh (both English)": [
+      0.7304166666666667,
+      0.5004166666666667,
+      0.9592708333333335
+    ],
+    "zh_s_en - zh_io_en (wrong-role vs correct-role English)": [
+      1.2283333333333335,
+      0.9734375000000001,
+      1.4848958333333333
+    ]
+  }
+}
+saved analysis/method_b_paired100/results/role_swap_mixed_100.jsonl analysis/method_b_paired100/results/role_swap_mixed_100_summary.json
